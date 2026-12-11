@@ -1,0 +1,455 @@
+[
+ [
+  "Law",
+  "Which report led to the Health and Safety at Work etc. Act 1974?",
+  [
+   "The Robens Report",
+   "The Cullen Report",
+   "The Hackitt review",
+   "The Nimrod Review"
+  ],
+  "Robens called for one goal setting framework.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "Which body did the Health and Safety at Work etc. Act 1974 create?",
+  [
+   "The Health and Safety Executive",
+   "The Defence Safety Authority",
+   "The Civil Aviation Authority",
+   "The Office for Nuclear Regulation"
+  ],
+  "HSE and the Health and Safety Commission were created, later merged.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "Which section of HSWA sets employers' duties to their own employees?",
+  [
+   "Section 2",
+   "Section 3",
+   "Section 6",
+   "Section 7"
+  ],
+  "Section 3 covers others affected, section 6 designers and suppliers, section 7 employees.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "Which section of HSWA places duties on designers, manufacturers and suppliers of articles for use at work?",
+  [
+   "Section 6",
+   "Section 2",
+   "Section 3",
+   "Section 37"
+  ],
+  "Section 6 is the product supply chain duty.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "What kind of law is the Health and Safety at Work etc. Act 1974?",
+  [
+   "Goal setting, with detailed regulations made under it",
+   "Highly prescriptive, listing every machine rule",
+   "A criminal code for corporate manslaughter",
+   "A European directive applied directly"
+  ],
+  "Robens wanted general duties rather than ever more detailed rules.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "Why does HSE use Crown censure for the MOD?",
+  [
+   "The Crown cannot be prosecuted under HSWA",
+   "The MOD is outside health and safety law",
+   "Crown censure carries larger fines",
+   "HSE has no power to enter MOD sites"
+  ],
+  "Crown censure records that a prosecution would otherwise have been possible.",
+  [
+   "term-crown-censure"
+  ]
+ ],
+ [
+  "Law",
+  "Which regulations require employers to carry out a suitable and sufficient risk assessment?",
+  [
+   "The Management of Health and Safety at Work Regulations",
+   "The Electricity at Work Regulations 1989",
+   "The Reporting of Injuries Regulations",
+   "The Workplace Health and Welfare Regulations"
+  ],
+  "Regulation 3 of the Management Regulations.",
+  [
+   "term-mhswr"
+  ]
+ ],
+ [
+  "Law",
+  "Which European law led to the UK's six pack regulations of 1992?",
+  [
+   "The Framework Directive 89/391/EEC",
+   "The Seveso Directive",
+   "The Machinery Directive only",
+   "The Working Time Directive"
+  ],
+  "It set risk assessment based duties across Europe.",
+  [
+   "term-mhswr"
+  ]
+ ],
+ [
+  "Law",
+  "Does an equipment safety case remove the need for workplace risk assessments?",
+  [
+   "No, both are needed for different purposes",
+   "Yes, the safety case covers everything",
+   "Yes, if the safety case is less than a year old",
+   "No, but only for civilian staff"
+  ],
+  "One covers the equipment, the other how people work.",
+  [
+   "term-mhswr",
+   "term-safety-case"
+  ]
+ ],
+ [
+  "Law",
+  "Which UK regulations implement the Seveso III Directive?",
+  [
+   "COMAH 2015",
+   "CDM 2015",
+   "COSHH 2002",
+   "RIDDOR 2013"
+  ],
+  "COMAH covers major accident hazard sites.",
+  [
+   "term-comah"
+  ]
+ ],
+ [
+  "Law",
+  "What must upper tier COMAH sites submit to the regulator?",
+  [
+   "A safety report",
+   "A building safety case report",
+   "A fire certificate",
+   "A Crown censure"
+  ],
+  "Upper tier sites also need emergency plans.",
+  [
+   "term-comah"
+  ]
+ ],
+ [
+  "Law",
+  "Which UK regulations came before COMAH for major hazard sites?",
+  [
+   "CIMAH 1984",
+   "CDM 1994",
+   "COSHH 1988",
+   "Explosives Act 1875"
+  ],
+  "CIMAH implemented the first Seveso Directive.",
+  [
+   "term-comah",
+   "case-flixborough"
+  ]
+ ],
+ [
+  "Law",
+  "Under CDM 2015, who must eliminate or reduce foreseeable risks through the design?",
+  [
+   "Designers",
+   "Only the principal contractor",
+   "Only the building's future occupants",
+   "The local fire service"
+  ],
+  "Designers own risk at the design stage.",
+  [
+   "term-cdm"
+  ]
+ ],
+ [
+  "Law",
+  "Which role did CDM 2015 introduce?",
+  [
+   "Principal designer",
+   "Accountable person",
+   "Type Airworthiness Authority",
+   "Responsible person"
+  ],
+  "It replaced the earlier CDM coordinator role.",
+  [
+   "term-cdm"
+  ]
+ ],
+ [
+  "Law",
+  "What does RIDDOR require?",
+  [
+   "Reporting of certain injuries, diseases and dangerous occurrences",
+   "Risk assessment of all hazardous substances",
+   "Fire risk assessment of non domestic premises",
+   "Safety reports for major hazard sites"
+  ],
+  "RIDDOR 2013 is the current version.",
+  [
+   "term-riddor"
+  ]
+ ],
+ [
+  "Law",
+  "Under RIDDOR, injuries causing incapacity for more than how many days must be reported?",
+  [
+   "Seven",
+   "Three",
+   "Fourteen",
+   "Thirty"
+  ],
+  "Over seven day injuries are reportable.",
+  [
+   "term-riddor"
+  ]
+ ],
+ [
+  "Law",
+  "Which regulations cover exposure to chemicals, fumes and dusts at work?",
+  [
+   "COSHH",
+   "COMAH",
+   "CDM",
+   "RIDDOR"
+  ],
+  "COSHH requires exposure to be prevented or adequately controlled.",
+  [
+   "term-coshh"
+  ]
+ ],
+ [
+  "Law",
+  "What did the Corporate Manslaughter and Corporate Homicide Act 2007 remove the need to prove?",
+  [
+   "That a single directing mind was guilty",
+   "That anyone had died",
+   "That a duty of care existed",
+   "That the organisation existed"
+  ],
+  "The identification doctrine had defeated earlier prosecutions.",
+  [
+   "term-cmcha",
+   "case-herald"
+  ]
+ ],
+ [
+  "Law",
+  "Does the Corporate Manslaughter Act apply to the MOD?",
+  [
+   "Yes, with exemptions for military operations",
+   "No, the Crown is wholly exempt",
+   "Only to civilian staff in offices",
+   "Only during peacetime training abroad"
+  ],
+  "Many Crown bodies are covered.",
+  [
+   "term-cmcha"
+  ]
+ ],
+ [
+  "Law",
+  "Which 2008 Act raised penalties for health and safety offences?",
+  [
+   "The Health and Safety (Offences) Act",
+   "The Building Safety Act",
+   "The Fire Safety Act",
+   "The Corporate Manslaughter Act"
+  ],
+  "It widened the use of prison sentences and higher fines.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "What did the 2016 sentencing guideline link health and safety fines to?",
+  [
+   "Company turnover",
+   "Number of employees",
+   "Years in business",
+   "Industry sector"
+  ],
+  "Fines for large firms rose sharply.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "Under the Fire Safety Order 2005, who must carry out a fire risk assessment?",
+  [
+   "The responsible person",
+   "The accountable person",
+   "The principal designer",
+   "The Duty Holder"
+  ],
+  "The Order replaced fire certificates.",
+  [
+   "term-fire-safety-order"
+  ]
+ ],
+ [
+  "Law",
+  "Which regulator did the Building Safety Act 2022 create?",
+  [
+   "The Building Safety Regulator within HSE",
+   "The Defence Safety Authority",
+   "The Office for Product Safety",
+   "The Fire Safety Commission"
+  ],
+  "It oversees higher risk buildings.",
+  [
+   "term-bsa"
+  ]
+ ],
+ [
+  "Law",
+  "Under the Building Safety Act, who must hold a safety case report for a higher risk building?",
+  [
+   "The accountable person",
+   "The local council",
+   "The building's architect",
+   "The fire service"
+  ],
+  "An idea that parallels defence safety cases.",
+  [
+   "term-bsa",
+   "case-grenfell"
+  ]
+ ],
+ [
+  "Law",
+  "What did the Factory Act of 1833 introduce?",
+  [
+   "The first factory inspectors",
+   "Risk assessment for all workplaces",
+   "Compensation for injured workers",
+   "Safety cases for mills"
+  ],
+  "Inspection began with textile mills.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "What did the Mines and Collieries Act 1842 ban?",
+  [
+   "Women, girls and young boys working underground",
+   "All coal mining within town boundaries",
+   "The use of gunpowder for blasting in mines",
+   "Night shifts for every worker in factories"
+  ],
+  "It followed public outrage at conditions underground.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "What did the Workmen's Compensation Act 1897 introduce?",
+  [
+   "Compensation for workers injured at work",
+   "Factory inspectors",
+   "The Health and Safety Executive",
+   "Limits on working hours"
+  ],
+  "It shifted the cost of injury onto employers.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "Which UK law introduced licensing and a dedicated inspectorate for explosives?",
+  [
+   "The Explosives Act 1875",
+   "The Factories Act 1961",
+   "The Coal Mines Act 1911",
+   "COMAH 2015"
+  ],
+  "It created a dedicated explosives inspectorate.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "Which US law created OSHA?",
+  [
+   "The Occupational Safety and Health Act 1970",
+   "The Oil Pollution Act 1990",
+   "The Clean Air Act Amendments 1970",
+   "The Toxic Substances Control Act 1976"
+  ],
+  "OSHA is the US workplace safety regulator.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "Which US law followed Bhopal to give communities information about chemical hazards?",
+  [
+   "The Emergency Planning and Community Right to Know Act 1986",
+   "The Occupational Safety and Health Act 1970",
+   "The Comprehensive Environmental Response Act 1980",
+   "The Toxic Substances Control Act 1976"
+  ],
+  "It requires reporting of hazardous chemical stores.",
+  [
+   "case-bhopal"
+  ]
+ ],
+ [
+  "Law",
+  "Which UK regulations required railway safety cases from 1994?",
+  [
+   "The Railways (Safety Case) Regulations",
+   "The Railways and Other Guided Transport Systems Regulations",
+   "The Construction (Design and Management) Regulations",
+   "The Control of Major Accident Hazards Regulations"
+  ],
+  "ROGS replaced them in 2006.",
+  [
+   "term-safety-case"
+  ]
+ ],
+ [
+  "Law",
+  "Which three Seveso Directives have there been, and when?",
+  [
+   "1982, 1996 and 2012",
+   "1976, 1986 and 1996",
+   "1984, 1999 and 2015",
+   "1990, 2000 and 2010"
+  ],
+  "Seveso I, II and III.",
+  [
+   "case-seveso",
+   "term-comah"
+  ]
+ ]
+]

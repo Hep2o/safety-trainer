@@ -1,0 +1,833 @@
+[
+ [
+  "Foundations",
+  "What does reasonably practicable require you to weigh?",
+  [
+   "The risk against the cost, time and trouble of reducing it",
+   "The risk against the profit the activity will generate",
+   "The cost of an accident against the insurance premium",
+   "The number of hazards against the number of staff"
+  ],
+  "The weighing is tipped towards safety by the gross disproportion test.",
+  [
+   "term-alarp",
+   "term-sfairp"
+  ]
+ ],
+ [
+  "Foundations",
+  "Which is the best example of eliminating a hazard?",
+  [
+   "Replacing a flammable solvent with a non-flammable one",
+   "Fitting a fire extinguisher next to the solvent store",
+   "Training staff to handle the solvent more carefully",
+   "Issuing gloves and goggles to all solvent users"
+  ],
+  "Elimination removes the hazard rather than controlling it.",
+  [
+   "term-mitigation"
+  ]
+ ],
+ [
+  "Foundations",
+  "Which of these is an engineering control rather than an administrative one?",
+  [
+   "A guard that stops the machine when it is opened",
+   "A sign warning people to keep their hands clear",
+   "A procedure requiring two people for the task",
+   "A training course on safe machine operation"
+  ],
+  "Engineering controls act without relying on people remembering.",
+  [
+   "term-mitigation"
+  ]
+ ],
+ [
+  "Foundations",
+  "Two hazards share a risk class. One could kill ten people, the other one person. What else should you consider?",
+  [
+   "Societal concern about multiple fatality events",
+   "Nothing, because the risk classes are equal",
+   "Only the cost of mitigating each hazard",
+   "Which of the two hazards was identified first"
+  ],
+  "R2P2 notes that society is more averse to events that kill many at once.",
+  [
+   "term-tolerability"
+  ]
+ ],
+ [
+  "Foundations",
+  "What is the difference between individual and societal risk?",
+  [
+   "Individual risk is to one person, societal risk is many harmed at once",
+   "Individual risk is for staff, societal risk is for site visitors",
+   "Individual risk is short term, societal risk is long term health",
+   "They are two names for the same measure in R2P2"
+  ],
+  "Both are used in tolerability judgements.",
+  [
+   "term-tolerability"
+  ]
+ ],
+ [
+  "Foundations",
+  "A new control moves a risk from class B to class C. What is the class C figure?",
+  [
+   "The residual risk",
+   "The initial risk",
+   "The tolerable limit",
+   "The hazard rate"
+  ],
+  "Residual risk is what remains with controls in place.",
+  [
+   "term-residual-risk"
+  ]
+ ],
+ [
+  "Foundations",
+  "Which phrase best describes a broadly acceptable risk?",
+  [
+   "So low that further reduction is not normally needed",
+   "Too high to be justified in any circumstances",
+   "Acceptable only with a strong ALARP argument",
+   "Acceptable only once the Duty Holder is informed"
+  ],
+  "It is the bottom region of the tolerability triangle.",
+  [
+   "term-tolerability"
+  ]
+ ],
+ [
+  "Foundations",
+  "Why is zero risk not a realistic safety goal?",
+  [
+   "Every activity carries some residual risk",
+   "Regulators do not allow risk to be measured",
+   "Zero risk is only possible for software",
+   "Safety cases have no way of recording it"
+  ],
+  "The aim is risk that is ALARP and tolerable.",
+  [
+   "term-residual-risk",
+   "term-alarp"
+  ]
+ ],
+ [
+  "Foundations",
+  "Which of these is a consequence rather than a cause?",
+  [
+   "Crew injured by a fire on the flight deck",
+   "A chafed wire next to a hydraulic pipe",
+   "A missing torque check on a fuel coupling",
+   "A maintainer misreading a work card"
+  ],
+  "The others are causes that could lead to a hazard.",
+  [
+   "term-harm",
+   "term-hazard"
+  ]
+ ],
+ [
+  "Foundations",
+  "Which is the correct order in a simple causal chain?",
+  [
+   "Cause, hazard, accident, harm",
+   "Hazard, cause, harm, accident",
+   "Accident, cause, hazard, harm",
+   "Harm, hazard, cause, accident"
+  ],
+  "A cause creates a hazard, which may lead to an accident and harm.",
+  [
+   "term-hazard",
+   "term-accident",
+   "term-harm"
+  ]
+ ],
+ [
+  "Foundations",
+  "What does gross disproportion mean in an ALARP argument?",
+  [
+   "A measure can be rejected only if its cost vastly outweighs the benefit",
+   "A measure can be rejected if its cost is greater than the benefit",
+   "A measure is adopted only if its benefit is twice its cost",
+   "A measure is rejected whenever it delays delivery"
+  ],
+  "The balance is deliberately weighted towards safety.",
+  [
+   "term-alarp"
+  ]
+ ],
+ [
+  "Foundations",
+  "A hazard has been designed out completely. How is it best described?",
+  [
+   "Eliminated",
+   "Mitigated",
+   "Tolerated",
+   "Transferred"
+  ],
+  "Elimination is at the top of the hierarchy of control.",
+  [
+   "term-mitigation"
+  ]
+ ],
+ [
+  "Safety case",
+  "Which statement best describes the purpose of a safety case?",
+  [
+   "To show with argument and evidence that a system is safe for a stated use",
+   "To show the contract was delivered to time and within budget",
+   "To record every test carried out during development",
+   "To list all staff trained to operate and maintain the system"
+  ],
+  "A safety case argues, it does not just collect.",
+  [
+   "term-safety-case"
+  ]
+ ],
+ [
+  "Safety case",
+  "What is an assumption in a safety argument?",
+  [
+   "Something taken as true without proof that the argument relies on",
+   "A piece of test evidence that supports a claim",
+   "A strategy for breaking down a top level claim",
+   "A hazard that has been closed in the hazard log"
+  ],
+  "GSN has a specific element for assumptions.",
+  [
+   "term-safety-argument",
+   "term-gsn"
+  ]
+ ],
+ [
+  "Safety case",
+  "Why must assumptions in a safety case be recorded and checked?",
+  [
+   "If an assumption stops being true, the argument may fail",
+   "Assumptions are required by law to be published",
+   "Recording assumptions removes the need for evidence",
+   "Assumptions are only needed in software safety cases"
+  ],
+  "Ariane 5's reused software rested on assumptions that no longer held.",
+  [
+   "term-safety-argument",
+   "case-ariane-5"
+  ]
+ ],
+ [
+  "Safety case",
+  "What does context provide in a GSN argument?",
+  [
+   "The scope, environment or definitions a claim applies to",
+   "The evidence that supports a claim directly",
+   "The strategy used to split a claim into parts",
+   "The risk class assigned to each hazard"
+  ],
+  "Claims are only meaningful within a defined context.",
+  [
+   "term-gsn"
+  ]
+ ],
+ [
+  "Safety case",
+  "Which is the best top level claim for a safety case?",
+  [
+   "The system is acceptably safe in its defined role and environment",
+   "The system has passed every test in the programme",
+   "The system will never have an accident in service",
+   "The system meets all of the contractor's requirements"
+  ],
+  "Claims of zero accidents cannot be supported.",
+  [
+   "term-safety-case",
+   "term-safety-argument"
+  ]
+ ],
+ [
+  "Safety case",
+  "What is a counter evidence check in a safety case review?",
+  [
+   "Looking for evidence that could undermine the safety claims",
+   "Counting how many documents support each claim",
+   "Checking that every claim has at least two pages",
+   "Comparing the case with a competitor's safety case"
+  ],
+  "A good case actively searches for reasons it might be wrong.",
+  [
+   "term-safety-evidence"
+  ]
+ ],
+ [
+  "Safety case",
+  "What is through life safety management?",
+  [
+   "Keeping hazards, evidence and the safety case current to disposal",
+   "Managing safety only until acceptance into service",
+   "Reviewing the safety case once at the end of service",
+   "Handing safety responsibility to the user at delivery"
+  ],
+  "Safety management runs across all CADMID phases.",
+  [
+   "term-cadmid",
+   "term-safety-case"
+  ]
+ ],
+ [
+  "Safety case",
+  "A hazard log entry has no owner. Why is that a problem?",
+  [
+   "No one is accountable for keeping the controls in place",
+   "The hazard log software cannot save the entry",
+   "The entry cannot be given a risk class",
+   "The hazard is automatically closed after a year"
+  ],
+  "Every hazard needs an owner who checks its controls.",
+  [
+   "term-hazard-log"
+  ]
+ ],
+ [
+  "Safety case",
+  "What should trigger an update to a safety case?",
+  [
+   "Changes to design, use, environment or in-service evidence",
+   "Only a change in the contractor's management team",
+   "Only the end of each financial year",
+   "Only a direct request from the regulator"
+  ],
+  "The case must reflect the system as it really is.",
+  [
+   "term-safety-case"
+  ]
+ ],
+ [
+  "Safety case",
+  "What is the main weakness of a safety case written only to meet a requirement?",
+  [
+   "It tends to confirm safety rather than search for danger",
+   "It is always too short to be accepted by reviewers",
+   "It cannot include any quantitative evidence",
+   "It must be rewritten by an independent auditor"
+  ],
+  "Haddon-Cave called this compliance rather than risk driven safety.",
+  [
+   "term-safety-case",
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Framework",
+  "What does JSP stand for?",
+  [
+   "Joint Service Publication",
+   "Joint Safety Procedure",
+   "Joint Standards Programme",
+   "Justified Safety Plan"
+  ],
+  "JSP 815 is the Defence safety management JSP.",
+  [
+   "term-jsp-815"
+  ]
+ ],
+ [
+  "Framework",
+  "Which body investigates defence accidents independently within the DSA?",
+  [
+   "The Defence Accident Investigation Branch",
+   "The Air Accidents Investigation Branch",
+   "The Military Aviation Authority Inspectorate",
+   "The Health and Safety Executive Field Operations"
+  ],
+  "The AAIB investigates civil air accidents.",
+  [
+   "term-dsa"
+  ]
+ ],
+ [
+  "Framework",
+  "What is a Service Inquiry?",
+  [
+   "A formal defence investigation into a serious accident or incident",
+   "A contractor's internal review of its own safety case",
+   "A parliamentary hearing on defence spending",
+   "A routine audit of a unit's training records"
+  ],
+  "Service Inquiries look for lessons, not blame.",
+  [
+   "term-dsa",
+   "term-accident"
+  ]
+ ],
+ [
+  "Framework",
+  "Why should accident investigation be kept separate from blame?",
+  [
+   "People share information more freely when not facing punishment",
+   "Blame is not legally possible in defence accidents",
+   "Investigations must finish before anyone is named",
+   "Keeping them apart makes reports shorter to write"
+  ],
+  "This is a central just culture principle.",
+  [
+   "theory-just-culture"
+  ]
+ ],
+ [
+  "Framework",
+  "Which CADMID phase usually lasts the longest?",
+  [
+   "In-service",
+   "Concept",
+   "Demonstration",
+   "Disposal"
+  ],
+  "Equipment can be in service for decades, as Nimrod was.",
+  [
+   "term-cadmid"
+  ]
+ ],
+ [
+  "Framework",
+  "What is a safety and environmental management plan for, early in a project?",
+  [
+   "Setting out how safety and environmental risk will be managed through life",
+   "Fixing the final design before any hazard analysis is done",
+   "Agreeing the contract price with the main supplier",
+   "Listing the users who will be trained on the system"
+  ],
+  "It sets the approach before the design is fixed.",
+  [
+   "term-asems",
+   "term-sms"
+  ]
+ ],
+ [
+  "Framework",
+  "Which statement about defence and health and safety law is correct?",
+  [
+   "Defence is subject to the law, with some specific exemptions",
+   "Defence activities are entirely outside health and safety law",
+   "Civil law applies only to defence civilian employees",
+   "Defence rules fully replace civil law on MOD sites"
+  ],
+  "Where exemptions apply, defence policy requires equivalent outcomes.",
+  [
+   "term-hswa",
+   "term-jsp-815"
+  ]
+ ],
+ [
+  "Framework",
+  "What does the Secretary of State's safety policy commit defence to where it is exempt from law?",
+  [
+   "Outcomes at least as good as the law requires, so far as reasonably practicable",
+   "Lower standards wherever operational needs require it",
+   "Following civil standards only on overseas bases",
+   "Accepting any risk that a contractor has approved"
+  ],
+  "This is set out in JSP 815.",
+  [
+   "term-jsp-815",
+   "term-sfairp"
+  ]
+ ],
+ [
+  "Law",
+  "What does suitable and sufficient mean for a risk assessment?",
+  [
+   "Proportionate to the risk and identifying the significant hazards",
+   "Written by an external consultant and formally signed off",
+   "Covering every possible hazard, however trivial",
+   "Repeated every month whatever has or has not changed"
+  ],
+  "HSE guidance stresses proportion, not paperwork.",
+  [
+   "term-mhswr"
+  ]
+ ],
+ [
+  "Law",
+  "Which section of HSWA places duties on employees?",
+  [
+   "Section 7",
+   "Section 2",
+   "Section 3",
+   "Section 6"
+  ],
+  "Employees must take reasonable care and cooperate with their employer.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "Who enforces health and safety law in most UK factories and construction sites?",
+  [
+   "The Health and Safety Executive",
+   "Local authority environmental health only",
+   "The Defence Safety Authority",
+   "The Office for Product Safety"
+  ],
+  "Local authorities enforce in many shops, offices and leisure premises.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "What is an improvement notice?",
+  [
+   "A legal requirement to put right a breach within a set time",
+   "An order to stop an activity with immediate effect",
+   "A fine issued by an inspector on the spot",
+   "A recommendation with no legal force"
+  ],
+  "A prohibition notice is the one that stops an activity.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Law",
+  "What is a prohibition notice?",
+  [
+   "An order to stop an activity with a risk of serious personal injury",
+   "An order to fix a breach within a set period",
+   "A record that a Crown body has broken the law",
+   "A penalty for late reporting under RIDDOR"
+  ],
+  "It can take effect immediately.",
+  [
+   "term-hswa"
+  ]
+ ],
+ [
+  "Reliability",
+  "In an RBD, what is the reliability of two blocks in series, each 0.9?",
+  [
+   "0.81",
+   "0.99",
+   "0.90",
+   "1.80"
+  ],
+  "Series reliabilities multiply. 0.9 times 0.9 is 0.81.",
+  [
+   "term-rbd"
+  ]
+ ],
+ [
+  "Reliability",
+  "In an RBD, what is the reliability of two independent blocks in parallel, each 0.9?",
+  [
+   "0.99",
+   "0.81",
+   "0.90",
+   "1.80"
+  ],
+  "The system fails only if both fail. 1 minus 0.1 times 0.1 is 0.99.",
+  [
+   "term-rbd"
+  ]
+ ],
+ [
+  "Reliability",
+  "What is availability?",
+  [
+   "The proportion of time a system can perform when needed",
+   "The number of spare parts held in the stores",
+   "The time taken to repair a failed item",
+   "The probability that a system has no hazards"
+  ],
+  "Availability depends on both reliability and repair time.",
+  [
+   "term-mtbf"
+  ]
+ ],
+ [
+  "Reliability",
+  "What does MTTR stand for?",
+  [
+   "Mean Time To Repair",
+   "Maximum Time To Recover",
+   "Mean Test To Release",
+   "Minimum Time To Replace"
+  ],
+  "MTBF and MTTR together set availability.",
+  [
+   "term-mtbf"
+  ]
+ ],
+ [
+  "Reliability",
+  "What is a dormant or latent failure?",
+  [
+   "A failure that stays hidden until the function is needed",
+   "A failure that occurs only in the first hour of use",
+   "A failure caused deliberately by an operator",
+   "A failure that repairs itself after a reset"
+  ],
+  "Protective systems often fail this way, as at Buncefield.",
+  [
+   "term-sil",
+   "case-buncefield"
+  ]
+ ],
+ [
+  "Reliability",
+  "How are hidden failures in protective systems usually found?",
+  [
+   "Periodic proof testing",
+   "Waiting for a real demand",
+   "Counting operating hours",
+   "Reading the supplier's brochure"
+  ],
+  "Proof test intervals feed into the probability of failure on demand.",
+  [
+   "term-sil"
+  ]
+ ],
+ [
+  "Reliability",
+  "Why does design diversity help against common cause failure?",
+  [
+   "Different designs are unlikely to fail from the same cause",
+   "Different designs always have higher MTBF figures",
+   "Diverse systems never need any maintenance",
+   "Diversity removes the need for testing"
+  ],
+  "Identical redundant channels share the same weaknesses.",
+  [
+   "term-ccf"
+  ]
+ ],
+ [
+  "Reliability",
+  "Which part of the bathtub curve has a roughly constant failure rate?",
+  [
+   "Useful life",
+   "Infant mortality",
+   "Wear out",
+   "Burn in"
+  ],
+  "Constant failure rate is where MTBF equals one over lambda.",
+  [
+   "term-failure-rate"
+  ]
+ ],
+ [
+  "Reliability",
+  "What is a systematic failure?",
+  [
+   "A design or software fault that repeats under the same conditions",
+   "A random hardware failure caused by wear over time",
+   "A one off failure caused by an external shock load",
+   "A failure that can never happen more than once"
+  ],
+  "Systematic failures are not reduced by redundancy of the same design.",
+  [
+   "term-software-assurance",
+   "term-safety-integrity"
+  ]
+ ],
+ [
+  "Reliability",
+  "What does probability of failure on demand measure?",
+  [
+   "The chance a protective function fails when called on",
+   "The number of times a function is used each year",
+   "The time a function takes to respond to a demand",
+   "The cost of each demand placed on a function"
+  ],
+  "It is the measure used for low demand SILs.",
+  [
+   "term-sil"
+  ]
+ ],
+ [
+  "Reliability",
+  "What is redundancy?",
+  [
+   "Providing more than one means of performing a function",
+   "Removing functions that are no longer needed",
+   "Running a function at reduced performance",
+   "Replacing staff with automated systems"
+  ],
+  "Redundancy only helps if failures are independent.",
+  [
+   "term-ccf",
+   "term-rbd"
+  ]
+ ],
+ [
+  "Methods",
+  "What does LOPA stand for?",
+  [
+   "Layer of Protection Analysis",
+   "Level of Process Assurance",
+   "Loss of Power Assessment",
+   "Layered Operational Procedure Audit"
+  ],
+  "LOPA is used with SIL assessment in process industries.",
+  [
+   "term-sil"
+  ]
+ ],
+ [
+  "Methods",
+  "What does a HAZOP team record for each credible deviation?",
+  [
+   "Causes, consequences, safeguards and actions",
+   "Costs, schedules, owners and budgets",
+   "Suppliers, prices, contracts and dates",
+   "Staff, shifts, rotas and training"
+  ],
+  "The worksheet drives actions into design and the hazard log.",
+  [
+   "term-hazop"
+  ]
+ ],
+ [
+  "Methods",
+  "Which method suits analysing an operator's task step by step?",
+  [
+   "Task analysis",
+   "Fault tree analysis",
+   "Event tree analysis",
+   "Zonal hazard analysis"
+  ],
+  "Task analysis is a core human factors method.",
+  [
+   "term-hfi"
+  ]
+ ],
+ [
+  "Theory",
+  "What does Reason mean by an organisational accident?",
+  [
+   "An accident with causes spread across many levels of an organisation",
+   "An accident caused by a single front line error",
+   "An accident in an office rather than a plant",
+   "An accident that happens during a reorganisation"
+  ],
+  "Organisational accidents are rare but often catastrophic.",
+  [
+   "theory-swiss-cheese"
+  ]
+ ],
+ [
+  "Theory",
+  "In the Swiss cheese model, what are active failures?",
+  [
+   "Unsafe acts at the sharp end with immediate effects",
+   "Design decisions made years before the accident",
+   "Management policies on budgets and staffing",
+   "Regulatory rules that have fallen out of date"
+  ],
+  "The others are latent conditions.",
+  [
+   "theory-swiss-cheese"
+  ]
+ ],
+ [
+  "Theory",
+  "Which idea is central to Safety-II?",
+  [
+   "Learning from how everyday work usually goes right",
+   "Counting accidents to measure safety performance",
+   "Removing people from all safety critical tasks",
+   "Blaming individuals to deter future mistakes"
+  ],
+  "Safety-II studies success as well as failure.",
+  [
+   "theory-safety-ii"
+  ]
+ ],
+ [
+  "Theory",
+  "What is resilience engineering mainly concerned with?",
+  [
+   "A system's ability to adapt and keep working as conditions change",
+   "Making components physically stronger and heavier",
+   "Reducing the number of people in an organisation",
+   "Writing more detailed procedures for every task"
+  ],
+  "It is closely linked with Hollnagel and Safety-II.",
+  [
+   "theory-safety-ii"
+  ]
+ ],
+ [
+  "Theory",
+  "What did Perrow mean by interactive complexity?",
+  [
+   "Unexpected interactions between parts that operators cannot easily see",
+   "A system made of many identical parts in series",
+   "A system that is large but very simple to run",
+   "Software with a very large number of lines of code"
+  ],
+  "Combined with tight coupling, it makes accidents normal.",
+  [
+   "theory-normal-accidents"
+  ]
+ ],
+ [
+  "Theory",
+  "Which theory best explains a cost cutting programme slowly eroding safety margins?",
+  [
+   "Rasmussen's migration to the boundary",
+   "Heinrich's domino model of accidents",
+   "Perrow's normal accident theory",
+   "Reason's idea of just culture"
+  ],
+  "Economic and workload gradients push work towards the edge.",
+  [
+   "theory-rasmussen"
+  ]
+ ],
+ [
+  "Theory",
+  "What is hindsight bias in accident investigation?",
+  [
+   "Judging past decisions using knowledge not available at the time",
+   "Looking back at the accident timeline in order",
+   "Reviewing the previous investigation report first",
+   "Using old photographs to reconstruct the scene"
+  ],
+  "Outcomes look obvious only after they happen.",
+  [
+   "theory-drift",
+   "theory-just-culture"
+  ]
+ ],
+ [
+  "Theory",
+  "Why do many modern theories reject human error as a root cause?",
+  [
+   "Error is usually a symptom of deeper system problems",
+   "People never make mistakes in well run systems",
+   "Human error cannot be measured in any way",
+   "Regulators no longer accept the term in reports"
+  ],
+  "The question becomes why the error made sense at the time.",
+  [
+   "theory-just-culture",
+   "term-hfi"
+  ]
+ ],
+ [
+  "Theory",
+  "How does STAMP differ from chain of events models?",
+  [
+   "Accidents emerge from inadequate control across the whole system",
+   "Accidents follow one straight line of causes",
+   "Accidents are caused only by component failures",
+   "Accidents happen at random and cannot be studied"
+  ],
+  "STAMP treats safety as a control problem.",
+  [
+   "theory-stamp"
+  ]
+ ]
+]

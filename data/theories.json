@@ -1,0 +1,239 @@
+[
+ {
+  "id": "theory-heinrich",
+  "name": "Domino model",
+  "who": "Herbert Heinrich",
+  "year": "1931",
+  "src": "Industrial Accident Prevention (1931)",
+  "idea": "Accidents happen as a chain of dominoes, from social environment and personal fault through an unsafe act or condition to the accident and injury. Remove one domino, usually the unsafe act, and the chain is broken.",
+  "key": [
+   "A linear, single chain of cause and effect",
+   "Heinrich's 300, 29, 1 ratio described 330 similar accidents to the same person, 300 with no injury, 29 minor and 1 major. Later writers generalised it into the safety pyramid",
+   "He claimed most accidents stemmed from unsafe acts by workers"
+  ],
+  "use": "Still useful for teaching that near misses share causes with serious accidents, which is the case for near miss reporting.",
+  "critique": "Too simple for complex systems, and its focus on worker error can lead to blame. Heinrich revised his ratios between editions without explanation, and fewer minor injuries does not reliably mean fewer major ones.",
+  "cases": [
+   "case-herald"
+  ],
+  "rel": [
+   "term-near-miss",
+   "term-incident"
+  ]
+ },
+ {
+  "id": "theory-swiss-cheese",
+  "name": "Swiss cheese model",
+  "who": "James Reason",
+  "year": "1990 and 1997",
+  "src": "Human Error (1990); Managing the Risks of Organizational Accidents (1997)",
+  "idea": "An organisation's defences are like slices of cheese, each with holes. An accident happens when holes in several layers line up and let a hazard through to cause harm.",
+  "key": [
+   "Active failures are unsafe acts at the sharp end",
+   "Latent conditions lie dormant in design, management and organisation",
+   "Holes open and close over time, so defences are never perfect"
+  ],
+  "use": "The most common lens in defence and aviation investigations. It pushes analysis past the operator to the latent conditions set up by design, maintenance and management.",
+  "critique": "It shows that defences failed but not why they failed together, and it can still be read as a linear chain. Reason himself warned against over-literal use.",
+  "cases": [
+   "case-nimrod-xv230",
+   "case-piper-alpha",
+   "case-herald",
+   "case-buncefield"
+  ],
+  "rel": [
+   "term-bow-tie",
+   "term-mitigation"
+  ]
+ },
+ {
+  "id": "theory-normal-accidents",
+  "name": "Normal accidents",
+  "who": "Charles Perrow",
+  "year": "1984",
+  "src": "Normal Accidents (1984)",
+  "idea": "In systems that are both interactively complex and tightly coupled, some accidents are inevitable, or normal. Failures interact in ways no one foresaw and spread too quickly to stop.",
+  "key": [
+   "Interactive complexity means unexpected, hidden interactions",
+   "Tight coupling means little slack, so failures spread fast",
+   "Adding safety features can add complexity and new failure paths"
+  ],
+  "use": "A useful challenge to the belief that more redundancy always means more safety, and a prompt to reduce coupling in design.",
+  "critique": "Criticised as fatalistic. High reliability theorists argue some organisations do manage complex, tightly coupled systems well.",
+  "cases": [
+   "case-piper-alpha",
+   "case-ariane-5"
+  ],
+  "rel": [
+   "term-ccf",
+   "theory-hro"
+  ]
+ },
+ {
+  "id": "theory-hro",
+  "name": "High reliability organisations",
+  "who": "La Porte, Roberts and Rochlin, then Weick and Sutcliffe",
+  "year": "1980s onward",
+  "src": "Weick and Sutcliffe, Managing the Unexpected (2001)",
+  "idea": "Some organisations running hazardous operations, such as aircraft carriers and air traffic control, achieve very few accidents. They share habits that keep them alert to small signs of trouble.",
+  "key": [
+   "Preoccupation with failure",
+   "Reluctance to simplify",
+   "Sensitivity to operations",
+   "Commitment to resilience",
+   "Deference to expertise"
+  ],
+  "use": "A positive model for defence units and delivery teams, especially deference to expertise and treating small anomalies as warnings.",
+  "critique": "Hard to prove that the habits cause the safety, and there is debate with normal accident theory over whether disasters can be avoided.",
+  "cases": [
+   "case-columbia",
+   "case-challenger"
+  ],
+  "rel": [
+   "theory-normal-accidents",
+   "term-sms"
+  ]
+ },
+ {
+  "id": "theory-rasmussen",
+  "name": "Migration to the boundary",
+  "who": "Jens Rasmussen",
+  "year": "1997",
+  "src": "Risk management in a dynamic society, Safety Science (1997)",
+  "idea": "Work drifts under pressure towards the boundary of safe performance. Pressure for efficiency and least effort pushes operations away from economic and workload limits towards the edge of acceptable safety.",
+  "key": [
+   "Three boundaries, economic failure, unacceptable workload and functionally acceptable performance",
+   "Constant gradients push behaviour towards the safety boundary",
+   "Accidents happen when the boundary is crossed, often without anyone noticing it moving",
+   "Introduced the AcciMap for analysing accidents across levels of society"
+  ],
+  "use": "Explains how sensible local decisions under cost and schedule pressure add up to danger. A good lens for budget driven safety erosion.",
+  "critique": "Conceptual rather than predictive, so it is hard to measure how close to the boundary a system is.",
+  "cases": [
+   "case-nimrod-xv230",
+   "case-buncefield",
+   "case-737-max"
+  ],
+  "rel": [
+   "theory-drift",
+   "theory-stamp"
+  ]
+ },
+ {
+  "id": "theory-stamp",
+  "name": "STAMP",
+  "who": "Nancy Leveson",
+  "year": "2004 and 2011",
+  "src": "A new accident model for engineering safer systems (2004); Engineering a Safer World (2011)",
+  "idea": "Safety is a control problem. Accidents happen when the safety constraints on a system are not adequately enforced by its hierarchy of controllers, from operators and software up to management and regulators.",
+  "key": [
+   "Systems-Theoretic Accident Model and Processes",
+   "Accidents result from inadequate control, not just component failure",
+   "Process models that are wrong lead to unsafe control actions",
+   "STPA for hazard analysis and CAST for accident analysis"
+  ],
+  "use": "Strong for software intensive and automated defence systems, and for showing how regulators and management are part of the control loop.",
+  "critique": "Takes effort to learn and apply, and the analyses can become large.",
+  "cases": [
+   "case-737-max",
+   "case-therac-25",
+   "case-columbia"
+  ],
+  "rel": [
+   "term-stpa"
+  ]
+ },
+ {
+  "id": "theory-drift",
+  "name": "Drift into failure",
+  "who": "Sidney Dekker",
+  "year": "2011",
+  "src": "Drift into Failure (2011)",
+  "idea": "Complex systems slowly drift towards failure through many small, normal decisions, each reasonable at the time, under pressure of scarcity and competition. No one broken part explains the accident.",
+  "key": [
+   "Small steps, each locally rational",
+   "Success with eroded margins builds confidence",
+   "Look for relationships and history, not broken components"
+  ],
+  "use": "A key lens for legacy defence equipment, where long service with no accident can be mistaken for proof of safety.",
+  "critique": "Hard to act on in practice, and can make it difficult to assign responsibility.",
+  "cases": [
+   "case-nimrod-xv230",
+   "case-columbia",
+   "case-737-max"
+  ],
+  "rel": [
+   "theory-rasmussen",
+   "theory-normalisation"
+  ]
+ },
+ {
+  "id": "theory-normalisation",
+  "name": "Normalisation of deviance",
+  "who": "Diane Vaughan",
+  "year": "1996",
+  "src": "The Challenger Launch Decision (1996)",
+  "idea": "When a departure from the expected standard keeps happening without disaster, people come to accept it as normal, and the boundary of acceptable risk quietly moves.",
+  "key": [
+   "Each anomaly is reinterpreted as acceptable",
+   "Past success becomes evidence of safety",
+   "Culture and structure, not rule breaking, drive the shift"
+  ],
+  "use": "Watch for recurring defects that have become routine. If everyone says it always does that, ask whether it should.",
+  "critique": "Describes the process well but offers few tools for stopping it beyond culture and independent challenge.",
+  "cases": [
+   "case-challenger",
+   "case-columbia",
+   "case-nimrod-xv230"
+  ],
+  "rel": [
+   "theory-drift",
+   "term-fracas"
+  ]
+ },
+ {
+  "id": "theory-safety-ii",
+  "name": "Safety-I and Safety-II",
+  "who": "Erik Hollnagel",
+  "year": "2014",
+  "src": "Safety-I and Safety-II (2014)",
+  "idea": "Safety-I defines safety as as few things going wrong as possible and learns from failure. Safety-II defines it as as many things going right as possible and learns from everyday success and how people adapt.",
+  "key": [
+   "Work as imagined differs from work as done",
+   "Performance variability is both how things go right and how they go wrong",
+   "The efficiency thoroughness trade-off, ETTO"
+  ],
+  "use": "Encourages studying how maintainers and crews really keep systems safe, not only investigating failures.",
+  "critique": "Critics say the split is overstated, and that Safety-I methods remain essential for high hazard engineering.",
+  "cases": [
+   "case-herald"
+  ],
+  "rel": [
+   "theory-just-culture",
+   "theory-hro"
+  ]
+ },
+ {
+  "id": "theory-just-culture",
+  "name": "Just culture",
+  "who": "James Reason, David Marx and Sidney Dekker",
+  "year": "1997 onward",
+  "src": "Reason (1997); Dekker, Just Culture (2007)",
+  "idea": "People are encouraged and even rewarded for reporting safety information, while it stays clear where the line sits between acceptable and unacceptable behaviour. Honest errors are not punished, recklessness is.",
+  "key": [
+   "Separates human error, at risk behaviour and reckless behaviour",
+   "Reporting depends on trust",
+   "Blame drives problems underground"
+  ],
+  "use": "Central to defence occurrence reporting and the Duty Holder culture. Without it, the near misses that could prevent the next accident go unreported.",
+  "critique": "Drawing the line fairly is hard, and who draws it matters.",
+  "cases": [
+   "case-chinook-zd576",
+   "case-herald"
+  ],
+  "rel": [
+   "term-near-miss",
+   "term-incident"
+  ]
+ }
+]

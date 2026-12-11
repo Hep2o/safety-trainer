@@ -1,0 +1,46 @@
+/* Offline cache for Safety Engineering Trainer. Bump VERSION when content changes. */
+const VERSION = "st-2026-12-11a";
+const SHELL = [
+  "./",
+  "index.html",
+  "manifest.webmanifest",
+  "data/acronyms.json",
+  "data/cases.json",
+  "data/cases2.json",
+  "data/cases3.json",
+  "data/eras.json",
+  "data/law-terms.json",
+  "data/milestones.json",
+  "data/q1.json",
+  "data/q2.json",
+  "data/q3.json",
+  "data/q4.json",
+  "data/q5.json",
+  "data/q6.json",
+  "data/terms.json",
+  "data/theories.json",
+  "fonts/OFL.txt",
+  "fonts/geist-400.woff2",
+  "fonts/geist-500.woff2",
+  "fonts/geist-600.woff2",
+  "fonts/geist-700.woff2",
+  "icons/apple-touch-icon.png",
+  "icons/icon-192.png",
+  "icons/icon-512.png",
+  "icons/maskable-512.png",
+];
+self.addEventListener("install", e => {
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+});
+self.addEventListener("activate", e => {
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener("fetch", e => {
+  const req = e.request;
+  if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
+  e.respondWith(caches.open(VERSION).then(async cache => {
+    const hit = await cache.match(req, { ignoreSearch: true }) || (req.mode === "navigate" ? await cache.match("index.html") : undefined);
+    const fresh = fetch(req).then(res => { if (res && res.ok) cache.put(req, res.clone()); return res; }).catch(() => hit);
+    return hit || fresh;
+  }));
+});

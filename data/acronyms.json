@@ -1,0 +1,157 @@
+{
+ "term-rtl": [
+  "Rate to Loss",
+  "Risk to Livelihood",
+  "Readiness to Launch"
+ ],
+ "term-alarp": [
+  "As Low As Realistically Possible",
+  "As Little As Regulations Permit",
+  "Acceptable Level of Assessed Risk Profile"
+ ],
+ "term-sfairp": [
+  "So Far As Is Reasonably Possible",
+  "Safety First And In Responsible Practice",
+  "So Far As Industry Requires Practically"
+ ],
+ "term-safety-case-report": [
+  "Safety Compliance Record",
+  "System Certification Review",
+  "Safety Control Register"
+ ],
+ "term-gsn": [
+  "Generic Safety Notation",
+  "Goal Safety Network",
+  "Graphical Structure Notation"
+ ],
+ "term-cae": [
+  "Certification Assurance Evaluation",
+  "Claims Audit Evidence",
+  "Context Argument Endorsement"
+ ],
+ "term-isa": [
+  "Internal Safety Assessor",
+  "Independent System Approver",
+  "Integrated Safety Authority"
+ ],
+ "term-taa": [
+  "Technical Airworthiness Approver",
+  "Type Acceptance Authority",
+  "Through-life Assurance Authority"
+ ],
+ "term-dsa": [
+  "Defence Standards Agency",
+  "Defence Safety Assessor",
+  "Directorate of Safety Assurance"
+ ],
+ "term-maa": [
+  "Military Airworthiness Agency",
+  "Ministry Aviation Authority",
+  "Military Air Assurance"
+ ],
+ "term-asems": [
+  "Assurance of Safety and Engineering Management Standards",
+  "Acquisition Systems Engineering Management Scheme",
+  "Air Safety and Environment Monitoring Service"
+ ],
+ "term-sms": [
+  "Safety Monitoring Scheme",
+  "System Maintenance Standard",
+  "Safety Management Schedule"
+ ],
+ "term-sil": [
+  "System Integrity Level",
+  "Safety Inspection Level",
+  "Software Integrity Limit"
+ ],
+ "term-ccf": [
+  "Critical Component Failure",
+  "Cumulative Cause Failure",
+  "Common Control Fault"
+ ],
+ "term-spf": [
+  "System Performance Fault",
+  "Safety Protection Function",
+  "Serial Path Failure"
+ ],
+ "term-mtbf": [
+  "Maximum Time Before Failure",
+  "Mean Time Before Fault",
+  "Mean Test Between Faults"
+ ],
+ "term-fracas": [
+  "Fault Recording and Control Assurance System",
+  "Failure Risk Assessment and Control Audit Scheme",
+  "Field Reliability Analysis and Corrective Action Summary"
+ ],
+ "term-hazid": [
+  "Hazard Inspection and Detection",
+  "Hazard Impact Database",
+  "Hazard and Incident Database"
+ ],
+ "term-pha": [
+  "Process Hazard Assessment",
+  "Primary Hazard Audit",
+  "Probabilistic Hazard Analysis"
+ ],
+ "term-hazop": [
+  "Hazard and Operational Planning",
+  "Hazard Assessment of Operating Procedures",
+  "Hazard and Occupational Protection"
+ ],
+ "term-fmea": [
+  "Failure Mode and Event Analysis",
+  "Fault Management and Effects Assessment",
+  "Functional Modes and Effects Analysis"
+ ],
+ "term-fta": [
+  "Failure Trend Analysis",
+  "Fault Tolerance Assessment",
+  "Functional Test Analysis"
+ ],
+ "term-eta": [
+  "Error Tree Analysis",
+  "Effects Tracing Analysis",
+  "Event Timing Assessment"
+ ],
+ "term-stpa": [
+  "Safety Test and Performance Analysis",
+  "System Threat and Process Assessment",
+  "Structured Task and Procedure Analysis"
+ ],
+ "term-hfi": [
+  "Hazard Factor Identification",
+  "Human Fault Investigation",
+  "Health and Fitness Inspection"
+ ],
+ "term-rbd": [
+  "Risk Barrier Diagram",
+  "Reliability Breakdown Document",
+  "Redundancy Balance Diagram"
+ ],
+ "term-comah": [
+  "Containment of Major Accident Hazards",
+  "Control of Major Asset Hazards",
+  "Classification of Major Acute Hazards"
+ ],
+ "term-coshh": [
+  "Control of Substances Harmful to Humans",
+  "Classification of Solvents and Hazardous Hydrocarbons",
+  "Containment of Spills of Hazardous Hydrocarbons"
+ ],
+ "term-riddor": [
+  "Recording of Incidents, Defects and Dangerous Operations",
+  "Reporting of Injuries, Damage and Disciplinary Offences",
+  "Review of Incidents, Diseases and Dangerous Outcomes"
+ ],
+ "term-cdm": [
+  "Construction (Design and Maintenance)",
+  "Contractor Duties and Management",
+  "Control of Demolition and Materials"
+ ],
+ "term-hswa": [
+  "Health, Safety and Welfare Act",
+  "Hazardous Substances at Work Act",
+  "Health and Safety at Work Agency"
+ ]
+}

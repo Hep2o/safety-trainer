@@ -1,0 +1,1266 @@
+[
+ [
+  "Cases",
+  "Roughly how many people died when Titanic sank?",
+  [
+   "More than 1,500",
+   "About 150",
+   "About 50",
+   "None"
+  ],
+  "More than 1,500 died, many because lifeboats were too few.",
+  [
+   "case-titanic"
+  ]
+ ],
+ [
+  "Cases",
+  "Why did Titanic have too few lifeboats while meeting the rules?",
+  [
+   "Lifeboat rules scaled with tonnage bands set before ships of her size",
+   "The owners ignored the rules to save money",
+   "Several lifeboats had been removed in port",
+   "The rules banned more lifeboats on that route"
+  ],
+  "Compliance with outdated rules is not the same as safety.",
+  [
+   "case-titanic"
+  ]
+ ],
+ [
+  "Cases",
+  "Which international convention followed Titanic?",
+  [
+   "SOLAS, the Safety of Life at Sea convention",
+   "MARPOL, the convention on pollution from ships",
+   "The Chicago Convention on civil aviation",
+   "COMAH, the control of major accident hazards"
+  ],
+  "The first SOLAS was agreed in 1914.",
+  [
+   "case-titanic"
+  ]
+ ],
+ [
+  "Cases",
+  "Which practice before Titanic best shows normalisation of deviance?",
+  [
+   "Keeping high speed in ice areas",
+   "Painting the hull",
+   "Carrying mail",
+   "Using steam engines"
+  ],
+  "It had not caused disaster before, so it seemed safe.",
+  [
+   "case-titanic",
+   "theory-normalisation"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people were lost with USS Thresher?",
+  [
+   "129",
+   "14",
+   "35",
+   "583"
+  ],
+  "All 129 on board were lost.",
+  [
+   "case-thresher"
+  ]
+ ],
+ [
+  "Cases",
+  "What programme did the US Navy create after Thresher?",
+  [
+   "SUBSAFE",
+   "SOLAS",
+   "STAMP",
+   "CADMID"
+  ],
+  "SUBSAFE certifies submarine systems on objective quality evidence.",
+  [
+   "case-thresher"
+  ]
+ ],
+ [
+  "Cases",
+  "What does SUBSAFE demand for every certified item?",
+  [
+   "Objective quality evidence",
+   "A manufacturer's promise",
+   "A cheaper design",
+   "Annual repainting"
+  ],
+  "Evidence, not assumption, is the core of SUBSAFE.",
+  [
+   "case-thresher",
+   "term-safety-evidence"
+  ]
+ ],
+ [
+  "Cases",
+  "What was the most likely cause of Thresher's loss?",
+  [
+   "A failed piping joint flooding the engine room",
+   "A torpedo exploding in the forward compartment",
+   "A collision with a surface ship during trials",
+   "Enemy action by a foreign submarine"
+  ],
+  "Followed by loss of propulsion and failure to blow ballast.",
+  [
+   "case-thresher"
+  ]
+ ],
+ [
+  "Cases",
+  "What engulfed Pantglas Junior School at Aberfan?",
+  [
+   "A colliery spoil tip",
+   "A flood from a dam",
+   "A landslide from a quarry blast",
+   "A collapsed mine shaft"
+  ],
+  "Tip number 7 slid down after heavy rain.",
+  [
+   "case-aberfan"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died at Aberfan?",
+  [
+   "144, including 116 children",
+   "28",
+   "72",
+   "1,500"
+  ],
+  "Most of the victims were children at the school.",
+  [
+   "case-aberfan"
+  ]
+ ],
+ [
+  "Cases",
+  "Which organisation did the Aberfan tribunal hold responsible?",
+  [
+   "The National Coal Board",
+   "The local council",
+   "The school",
+   "The Met Office"
+  ],
+  "The tip belonged to the NCB.",
+  [
+   "case-aberfan"
+  ]
+ ],
+ [
+  "Cases",
+  "What were the earlier slips at Aberfan, in safety terms?",
+  [
+   "Near misses that should have triggered action",
+   "Accidents that offered no useful lessons",
+   "Normal ground movement with no added risk",
+   "Successful tests of the tip's stability"
+  ],
+  "Earlier warnings were not acted on.",
+  [
+   "case-aberfan",
+   "term-near-miss"
+  ]
+ ],
+ [
+  "Cases",
+  "What failed at Flixborough?",
+  [
+   "A temporary bypass pipe between two reactors",
+   "A storage tank roof during filling",
+   "An offshore riser carrying gas",
+   "A railway signal near the plant"
+  ],
+  "The bypass was fitted without proper design.",
+  [
+   "case-flixborough"
+  ]
+ ],
+ [
+  "Cases",
+  "Which substance formed the vapour cloud at Flixborough?",
+  [
+   "Cyclohexane",
+   "Methyl isocyanate",
+   "Petrol",
+   "Natural gas"
+  ],
+  "A large cyclohexane release ignited.",
+  [
+   "case-flixborough"
+  ]
+ ],
+ [
+  "Cases",
+  "Which process safety discipline is Flixborough most associated with?",
+  [
+   "Management of change",
+   "Permit to work",
+   "Crowd management",
+   "Crew resource management"
+  ],
+  "The modification was never properly engineered.",
+  [
+   "case-flixborough"
+  ]
+ ],
+ [
+  "Cases",
+  "Which UK major hazard regulations followed Flixborough?",
+  [
+   "CIMAH in 1984, later COMAH",
+   "SOLAS",
+   "The Building Safety Act",
+   "Def Stan 00-056"
+  ],
+  "Major hazard sites came under specific control.",
+  [
+   "case-flixborough"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the Tenerife airport disaster?",
+  [
+   "583",
+   "346",
+   "228",
+   "193"
+  ],
+  "The deadliest accident in aviation history.",
+  [
+   "case-tenerife"
+  ]
+ ],
+ [
+  "Cases",
+  "What started the Tenerife collision?",
+  [
+   "A KLM 747 began take-off while a Pan Am 747 was on the runway",
+   "A mid-air collision during the approach in fog",
+   "An engine fire on the KLM aircraft at take-off",
+   "A bomb exploding on board the Pan Am aircraft"
+  ],
+  "In fog, without a take-off clearance.",
+  [
+   "case-tenerife"
+  ]
+ ],
+ [
+  "Cases",
+  "Which training approach grew strongly from Tenerife?",
+  [
+   "Crew resource management",
+   "Spaced repetition",
+   "FMECA",
+   "Safety-II"
+  ],
+  "CRM addresses flight deck communication and authority gradients.",
+  [
+   "case-tenerife"
+  ]
+ ],
+ [
+  "Cases",
+  "Which communication change followed Tenerife?",
+  [
+   "Tightening standard phrases, including use of take-off",
+   "Banning radio use during taxi in fog",
+   "Using only written messages for clearances",
+   "Letting pilots choose their own phrases"
+  ],
+  "Ambiguous phrases had been a key cause.",
+  [
+   "case-tenerife"
+  ]
+ ],
+ [
+  "Cases",
+  "What stuck open at Three Mile Island?",
+  [
+   "A relief valve",
+   "A containment door",
+   "A turbine",
+   "A fuel rod"
+  ],
+  "Coolant was lost through it.",
+  [
+   "case-tmi"
+  ]
+ ],
+ [
+  "Cases",
+  "What did the Three Mile Island panel light actually show?",
+  [
+   "That the valve had been commanded shut, not that it was shut",
+   "The real position of the valve, measured directly",
+   "The temperature in the reactor core",
+   "Nothing, as the light had failed"
+  ],
+  "Operators acted on a false picture.",
+  [
+   "case-tmi"
+  ]
+ ],
+ [
+  "Cases",
+  "Which theorist drew heavily on Three Mile Island?",
+  [
+   "Charles Perrow",
+   "Herbert Heinrich",
+   "Diane Vaughan",
+   "Erik Hollnagel"
+  ],
+  "Normal Accidents was shaped by TMI.",
+  [
+   "case-tmi",
+   "theory-normal-accidents"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died as a direct result of Three Mile Island?",
+  [
+   "None",
+   "31",
+   "11",
+   "129"
+  ],
+  "It was a serious accident with no direct deaths.",
+  [
+   "case-tmi"
+  ]
+ ],
+ [
+  "Cases",
+  "Which chemical was released at Bhopal?",
+  [
+   "Methyl isocyanate",
+   "Cyclohexane",
+   "Chlorine",
+   "Ammonia"
+  ],
+  "A runaway reaction followed water entering a tank.",
+  [
+   "case-bhopal"
+  ]
+ ],
+ [
+  "Cases",
+  "What was the state of Bhopal's safety systems on the night?",
+  [
+   "Several were out of service or unable to cope",
+   "All were working perfectly",
+   "They had just been upgraded",
+   "There were none in the design"
+  ],
+  "Refrigeration, the scrubber and the flare all failed to protect.",
+  [
+   "case-bhopal"
+  ]
+ ],
+ [
+  "Cases",
+  "Which theory best explains the erosion of barriers at Bhopal?",
+  [
+   "Migration to the boundary under cost pressure",
+   "Heinrich's domino model of unsafe acts",
+   "Safety-II, learning from everyday success",
+   "High reliability organisation theory"
+  ],
+  "Cost cutting reduced barriers one by one.",
+  [
+   "case-bhopal",
+   "theory-rasmussen"
+  ]
+ ],
+ [
+  "Cases",
+  "Why did Bhopal's location make it so deadly?",
+  [
+   "The plant was close to dense housing",
+   "The plant was offshore, far from rescue services",
+   "The plant was underground, trapping the gas",
+   "The plant was in a desert with no hospitals"
+  ],
+  "Land use planning is part of major hazard control.",
+  [
+   "case-bhopal"
+  ]
+ ],
+ [
+  "Cases",
+  "What activity was under way when Chernobyl reactor 4 exploded?",
+  [
+   "A safety test at low power",
+   "A refuelling outage",
+   "A fire drill",
+   "A routine shutdown for holidays"
+  ],
+  "A turbine rundown test.",
+  [
+   "case-chernobyl"
+  ]
+ ],
+ [
+  "Cases",
+  "Which term did IAEA INSAG-1 introduce after Chernobyl?",
+  [
+   "Safety culture",
+   "Just culture",
+   "Safety case",
+   "Normal accident"
+  ],
+  "INSAG-1 introduced safety culture in 1986.",
+  [
+   "case-chernobyl"
+  ]
+ ],
+ [
+  "Cases",
+  "How did INSAG-7 change the view of Chernobyl's causes?",
+  [
+   "It gave more weight to design flaws, not just operator actions",
+   "It blamed only the weather on the night",
+   "It said no one at all was at fault",
+   "It placed all the blame on the regulator"
+  ],
+  "The first report leaned heavily on operator error.",
+  [
+   "case-chernobyl"
+  ]
+ ],
+ [
+  "Cases",
+  "Which RBMK design feature made reactivity rise as steam bubbles formed in the coolant?",
+  [
+   "A positive void coefficient",
+   "A concrete containment dome",
+   "Water moderation",
+   "A small core"
+  ],
+  "Steam voids increased reactivity.",
+  [
+   "case-chernobyl"
+  ]
+ ],
+ [
+  "Cases",
+  "What did London Underground staff call small escalator fires before King's Cross?",
+  [
+   "Smoulderings",
+   "Near misses",
+   "Trench fires",
+   "Hot spots"
+  ],
+  "A word that normalised the hazard.",
+  [
+   "case-kings-cross",
+   "theory-normalisation"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the King's Cross fire?",
+  [
+   "31",
+   "35",
+   "72",
+   "15"
+  ],
+  "31 people died.",
+  [
+   "case-kings-cross"
+  ]
+ ],
+ [
+  "Cases",
+  "What newly understood fire behaviour did King's Cross reveal?",
+  [
+   "The trench effect",
+   "Flashback",
+   "Backdraught",
+   "Boilover"
+  ],
+  "Fire ran up the escalator trench and erupted into the ticket hall.",
+  [
+   "case-kings-cross"
+  ]
+ ],
+ [
+  "Cases",
+  "Who led the King's Cross investigation?",
+  [
+   "Desmond Fennell",
+   "Anthony Hidden",
+   "Lord Cullen",
+   "William Rogers"
+  ],
+  "The Fennell investigation reported in 1988.",
+  [
+   "case-kings-cross"
+  ]
+ ],
+ [
+  "Cases",
+  "What caused the false signal at Clapham Junction?",
+  [
+   "An old wire left connected during resignalling",
+   "A lightning strike on the signal cables",
+   "Vandalism to the trackside equipment",
+   "A driver passing a red signal"
+  ],
+  "It created a wrong side failure.",
+  [
+   "case-clapham"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died at Clapham Junction?",
+  [
+   "35",
+   "31",
+   "15",
+   "72"
+  ],
+  "35 people died.",
+  [
+   "case-clapham"
+  ]
+ ],
+ [
+  "Cases",
+  "Which human factor did the Hidden report highlight at Clapham?",
+  [
+   "Very long working hours and fatigue",
+   "Lack of uniforms",
+   "Language barriers",
+   "Use of mobile phones"
+  ],
+  "The technician had worked long hours for weeks.",
+  [
+   "case-clapham"
+  ]
+ ],
+ [
+  "Cases",
+  "What check was missing after the Clapham wiring work?",
+  [
+   "An independent wire count and test",
+   "A visual check by the same technician",
+   "A supervisor's signature on the timesheet",
+   "A lamp check of the signal from the signal box"
+  ],
+  "Independent testing is safety evidence.",
+  [
+   "case-clapham",
+   "term-isa"
+  ]
+ ],
+ [
+  "Cases",
+  "What was overfilled at Texas City?",
+  [
+   "A distillation tower during start-up",
+   "An oil tanker berthed at the refinery",
+   "A road tanker in the loading bay",
+   "A floating roof storage tank"
+  ],
+  "The raffinate splitter tower overfilled.",
+  [
+   "case-texas-city"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the Texas City explosion?",
+  [
+   "15",
+   "11",
+   "28",
+   "35"
+  ],
+  "Many were in temporary trailers nearby.",
+  [
+   "case-texas-city"
+  ]
+ ],
+ [
+  "Cases",
+  "What famous distinction did Texas City highlight?",
+  [
+   "Personal safety versus process safety",
+   "Safety-I versus Safety-II approaches",
+   "Hazard versus risk in the hazard log",
+   "ALARP versus SFAIRP in the law"
+  ],
+  "Good injury rates hid major hazard weaknesses.",
+  [
+   "case-texas-city"
+  ]
+ ],
+ [
+  "Cases",
+  "Why was trailer siting at Texas City a safety decision?",
+  [
+   "People were placed close to a major hazard",
+   "Trailers are flammable only in winter",
+   "It affected parking",
+   "It changed tax status"
+  ],
+  "Occupied buildings near process units raise consequence severity.",
+  [
+   "case-texas-city"
+  ]
+ ],
+ [
+  "Cases",
+  "What first went wrong on Air France 447?",
+  [
+   "The pitot probes iced up, giving inconsistent airspeed",
+   "An engine failed during the climb to cruise",
+   "A cargo door opened at cruise altitude",
+   "The fuel froze in the wing tanks"
+  ],
+  "The autopilot then disconnected.",
+  [
+   "case-af447"
+  ]
+ ],
+ [
+  "Cases",
+  "Why is icing of all the pitot probes on AF447 a common cause failure?",
+  [
+   "One condition defeated all the redundant airspeed sources",
+   "Only one pitot probe was fitted to the aircraft",
+   "The probes came from different manufacturers",
+   "The icing happened on the ground before take-off"
+  ],
+  "Redundancy did not help against a shared cause.",
+  [
+   "case-af447",
+   "term-ccf"
+  ]
+ ],
+ [
+  "Cases",
+  "What state was AF447 in as it fell?",
+  [
+   "An aerodynamic stall",
+   "A spin caused by an engine",
+   "A dive under autopilot",
+   "Gliding with no damage"
+  ],
+  "The aircraft was held nose high in a stall.",
+  [
+   "case-af447"
+  ]
+ ],
+ [
+  "Cases",
+  "Which organisation investigated AF447?",
+  [
+   "The French BEA",
+   "The NTSB alone",
+   "The MAA",
+   "The Rogers Commission"
+  ],
+  "The BEA published its final report in 2012.",
+  [
+   "case-af447"
+  ]
+ ],
+ [
+  "Cases",
+  "How many workers died on Deepwater Horizon?",
+  [
+   "11",
+   "15",
+   "167",
+   "28"
+  ],
+  "11 were killed in the explosions.",
+  [
+   "case-deepwater-horizon"
+  ]
+ ],
+ [
+  "Cases",
+  "Which test result on Deepwater Horizon was misread?",
+  [
+   "The negative pressure test",
+   "A fire drill",
+   "A hull survey",
+   "A crane load test"
+  ],
+  "It showed warning signs but was accepted.",
+  [
+   "case-deepwater-horizon"
+  ]
+ ],
+ [
+  "Cases",
+  "Which last line barrier failed to seal the Macondo well?",
+  [
+   "The blowout preventer",
+   "The lifeboats",
+   "The helideck",
+   "The derrick"
+  ],
+  "It did not shut in the well.",
+  [
+   "case-deepwater-horizon"
+  ]
+ ],
+ [
+  "Cases",
+  "For how long did oil flow from the Macondo well?",
+  [
+   "87 days",
+   "3 days",
+   "1 year",
+   "12 hours"
+  ],
+  "The well was capped on 15 July 2010.",
+  [
+   "case-deepwater-horizon"
+  ]
+ ],
+ [
+  "Cases",
+  "What knocked out backup power at Fukushima Daiichi?",
+  [
+   "The tsunami flooding the site",
+   "A cyber attack",
+   "A fire in the control room",
+   "A strike by workers"
+  ],
+  "Backup generators and switchgear flooded.",
+  [
+   "case-fukushima"
+  ]
+ ],
+ [
+  "Cases",
+  "Why is Fukushima a common cause failure case?",
+  [
+   "One event disabled many redundant power sources",
+   "Only one generator existed",
+   "Each reactor failed for a different reason",
+   "It involved software"
+  ],
+  "Flooding hit all the backups together.",
+  [
+   "case-fukushima",
+   "term-ccf"
+  ]
+ ],
+ [
+  "Cases",
+  "How did Japan's independent commission describe Fukushima?",
+  [
+   "A disaster made by people, not just nature",
+   "An act of nature that offered no lessons",
+   "A deliberate attack on the plant",
+   "A success of the plant's safety design"
+  ],
+  "Warnings had not been acted on.",
+  [
+   "case-fukushima"
+  ]
+ ],
+ [
+  "Cases",
+  "How many reactors melted down at Fukushima Daiichi?",
+  [
+   "Three",
+   "One",
+   "Six",
+   "None"
+  ],
+  "Units 1, 2 and 3 suffered meltdowns.",
+  [
+   "case-fukushima"
+  ]
+ ],
+ [
+  "Cases",
+  "How did fire spread so fast at Grenfell Tower?",
+  [
+   "Up the outside through the cladding and insulation",
+   "Through the lift shafts and stairwells only",
+   "Through the building's gas pipes",
+   "Through the roof first, then downwards"
+  ],
+  "The external wall system helped the fire spread.",
+  [
+   "case-grenfell"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the Grenfell Tower fire?",
+  [
+   "72",
+   "144",
+   "31",
+   "35"
+  ],
+  "72 people died.",
+  [
+   "case-grenfell"
+  ]
+ ],
+ [
+  "Cases",
+  "Which review found the building safety system not fit for purpose?",
+  [
+   "The Hackitt review",
+   "The Cullen Report",
+   "The Fennell investigation",
+   "The Nimrod Review"
+  ],
+  "Dame Judith Hackitt reported in 2018.",
+  [
+   "case-grenfell"
+  ]
+ ],
+ [
+  "Cases",
+  "What did the Building Safety Act 2022 bring into housing?",
+  [
+   "Safety case reports for higher risk buildings",
+   "Duty Holders seconded from the MOD",
+   "SIL ratings for every front door",
+   "Def Stan 00-056 for housing developers"
+  ],
+  "The safety case idea reached residential towers.",
+  [
+   "case-grenfell",
+   "term-safety-case-report"
+  ]
+ ],
+ [
+  "Foundations",
+  "What upper limit of individual risk of death per year does R2P2 suggest for members of the public?",
+  [
+   "1 in 10,000",
+   "1 in 1,000",
+   "1 in 100,000",
+   "1 in 1,000,000"
+  ],
+  "R2P2 gives 1 in 1,000 for workers, 1 in 10,000 for the public, and about 1 in a million as broadly acceptable.",
+  [
+   "term-tolerability"
+  ]
+ ],
+ [
+  "Safety case",
+  "Three non-fatal fuel leaks occur on an in-service platform over six months and are repaired under routine maintenance. What must happen next?",
+  [
+   "Feed the defect data into the hazard log and reassess the fire risk",
+   "Close the defects once repaired, because no harm occurred",
+   "Wait for the next safety case report review to consider them",
+   "Reclassify the leaks as project schedule risks only"
+  ],
+  "In-service failure data is live safety evidence. Treating recurring leaks as routine maintenance was a key failure on Nimrod XV230.",
+  [
+   "term-fracas",
+   "term-hazard-log",
+   "case-nimrod-xv230"
+  ],
+  "s"
+ ],
+ [
+  "Framework",
+  "A contractor argues a high severity hazard is ALARP because fixing it would delay delivery by four months. Who can accept the residual risk?",
+  [
+   "The empowered MOD Duty Holder, using the safety case evidence",
+   "The contractor's chief engineer who wrote the report",
+   "The Independent Safety Auditor who reviewed the figures",
+   "The commercial officer managing the delivery schedule"
+  ],
+  "Contractors and delivery teams supply the argument and evidence, but only a Duty Holder can accept Risk to Life. Schedule delay alone rarely shows gross disproportion.",
+  [
+   "term-duty-holder",
+   "term-alarp"
+  ],
+  "s"
+ ],
+ [
+  "Methods",
+  "Which of these is NOT one of STPA's four types of unsafe control action?",
+  [
+   "Provided by an unapproved third party supplier",
+   "Not provided when it is needed for safety",
+   "Provided when it is unsafe to do so",
+   "Stopped too soon or applied for too long"
+  ],
+  "The four types are not provided, provided when unsafe, provided too early, too late or out of order, and stopped too soon or applied too long.",
+  [
+   "term-stpa"
+  ]
+ ],
+ [
+  "Theory",
+  "Which of these is NOT one of Weick and Sutcliffe's HRO principles?",
+  [
+   "Deference to rank",
+   "Preoccupation with failure",
+   "Reluctance to simplify",
+   "Commitment to resilience"
+  ],
+  "The principle is deference to expertise, not rank.",
+  [
+   "theory-hro"
+  ]
+ ],
+ [
+  "Methods",
+  "Which of these is NOT a standard HAZOP guideword?",
+  [
+   "Faster",
+   "No",
+   "Reverse",
+   "As well as"
+  ],
+  "Faster is not a standard guideword, although timing words such as early and late are sometimes added.",
+  [
+   "term-hazop"
+  ]
+ ],
+ [
+  "Framework",
+  "Which of these is NOT a level in the Duty Holder construct?",
+  [
+   "Regulatory Duty Holder",
+   "Senior Duty Holder",
+   "Operating Duty Holder",
+   "Delivery Duty Holder"
+  ],
+  "The three levels are Senior, Operating and Delivery.",
+  [
+   "term-duty-holder"
+  ]
+ ],
+ [
+  "Safety case",
+  "Which of these is NOT an element of Goal Structuring Notation?",
+  [
+   "Barrier",
+   "Goal",
+   "Strategy",
+   "Solution"
+  ],
+  "Barriers belong to bow-tie analysis. GSN uses goals, strategies, solutions, context, assumptions and justifications.",
+  [
+   "term-gsn",
+   "term-bow-tie"
+  ]
+ ],
+ [
+  "Framework",
+  "A Duty Holder is asked to accept a residual risk whose class is above their authority. What should happen?",
+  [
+   "Refer it up to the Duty Holder level empowered for that class",
+   "Accept it anyway and record the reason in the minutes",
+   "Ask the delivery team leader to accept it instead",
+   "Lower the risk class so it fits within their authority"
+  ],
+  "Risk is held at a level matched to its size and referred upward when it exceeds a Duty Holder's authority.",
+  [
+   "term-duty-holder",
+   "term-residual-risk"
+  ],
+  "s"
+ ],
+ [
+  "Safety case",
+  "A temporary modification is fitted to keep a platform available. What must happen before it is used?",
+  [
+   "Treat it as a design change, assess it and update the safety case",
+   "Nothing, because temporary fixes sit outside the safety case",
+   "Record it in the maintenance log only and review it later",
+   "Fit it first and assess it at the next safety case report"
+  ],
+  "A temporary change is still a change. Flixborough is the classic warning.",
+  [
+   "case-flixborough",
+   "term-safety-case"
+  ],
+  "s"
+ ],
+ [
+  "Reliability",
+  "A safety case relies on two identical redundant sensors fitted side by side in one bay. What should a reviewer ask first?",
+  [
+   "Whether one cause could defeat both sensors at once",
+   "Whether a third identical sensor could be fitted beside them",
+   "Whether the sensors could be bought more cheaply",
+   "Whether the sensors' MTBF figures are above average"
+  ],
+  "Shared design and shared location are classic common cause routes.",
+  [
+   "term-ccf",
+   "term-zha"
+  ],
+  "s"
+ ],
+ [
+  "Theory",
+  "An engineer says a recurring fault always does that and is harmless. What is the best response?",
+  [
+   "Treat it as possible normalised deviance and check it against the hazard log",
+   "Accept it, since long service without an accident proves it safe",
+   "Stop reporting the fault to reduce the reporting workload",
+   "Ask the contractor to confirm by email that it is normal"
+  ],
+  "If everyone says it always does that, ask whether it should.",
+  [
+   "theory-normalisation",
+   "term-hazard-log"
+  ],
+  "s"
+ ],
+ [
+  "Reliability",
+  "A new software release changes a flight control function. The old version ran for thousands of hours without trouble. Is that enough evidence?",
+  [
+   "No, the changed function needs its own verification against its requirements",
+   "Yes, past running hours prove the new version is safe",
+   "Yes, provided the old version had no reported crashes",
+   "No, but only because the release notes are incomplete"
+  ],
+  "Software fails systematically, so operating hours on a different version say little. Ariane 5 reused proven code and still failed.",
+  [
+   "term-software-assurance",
+   "case-ariane-5"
+  ],
+  "s"
+ ],
+ [
+  "Methods",
+  "During a HAZOP of a fuel transfer system the team applies the guideword reverse to flow. What are they looking for?",
+  [
+   "Causes and effects of fuel flowing the wrong way",
+   "Ways to reverse the project schedule to save time",
+   "Reverse engineering of the supplier's pump design",
+   "Changes to the reporting chain for the system"
+  ],
+  "Guideword plus parameter gives a deviation to examine.",
+  [
+   "term-hazop"
+  ],
+  "s"
+ ],
+ [
+  "Framework",
+  "A trial shows operators often misread a new display under high workload. Which response fits best?",
+  [
+   "Redesign the display through human factors integration",
+   "Discipline the operators who misread the display",
+   "Add a written warning to the operating manual only",
+   "Accept the misreads as normal human error"
+  ],
+  "Repeated misreading points to the design, not the people. Three Mile Island is the classic case.",
+  [
+   "term-hfi",
+   "case-tmi"
+  ],
+  "s"
+ ],
+ [
+  "Methods",
+  "A fault tree for loss of braking gives a very low top event probability, but two inputs share one hydraulic supply. What is the problem?",
+  [
+   "The AND gate assumed independence that the shared supply breaks",
+   "The analysis should have used an event tree instead",
+   "Hydraulic failures cannot be shown on a fault tree",
+   "The target probability must have been set too low"
+  ],
+  "Common cause defeats the independence assumption behind AND gates.",
+  [
+   "term-fta",
+   "term-ccf"
+  ],
+  "s"
+ ],
+ [
+  "Safety case",
+  "A delivery team wants to close a hazard because there has been no accident in 20 years of service. What should a reviewer say?",
+  [
+   "No accidents is not evidence that the hazard is controlled",
+   "Twenty years of service is enough to close any hazard",
+   "The hazard can be closed once the Duty Holder is told",
+   "The hazard should move to the project risk register"
+  ],
+  "Long safe service was mistaken for proof of safety on Nimrod.",
+  [
+   "theory-drift",
+   "case-nimrod-xv230",
+   "term-hazard-log"
+  ],
+  "s"
+ ],
+ [
+  "Safety case",
+  "The Independent Safety Auditor raises a serious concern while the programme is under schedule pressure. What should happen?",
+  [
+   "Resolve the concern on its merits and record the outcome",
+   "Delay the response until after the delivery milestone",
+   "Ask for a different auditor who will not raise it",
+   "Note the concern but proceed without any action"
+  ],
+  "Overruling expert concern under schedule pressure is the Challenger pattern.",
+  [
+   "term-isa",
+   "case-challenger"
+  ],
+  "s"
+ ],
+ [
+  "Theory",
+  "A maintainer reports a near miss caused by their own mistake. Under a just culture, how should it be handled?",
+  [
+   "Thank them, investigate the system causes and share lessons",
+   "Discipline them so that others will be more careful",
+   "Keep it quiet to protect the unit's safety record",
+   "Record it only if someone was actually hurt"
+  ],
+  "Honest errors are not punished, and the report is valuable.",
+  [
+   "theory-just-culture",
+   "term-near-miss"
+  ],
+  "s"
+ ],
+ [
+  "Framework",
+  "A safety case report for acceptance into service lists many hazards still Open. What should the Duty Holder do?",
+  [
+   "Not accept the risk until open hazards are resolved or justified",
+   "Accept it, since open hazards are normal at acceptance",
+   "Accept it if the contractor signs a declaration",
+   "Close the open hazards administratively before sign off"
+  ],
+  "Signing off with hazards open was a central failure on Nimrod.",
+  [
+   "case-nimrod-xv230",
+   "term-safety-case-report",
+   "term-duty-holder"
+  ],
+  "s"
+ ],
+ [
+  "Safety case",
+  "A platform is to be used in a much hotter climate than it was designed for. What happens to the safety case?",
+  [
+   "It must be reviewed, because the stated environment has changed",
+   "Nothing, because the equipment design is unchanged",
+   "Only the maintenance schedule needs updating",
+   "The old safety case report can be reissued as it is"
+  ],
+  "A safety case is valid for a stated use in a stated environment.",
+  [
+   "term-safety-case"
+  ],
+  "s"
+ ],
+ [
+  "Reliability",
+  "A supplier offers a cheaper sensor of a new type. What safety work is needed before it is fitted?",
+  [
+   "Assess it as a change, including its failure modes and integrity",
+   "None, if its price is lower than the sensor it replaces",
+   "None, if it fits the same mounting points",
+   "Only a check that the supplier is on the approved list"
+  ],
+  "New parts bring new failure modes, which FMEA and integrity analysis must cover.",
+  [
+   "term-fmea",
+   "term-safety-requirement"
+  ],
+  "s"
+ ],
+ [
+  "Theory",
+  "Three operators on different shifts make the same error with one control panel. What does this suggest?",
+  [
+   "A design or system cause rather than individual carelessness",
+   "Three careless operators who all need retraining",
+   "Bad luck that is unlikely to happen again",
+   "A need for stricter disciplinary rules on shift"
+  ],
+  "Repeated errors by different people point to the system.",
+  [
+   "term-hfi",
+   "theory-just-culture"
+  ],
+  "s"
+ ],
+ [
+  "Reliability",
+  "What is the main difference between how hardware and software fail?",
+  [
+   "Hardware fails randomly over time, software fails systematically under specific conditions",
+   "Software wears out with use over time, while hardware does not",
+   "Hardware failures can never be predicted or measured at all",
+   "Software failures are always caused by operator input errors"
+  ],
+  "That is why MTBF style arguments do not suit software.",
+  [
+   "term-software-assurance"
+  ]
+ ],
+ [
+  "Reliability",
+  "In a reliability block diagram, what do two blocks in parallel mean?",
+  [
+   "The system works as long as either block works",
+   "The system needs both blocks to work",
+   "The two blocks fail at exactly the same rate",
+   "The blocks are tested one after the other"
+  ],
+  "Parallel blocks show redundancy. Series blocks mean all must work.",
+  [
+   "term-rbd"
+  ]
+ ],
+ [
+  "Reliability",
+  "Which standard describes reliability block diagrams?",
+  [
+   "IEC 61078",
+   "IEC 61882",
+   "IEC 60812",
+   "IEC 61025"
+  ],
+  "IEC 61882 is HAZOP, IEC 60812 is FMEA and IEC 61025 is FTA.",
+  [
+   "term-rbd"
+  ]
+ ],
+ [
+  "Reliability",
+  "Which civil aviation standard sets software Design Assurance Levels A to E?",
+  [
+   "DO-178C",
+   "ARP 4761",
+   "IEC 61508-3",
+   "ISO 9001"
+  ],
+  "DO-178C covers airborne software. IEC 61508-3 is the industrial software part.",
+  [
+   "term-software-assurance"
+  ]
+ ]
+]

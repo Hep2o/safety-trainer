@@ -1,0 +1,1547 @@
+[
+ [
+  "Methods",
+  "When in a project is HAZID usually carried out?",
+  [
+   "Early, to populate the first hazard log",
+   "Only after an accident has happened in service",
+   "At disposal, to record what went wrong",
+   "Only in service, once real data is available"
+  ],
+  "HAZID is an early, workshop based identification of hazards.",
+  [
+   "term-hazid"
+  ]
+ ],
+ [
+  "Methods",
+  "What most limits the quality of a HAZID workshop?",
+  [
+   "The mix of people and experience in the room",
+   "The size and layout of the room that is used",
+   "The software used to record the session",
+   "The length of the final written report"
+  ],
+  "Users, maintainers and designers all need to be there.",
+  [
+   "term-hazid"
+  ]
+ ],
+ [
+  "Methods",
+  "Which standard defines Preliminary Hazard Analysis in US practice?",
+  [
+   "MIL-STD-882",
+   "IEC 61882",
+   "ISO 9001",
+   "ARP 4754A"
+  ],
+  "MIL-STD-882 is the US system safety standard.",
+  [
+   "term-pha"
+  ]
+ ],
+ [
+  "Methods",
+  "What are the main outputs of a PHA?",
+  [
+   "Initial hazards, risk estimates and safety requirements",
+   "A final safety case report for acceptance",
+   "A disposal plan for the end of the system's life",
+   "A maintenance schedule for in-service support"
+  ],
+  "PHA feeds the first hazard log and requirements.",
+  [
+   "term-pha"
+  ]
+ ],
+ [
+  "Methods",
+  "Which of these is a standard HAZOP guideword?",
+  [
+   "Reverse",
+   "Faster",
+   "Cheaper",
+   "Bigger"
+  ],
+  "Guidewords include no, more, less, as well as, part of, reverse and other than.",
+  [
+   "term-hazop"
+  ]
+ ],
+ [
+  "Methods",
+  "Where did HAZOP originate?",
+  [
+   "The UK chemical industry in the 1960s",
+   "NASA in the 1980s",
+   "The MOD in the 2000s",
+   "The rail industry in the 1990s"
+  ],
+  "It began at ICI in the 1960s.",
+  [
+   "term-hazop"
+  ]
+ ],
+ [
+  "Methods",
+  "Which standard describes HAZOP?",
+  [
+   "IEC 61882",
+   "IEC 61508",
+   "IEC 60812",
+   "IEC 61025"
+  ],
+  "IEC 61882 covers hazard and operability studies.",
+  [
+   "term-hazop"
+  ]
+ ],
+ [
+  "Methods",
+  "HAZOP studies apply guidewords to what?",
+  [
+   "Process parameters such as flow, pressure and temperature",
+   "Staff names and their roles on the project",
+   "Contract clauses and their delivery dates",
+   "Budget lines and their spending limits"
+  ],
+  "Guideword plus parameter gives a deviation to examine.",
+  [
+   "term-hazop"
+  ]
+ ],
+ [
+  "Methods",
+  "FMEA works in which direction?",
+  [
+   "Bottom up, from component failure modes to effects",
+   "Top down, from an accident back to its causes",
+   "Sideways, by comparing similar projects",
+   "Backwards in time from the latest failure"
+  ],
+  "FMEA is inductive and bottom up.",
+  [
+   "term-fmea"
+  ]
+ ],
+ [
+  "Methods",
+  "What does the C in FMECA add?",
+  [
+   "Criticality ranking of each failure mode",
+   "Cost of repairing each failure mode",
+   "Certification status of each component",
+   "Configuration control of each drawing"
+  ],
+  "FMECA ranks modes by severity and likelihood.",
+  [
+   "term-fmea"
+  ]
+ ],
+ [
+  "Methods",
+  "Which standards describe FMEA and FMECA?",
+  [
+   "IEC 60812 and MIL-STD-1629A",
+   "IEC 61882 and ISO 14001",
+   "ARP 4754A and DO-178C",
+   "JSP 815 and JSP 440"
+  ],
+  "Both are standard references.",
+  [
+   "term-fmea"
+  ]
+ ],
+ [
+  "Methods",
+  "Fault tree analysis works in which direction?",
+  [
+   "Top down from an unwanted event",
+   "Bottom up from each component",
+   "Forward from an initiating event",
+   "Randomly"
+  ],
+  "FTA is deductive and top down.",
+  [
+   "term-fta"
+  ]
+ ],
+ [
+  "Methods",
+  "What is a minimal cut set?",
+  [
+   "The smallest combination of basic events that causes the top event",
+   "The cheapest set of repairs that clears every failure",
+   "The first branch of an event tree from an initiating event",
+   "The complete list of hazards held in the hazard log"
+  ],
+  "Cut sets of one event are single point failures.",
+  [
+   "term-fta"
+  ]
+ ],
+ [
+  "Methods",
+  "Fault tree analysis was first developed for which programme?",
+  [
+   "The Minuteman missile at Bell Labs",
+   "Apollo 11",
+   "Concorde",
+   "The Channel Tunnel"
+  ],
+  "Bell Labs developed it around 1961.",
+  [
+   "term-fta"
+  ]
+ ],
+ [
+  "Methods",
+  "Which standard describes fault tree analysis?",
+  [
+   "IEC 61025",
+   "IEC 61882",
+   "IEC 60812",
+   "ISO 31000"
+  ],
+  "IEC 61025 covers FTA.",
+  [
+   "term-fta"
+  ]
+ ],
+ [
+  "Methods",
+  "Event tree analysis starts from what?",
+  [
+   "An initiating event",
+   "The final accident",
+   "A list of components",
+   "A cost estimate"
+  ],
+  "It branches forward on whether each safety function works.",
+  [
+   "term-eta"
+  ]
+ ],
+ [
+  "Methods",
+  "Which 1975 study made heavy use of event trees?",
+  [
+   "WASH-1400 reactor safety study",
+   "The Cullen Report",
+   "The Nimrod Review",
+   "The Rogers Commission"
+  ],
+  "WASH-1400 combined event trees and fault trees.",
+  [
+   "term-eta"
+  ]
+ ],
+ [
+  "Methods",
+  "In a bow-tie, what sits in the centre?",
+  [
+   "The top event",
+   "The consequences",
+   "The threats",
+   "The regulator"
+  ],
+  "Threats and preventive barriers on the left, consequences and recovery barriers on the right.",
+  [
+   "term-bow-tie"
+  ]
+ ],
+ [
+  "Methods",
+  "What is an escalation factor in a bow-tie?",
+  [
+   "Something that weakens a barrier",
+   "A new hazard",
+   "A cost increase",
+   "A higher SIL"
+  ],
+  "Escalation factors and their controls show how barriers degrade.",
+  [
+   "term-bow-tie"
+  ]
+ ],
+ [
+  "Methods",
+  "Why do bow-ties work well with operators and Duty Holders?",
+  [
+   "Each barrier can be given an owner and checked",
+   "They need no supporting data or analysis",
+   "They replace the need for a safety case",
+   "They calculate SILs for every barrier automatically"
+  ],
+  "They communicate clearly and support barrier management.",
+  [
+   "term-bow-tie"
+  ]
+ ],
+ [
+  "Methods",
+  "STPA is based on which accident model?",
+  [
+   "STAMP",
+   "Swiss cheese",
+   "Domino",
+   "Normal accidents"
+  ],
+  "STPA is Leveson's hazard analysis built on STAMP.",
+  [
+   "term-stpa",
+   "theory-stamp"
+  ]
+ ],
+ [
+  "Methods",
+  "Which is one of the four types of unsafe control action in STPA?",
+  [
+   "Provided too late or out of order",
+   "Provided by a contractor",
+   "Provided in writing",
+   "Provided at night"
+  ],
+  "The others are not provided, provided when unsafe, and stopped too soon or applied too long.",
+  [
+   "term-stpa"
+  ]
+ ],
+ [
+  "Methods",
+  "STPA is especially suited to which systems?",
+  [
+   "Software heavy, highly automated systems",
+   "Simple hand tools with no moving parts",
+   "Buildings with no controls or automation",
+   "Paper processes with no physical equipment"
+  ],
+  "Accidents there come from interactions rather than failures.",
+  [
+   "term-stpa"
+  ]
+ ],
+ [
+  "Methods",
+  "What does zonal hazard analysis look for?",
+  [
+   "Harmful interactions between systems in the same physical zone",
+   "Software faults inside a single processor or controller",
+   "Cost overruns that arise between project phases",
+   "Staffing gaps that arise between maintenance shifts"
+  ],
+  "Such as fluid leaks onto hot surfaces.",
+  [
+   "term-zha"
+  ]
+ ],
+ [
+  "Methods",
+  "Which method most directly targets the Nimrod fuel and hot duct interaction?",
+  [
+   "Zonal hazard analysis",
+   "Event tree analysis",
+   "GSN",
+   "Spaced repetition"
+  ],
+  "Fuel and hot air ducting in the same bay is a zonal hazard.",
+  [
+   "term-zha",
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Methods",
+  "You need to find every combination of failures leading to loss of braking. Which method fits best?",
+  [
+   "Fault tree analysis",
+   "HAZID",
+   "Event tree analysis",
+   "GSN"
+  ],
+  "Top down from a defined top event.",
+  [
+   "term-fta"
+  ]
+ ],
+ [
+  "Methods",
+  "You want to see the possible outcomes after a fire starts, depending on detection and suppression. Which method fits?",
+  [
+   "Event tree analysis",
+   "FMEA",
+   "HAZOP",
+   "FRACAS"
+  ],
+  "Forward from an initiating event through safety functions.",
+  [
+   "term-eta"
+  ]
+ ],
+ [
+  "Methods",
+  "You want to know what each component failure mode does to the system. Which method fits?",
+  [
+   "FMEA",
+   "Fault tree analysis",
+   "Bow-tie",
+   "STPA"
+  ],
+  "Bottom up from failure modes.",
+  [
+   "term-fmea"
+  ]
+ ],
+ [
+  "Methods",
+  "An autonomous system's accidents are likely to come from software interactions. Which method fits best?",
+  [
+   "STPA",
+   "Software FMEA",
+   "HAZOP",
+   "Event tree analysis"
+  ],
+  "STPA examines control and feedback.",
+  [
+   "term-stpa"
+  ]
+ ],
+ [
+  "Methods",
+  "A new fuel system design needs its deviations studied line by line. Which method fits?",
+  [
+   "HAZOP",
+   "Fault tree analysis",
+   "GSN",
+   "CADMID"
+  ],
+  "Guidewords applied to flows and pressures.",
+  [
+   "term-hazop"
+  ]
+ ],
+ [
+  "Theory",
+  "Who proposed the domino model of accidents?",
+  [
+   "Herbert Heinrich",
+   "James Reason",
+   "Nancy Leveson",
+   "Charles Perrow"
+  ],
+  "Heinrich published it in 1931.",
+  [
+   "theory-heinrich"
+  ]
+ ],
+ [
+  "Theory",
+  "Heinrich's ratio linked major injuries to what?",
+  [
+   "Many more minor injuries and no injury incidents",
+   "Cost overruns on the projects involved",
+   "Weather conditions at the time of injury",
+   "Shift patterns worked by the injured staff"
+  ],
+  "Roughly 1 major to 29 minor to 300 no injury events.",
+  [
+   "theory-heinrich"
+  ]
+ ],
+ [
+  "Theory",
+  "What is the main criticism of the domino model?",
+  [
+   "Too linear, and it encourages blaming workers",
+   "It is too complex for most firms to use",
+   "It ignores near misses completely",
+   "It was never published or peer reviewed"
+  ],
+  "Complex systems rarely fail in a single chain.",
+  [
+   "theory-heinrich"
+  ]
+ ],
+ [
+  "Theory",
+  "In the Swiss cheese model, what are the holes?",
+  [
+   "Weaknesses in each layer of defence",
+   "Hazards",
+   "Accidents",
+   "Regulators"
+  ],
+  "An accident happens when holes line up.",
+  [
+   "theory-swiss-cheese"
+  ]
+ ],
+ [
+  "Theory",
+  "Reason distinguishes active failures from what?",
+  [
+   "Latent conditions",
+   "Random failures",
+   "Common cause failures",
+   "Near misses"
+  ],
+  "Latent conditions lie dormant in design and organisation.",
+  [
+   "theory-swiss-cheese"
+  ]
+ ],
+ [
+  "Theory",
+  "Where do latent conditions usually originate?",
+  [
+   "Design, management and organisational decisions",
+   "Only the operator's actions at the time",
+   "The weather and other natural events",
+   "The regulator, acting on its own"
+  ],
+  "They are set up far from the sharp end.",
+  [
+   "theory-swiss-cheese"
+  ]
+ ],
+ [
+  "Theory",
+  "What did Perrow say makes accidents normal?",
+  [
+   "Interactive complexity combined with tight coupling",
+   "Poor training of operators, on its own",
+   "Old equipment running past its design life",
+   "Low budgets for maintenance and inspection"
+  ],
+  "Normal Accidents was published in 1984.",
+  [
+   "theory-normal-accidents"
+  ]
+ ],
+ [
+  "Theory",
+  "What does tight coupling mean?",
+  [
+   "Little slack, so failures spread quickly",
+   "Strong working relationships within a team",
+   "Bolted joints that cannot move under load",
+   "Long term contracts between suppliers"
+  ],
+  "Tightly coupled systems leave no time to intervene.",
+  [
+   "theory-normal-accidents"
+  ]
+ ],
+ [
+  "Theory",
+  "What warning does Perrow give about adding safety features?",
+  [
+   "They can add complexity and new failure paths",
+   "They always pay for themselves within a year",
+   "They remove every hazard they are fitted to",
+   "They are never needed in well run systems"
+  ],
+  "Redundancy can create new interactions.",
+  [
+   "theory-normal-accidents"
+  ]
+ ],
+ [
+  "Theory",
+  "Which is one of Weick and Sutcliffe's five HRO principles?",
+  [
+   "Deference to expertise",
+   "Deference to rank",
+   "Preoccupation with cost",
+   "Reluctance to report"
+  ],
+  "The others are preoccupation with failure, reluctance to simplify, sensitivity to operations and commitment to resilience.",
+  [
+   "theory-hro"
+  ]
+ ],
+ [
+  "Theory",
+  "Which organisations inspired HRO research?",
+  [
+   "Aircraft carriers, air traffic control and nuclear power plants",
+   "Retail chains with large distribution networks",
+   "Advertising agencies working to tight deadlines",
+   "Universities running large research projects"
+  ],
+  "The Berkeley group studied them in the 1980s.",
+  [
+   "theory-hro"
+  ]
+ ],
+ [
+  "Theory",
+  "In Challenger, which HRO principle most clearly failed?",
+  [
+   "Deference to expertise",
+   "Commitment to resilience",
+   "Reluctance to simplify",
+   "None of them"
+  ],
+  "Engineers' judgement was overruled by managers.",
+  [
+   "theory-hro",
+   "case-challenger"
+  ]
+ ],
+ [
+  "Theory",
+  "Rasmussen described three boundaries. Which is one of them?",
+  [
+   "Unacceptable workload",
+   "Unacceptable paperwork",
+   "Unacceptable weather",
+   "Unacceptable pay"
+  ],
+  "The others are economic failure and functionally acceptable performance.",
+  [
+   "theory-rasmussen"
+  ]
+ ],
+ [
+  "Theory",
+  "Under Rasmussen's model, what pushes work towards the safety boundary?",
+  [
+   "Pressures for efficiency and least effort",
+   "Regulators raising their standards over time",
+   "Safety cases demanding ever more evidence",
+   "Hazard logs growing longer each year"
+  ],
+  "Gradients push behaviour towards the edge.",
+  [
+   "theory-rasmussen"
+  ]
+ ],
+ [
+  "Theory",
+  "What accident analysis tool did Rasmussen introduce?",
+  [
+   "The AcciMap",
+   "The bow-tie",
+   "GSN",
+   "FMECA"
+  ],
+  "AcciMaps show causes across levels from operators to government.",
+  [
+   "theory-rasmussen"
+  ]
+ ],
+ [
+  "Theory",
+  "What does STAMP stand for?",
+  [
+   "Systems-Theoretic Accident Model and Processes",
+   "Safety Test And Maintenance Plan",
+   "Structured Threat Assessment Method and Practice",
+   "System Tolerability And Margin Process"
+  ],
+  "Leveson's model treats safety as control.",
+  [
+   "theory-stamp"
+  ]
+ ],
+ [
+  "Theory",
+  "In STAMP, accidents result mainly from what?",
+  [
+   "Inadequate enforcement of safety constraints by the control structure",
+   "Random failures of individual components only",
+   "Bad luck in otherwise well controlled systems",
+   "Laziness or carelessness by the operators"
+  ],
+  "Control, not just component failure.",
+  [
+   "theory-stamp"
+  ]
+ ],
+ [
+  "Theory",
+  "What is CAST?",
+  [
+   "STAMP based accident analysis",
+   "A casting defect",
+   "A certification standard",
+   "A training course"
+  ],
+  "STPA analyses hazards, CAST analyses accidents.",
+  [
+   "theory-stamp"
+  ]
+ ],
+ [
+  "Theory",
+  "Why do process models matter in STAMP?",
+  [
+   "A controller with a wrong model of the system issues unsafe commands",
+   "They set the budget for each control loop",
+   "They define the SIL of every safety function",
+   "They replace the hazard log for software"
+  ],
+  "MCAS acted on a false angle of attack value.",
+  [
+   "theory-stamp",
+   "case-737-max"
+  ]
+ ],
+ [
+  "Theory",
+  "Who wrote Drift into Failure?",
+  [
+   "Sidney Dekker",
+   "Diane Vaughan",
+   "Erik Hollnagel",
+   "James Reason"
+  ],
+  "Published in 2011.",
+  [
+   "theory-drift"
+  ]
+ ],
+ [
+  "Theory",
+  "Drift into failure is driven by what?",
+  [
+   "Many small, locally reasonable decisions under pressure",
+   "One catastrophic error by a senior manager",
+   "Deliberate sabotage by a small number of people",
+   "Mistakes made by the regulator alone"
+  ],
+  "No single broken part explains the accident.",
+  [
+   "theory-drift"
+  ]
+ ],
+ [
+  "Theory",
+  "Why is drift a key lens for legacy defence equipment?",
+  [
+   "Long safe service can be mistaken for proof of safety",
+   "Legacy equipment never fails in ways not already seen",
+   "It is required by contract for older platforms",
+   "It only applies to new systems in development"
+  ],
+  "Nimrod's 30 years of flying fostered false confidence.",
+  [
+   "theory-drift",
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Theory",
+  "Normalisation of deviance comes from a study of which disaster?",
+  [
+   "Challenger",
+   "Piper Alpha",
+   "Buncefield",
+   "Therac-25"
+  ],
+  "Diane Vaughan, The Challenger Launch Decision, 1996.",
+  [
+   "theory-normalisation",
+   "case-challenger"
+  ]
+ ],
+ [
+  "Theory",
+  "What is normalisation of deviance?",
+  [
+   "Repeated departures from standard become accepted as normal",
+   "Making procedures consistent across a whole fleet",
+   "Statistical normalisation of reliability data",
+   "Training new staff to the standard procedure"
+  ],
+  "Past success is read as evidence of safety.",
+  [
+   "theory-normalisation"
+  ]
+ ],
+ [
+  "Theory",
+  "A maintainer says that leak always does that. Which concept should this trigger?",
+  [
+   "Normalisation of deviance",
+   "Tolerability",
+   "SIL",
+   "CADMID"
+  ],
+  "Ask whether it should always do that.",
+  [
+   "theory-normalisation"
+  ]
+ ],
+ [
+  "Theory",
+  "How does Safety-II define safety?",
+  [
+   "As many things going right as possible",
+   "As few things going wrong as possible",
+   "As zero accidents",
+   "As full compliance"
+  ],
+  "Safety-I focuses on failures, Safety-II on everyday success.",
+  [
+   "theory-safety-ii"
+  ]
+ ],
+ [
+  "Theory",
+  "Hollnagel contrasts work as imagined with what?",
+  [
+   "Work as done",
+   "Work as paid",
+   "Work as audited",
+   "Work as scheduled"
+  ],
+  "The gap between them is where safety is really made.",
+  [
+   "theory-safety-ii"
+  ]
+ ],
+ [
+  "Theory",
+  "What does ETTO stand for?",
+  [
+   "Efficiency thoroughness trade-off",
+   "Error tolerance test outcome",
+   "Engineering test and trials organisation",
+   "Event tree to outcome"
+  ],
+  "Hollnagel's idea that people constantly balance efficiency and thoroughness.",
+  [
+   "theory-safety-ii"
+  ]
+ ],
+ [
+  "Theory",
+  "In a just culture, which behaviour is treated as culpable?",
+  [
+   "Reckless behaviour",
+   "Honest error",
+   "Reporting a near miss",
+   "Asking for help"
+  ],
+  "Honest errors are not punished, recklessness is.",
+  [
+   "theory-just-culture"
+  ]
+ ],
+ [
+  "Theory",
+  "Why does just culture matter for safety reporting?",
+  [
+   "Blame drives problems underground",
+   "It makes reports shorter",
+   "It removes the need for investigations",
+   "It reduces regulation"
+  ],
+  "Reporting depends on trust.",
+  [
+   "theory-just-culture",
+   "term-near-miss"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the loss of Nimrod XV230?",
+  [
+   "14",
+   "29",
+   "7",
+   "193"
+  ],
+  "All 14 on board were killed.",
+  [
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Cases",
+  "Where did Nimrod XV230's fire most likely start?",
+  [
+   "Escaped fuel igniting on exposed hot air ducting",
+   "An internal engine failure spreading to the wing",
+   "Enemy fire striking the fuselage over Afghanistan",
+   "A lightning strike igniting the fuel vents"
+  ],
+  "The review identified fuel and hot ducting.",
+  [
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Cases",
+  "Who produced the Nimrod Safety Case?",
+  [
+   "BAE Systems and the Nimrod IPT, with QinetiQ as independent advisor",
+   "BAE Systems and QinetiQ jointly, with the IPT as auditor",
+   "QinetiQ as author, with BAE Systems reviewing",
+   "The RAF operating squadrons, with the MAA reviewing"
+  ],
+  "BAE Systems produced Phases 1 and 2 and the Nimrod IPT the third phase, with QinetiQ as independent advisor.",
+  [
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Cases",
+  "What did BAE Systems leave in the Nimrod Safety Case?",
+  [
+   "40 percent of hazards Open and 30 percent Unclassified",
+   "40 percent Unclassified and 30 percent Open",
+   "All hazards closed, but with no supporting evidence",
+   "10 percent Open and 5 percent Unclassified"
+  ],
+  "Two separate figures, often merged by mistake.",
+  [
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Cases",
+  "What phrase sums up the culture the Nimrod Review criticised?",
+  [
+   "Paper safety",
+   "Just culture",
+   "Safety-II",
+   "High reliability"
+  ],
+  "Safety cases had become paperwork exercises.",
+  [
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the Chinook ZD576 crash?",
+  [
+   "29",
+   "14",
+   "193",
+   "167"
+  ],
+  "All 29 on board were killed.",
+  [
+   "case-chinook-zd576"
+  ]
+ ],
+ [
+  "Cases",
+  "What new system on the Chinook HC2 had raised airworthiness concerns?",
+  [
+   "FADEC engine control software",
+   "Night vision goggles",
+   "A new rotor blade",
+   "A weather radar"
+  ],
+  "Boscombe Down had raised concerns about the FADEC software.",
+  [
+   "case-chinook-zd576"
+  ]
+ ],
+ [
+  "Cases",
+  "What happened to the finding of gross negligence against the Chinook pilots?",
+  [
+   "It was set aside in 2011",
+   "It was upheld",
+   "It was never made",
+   "It was moved to the engineers"
+  ],
+  "The Mull of Kintyre Review found it unjustified.",
+  [
+   "case-chinook-zd576"
+  ]
+ ],
+ [
+  "Cases",
+  "Which theory does Chinook ZD576 most illustrate?",
+  [
+   "Just culture",
+   "Normal accidents",
+   "Safety-II",
+   "Heinrich's ratio"
+  ],
+  "Blaming the dead crew without proof became the defining example.",
+  [
+   "case-chinook-zd576",
+   "theory-just-culture"
+  ]
+ ],
+ [
+  "Cases",
+  "RAF rules required absolutely no doubt whatsoever before blaming deceased aircrew. Why did the 2011 review set aside the Chinook negligence finding?",
+  [
+   "That standard of proof had not been met",
+   "New evidence proved an engine software fault",
+   "The pilots had been off duty at the time",
+   "The Board of Inquiry had never examined the crash"
+  ],
+  "The review found the evidence did not meet the required standard, so the finding was not justified.",
+  [
+   "case-chinook-zd576"
+  ]
+ ],
+ [
+  "Cases",
+  "What failed on Challenger?",
+  [
+   "An O-ring seal in a solid rocket booster joint",
+   "Heat shield tiles damaged on the orbiter's wing",
+   "Software in the main engine controllers",
+   "Insulating foam shed from the external tank"
+  ],
+  "The seal failed in cold weather.",
+  [
+   "case-challenger"
+  ]
+ ],
+ [
+  "Cases",
+  "What did Thiokol engineers recommend the night before Challenger's launch?",
+  [
+   "Not to launch in the cold",
+   "Launching early",
+   "Adding more fuel",
+   "Replacing the crew"
+  ],
+  "Management reversed the recommendation under pressure.",
+  [
+   "case-challenger"
+  ]
+ ],
+ [
+  "Cases",
+  "Who demonstrated O-ring stiffness in iced water at the Challenger hearings?",
+  [
+   "Richard Feynman",
+   "Diane Vaughan",
+   "Nancy Leveson",
+   "Jens Rasmussen"
+  ],
+  "A simple, memorable demonstration.",
+  [
+   "case-challenger"
+  ]
+ ],
+ [
+  "Cases",
+  "How many seconds into flight did Challenger break apart?",
+  [
+   "73",
+   "37",
+   "7",
+   "300"
+  ],
+  "73 seconds after launch.",
+  [
+   "case-challenger"
+  ]
+ ],
+ [
+  "Cases",
+  "Which investigation reported on Challenger?",
+  [
+   "The Rogers Commission",
+   "The Columbia Accident Investigation Board",
+   "The Lions Inquiry Board",
+   "The Cullen Inquiry"
+  ],
+  "The Presidential Commission chaired by William Rogers.",
+  [
+   "case-challenger"
+  ]
+ ],
+ [
+  "Cases",
+  "What struck Columbia's wing during launch?",
+  [
+   "Insulating foam from the external tank",
+   "A bird struck at high speed during the climb",
+   "Ice falling from the launch tower structure",
+   "A fragment from a solid rocket booster"
+  ],
+  "Foam from the bipod ramp hit the left wing leading edge.",
+  [
+   "case-columbia"
+  ]
+ ],
+ [
+  "Cases",
+  "When was Columbia lost?",
+  [
+   "During re-entry",
+   "During launch",
+   "On the launch pad",
+   "In orbit"
+  ],
+  "Damage from launch caused breakup on re-entry.",
+  [
+   "case-columbia"
+  ]
+ ],
+ [
+  "Cases",
+  "What did the Columbia board conclude about organisational causes?",
+  [
+   "They were as important as the foam strike",
+   "They were irrelevant",
+   "They were the only cause",
+   "They were caused by contractors alone"
+  ],
+  "Culture and management were central.",
+  [
+   "case-columbia"
+  ]
+ ],
+ [
+  "Cases",
+  "Which earlier disaster did the Nimrod Review compare closely with?",
+  [
+   "Columbia",
+   "Herald of Free Enterprise",
+   "Therac-25",
+   "Buncefield"
+  ],
+  "Both had long incubation periods.",
+  [
+   "case-columbia",
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Cases",
+  "What did engineers request during Columbia's mission that was not acted on?",
+  [
+   "Imagery of the damaged wing",
+   "More fuel",
+   "An early landing",
+   "Crew training"
+  ],
+  "The requests did not go forward.",
+  [
+   "case-columbia"
+  ]
+ ],
+ [
+  "Cases",
+  "What software fault destroyed Ariane 5 Flight 501?",
+  [
+   "A 64 bit to 16 bit conversion overflow",
+   "A divide by zero in the engine control software",
+   "A virus introduced during software loading",
+   "A clock error in the flight computer timing"
+  ],
+  "Horizontal velocity overflowed after conversion.",
+  [
+   "case-ariane-5"
+  ]
+ ],
+ [
+  "Cases",
+  "Why did Ariane 5's backup inertial unit not help?",
+  [
+   "It ran identical software and failed the same way",
+   "It had been switched off to save power",
+   "It was not fitted on the first flight",
+   "It used a different sensor that also failed"
+  ],
+  "A textbook common cause failure.",
+  [
+   "case-ariane-5",
+   "term-ccf"
+  ]
+ ],
+ [
+  "Cases",
+  "Where did the Ariane 5 inertial reference software come from?",
+  [
+   "It was reused from Ariane 4",
+   "It was written from scratch",
+   "It came from Boeing",
+   "It was open source"
+  ],
+  "Ariane 4 assumptions did not hold for Ariane 5's trajectory.",
+  [
+   "case-ariane-5"
+  ]
+ ],
+ [
+  "Cases",
+  "Who chaired the Ariane 5 Flight 501 inquiry board?",
+  [
+   "Jacques-Louis Lions",
+   "Charles Haddon-Cave",
+   "William Rogers",
+   "Lord Cullen"
+  ],
+  "Its report is a classic in software safety.",
+  [
+   "case-ariane-5"
+  ]
+ ],
+ [
+  "Cases",
+  "Roughly how long after lift-off did Ariane 5 Flight 501 fail?",
+  [
+   "About 37 seconds",
+   "About 73 seconds",
+   "About 10 minutes",
+   "On the pad"
+  ],
+  "It veered off course at around 37 seconds.",
+  [
+   "case-ariane-5"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the Piper Alpha disaster?",
+  [
+   "167",
+   "193",
+   "29",
+   "14"
+  ],
+  "The world's deadliest offshore disaster.",
+  [
+   "case-piper-alpha"
+  ]
+ ],
+ [
+  "Cases",
+  "What was missing from the pump that was started on Piper Alpha?",
+  [
+   "Its pressure safety valve",
+   "Its motor",
+   "Its control panel",
+   "Its fuel"
+  ],
+  "It had been removed for maintenance.",
+  [
+   "case-piper-alpha"
+  ]
+ ],
+ [
+  "Cases",
+  "Which management system failed at Piper Alpha's shift change?",
+  [
+   "The permit to work system",
+   "The payroll system",
+   "The training system",
+   "The catering system"
+  ],
+  "Handover did not pass on the missing valve.",
+  [
+   "case-piper-alpha"
+  ]
+ ],
+ [
+  "Cases",
+  "What regulatory regime followed the Cullen Report?",
+  [
+   "The offshore safety case regime under HSE",
+   "Self regulation by the offshore operators",
+   "The Duty Holder construct used in defence",
+   "No change, as the existing rules were judged adequate"
+  ],
+  "The Offshore Installations (Safety Case) Regulations 1992.",
+  [
+   "case-piper-alpha"
+  ]
+ ],
+ [
+  "Cases",
+  "How many recommendations did the Cullen Report make?",
+  [
+   "106",
+   "14",
+   "40",
+   "300"
+  ],
+  "106 recommendations.",
+  [
+   "case-piper-alpha"
+  ]
+ ],
+ [
+  "Cases",
+  "Why did the Herald of Free Enterprise capsize?",
+  [
+   "She sailed with her bow doors open",
+   "An engine fire",
+   "A collision",
+   "A rogue wave"
+  ],
+  "Water flooded the vehicle deck.",
+  [
+   "case-herald"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died on the Herald of Free Enterprise?",
+  [
+   "193",
+   "167",
+   "346",
+   "7"
+  ],
+  "193 people died.",
+  [
+   "case-herald"
+  ]
+ ],
+ [
+  "Cases",
+  "What phrase did the Sheen inquiry use about the company?",
+  [
+   "A disease of sloppiness",
+   "Paper safety",
+   "Normal accidents",
+   "Drift into failure"
+  ],
+  "From top to bottom.",
+  [
+   "case-herald"
+  ]
+ ],
+ [
+  "Cases",
+  "What safety feature had masters requested before the Herald disaster?",
+  [
+   "Bow door indicator lights on the bridge",
+   "Extra lifeboats on the upper decks",
+   "Radar with a longer range for fog",
+   "Fire doors on the vehicle deck"
+  ],
+  "The requests were not acted on.",
+  [
+   "case-herald"
+  ]
+ ],
+ [
+  "Cases",
+  "Why is blaming the assistant bosun alone the wrong conclusion for the Herald?",
+  [
+   "The system relied on one person, with no check or indicator",
+   "He was not on board when the ferry sailed",
+   "He was the master, so no one else was at fault",
+   "The doors were in fact closed when the ferry sailed"
+  ],
+  "A single point of failure in the operating system.",
+  [
+   "case-herald",
+   "term-spf",
+   "theory-just-culture"
+  ]
+ ],
+ [
+  "Cases",
+  "What failed first at Buncefield?",
+  [
+   "The tank's automatic gauge stuck",
+   "The tank roof collapsed",
+   "A pipeline burst",
+   "A lorry crashed"
+  ],
+  "It showed a constant level while filling continued.",
+  [
+   "case-buncefield"
+  ]
+ ],
+ [
+  "Cases",
+  "What was wrong with Buncefield's independent high level switch?",
+  [
+   "It was inoperable",
+   "It was SIL 4",
+   "It shut the wrong tank",
+   "It worked correctly"
+  ],
+  "The last automatic barrier did not work.",
+  [
+   "case-buncefield"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died at Buncefield?",
+  [
+   "None, 43 were injured",
+   "14",
+   "193",
+   "167"
+  ],
+  "Timing on a Sunday morning prevented deaths.",
+  [
+   "case-buncefield"
+  ]
+ ],
+ [
+  "Cases",
+  "What kind of explosion happened at Buncefield?",
+  [
+   "A vapour cloud explosion",
+   "A boiler explosion",
+   "A dust explosion",
+   "A nuclear incident"
+  ],
+  "Overflowing petrol formed a vapour cloud.",
+  [
+   "case-buncefield"
+  ]
+ ],
+ [
+  "Cases",
+  "Which concept does the stuck gauge at Buncefield most illustrate?",
+  [
+   "Recurring faults ignored as safety evidence",
+   "Tight coupling between the storage tanks",
+   "Safety-II, learning from things going right",
+   "Heinrich's ratio of minor to major events"
+  ],
+  "The gauge had stuck before.",
+  [
+   "case-buncefield",
+   "term-fracas"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the two 737 MAX crashes?",
+  [
+   "346",
+   "193",
+   "167",
+   "29"
+  ],
+  "Lion Air 610 and Ethiopian 302.",
+  [
+   "case-737-max"
+  ]
+ ],
+ [
+  "Cases",
+  "What did MCAS do in both 737 MAX crashes?",
+  [
+   "Pushed the nose down repeatedly on a faulty sensor reading",
+   "Shut down both engines after a sensor fault",
+   "Locked the flight controls in one position",
+   "Raised the landing gear during take-off"
+  ],
+  "A single faulty angle of attack sensor drove it.",
+  [
+   "case-737-max"
+  ]
+ ],
+ [
+  "Cases",
+  "What change was made to MCAS after the grounding?",
+  [
+   "It uses both sensors and activates once per event",
+   "It was removed from the aircraft entirely",
+   "It now takes its input from GPS instead",
+   "It is now controlled by ground staff"
+  ],
+  "Plus pilot training changes.",
+  [
+   "case-737-max"
+  ]
+ ],
+ [
+  "Cases",
+  "What regulatory issue did the 737 MAX expose?",
+  [
+   "Heavy delegation of certification to the manufacturer",
+   "The absence of any aviation regulation in the US",
+   "Military control of civil aircraft certification",
+   "Too much mandatory pilot training on new types"
+  ],
+  "Regulator independence came under scrutiny.",
+  [
+   "case-737-max",
+   "theory-stamp"
+  ]
+ ],
+ [
+  "Cases",
+  "What did the Therac-25 rely on for safety that earlier models had in hardware?",
+  [
+   "Software alone",
+   "Operator memory",
+   "Paper checklists",
+   "A second machine"
+  ],
+  "Hardware interlocks were removed.",
+  [
+   "case-therac-25"
+  ]
+ ],
+ [
+  "Cases",
+  "What kind of software fault caused Therac-25 overdoses?",
+  [
+   "A race condition triggered by fast operator editing",
+   "A memory leak that built up over weeks of use",
+   "A virus copied from another hospital system",
+   "A date error when the year changed"
+  ],
+  "Fast edits could set the beam up wrongly.",
+  [
+   "case-therac-25"
+  ]
+ ],
+ [
+  "Cases",
+  "Who published the definitive Therac-25 analysis?",
+  [
+   "Leveson and Turner",
+   "Reason and Hollnagel",
+   "Perrow and Vaughan",
+   "Feynman and Rogers"
+  ],
+  "IEEE Computer, 1993.",
+  [
+   "case-therac-25",
+   "theory-stamp"
+  ]
+ ],
+ [
+  "Cases",
+  "Which three cases are best for common cause and software lessons?",
+  [
+   "Ariane 5, Therac-25 and 737 MAX",
+   "Herald, Piper Alpha and Buncefield",
+   "Challenger, Columbia and Herald",
+   "Nimrod, Chinook and Piper Alpha"
+  ],
+  "All three turn on software or shared inputs.",
+  [
+   "case-ariane-5",
+   "case-therac-25",
+   "case-737-max"
+  ]
+ ],
+ [
+  "Cases",
+  "Which two cases best show normalisation of deviance?",
+  [
+   "Challenger and Columbia",
+   "Ariane 5 and Therac-25",
+   "Herald and Buncefield",
+   "Chinook and 737 MAX"
+  ],
+  "Accepted O-ring erosion and accepted foam strikes.",
+  [
+   "case-challenger",
+   "case-columbia",
+   "theory-normalisation"
+  ]
+ ]
+]

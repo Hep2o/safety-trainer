@@ -1,0 +1,1065 @@
+[
+ [
+  "Cases",
+  "How many miners died in the Courrières disaster of 1906?",
+  [
+   "1,099",
+   "362",
+   "144",
+   "75"
+  ],
+  "It remains the worst mining disaster in European history.",
+  [
+   "case-courrieres"
+  ]
+ ],
+ [
+  "Cases",
+  "What spread the Courrières explosion through the mine?",
+  [
+   "Coal dust carried along the workings",
+   "Water flooding the lower galleries",
+   "A gas main bursting at the surface",
+   "A collapse of the main shaft"
+  ],
+  "Coal dust turns a local ignition into a mine-wide explosion.",
+  [
+   "case-courrieres"
+  ]
+ ],
+ [
+  "Cases",
+  "What helped Courrières survivors who emerged after 20 days?",
+  [
+   "Rescue teams with breathing apparatus",
+   "A new ventilation fan installed that week",
+   "Food dropped down an air shaft",
+   "A tunnel dug from a nearby quarry"
+  ],
+  "The disaster pushed the creation of trained mine rescue teams.",
+  [
+   "case-courrieres"
+  ]
+ ],
+ [
+  "Cases",
+  "Which US body was created after Monongah and other 1907 mine disasters?",
+  [
+   "The US Bureau of Mines",
+   "The Occupational Safety and Health Administration",
+   "The National Transportation Safety Board",
+   "The Chemical Safety Board"
+  ],
+  "The Bureau of Mines was set up in 1910.",
+  [
+   "case-monongah"
+  ]
+ ],
+ [
+  "Cases",
+  "What is the official death toll for the Monongah disaster?",
+  [
+   "At least 362",
+   "About 1,500",
+   "29",
+   "Exactly 100"
+  ],
+  "The true toll is thought to be higher, as records were incomplete.",
+  [
+   "case-monongah"
+  ]
+ ],
+ [
+  "Cases",
+  "Why did incomplete records at Monongah matter for safety?",
+  [
+   "No one knew exactly who was underground",
+   "They delayed the miners' pay that month",
+   "They broke the company's contract terms",
+   "They hid the mine's coal output"
+  ],
+  "Knowing who is at risk is basic to rescue and accountability.",
+  [
+   "case-monongah"
+  ]
+ ],
+ [
+  "Cases",
+  "What was the main design error behind the 1907 Quebec Bridge collapse?",
+  [
+   "The bridge's own weight was underestimated",
+   "The river current was overestimated",
+   "The steel was too strong for the joints",
+   "The foundations were built on ice"
+  ],
+  "The span was lengthened without the dead load being fully rechecked.",
+  [
+   "case-quebec-bridge"
+  ]
+ ],
+ [
+  "Cases",
+  "What warning sign at the Quebec Bridge was not treated as a reason to stop work?",
+  [
+   "Growing bends in the lower chord members",
+   "Cracks in the approach road surface",
+   "Rust on the upper deck railings",
+   "Delays in steel deliveries"
+  ],
+  "Deformation in compression members is a classic warning.",
+  [
+   "case-quebec-bridge"
+  ]
+ ],
+ [
+  "Cases",
+  "What tradition among Canadian engineers is linked in legend to the Quebec Bridge?",
+  [
+   "The Iron Ring",
+   "The Order of the Bridge",
+   "The Silver Rule",
+   "The Engineer's Oath of Steel"
+  ],
+  "The ring is a reminder of an engineer's duty to the public.",
+  [
+   "case-quebec-bridge"
+  ]
+ ],
+ [
+  "Cases",
+  "Why could many workers not escape the Triangle Shirtwaist Factory fire?",
+  [
+   "Exit doors were locked and the fire escape collapsed",
+   "The building had no stairs at all",
+   "The fire started in the only lift",
+   "Smoke alarms trapped them inside"
+  ],
+  "Locked exits are a safety decision, whatever the reason given.",
+  [
+   "case-triangle"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the Triangle Shirtwaist Factory fire?",
+  [
+   "146",
+   "1,099",
+   "36",
+   "295"
+  ],
+  "Most were young immigrant women.",
+  [
+   "case-triangle"
+  ]
+ ],
+ [
+  "Cases",
+  "What was the lasting result of the Triangle fire?",
+  [
+   "Major factory safety and labour reform in New York",
+   "The first national health service in the US",
+   "The end of garment making in New York",
+   "A ban on all upper floor factories"
+  ],
+  "It shaped fire codes and workplace law across the US.",
+  [
+   "case-triangle"
+  ]
+ ],
+ [
+  "Cases",
+  "What caused the Halifax explosion of 1917?",
+  [
+   "A munitions ship caught fire after a collision in the harbour",
+   "A naval gun accidentally fired into a depot",
+   "A gas works exploded near the docks",
+   "A bomb was dropped by an enemy aircraft"
+  ],
+  "Mont-Blanc collided with Imo in the Narrows.",
+  [
+   "case-halifax"
+  ]
+ ],
+ [
+  "Cases",
+  "Roughly how many people died in the Halifax explosion?",
+  [
+   "About 2,000",
+   "About 200",
+   "About 20",
+   "About 20,000"
+  ],
+  "Around 9,000 more were injured.",
+  [
+   "case-halifax"
+  ]
+ ],
+ [
+  "Cases",
+  "Why did the death toll at Halifax rise as the ship burned?",
+  [
+   "Crowds gathered to watch, unaware of the cargo",
+   "Firefighters sprayed petrol by mistake",
+   "The ship sailed deliberately into the town",
+   "Rescue boats spread the fire to the shore"
+  ],
+  "There was no warning of the explosive cargo.",
+  [
+   "case-halifax"
+  ]
+ ],
+ [
+  "Cases",
+  "What material exploded at Oppau in 1921?",
+  [
+   "Ammonium sulphate nitrate fertiliser",
+   "Liquefied natural gas in a storage tank",
+   "Methyl isocyanate from a reactor",
+   "Coal dust in a drying shed"
+  ],
+  "It was stored in a silo at the BASF works.",
+  [
+   "case-oppau"
+  ]
+ ],
+ [
+  "Cases",
+  "What routine practice set off the Oppau explosion?",
+  [
+   "Breaking up caked fertiliser with explosive charges",
+   "Heating the silo to dry the fertiliser",
+   "Welding repairs on the silo roof",
+   "Moving the fertiliser by conveyor"
+  ],
+  "It had been done many times before without incident.",
+  [
+   "case-oppau",
+   "theory-normalisation"
+  ]
+ ],
+ [
+  "Cases",
+  "Which two later disasters repeated the Oppau lesson about ammonium nitrate?",
+  [
+   "Texas City 1947 and Beirut 2020",
+   "Flixborough and Seveso",
+   "Piper Alpha and Deepwater Horizon",
+   "Buncefield and Bhopal"
+  ],
+  "The same hazard returned decades apart.",
+  [
+   "case-oppau",
+   "case-texas-city-1947",
+   "case-beirut"
+  ]
+ ],
+ [
+  "Cases",
+  "What happened on the day the St Francis Dam failed?",
+  [
+   "Leaks were inspected and the dam was declared safe",
+   "The reservoir was emptied for repairs",
+   "An earthquake shook the valley",
+   "The dam was raised by several metres"
+  ],
+  "It failed just before midnight the same day.",
+  [
+   "case-st-francis-dam"
+  ]
+ ],
+ [
+  "Cases",
+  "Which state created a dam safety programme after the St Francis Dam failure?",
+  [
+   "California",
+   "Texas",
+   "Nevada",
+   "Oregon"
+  ],
+  "State oversight of dams followed in 1929.",
+  [
+   "case-st-francis-dam"
+  ]
+ ],
+ [
+  "Cases",
+  "Why is a single expert's inspection on the day a weak safety barrier?",
+  [
+   "It depends on one judgement with no independent check",
+   "It always takes too long to complete",
+   "It is not allowed under building law",
+   "It costs more than a full redesign"
+  ],
+  "Independent review adds a second set of eyes.",
+  [
+   "case-st-francis-dam",
+   "term-isa"
+  ]
+ ],
+ [
+  "Cases",
+  "What burned in the 1929 Cleveland Clinic fire?",
+  [
+   "Nitrocellulose X-ray film in the basement",
+   "Oxygen cylinders in an operating theatre",
+   "Fuel oil in the boiler room",
+   "Cleaning chemicals in a store"
+  ],
+  "The film released toxic gases through the building.",
+  [
+   "case-cleveland-clinic"
+  ]
+ ],
+ [
+  "Cases",
+  "How did the Cleveland Clinic fire kill most of its victims?",
+  [
+   "Toxic gases spread through the building",
+   "Collapse of the upper floors",
+   "An explosion of the main boiler",
+   "Electrocution from damaged wiring"
+  ],
+  "The gases spread through the ventilation.",
+  [
+   "case-cleveland-clinic"
+  ]
+ ],
+ [
+  "Cases",
+  "What change followed the Cleveland Clinic fire?",
+  [
+   "Safer acetate film and codes for film storage",
+   "A ban on X-ray machines in hospitals",
+   "Moving hospitals out of city centres",
+   "Compulsory sprinklers in every home"
+  ],
+  "An ordinary material was recognised as a major hazard.",
+  [
+   "case-cleveland-clinic"
+  ]
+ ],
+ [
+  "Cases",
+  "Where was R101 heading when it crashed in 1930?",
+  [
+   "India",
+   "Canada",
+   "Australia",
+   "South Africa"
+  ],
+  "It was its first overseas flight.",
+  [
+   "case-r101"
+  ]
+ ],
+ [
+  "Cases",
+  "What pressure shaped the decision to fly R101?",
+  [
+   "Political deadlines and senior passengers on board",
+   "A competing airline's launch date",
+   "Bad weather forecast for the following month",
+   "A shortage of hydrogen at the base"
+  ],
+  "The Secretary of State for Air was among those killed.",
+  [
+   "case-r101",
+   "theory-rasmussen"
+  ]
+ ],
+ [
+  "Cases",
+  "What happened to Britain's airship programme after R101?",
+  [
+   "It was abandoned",
+   "It switched to helium airships",
+   "It moved to military use only",
+   "It was sold to Germany"
+  ],
+  "R101's loss ended British rigid airships.",
+  [
+   "case-r101"
+  ]
+ ],
+ [
+  "Cases",
+  "What lifting gas did the Hindenburg use?",
+  [
+   "Hydrogen",
+   "Helium",
+   "Hot air",
+   "Methane"
+  ],
+  "Helium was not available to it.",
+  [
+   "case-hindenburg"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the Hindenburg disaster?",
+  [
+   "36",
+   "48",
+   "130",
+   "295"
+  ],
+  "The airship burned in under a minute.",
+  [
+   "case-hindenburg"
+  ]
+ ],
+ [
+  "Cases",
+  "Why is the choice of lifting gas an inherent safety decision?",
+  [
+   "It sets the severity of any fire from the start",
+   "It changes only the airship's speed",
+   "It affects only ticket prices",
+   "It decides which airports can be used"
+  ],
+  "Inherent safety removes or reduces a hazard by design.",
+  [
+   "case-hindenburg"
+  ]
+ ],
+ [
+  "Cases",
+  "What gas caused the New London School explosion?",
+  [
+   "Untreated natural gas with no smell",
+   "Chlorine from a swimming pool",
+   "Coal gas from a town gasworks",
+   "Hydrogen from science laboratories"
+  ],
+  "The leak went unnoticed because it had no odour.",
+  [
+   "case-new-london"
+  ]
+ ],
+ [
+  "Cases",
+  "Why had the New London School switched its gas supply?",
+  [
+   "To save money on heating",
+   "To meet a new fire regulation",
+   "Because the old pipe had burst",
+   "To heat a new swimming pool"
+  ],
+  "Cheap gas was tapped from a nearby oil field line.",
+  [
+   "case-new-london",
+   "theory-rasmussen"
+  ]
+ ],
+ [
+  "Cases",
+  "What safety measure did Texas introduce after New London?",
+  [
+   "A warning odour added to natural gas",
+   "Gas detectors in every classroom",
+   "A ban on gas heating in schools",
+   "Underground gas pipes in steel sleeves"
+  ],
+  "Odorising gas became standard worldwide.",
+  [
+   "case-new-london"
+  ]
+ ],
+ [
+  "Cases",
+  "What made the Cleveland LNG tank fail in 1944?",
+  [
+   "Its steel became brittle at very low temperatures",
+   "A truck collided with its base",
+   "Its roof collapsed under snow",
+   "An operator overfilled it on purpose"
+  ],
+  "The material's cryogenic behaviour was not well understood.",
+  [
+   "case-cleveland-gas"
+  ]
+ ],
+ [
+  "Cases",
+  "How did gas from the Cleveland tank spread before igniting?",
+  [
+   "Into streets and sewers",
+   "Up a chimney into the clouds",
+   "Down a river towards the lake",
+   "Through a railway tunnel"
+  ],
+  "The vapour reached homes before it ignited.",
+  [
+   "case-cleveland-gas"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the 1944 Cleveland gas explosion?",
+  [
+   "130",
+   "580",
+   "36",
+   "11"
+  ],
+  "Many homes were destroyed.",
+  [
+   "case-cleveland-gas"
+  ]
+ ],
+ [
+  "Cases",
+  "What were sailors doing at Port Chicago when the 1944 explosion happened?",
+  [
+   "Loading munitions onto ships",
+   "Testing new torpedoes at sea",
+   "Refuelling aircraft on a carrier",
+   "Unloading fuel from a tanker"
+  ],
+  "Most of the 320 killed were African American enlisted sailors.",
+  [
+   "case-port-chicago"
+  ]
+ ],
+ [
+  "Cases",
+  "What happened to sailors who refused to return to loading after Port Chicago?",
+  [
+   "They were court martialled",
+   "They were promoted for their courage",
+   "They were moved to shore jobs",
+   "They were sent home on leave"
+  ],
+  "Raising safety concerns was punished.",
+  [
+   "case-port-chicago",
+   "theory-just-culture"
+  ]
+ ],
+ [
+  "Cases",
+  "What pressure contributed to the Port Chicago disaster?",
+  [
+   "Wartime pressure for faster loading",
+   "A shortage of ships to load",
+   "A strike by dock workers",
+   "A change of base commander that week"
+  ],
+  "Speed is a safety variable when handling explosives.",
+  [
+   "case-port-chicago"
+  ]
+ ],
+ [
+  "Cases",
+  "What did the ship Grandcamp carry at Texas City in 1947?",
+  [
+   "Ammonium nitrate fertiliser",
+   "Crude oil",
+   "Liquefied natural gas",
+   "Coal"
+  ],
+  "The cargo caught fire and exploded.",
+  [
+   "case-texas-city-1947"
+  ]
+ ],
+ [
+  "Cases",
+  "Roughly how many people died in the 1947 Texas City disaster?",
+  [
+   "About 580",
+   "About 15",
+   "About 58",
+   "About 5,800"
+  ],
+  "The deadliest industrial accident in US history.",
+  [
+   "case-texas-city-1947"
+  ]
+ ],
+ [
+  "Cases",
+  "Why did the 1947 Texas City disaster spread so widely?",
+  [
+   "The port sat beside refineries and chemical plants",
+   "The town had no fire service",
+   "The ship sailed into the town centre",
+   "Winds carried flames across the bay"
+  ],
+  "Tightly coupled hazards spread the disaster.",
+  [
+   "case-texas-city-1947"
+  ]
+ ],
+ [
+  "Cases",
+  "What caused the 1954 Comet break-ups?",
+  [
+   "Metal fatigue from repeated pressurisation",
+   "Bombs placed on board",
+   "Engine fires spreading to the wings",
+   "Lightning strikes over the sea"
+  ],
+  "Cracks started at corners of fuselage openings.",
+  [
+   "case-comet"
+  ]
+ ],
+ [
+  "Cases",
+  "How was the Comet fatigue problem found?",
+  [
+   "A full fuselage was tested in a water tank",
+   "Pilots reported cracks during flights",
+   "A wing was tested in a wind tunnel",
+   "Divers found cracks in a parked aircraft"
+  ],
+  "The Royal Aircraft Establishment ran the test.",
+  [
+   "case-comet"
+  ]
+ ],
+ [
+  "Cases",
+  "What did the Comet investigation lead to?",
+  [
+   "Modern fatigue testing and damage tolerant design",
+   "The first flight data recorder in airliners",
+   "The first use of jet engines in airliners",
+   "Radar based air traffic control in Europe"
+  ],
+  "Full scale fatigue testing became standard.",
+  [
+   "case-comet"
+  ]
+ ],
+ [
+  "Cases",
+  "What was Windscale Pile 1 built to do?",
+  [
+   "Produce plutonium for nuclear weapons",
+   "Generate electricity for the national grid",
+   "Make medical isotopes only",
+   "Train naval reactor crews"
+  ],
+  "It was a military production reactor.",
+  [
+   "case-windscale"
+  ]
+ ],
+ [
+  "Cases",
+  "How was the Windscale fire finally put out?",
+  [
+   "By flooding the pile with water",
+   "By starving it of air for a month",
+   "By dropping sand from aircraft",
+   "By letting it burn out naturally"
+  ],
+  "Water was used despite fears of an explosion.",
+  [
+   "case-windscale"
+  ]
+ ],
+ [
+  "Cases",
+  "What was destroyed near Windscale because of contamination?",
+  [
+   "Milk from local farms",
+   "Fish from the Irish Sea",
+   "Wheat harvested that summer",
+   "Drinking water reservoirs"
+  ],
+  "Milk was the main route for radioactive iodine.",
+  [
+   "case-windscale"
+  ]
+ ],
+ [
+  "Cases",
+  "What weather condition contributed to the Lewisham rail crash?",
+  [
+   "Thick fog",
+   "Heavy snow",
+   "High winds",
+   "Extreme heat"
+  ],
+  "The driver could not see the signals in time.",
+  [
+   "case-lewisham"
+  ]
+ ],
+ [
+  "Cases",
+  "What structure collapsed onto the trains at Lewisham?",
+  [
+   "A flyover",
+   "A station roof",
+   "A signal gantry",
+   "A footbridge"
+  ],
+  "The collision brought down the bridge above.",
+  [
+   "case-lewisham"
+  ]
+ ],
+ [
+  "Cases",
+  "What safety system did Lewisham help spread on British railways?",
+  [
+   "The Automatic Warning System",
+   "European Train Control System",
+   "Positive Train Control",
+   "Track circuit block signalling"
+  ],
+  "AWS warns drivers approaching caution signals.",
+  [
+   "case-lewisham"
+  ]
+ ],
+ [
+  "Cases",
+  "What atmosphere filled the Apollo 1 cabin during the fatal test?",
+  [
+   "Pure oxygen above atmospheric pressure",
+   "Normal air at sea level pressure",
+   "Nitrogen only",
+   "A helium and oxygen mix"
+  ],
+  "Pure oxygen made the fire spread extremely fast.",
+  [
+   "case-apollo-1"
+  ]
+ ],
+ [
+  "Cases",
+  "Why could the Apollo 1 crew not escape?",
+  [
+   "The hatch opened inwards and could not be opened quickly",
+   "The door was locked from outside",
+   "They were strapped in with no release",
+   "The capsule had already been launched"
+  ],
+  "The hatch was redesigned afterwards.",
+  [
+   "case-apollo-1"
+  ]
+ ],
+ [
+  "Cases",
+  "What kind of activity was Apollo 1 doing when the fire started?",
+  [
+   "A ground test on the launch pad",
+   "An orbital flight",
+   "A splashdown recovery",
+   "A wind tunnel test"
+  ],
+  "Ground tests need hazard assessment too.",
+  [
+   "case-apollo-1"
+  ]
+ ],
+ [
+  "Cases",
+  "What started the Ronan Point collapse in 1968?",
+  [
+   "A gas explosion in an 18th floor flat",
+   "A crane striking the building",
+   "Subsidence under the foundations",
+   "A storm tearing off the roof"
+  ],
+  "It blew out a load bearing wall panel.",
+  [
+   "case-ronan-point"
+  ]
+ ],
+ [
+  "Cases",
+  "Which design idea entered UK building regulations after Ronan Point?",
+  [
+   "Resistance to disproportionate collapse",
+   "Mandatory sprinklers in towers",
+   "Maximum building height limits",
+   "Fire resistant cladding tests"
+  ],
+  "Structures must not fail out of proportion to the damage.",
+  [
+   "case-ronan-point"
+  ]
+ ],
+ [
+  "Cases",
+  "Why did one lost panel bring down a whole corner at Ronan Point?",
+  [
+   "The joints gave no alternative load path",
+   "The concrete was made with sea water",
+   "The building had no foundations",
+   "The flats were built of timber"
+  ],
+  "Large panel systems lacked redundancy.",
+  [
+   "case-ronan-point"
+  ]
+ ],
+ [
+  "Cases",
+  "What substance was released at Seveso in 1976?",
+  [
+   "A cloud containing dioxin",
+   "Methyl isocyanate gas",
+   "Radioactive iodine",
+   "Chlorine from a ruptured tank"
+  ],
+  "It contaminated land and harmed people and animals.",
+  [
+   "case-seveso"
+  ]
+ ],
+ [
+  "Cases",
+  "Which European law is named after the Seveso disaster?",
+  [
+   "The Seveso Directive on major accident hazards",
+   "The Machinery Directive on equipment safety",
+   "The REACH Regulation on chemical registration",
+   "The Working Time Directive on hours"
+  ],
+  "It underpins the UK's COMAH regulations.",
+  [
+   "case-seveso"
+  ]
+ ],
+ [
+  "Cases",
+  "Where did Seveso's reactor relief system vent?",
+  [
+   "Straight to the open air",
+   "Into a containment tank",
+   "Into a flare stack",
+   "Back into the reactor"
+  ],
+  "There was no containment for the release.",
+  [
+   "case-seveso"
+  ]
+ ],
+ [
+  "Cases",
+  "What caused the vessel to fracture at Longford in 1998?",
+  [
+   "Warm oil reintroduced into extremely cold equipment",
+   "Corrosion from salt water over many years",
+   "An overpressure from a blocked valve",
+   "A crane dropping a load on the pipework"
+  ],
+  "Brittle fracture followed the temperature shock.",
+  [
+   "case-longford"
+  ]
+ ],
+ [
+  "Cases",
+  "Which author wrote Lessons from Longford?",
+  [
+   "Andrew Hopkins",
+   "Charles Perrow",
+   "James Reason",
+   "Nancy Leveson"
+  ],
+  "Published in 2000.",
+  [
+   "case-longford"
+  ]
+ ],
+ [
+  "Cases",
+  "What organisational change before Longford removed key expertise?",
+  [
+   "Engineers were moved from site to head office",
+   "Operators were replaced by contractors",
+   "The plant manager post was abolished",
+   "Safety staff were merged with finance"
+  ],
+  "Operators lost access to engineering advice.",
+  [
+   "case-longford",
+   "theory-hro"
+  ]
+ ],
+ [
+  "Cases",
+  "Which signal was passed at danger at Ladbroke Grove?",
+  [
+   "SN109",
+   "SN101",
+   "SPAD 1",
+   "Signal 912"
+  ],
+  "It had been passed at danger several times before.",
+  [
+   "case-ladbroke-grove"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the Ladbroke Grove rail crash?",
+  [
+   "31",
+   "35",
+   "90",
+   "15"
+  ],
+  "Fire followed the collision.",
+  [
+   "case-ladbroke-grove"
+  ]
+ ],
+ [
+  "Cases",
+  "Which concept does the history of signal SN109 best illustrate?",
+  [
+   "Near misses that were not acted on",
+   "Safety-II success",
+   "A reliable barrier",
+   "Tight coupling of trains"
+  ],
+  "Repeated passings were warnings.",
+  [
+   "case-ladbroke-grove",
+   "term-near-miss"
+  ]
+ ],
+ [
+  "Cases",
+  "How long had the ammonium nitrate been stored at the port of Beirut?",
+  [
+   "About six years",
+   "About six weeks",
+   "About six months",
+   "About six decades"
+  ],
+  "It was unloaded in 2014 and exploded in 2020.",
+  [
+   "case-beirut"
+  ]
+ ],
+ [
+  "Cases",
+  "What does the Beirut explosion most show about risk ownership?",
+  [
+   "Warnings existed but no one took ownership",
+   "No one knew the material was there",
+   "The material was stored to modern standards",
+   "The hazard appeared without any warning"
+  ],
+  "Repeated warnings passed between officials.",
+  [
+   "case-beirut",
+   "theory-drift"
+  ]
+ ],
+ [
+  "Cases",
+  "Roughly how much ammonium nitrate exploded at Beirut?",
+  [
+   "About 2,750 tonnes",
+   "About 27 tonnes",
+   "About 275,000 tonnes",
+   "About 2.7 tonnes"
+  ],
+  "It devastated much of the city.",
+  [
+   "case-beirut"
+  ]
+ ],
+ [
+  "Cases",
+  "What warning did the Surfside building receive in 2018?",
+  [
+   "An engineering report on major structural damage",
+   "A fire safety notice on its cladding",
+   "A flood risk warning from the city",
+   "A gas leak report from residents"
+  ],
+  "Repairs were delayed while costs were debated.",
+  [
+   "case-surfside"
+  ]
+ ],
+ [
+  "Cases",
+  "How many people died in the Surfside collapse?",
+  [
+   "98",
+   "72",
+   "31",
+   "4"
+  ],
+  "Part of the tower collapsed in the middle of the night.",
+  [
+   "case-surfside"
+  ]
+ ],
+ [
+  "Cases",
+  "Which theory best fits the years of delay before the Surfside collapse?",
+  [
+   "Drift into failure",
+   "Heinrich's domino model",
+   "Normal accident theory",
+   "Safety-II"
+  ],
+  "Small reasonable delays added up to catastrophe.",
+  [
+   "case-surfside",
+   "theory-drift"
+  ]
+ ],
+ [
+  "Cases",
+  "What was the Titan submersible's hull made from?",
+  [
+   "Carbon fibre composite",
+   "Titanium throughout",
+   "Stainless steel",
+   "Acrylic glass throughout"
+  ],
+  "An unconventional choice for deep diving.",
+  [
+   "case-titan"
+  ]
+ ],
+ [
+  "Cases",
+  "What independent check had the Titan submersible not been through?",
+  [
+   "Classification or certification by an independent body",
+   "A paint and corrosion survey by the builder",
+   "A medical examination of every crew member",
+   "A customs inspection before each voyage"
+  ],
+  "Independent certification is strong safety evidence.",
+  [
+   "case-titan",
+   "term-isa"
+  ]
+ ],
+ [
+  "Cases",
+  "Which earlier case does the Titan submersible link to directly?",
+  [
+   "Titanic",
+   "Hindenburg",
+   "Thresher",
+   "Comet"
+  ],
+  "Titan was diving to the Titanic wreck.",
+  [
+   "case-titan",
+   "case-titanic"
+  ]
+ ]
+]

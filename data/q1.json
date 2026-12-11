@@ -1,0 +1,1310 @@
+[
+ [
+  "Foundations",
+  "Which of these is best recorded as the hazard in a defence hazard log?",
+  [
+   "Fuel vapour present in a zone with an ignition source",
+   "Failure of a fuel coupling seal",
+   "Loss of the aircraft and crew",
+   "A maintainer fitting the wrong part"
+  ],
+  "The hazard is the unsafe system state. The seal failure and the wrong part are causes, and the loss is the accident.",
+  [
+   "term-hazard"
+  ]
+ ],
+ [
+  "Foundations",
+  "A frayed hydraulic hose is best described as what?",
+  [
+   "A cause that could lead to a hazard",
+   "The hazard itself",
+   "The accident",
+   "The residual risk"
+  ],
+  "The hose is a contributory cause. The hazard is the resulting system state, such as loss of hydraulic pressure.",
+  [
+   "term-hazard"
+  ]
+ ],
+ [
+  "Foundations",
+  "Which pair of factors combine to give risk?",
+  [
+   "Likelihood and severity of harm",
+   "Cost and schedule",
+   "Hazard and accident",
+   "Failure rate and MTBF"
+  ],
+  "Risk combines how likely harm is with how severe it would be.",
+  [
+   "term-risk"
+  ]
+ ],
+ [
+  "Foundations",
+  "Fitting a fire detector to a bay with a fuel vapour hazard does what?",
+  [
+   "Reduces the risk while the hazard remains",
+   "Removes the hazard",
+   "Removes the risk entirely",
+   "Changes the hazard into an incident"
+  ],
+  "Detection allows earlier action, lowering risk. The vapour hazard is still there.",
+  [
+   "term-risk",
+   "term-mitigation"
+  ]
+ ],
+ [
+  "Foundations",
+  "What is harm?",
+  [
+   "Injury, damage to health, or damage to property or the environment",
+   "Any unplanned event, whether or not anyone was hurt",
+   "A condition with the potential to cause damage",
+   "The likelihood of an injury combined with its severity"
+  ],
+  "Harm is the outcome. A hazard is the condition that could lead to it.",
+  [
+   "term-harm"
+  ]
+ ],
+ [
+  "Foundations",
+  "What makes an event an accident rather than an incident?",
+  [
+   "It resulted in harm",
+   "It was reported",
+   "It involved equipment",
+   "It happened in service"
+  ],
+  "Every accident is an incident, but only incidents that result in harm are accidents.",
+  [
+   "term-accident",
+   "term-incident"
+  ]
+ ],
+ [
+  "Foundations",
+  "Two aircraft pass closer than allowed but do not touch. What is this?",
+  [
+   "An incident, and a near miss",
+   "An accident",
+   "A hazard log entry only",
+   "Nothing reportable"
+  ],
+  "No harm resulted, so it is an incident and a near miss, and still reportable.",
+  [
+   "term-near-miss",
+   "term-incident"
+  ]
+ ],
+ [
+  "Foundations",
+  "Why are near misses valuable?",
+  [
+   "They reveal causes and weak barriers before anyone is hurt",
+   "They prove the system is safe",
+   "They reduce the need for a hazard log",
+   "They are counted as accidents for statistics"
+  ],
+  "Near misses share causes with accidents, so they are free lessons.",
+  [
+   "term-near-miss"
+  ]
+ ],
+ [
+  "Foundations",
+  "Which of these is a Risk to Life item rather than a project risk?",
+  [
+   "An unguarded hot duct near a fuel line",
+   "Trials running three months late",
+   "A supplier raising prices",
+   "A software release missing a feature"
+  ],
+  "Risk to Life concerns death or serious injury. Delay and cost are project risks.",
+  [
+   "term-rtl"
+  ]
+ ],
+ [
+  "Foundations",
+  "Why does defence keep Risk to Life separate from project risk?",
+  [
+   "So safety is not quietly traded off against cost or schedule",
+   "Because project risk does not matter",
+   "Because Risk to Life is always low",
+   "Because only contractors manage project risk"
+  ],
+  "Separating RtL keeps it in front of the accountable Duty Holder.",
+  [
+   "term-rtl",
+   "term-duty-holder"
+  ]
+ ],
+ [
+  "Foundations",
+  "What is residual risk?",
+  [
+   "The risk that remains after controls are in place",
+   "The risk before any controls",
+   "Risk transferred to a contractor",
+   "Risk that only affects equipment"
+  ],
+  "Residual risk is what must be shown to be ALARP and then accepted.",
+  [
+   "term-residual-risk"
+  ]
+ ],
+ [
+  "Foundations",
+  "If a control that a residual risk depends on is lost, what should happen?",
+  [
+   "The residual risk must be reassessed",
+   "Nothing until the next safety case report",
+   "The hazard is closed",
+   "The risk class stays the same"
+  ],
+  "Residual risk is only valid with its controls in place.",
+  [
+   "term-residual-risk",
+   "term-hazard-log"
+  ]
+ ],
+ [
+  "Foundations",
+  "In the hierarchy of control, which comes first?",
+  [
+   "Eliminate the hazard",
+   "Issue protective equipment",
+   "Write a procedure",
+   "Train the operators"
+  ],
+  "Elimination comes first, then engineering controls, then procedures, training and PPE.",
+  [
+   "term-mitigation"
+  ]
+ ],
+ [
+  "Foundations",
+  "Why are procedural mitigations treated with caution in a safety case?",
+  [
+   "They depend on people following them every time",
+   "They cannot be traced to a hazard in the hazard log",
+   "They are not allowed under Def Stan 00-056",
+   "They always cost more than an engineering change"
+  ],
+  "Procedures rely on human performance. Design changes are preferred where reasonably practicable.",
+  [
+   "term-mitigation"
+  ]
+ ],
+ [
+  "Foundations",
+  "In HSE's tolerability of risk model, what is the middle region?",
+  [
+   "Tolerable only if ALARP",
+   "Broadly acceptable",
+   "Unacceptable in all circumstances",
+   "Exempt from assessment"
+  ],
+  "Above it is unacceptable, below it is broadly acceptable.",
+  [
+   "term-tolerability"
+  ]
+ ],
+ [
+  "Foundations",
+  "R2P2 suggests what upper limit of individual risk of death per year for workers?",
+  [
+   "1 in 1,000",
+   "1 in 100",
+   "1 in 1,000,000",
+   "1 in 10"
+  ],
+  "R2P2 gives 1 in 1,000 for workers as the boundary of the intolerable region.",
+  [
+   "term-tolerability"
+  ]
+ ],
+ [
+  "Foundations",
+  "R2P2 suggests what individual risk of death per year as broadly acceptable?",
+  [
+   "1 in 1,000,000",
+   "1 in 1,000",
+   "1 in 10,000",
+   "1 in 100"
+  ],
+  "Around 1 in a million per year risk of death is treated as broadly acceptable.",
+  [
+   "term-tolerability"
+  ]
+ ],
+ [
+  "Foundations",
+  "A risk is in the tolerable region. What must still be shown?",
+  [
+   "That it is ALARP",
+   "Nothing more",
+   "That it is broadly acceptable",
+   "That it has no hazard"
+  ],
+  "Tolerable never means acceptable without an ALARP argument.",
+  [
+   "term-tolerability",
+   "term-alarp"
+  ]
+ ],
+ [
+  "Foundations",
+  "Which court case is the usual legal root of ALARP?",
+  [
+   "Edwards v National Coal Board (1949)",
+   "Donoghue v Stevenson (1932)",
+   "R v Adomako (1994)",
+   "Rylands v Fletcher (1868)"
+  ],
+  "Edwards v NCB set out weighing risk against the sacrifice needed to avert it.",
+  [
+   "term-alarp"
+  ]
+ ],
+ [
+  "Foundations",
+  "Under ALARP, when may you stop reducing a risk?",
+  [
+   "When further reduction is grossly disproportionate to the benefit",
+   "When the cost of further reduction exceeds its benefit",
+   "When the project budget for safety has been spent",
+   "When the risk is no longer the highest on the log"
+  ],
+  "The test is gross disproportion, tipped deliberately towards safety.",
+  [
+   "term-alarp"
+  ]
+ ],
+ [
+  "Foundations",
+  "Who builds the ALARP argument for defence equipment?",
+  [
+   "The delivery team, in the safety case",
+   "The Senior Duty Holder, working alone on the argument",
+   "The regulator, as part of its audit of the platform",
+   "The aircrew, from their own operating experience"
+  ],
+  "The delivery team builds the argument and the Duty Holder accepts the residual risk.",
+  [
+   "term-alarp",
+   "term-duty-holder"
+  ]
+ ],
+ [
+  "Foundations",
+  "Where does the phrase so far as is reasonably practicable appear?",
+  [
+   "The Health and Safety at Work etc. Act 1974",
+   "Def Stan 00-056, in its definition of tolerable risk",
+   "The Nimrod Review, in its chapter on safety cases",
+   "IEC 61508, in its definition of safety integrity"
+  ],
+  "SFAIRP is the statutory wording. HSE treats it as the same test as ALARP.",
+  [
+   "term-sfairp"
+  ]
+ ],
+ [
+  "Foundations",
+  "How does HSE treat ALARP and SFAIRP?",
+  [
+   "As the same test",
+   "As different numerical thresholds",
+   "ALARP is stricter",
+   "SFAIRP only applies offshore"
+  ],
+  "They express the same duty, one in law and one in safety cases.",
+  [
+   "term-sfairp",
+   "term-alarp"
+  ]
+ ],
+ [
+  "Foundations",
+  "Where defence activities are exempt from health and safety law, what does JSP 815 policy require?",
+  [
+   "Outcomes at least as good so far as reasonably practicable",
+   "No formal safety management, since the law is disapplied",
+   "Compliance with civil standards only, with no added duty",
+   "Regulator approval in advance for every activity"
+  ],
+  "The policy commits defence to standards at least as good as statutory ones.",
+  [
+   "term-sfairp",
+   "term-jsp-815"
+  ]
+ ],
+ [
+  "Foundations",
+  "Which statement about hazards and risk is correct?",
+  [
+   "One hazard can have its risk lowered without the hazard being removed",
+   "Removing the risk from a hazard always removes the hazard",
+   "A hazard carries no risk until an accident has happened",
+   "Risk can exist on its own without any hazard present"
+  ],
+  "Controls usually reduce risk while the hazard persists.",
+  [
+   "term-hazard",
+   "term-risk"
+  ]
+ ],
+ [
+  "Safety case",
+  "What is the difference between a safety case and a safety case report?",
+  [
+   "The case is the living argument and evidence, the report is a snapshot",
+   "They are two names for the same living set of documents",
+   "The report is the living record, the case is written once",
+   "The case covers design and the report covers operation"
+  ],
+  "Reports are issued at milestones. The case is maintained through life.",
+  [
+   "term-safety-case",
+   "term-safety-case-report"
+  ]
+ ],
+ [
+  "Safety case",
+  "An aircraft has been modified since its last safety case report. What follows?",
+  [
+   "The safety case must be updated and a new report considered",
+   "Nothing, provided the report is under five years old",
+   "Only the report's page numbers and issue date change",
+   "The change is covered automatically by the old case"
+  ],
+  "Changes to the system or its use mean the argument and evidence must be revisited.",
+  [
+   "term-safety-case-report"
+  ]
+ ],
+ [
+  "Safety case",
+  "Which three things does a safety case need, by the usual definition?",
+  [
+   "An argument, evidence, and a stated use and environment",
+   "A budget, a schedule and a contract",
+   "A risk register, a plan and a sponsor",
+   "A design, a drawing and a test"
+  ],
+  "A safety case argues the system is safe for a given use in a given environment, backed by evidence.",
+  [
+   "term-safety-case"
+  ]
+ ],
+ [
+  "Safety case",
+  "What is the main purpose of a hazard log?",
+  [
+   "To record hazards, causes, controls, risk classes, owners and status through life",
+   "To track project cost, schedule and performance risks",
+   "To list the staff who have completed safety training",
+   "To store the final signed safety case report"
+  ],
+  "It is the controlled hazard record and key safety case evidence.",
+  [
+   "term-hazard-log"
+  ]
+ ],
+ [
+  "Safety case",
+  "How should recurring in-service defects that affect a hazard be treated?",
+  [
+   "As safety evidence that updates the hazard log",
+   "As routine maintenance only",
+   "As reliability issues with no safety relevance",
+   "As something for disposal"
+  ],
+  "Treating Nimrod's fuel leaks as routine maintenance was a central failure.",
+  [
+   "term-hazard-log",
+   "term-fracas",
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Safety case",
+  "Is the hazard log the same as the safety case?",
+  [
+   "No, it is a key part of the evidence within the safety case",
+   "Yes, the two terms describe exactly the same thing",
+   "No, the hazard log replaces the safety case in service",
+   "Yes, but only once the equipment enters service"
+  ],
+  "The log records hazards. The case argues they are controlled.",
+  [
+   "term-hazard-log",
+   "term-safety-case"
+  ]
+ ],
+ [
+  "Safety case",
+  "Where should a safety requirement trace back to?",
+  [
+   "The hazard it controls",
+   "The contract price",
+   "The project plan",
+   "The test schedule only"
+  ],
+  "Requirements trace back to hazards and forward to evidence.",
+  [
+   "term-safety-requirement"
+  ]
+ ],
+ [
+  "Safety case",
+  "IEC 61508 splits a safety requirement into which two parts?",
+  [
+   "What the safety function does and how reliably it must do it",
+   "The hardware design and the software design",
+   "The design requirement and the cost requirement",
+   "The operator's duties and the maintainer's duties"
+  ],
+  "Functional requirements plus safety integrity requirements.",
+  [
+   "term-safety-requirement",
+   "term-safety-integrity"
+  ]
+ ],
+ [
+  "Safety case",
+  "What is a safety argument?",
+  [
+   "The reasoning linking evidence to the claim that the system is safe",
+   "The set of test reports and analyses in the case",
+   "A recorded disagreement between engineers about risk",
+   "The index that cross references the hazard log"
+  ],
+  "Evidence is the facts. The argument is the reasoning about them.",
+  [
+   "term-safety-argument"
+  ]
+ ],
+ [
+  "Safety case",
+  "Test reports in a safety case are best described as what?",
+  [
+   "Evidence",
+   "The argument",
+   "The top level claim",
+   "Context"
+  ],
+  "They support claims through the argument.",
+  [
+   "term-safety-evidence",
+   "term-safety-argument"
+  ]
+ ],
+ [
+  "Safety case",
+  "Why is in-service failure data powerful safety evidence?",
+  [
+   "It shows how the equipment really behaves in use",
+   "It is always complete and needs no further checking",
+   "It replaces the need for design analysis entirely",
+   "It is the only evidence a regulator will accept"
+  ],
+  "Field data tests the assumptions made in design analysis.",
+  [
+   "term-safety-evidence",
+   "term-fracas"
+  ]
+ ],
+ [
+  "Safety case",
+  "What does a compact, clear safety argument help reviewers do?",
+  [
+   "See gaps and weak evidence",
+   "Avoid reading the evidence",
+   "Skip the hazard log",
+   "Close hazards faster"
+  ],
+  "Haddon-Cave warned arguments can be buried under paper.",
+  [
+   "term-safety-argument"
+  ]
+ ],
+ [
+  "Safety case",
+  "In GSN, what is the element that holds evidence called?",
+  [
+   "Solution",
+   "Evidence",
+   "Strategy",
+   "Context"
+  ],
+  "GSN calls evidence a solution, which often catches people out.",
+  [
+   "term-gsn"
+  ]
+ ],
+ [
+  "Safety case",
+  "In GSN, what does a goal represent?",
+  [
+   "A claim",
+   "A piece of evidence",
+   "A risk class",
+   "A hazard"
+  ],
+  "Goals are claims, broken down by strategies and supported by solutions.",
+  [
+   "term-gsn"
+  ]
+ ],
+ [
+  "Safety case",
+  "Where was GSN developed?",
+  [
+   "The University of York",
+   "MIT",
+   "The MAA",
+   "NASA"
+  ],
+  "GSN was developed at York in the 1990s.",
+  [
+   "term-gsn"
+  ]
+ ],
+ [
+  "Safety case",
+  "What are the three building blocks of CAE?",
+  [
+   "Claims, arguments and evidence",
+   "Causes, actions and effects",
+   "Cost, assurance and engineering",
+   "Context, assumptions and exceptions"
+  ],
+  "CAE was developed by Adelard.",
+  [
+   "term-cae"
+  ]
+ ],
+ [
+  "Safety case",
+  "Which sector is especially associated with CAE?",
+  [
+   "UK nuclear",
+   "Retail",
+   "Shipbuilding only",
+   "Motor racing"
+  ],
+  "CAE is common in UK nuclear safety cases.",
+  [
+   "term-cae"
+  ]
+ ],
+ [
+  "Safety case",
+  "What does an Independent Safety Auditor do?",
+  [
+   "Audits the safety management and safety case and gives an independent opinion",
+   "Accepts the residual risk on behalf of the Duty Holder",
+   "Writes the safety case for the delivery team",
+   "Approves the contract price for the safety work"
+  ],
+  "An ISA gives independent assurance. It does not accept risk.",
+  [
+   "term-isa"
+  ]
+ ],
+ [
+  "Safety case",
+  "What lesson about independence does Nimrod teach?",
+  [
+   "Independence needs competence, scope and real challenge to be worth anything",
+   "An independent advisor's sign off guarantees safety",
+   "Independence is not needed for legacy aircraft types",
+   "Only regulators can provide any real independence"
+  ],
+  "An independent advisor role did not stop serious errors on Nimrod.",
+  [
+   "term-isa",
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Safety case",
+  "Which signs suggest paper safety rather than real safety?",
+  [
+   "Large volumes of paper, open hazards signed off, no operator involvement",
+   "Regular hazard log updates driven by in-service defect trends",
+   "Clear arguments with evidence traceable to each claim",
+   "Named hazard owners checking their barriers in service"
+  ],
+  "These were all features of the Nimrod Safety Case.",
+  [
+   "term-safety-case",
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Safety case",
+  "When should a new safety case report typically be issued?",
+  [
+   "At lifecycle milestones and before significant changes",
+   "Only at disposal, once the system has been withdrawn",
+   "Every month, whatever has or has not changed",
+   "Only after an accident or serious incident"
+  ],
+  "Reports support specific decisions such as acceptance into service.",
+  [
+   "term-safety-case-report"
+  ]
+ ],
+ [
+  "Safety case",
+  "The SCR was signed in 2019 and nothing about the system or its use has changed. Is the safety case finished?",
+  [
+   "No, it is maintained through life with new data",
+   "Yes, the safety case is complete once the report is signed",
+   "Yes, nothing more is needed until disposal",
+   "No, it must be rewritten from scratch every year"
+  ],
+  "The case lives on through service even when the report is current.",
+  [
+   "term-safety-case"
+  ]
+ ],
+ [
+  "Safety case",
+  "Why might a reviewer prefer a GSN diagram to a long narrative?",
+  [
+   "It makes the structure of claims and evidence visible",
+   "It removes the need to collect detailed evidence",
+   "It is required by the Health and Safety at Work Act",
+   "It is quicker to type than a written narrative"
+  ],
+  "Visual structure shows unsupported claims at a glance.",
+  [
+   "term-gsn",
+   "term-safety-argument"
+  ]
+ ],
+ [
+  "Framework",
+  "What are the three Duty Holder levels?",
+  [
+   "Senior, Operating and Delivery",
+   "Strategic, Tactical and Operational",
+   "Senior, Middle and Junior",
+   "Air, Land and Maritime"
+  ],
+  "Risks are owned at a level matched to their size.",
+  [
+   "term-duty-holder"
+  ]
+ ],
+ [
+  "Framework",
+  "What is a support delivery team's role in the Duty Holder system?",
+  [
+   "To provide the safety case and evidence the Duty Holder relies on",
+   "To accept Risk to Life on the Duty Holder's behalf",
+   "To act as the regulator for its own equipment",
+   "To stand in for the Duty Holder when they are absent"
+  ],
+  "Delivery teams supply evidence. Accepting RtL is a Duty Holder decision.",
+  [
+   "term-duty-holder"
+  ]
+ ],
+ [
+  "Framework",
+  "A contractor writes the whole safety case. Who keeps the safety responsibility?",
+  [
+   "The MOD, through the delivery team and Duty Holders",
+   "The contractor, because it produced the safety case",
+   "The independent advisor that reviewed the work",
+   "No one, until the case has been formally audited"
+  ],
+  "Outsourcing the work does not outsource the responsibility.",
+  [
+   "term-duty-holder",
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Framework",
+  "A residual risk sits in a high class. Who can accept it?",
+  [
+   "A Duty Holder at the level the regulator sets for that class",
+   "The delivery team leader, as owner of the safety case",
+   "The contractor that wrote the safety argument",
+   "Any member of the project safety panel"
+  ],
+  "Acceptance is personal and matched to risk size.",
+  [
+   "term-duty-holder",
+   "term-residual-risk"
+  ]
+ ],
+ [
+  "Framework",
+  "In the air domain, which role does a delivery team leader hold for their type?",
+  [
+   "Type Airworthiness Authority",
+   "Senior Duty Holder",
+   "Military Aviation Authority",
+   "Accountable Manager for flying"
+  ],
+  "The TAA owns type airworthiness and the safety case evidence.",
+  [
+   "term-taa"
+  ]
+ ],
+ [
+  "Framework",
+  "What is the civil comparison for a Type Airworthiness Authority?",
+  [
+   "The type certificate holder and approved design organisation",
+   "The airport operator that hosts the aircraft",
+   "The airline's chief pilot and training captains",
+   "The insurer that underwrites the aircraft type"
+  ],
+  "Civil design responsibility sits with the type certificate holder.",
+  [
+   "term-taa"
+  ]
+ ],
+ [
+  "Framework",
+  "Which body brings the defence domain regulators together?",
+  [
+   "The Defence Safety Authority",
+   "The Health and Safety Executive",
+   "The Civil Aviation Authority",
+   "DE&S"
+  ],
+  "The DSA is the MOD's independent safety regulator.",
+  [
+   "term-dsa"
+  ]
+ ],
+ [
+  "Framework",
+  "Which of these is part of the Defence Safety Authority?",
+  [
+   "The Defence Accident Investigation Branch",
+   "The Office for Nuclear Regulation",
+   "The Civil Aviation Authority",
+   "The Rail Safety and Standards Board"
+  ],
+  "DAIB sits within the DSA alongside the domain regulators.",
+  [
+   "term-dsa"
+  ]
+ ],
+ [
+  "Framework",
+  "Which regulator was set up after the Nimrod Review?",
+  [
+   "The Military Aviation Authority",
+   "The Civil Aviation Authority",
+   "The Defence Maritime Regulator",
+   "HSE"
+  ],
+  "The MAA regulates defence air operations and airworthiness.",
+  [
+   "term-maa",
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Framework",
+  "What are the MAA's rules called?",
+  [
+   "Regulatory Articles, within the MAA Regulatory Publications",
+   "Defence Standards, published by UK Defence Standardization",
+   "Statutory Instruments made under the 1974 Act",
+   "Defence Directives issued by the Chief of Defence Staff"
+  ],
+  "Delivery teams and Duty Holders work to the Regulatory Articles.",
+  [
+   "term-maa"
+  ]
+ ],
+ [
+  "Framework",
+  "Which Joint Service Publication sets out the Defence Safety Management System?",
+  [
+   "JSP 815",
+   "JSP 440",
+   "JSP 886",
+   "JSP 375"
+  ],
+  "JSP 815 is the spine. Check the live issue on GOV.UK.",
+  [
+   "term-jsp-815"
+  ]
+ ],
+ [
+  "Framework",
+  "What is the full title of Def Stan 00-056?",
+  [
+   "Safety Management Requirements for Defence Systems",
+   "Reliability and Maintainability for Defence Systems",
+   "Human Factors Integration for Defence Systems",
+   "Requirements for Safety of Programmable Elements"
+  ],
+  "It sets requirements for safety management, hazard analysis and the safety case.",
+  [
+   "term-def-stan-00-056"
+  ]
+ ],
+ [
+  "Framework",
+  "Why is Def Stan 00-056 important in contracts?",
+  [
+   "It gives MOD and industry a shared set of safety requirements",
+   "It sets the contract price for the safety work",
+   "It replaces the need for a project safety case",
+   "It applies only once the system reaches disposal"
+  ],
+  "Contracts often call it up so both sides work to the same rules.",
+  [
+   "term-def-stan-00-056"
+  ]
+ ],
+ [
+  "Framework",
+  "What does ASEMS turn into practical steps for delivery teams?",
+  [
+   "Policy and standards such as JSP 815 and Def Stan 00-056",
+   "Financial approvals and business case procedures",
+   "Security vetting and site access control rules",
+   "Recruitment and training of project staff"
+  ],
+  "ASEMS gives acquisition teams procedures for safety and environmental management.",
+  [
+   "term-asems"
+  ]
+ ],
+ [
+  "Framework",
+  "What does CADMID stand for?",
+  [
+   "Concept, Assessment, Demonstration, Manufacture, In-service, Disposal",
+   "Concept, Approval, Design, Manufacture, Integration, Delivery",
+   "Capability, Assessment, Development, Manufacture, In-service, Decommission",
+   "Concept, Assessment, Design, Modification, Inspection, Disposal"
+  ],
+  "CADMIT replaces Disposal with Termination for services.",
+  [
+   "term-cadmid"
+  ]
+ ],
+ [
+  "Framework",
+  "In which CADMID phase should preliminary hazard identification begin?",
+  [
+   "Concept",
+   "Manufacture",
+   "In-service",
+   "Disposal"
+  ],
+  "Start early, when design choices are cheapest to change.",
+  [
+   "term-cadmid",
+   "term-pha"
+  ]
+ ],
+ [
+  "Framework",
+  "In which phase does real failure data most keep the safety case honest?",
+  [
+   "In-service",
+   "Concept",
+   "Assessment",
+   "Demonstration"
+  ],
+  "In-service FRACAS data tests design assumptions.",
+  [
+   "term-cadmid",
+   "term-fracas"
+  ]
+ ],
+ [
+  "Framework",
+  "What does CADMIT's final T stand for?",
+  [
+   "Termination",
+   "Testing",
+   "Transfer",
+   "Training"
+  ],
+  "CADMIT is used for service contracts.",
+  [
+   "term-cadmid"
+  ]
+ ],
+ [
+  "Framework",
+  "Which of these is an element of a safety management system?",
+  [
+   "Clear accountabilities and risk management",
+   "A marketing plan for the organisation's services",
+   "A price list for the products it supplies",
+   "A recruitment brochure aimed at new engineers"
+  ],
+  "An SMS covers structures, accountabilities, risk management, assurance and culture.",
+  [
+   "term-sms"
+  ]
+ ],
+ [
+  "Framework",
+  "What did Haddon-Cave find about Nimrod's failures?",
+  [
+   "They were largely failures of safety management, leadership and culture",
+   "They were purely technical design faults in the aircraft",
+   "They were caused mainly by the actions of the crew",
+   "They were caused by enemy action over Afghanistan"
+  ],
+  "The review was titled A Failure of Leadership, Culture and Priorities.",
+  [
+   "term-sms",
+   "case-nimrod-xv230"
+  ]
+ ],
+ [
+  "Framework",
+  "What is the civil comparison for the DSA?",
+  [
+   "HSE and sector regulators such as the CAA",
+   "The Ministry of Justice and the courts",
+   "Trading Standards and local councils",
+   "The Met Office and the Environment Agency"
+  ],
+  "Civil regulation is split across HSE and sector regulators.",
+  [
+   "term-dsa"
+  ]
+ ],
+ [
+  "Framework",
+  "Why does defence need its own safety regulator?",
+  [
+   "Some defence activities are exempt from or go beyond civil law",
+   "Civil health and safety law does not apply to MOD at all",
+   "It lets defence avoid any form of external audit",
+   "Contractors require it before they will sign contracts"
+  ],
+  "The DSA regulates where civil regulation does not fully reach.",
+  [
+   "term-dsa"
+  ]
+ ],
+ [
+  "Framework",
+  "What should you check before relying on any Def Stan clause?",
+  [
+   "That you have the current issue",
+   "That it is cited in the contract",
+   "That the ISA has signed it",
+   "That it matches the previous issue"
+  ],
+  "Standards are revised. Always check the live issue.",
+  [
+   "term-def-stan-00-056"
+  ]
+ ],
+ [
+  "Reliability",
+  "What is safety integrity?",
+  [
+   "How reliably a safety function performs when required",
+   "How expensive a safety function is to maintain",
+   "How old the design of a safety function is",
+   "How many hazards a safety function addresses"
+  ],
+  "It covers both random hardware and systematic failures.",
+  [
+   "term-safety-integrity"
+  ]
+ ],
+ [
+  "Reliability",
+  "How many SIL levels does IEC 61508 define?",
+  [
+   "Four",
+   "Three",
+   "Five",
+   "Ten"
+  ],
+  "SIL 1 to SIL 4, with 4 the most demanding.",
+  [
+   "term-sil"
+  ]
+ ],
+ [
+  "Reliability",
+  "Which SIL is the most demanding?",
+  [
+   "SIL 4",
+   "SIL 1",
+   "SIL 0",
+   "SIL 5"
+  ],
+  "Each level is ten times stricter than the one below.",
+  [
+   "term-sil"
+  ]
+ ],
+ [
+  "Reliability",
+  "In low demand mode, SIL 1 corresponds to what average probability of failure on demand?",
+  [
+   "At least 1 in 100 but less than 1 in 10",
+   "At least 1 in 10,000 but less than 1 in 1,000",
+   "At least 1 in 1,000 but less than 1 in 100",
+   "Below 1 in a million"
+  ],
+  "SIL 1 is an average probability of failure on demand of at least 10 to the minus 2 and below 10 to the minus 1.",
+  [
+   "term-sil"
+  ]
+ ],
+ [
+  "Reliability",
+  "A SIL applies to what?",
+  [
+   "A safety function",
+   "A whole aircraft",
+   "A company",
+   "A person"
+  ],
+  "SILs are assigned to safety functions, never whole systems.",
+  [
+   "term-sil"
+  ]
+ ],
+ [
+  "Reliability",
+  "After Buncefield, overfill protection was brought under which approach?",
+  [
+   "Functional safety with SIL assessment",
+   "Procedures and operator checks with no instrumentation",
+   "Annual inspection by the site's insurer only",
+   "Extra operator training with no design change"
+  ],
+  "Overfill protection became a safety instrumented function.",
+  [
+   "term-sil",
+   "case-buncefield"
+  ]
+ ],
+ [
+  "Reliability",
+  "What is a common cause failure?",
+  [
+   "One cause that defeats several items, including backups",
+   "A failure that happens often",
+   "A failure of a single part with no backup",
+   "A failure caused by the operator"
+  ],
+  "Redundancy only helps if channels fail independently.",
+  [
+   "term-ccf"
+  ]
+ ],
+ [
+  "Reliability",
+  "Which case is the textbook example of common cause failure in redundant software?",
+  [
+   "Ariane 5 Flight 501",
+   "Herald of Free Enterprise",
+   "Piper Alpha",
+   "Chinook ZD576"
+  ],
+  "Both identical inertial units failed for the same reason.",
+  [
+   "term-ccf",
+   "case-ariane-5"
+  ]
+ ],
+ [
+  "Reliability",
+  "Two identical pumps sit in the same bay that floods. What threat does this show?",
+  [
+   "Common cause failure",
+   "Single point failure",
+   "Normal operation",
+   "Residual risk only"
+  ],
+  "Shared location is a classic common cause.",
+  [
+   "term-ccf"
+  ]
+ ],
+ [
+  "Reliability",
+  "What is a single point failure?",
+  [
+   "One item whose failure alone causes the loss, with no backup",
+   "A failure that only ever happens once in service",
+   "A failure that affects every channel at once",
+   "An error in the paperwork for one component"
+  ],
+  "Find them with FMECA and fault trees.",
+  [
+   "term-spf"
+  ]
+ ],
+ [
+  "Reliability",
+  "MCAS on the 737 MAX took its input from one angle of attack sensor. This is an example of what?",
+  [
+   "A single point failure design",
+   "A common cause failure",
+   "A SIL 4 function",
+   "An event tree"
+  ],
+  "One faulty sensor could trigger repeated nose down commands.",
+  [
+   "term-spf",
+   "case-737-max"
+  ]
+ ],
+ [
+  "Reliability",
+  "For a constant failure rate of 1 per 10,000 hours, what is the MTBF?",
+  [
+   "10,000 hours",
+   "1,000 hours",
+   "100,000 hours",
+   "1 hour"
+  ],
+  "MTBF is the reciprocal of a constant failure rate.",
+  [
+   "term-mtbf",
+   "term-failure-rate"
+  ]
+ ],
+ [
+  "Reliability",
+  "An MTBF of 10,000 hours means what?",
+  [
+   "An average. Some units will fail much sooner",
+   "Every unit runs 10,000 hours before failing",
+   "No failures before 10,000 hours",
+   "The item is SIL 4"
+  ],
+  "MTBF is an average, not a guarantee.",
+  [
+   "term-mtbf"
+  ]
+ ],
+ [
+  "Reliability",
+  "What curve describes failure rate over a product's life?",
+  [
+   "The bathtub curve",
+   "The S curve",
+   "The bell curve",
+   "The learning curve"
+  ],
+  "Early failures, a flat useful life, then wear out.",
+  [
+   "term-failure-rate"
+  ]
+ ],
+ [
+  "Reliability",
+  "Why is MTBF alone not enough for a safety case?",
+  [
+   "It does not say which failures are dangerous",
+   "It is always wrong for safety critical items",
+   "It cannot be measured from in-service data",
+   "It only applies to software, not to hardware"
+  ],
+  "Safety needs failure mode data, not just averages.",
+  [
+   "term-mtbf",
+   "term-fmea"
+  ]
+ ],
+ [
+  "Reliability",
+  "What does FRACAS stand for?",
+  [
+   "Failure Reporting, Analysis and Corrective Action System",
+   "Fault Recording and Control Assurance System",
+   "Failure Risk Assessment and Control Audit System",
+   "Field Reliability And Cost Analysis System"
+  ],
+  "It is a closed loop for logging, analysing and fixing failures.",
+  [
+   "term-fracas"
+  ]
+ ],
+ [
+  "Reliability",
+  "Where must a FRACAS failure that touches a hazard flow?",
+  [
+   "Into the hazard log as safety evidence",
+   "Only into the maintenance record",
+   "Into the finance system",
+   "Nowhere if it is fixed"
+  ],
+  "This is where reliability meets safety.",
+  [
+   "term-fracas",
+   "term-hazard-log"
+  ]
+ ],
+ [
+  "Reliability",
+  "Which data source usually gives better failure rates for a fault tree?",
+  [
+   "Complete in-service field data",
+   "A handbook estimate",
+   "A guess from the design team",
+   "Marketing literature"
+  ],
+  "Field data beats handbook estimates if it is complete.",
+  [
+   "term-failure-rate",
+   "term-fracas"
+  ]
+ ],
+ [
+  "Reliability",
+  "What does closing the loop mean in FRACAS?",
+  [
+   "Tracking corrective actions until the cause is fixed",
+   "Deleting old failure records once they are closed",
+   "Closing the hazard log at the end of a project",
+   "Ending the support contract once failures stop"
+  ],
+  "A FRACAS that only logs failures is not closed loop.",
+  [
+   "term-fracas"
+  ]
+ ],
+ [
+  "Reliability",
+  "AND gates in a fault tree assume what about their inputs?",
+  [
+   "That they are independent",
+   "That they always fail together",
+   "That they are software",
+   "That they are SIL 4"
+  ],
+  "Common cause breaks this assumption, so check for it.",
+  [
+   "term-fta",
+   "term-ccf"
+  ]
+ ]
+]

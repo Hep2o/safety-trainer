@@ -1,0 +1,713 @@
+[
+ {
+  "id": "case-nimrod-xv230",
+  "title": "Loss of RAF Nimrod MR2 XV230",
+  "short": "Nimrod XV230",
+  "year": 2006,
+  "date": "2 September 2006",
+  "domain": "Defence, air",
+  "track": "defence",
+  "v": "to_verify",
+  "source": "The Nimrod Review, Charles Haddon-Cave QC, HC 1025, 28 October 2009",
+  "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/229037/1025.pdf",
+  "summary": "On 2 September 2006 RAF Nimrod XV230 caught fire in flight over Afghanistan shortly after air to air refuelling, and all 14 people on board were killed. The review found the most likely cause was escaped fuel igniting on an exposed element of the aircraft's hot air ducting.",
+  "org": "Nimrod MR2 maritime patrol aircraft, operated by the RAF and supported by the MOD Nimrod Integrated Project Team (IPT), with BAE Systems as design organisation and QinetiQ as independent advisor on the safety case.",
+  "tl": [
+   [
+    "1969 onward",
+    "The Nimrod design includes a hot air cross-feed duct inside the fuselage.",
+    1
+   ],
+   [
+    "Late 1970s to early 1980s",
+    "The supplementary conditioning pack (SCP) and its ducting are added.",
+    0
+   ],
+   [
+    "1982",
+    "Air to air refuelling is fitted rapidly for the Falklands campaign, adding fuel leak paths near hot ducting.",
+    0
+   ],
+   [
+    "1980s to 2000s",
+    "Fuel leaks and duct problems recur across the fleet and are treated as routine maintenance rather than safety evidence.",
+    1
+   ],
+   [
+    "September 2002",
+    "New regulations require safety cases for military aircraft.",
+    1
+   ],
+   [
+    "2001 to 2005",
+    "The Nimrod Safety Case is produced by BAE Systems (Phases 1 and 2) and the Nimrod IPT (third phase), with QinetiQ as independent advisor. BAE Systems left 40 percent of hazards Open and 30 percent Unclassified.",
+    1
+   ],
+   [
+    "2 September 2006",
+    "XV230 is lost to an in-flight fire.",
+    1
+   ]
+  ],
+  "lenses": [
+   [
+    "theory-drift",
+    "Decades of safe flying were read as proof of safety while margins eroded."
+   ],
+   [
+    "theory-swiss-cheese",
+    "Design, maintenance, safety case and oversight defences all had holes that lined up."
+   ],
+   [
+    "theory-normalisation",
+    "Recurring fuel leaks became routine maintenance rather than warnings."
+   ],
+   [
+    "theory-rasmussen",
+    "Budget and change pressure in the early 2000s pushed safety work towards the boundary."
+   ]
+  ],
+  "methods": [
+   "term-zha",
+   "term-hazop",
+   "term-fmea"
+  ],
+  "terms": [
+   "term-safety-case",
+   "term-safety-case-report",
+   "term-hazard-log",
+   "term-fracas",
+   "term-isa",
+   "term-duty-holder",
+   "term-maa"
+  ],
+  "after": "The review, titled A Failure of Leadership, Culture and Priorities, called the Nimrod Safety Case a lamentable job from start to finish and criticised a culture of paper safety. The Military Aviation Authority was set up in response and the Duty Holder construct was strengthened. The Defence Safety Authority came later as part of wider reforms.",
+  "q": [
+   "Why does a safety case produced to satisfy a requirement, rather than to find real dangers, give false assurance, and how does the Duty Holder model try to prevent that?",
+   "How did treating recurring fuel leaks as routine maintenance hide the fire hazard, and what would a FRACAS to hazard log link have changed?",
+   "If you reviewed a legacy equipment safety case today, what signs would suggest paper safety rather than real engineering?"
+  ],
+  "sector": "Defence",
+  "d": "2006-09-02"
+ },
+ {
+  "id": "case-chinook-zd576",
+  "title": "Chinook ZD576 at the Mull of Kintyre",
+  "short": "Chinook ZD576",
+  "year": 1994,
+  "date": "2 June 1994",
+  "domain": "Defence, air",
+  "track": "defence",
+  "v": "to_verify",
+  "source": "RAF Board of Inquiry (1995); The Mull of Kintyre Review, Lord Philip (2011)",
+  "summary": "RAF Chinook HC2 ZD576 flew into high ground on the Mull of Kintyre in poor visibility while carrying senior intelligence and security personnel from Northern Ireland to Scotland. All 29 people on board were killed.",
+  "org": "Chinook HC2, a recently upgraded helicopter with a new Full Authority Digital Engine Control (FADEC) system, operated by the RAF. Test pilots and engineers at Boscombe Down had raised concerns about the HC2 and its FADEC software before the accident.",
+  "tl": [
+   [
+    "Early 1990s",
+    "Chinooks are upgraded to HC2 standard with FADEC engine control software.",
+    0
+   ],
+   [
+    "Before June 1994",
+    "Boscombe Down raises concerns about the FADEC software and the HC2's airworthiness evidence.",
+    0
+   ],
+   [
+    "2 June 1994",
+    "ZD576 crashes on the Mull of Kintyre and all 29 on board are killed.",
+    1
+   ],
+   [
+    "1995",
+    "The Board of Inquiry cannot establish the cause. Reviewing senior officers find the two pilots grossly negligent.",
+    1
+   ],
+   [
+    "2011",
+    "The Mull of Kintyre Review finds the negligence finding was not justified, and it is set aside.",
+    1
+   ]
+  ],
+  "lenses": [
+   [
+    "theory-just-culture",
+    "Blaming the dead crew under an absolutely no doubt standard of proof became the defining example of unjust attribution."
+   ],
+   [
+    "theory-swiss-cheese",
+    "Software assurance doubts, weather and flight planning combined, with the real cause never established."
+   ]
+  ],
+  "methods": [
+   "term-fta",
+   "term-stpa"
+  ],
+  "terms": [
+   "term-safety-integrity",
+   "term-safety-evidence",
+   "term-taa",
+   "term-duty-holder"
+  ],
+  "after": "The pilots were cleared in 2011. The case shaped thinking on software airworthiness evidence, on the standard of proof in military inquiries, and on separating accident investigation from blame.",
+  "q": [
+   "Why is it dangerous to conclude human error when the evidence cannot rule out a technical cause?",
+   "What safety evidence would you want before accepting new engine control software into service?",
+   "How does a just culture change the way an inquiry like this should be run?"
+  ],
+  "sector": "Defence",
+  "d": "1994-06-02"
+ },
+ {
+  "id": "case-challenger",
+  "title": "Space Shuttle Challenger",
+  "short": "Challenger",
+  "year": 1986,
+  "date": "28 January 1986",
+  "domain": "Space",
+  "track": "space",
+  "v": "to_verify",
+  "source": "Report of the Presidential Commission on the Space Shuttle Challenger Accident (Rogers Commission, 1986)",
+  "summary": "Challenger broke apart 73 seconds after launch, killing all seven crew. A rubber O-ring seal in a joint of the right solid rocket booster failed in unusually cold weather, letting hot gas escape and burn through to the external tank.",
+  "org": "NASA, with booster contractor Morton Thiokol. Thiokol engineers recommended against launching in the cold the night before. After pressure from NASA, Thiokol management reversed the recommendation.",
+  "tl": [
+   [
+    "Early 1980s",
+    "O-ring erosion and blow-by are seen on earlier flights and gradually accepted as within experience.",
+    1
+   ],
+   [
+    "27 January 1986",
+    "Thiokol engineers argue against launch because of the cold. Management overrules them in a teleconference with NASA.",
+    1
+   ],
+   [
+    "28 January 1986",
+    "Challenger launches in freezing conditions and breaks apart 73 seconds into flight.",
+    1
+   ],
+   [
+    "June 1986",
+    "The Rogers Commission reports technical and decision making failures. Richard Feynman demonstrates O-ring stiffness in iced water.",
+    1
+   ]
+  ],
+  "lenses": [
+   [
+    "theory-normalisation",
+    "Vaughan's study of this launch decision is where the idea comes from."
+   ],
+   [
+    "theory-hro",
+    "Deference to expertise failed when engineering judgement was overruled by managers under schedule pressure."
+   ]
+  ],
+  "methods": [
+   "term-fmea",
+   "term-fta"
+  ],
+  "terms": [
+   "term-residual-risk",
+   "term-safety-evidence",
+   "term-ccf"
+  ],
+  "after": "The shuttle fleet was grounded for almost three years. The booster joint was redesigned and NASA changed its safety organisation, though Columbia later showed the cultural lessons had not stuck.",
+  "q": [
+   "Why did past O-ring damage make people more confident rather than less?",
+   "What does the reversal of the engineers' recommendation tell you about where the burden of proof should sit?",
+   "How would you design a decision process so a no go from engineers cannot quietly become a go?"
+  ],
+  "sector": "Space",
+  "d": "1986-01-28"
+ },
+ {
+  "id": "case-columbia",
+  "title": "Space Shuttle Columbia",
+  "short": "Columbia",
+  "year": 2003,
+  "date": "1 February 2003",
+  "domain": "Space",
+  "track": "space",
+  "v": "to_verify",
+  "source": "Columbia Accident Investigation Board Report (2003)",
+  "summary": "Columbia broke apart during re-entry, killing all seven crew. During launch on 16 January a piece of insulating foam from the external tank struck the leading edge of the left wing, breaching the heat protection.",
+  "org": "NASA. Foam shedding had been seen on many earlier flights. Engineers asked for imagery of the damaged wing during the mission, but the requests did not go forward.",
+  "tl": [
+   [
+    "1980s to 2002",
+    "Foam strikes occur on many flights and come to be treated as a maintenance and turnaround issue.",
+    1
+   ],
+   [
+    "16 January 2003",
+    "Foam from the external tank bipod ramp strikes the left wing during launch.",
+    1
+   ],
+   [
+    "During the mission",
+    "Engineers' requests for imagery of the wing are not acted on.",
+    1
+   ],
+   [
+    "1 February 2003",
+    "Columbia breaks apart during re-entry over the United States.",
+    1
+   ],
+   [
+    "August 2003",
+    "The board finds NASA's organisational causes as important as the foam strike itself.",
+    1
+   ]
+  ],
+  "lenses": [
+   [
+    "theory-normalisation",
+    "Foam strikes became accepted in the same way Challenger's O-ring erosion had been."
+   ],
+   [
+    "theory-drift",
+    "Budget pressure and schedule targets eroded margins over years."
+   ],
+   [
+    "theory-hro",
+    "Sensitivity to operations and deference to expertise were missing when engineers raised doubts."
+   ],
+   [
+    "theory-stamp",
+    "The control structure, including management and safety oversight, failed to enforce the constraint that the vehicle return safely."
+   ]
+  ],
+  "methods": [
+   "term-fta",
+   "term-eta"
+  ],
+  "terms": [
+   "term-safety-evidence",
+   "term-residual-risk",
+   "term-sms"
+  ],
+  "after": "The shuttle was flown again with new inspection and repair capability, and the programme was retired in 2011. The board's report is a key text on organisational causes. The Nimrod Review drew direct parallels with it.",
+  "q": [
+   "Why did a known, repeated foam problem not trigger a safety stop?",
+   "What would sensitivity to operations have looked like during the mission?",
+   "Compare Columbia with Nimrod XV230. What organisational patterns do they share?"
+  ],
+  "sector": "Space",
+  "d": "2003-02-01"
+ },
+ {
+  "id": "case-ariane-5",
+  "title": "Ariane 5 Flight 501",
+  "short": "Ariane 5",
+  "year": 1996,
+  "date": "4 June 1996",
+  "domain": "Space",
+  "track": "space",
+  "v": "to_verify",
+  "source": "Ariane 5 Flight 501 Failure, Report by the Inquiry Board (Lions, 1996)",
+  "summary": "The first Ariane 5 veered off course about 37 seconds after lift-off and was destroyed. There was no crew, but the launcher and its payload were lost.",
+  "org": "European Space Agency and CNES, with industrial contractors. Inertial reference software was reused from Ariane 4 without revalidating its assumptions for Ariane 5's faster trajectory.",
+  "tl": [
+   [
+    "Before 1996",
+    "Inertial reference system software from Ariane 4 is reused, including an alignment function not needed after lift-off.",
+    1
+   ],
+   [
+    "4 June 1996, about 37 s",
+    "A 64 bit floating point value for horizontal velocity overflows when converted to a 16 bit integer, and the software shuts down.",
+    1
+   ],
+   [
+    "Same moment",
+    "The backup inertial unit, running identical software, has already failed the same way.",
+    1
+   ],
+   [
+    "Seconds later",
+    "Diagnostic data is read as flight data, the nozzles swing to full deflection and the launcher self destructs.",
+    1
+   ]
+  ],
+  "lenses": [
+   [
+    "theory-normal-accidents",
+    "A tightly coupled system where one software exception cascaded to total loss in seconds."
+   ],
+   [
+    "theory-stamp",
+    "The controller's process model held assumptions from Ariane 4 that no longer matched reality."
+   ]
+  ],
+  "methods": [
+   "term-fta",
+   "term-fmea"
+  ],
+  "terms": [
+   "term-ccf",
+   "term-safety-requirement",
+   "term-safety-integrity"
+  ],
+  "after": "The board recommended reviewing all flight software, including reused code, against the real trajectory, and not shutting down a processor on an exception that could be handled. It remains the classic example of common cause failure in redundant software.",
+  "q": [
+   "Why did having two inertial reference units give no protection?",
+   "What should happen when proven software is reused in a new system?",
+   "How would a requirements based test with real Ariane 5 trajectory data have changed the outcome?"
+  ],
+  "sector": "Space",
+  "d": "1996-06-04"
+ },
+ {
+  "id": "case-piper-alpha",
+  "title": "Piper Alpha",
+  "short": "Piper Alpha",
+  "year": 1988,
+  "date": "6 July 1988",
+  "domain": "Offshore oil and gas",
+  "track": "civil",
+  "v": "to_verify",
+  "source": "The Public Inquiry into the Piper Alpha Disaster (Cullen Report, 1990)",
+  "summary": "A gas leak and explosion on the Piper Alpha platform in the North Sea led to fires fed by connected pipelines, killing 167 people. It remains the world's deadliest offshore oil and gas disaster.",
+  "org": "Occidental Petroleum's platform. A condensate pump had its pressure safety valve removed for maintenance. Through a failure of the permit to work system at shift handover, the night shift started the pump without knowing the valve was missing.",
+  "tl": [
+   [
+    "6 July 1988, day",
+    "A pressure safety valve is removed from a condensate pump and a blind flange fitted, not leak tight.",
+    1
+   ],
+   [
+    "Shift change",
+    "The permit for the work is not properly handed over.",
+    1
+   ],
+   [
+    "Evening",
+    "The other pump trips. The night shift starts the pump with the missing valve, gas escapes and ignites.",
+    1
+   ],
+   [
+    "Following hours",
+    "Connected platforms keep pumping oil and gas into the lines. Gas risers rupture and the platform is destroyed.",
+    1
+   ],
+   [
+    "November 1990",
+    "The Cullen Report makes 106 recommendations, including the offshore safety case regime and moving regulation to HSE.",
+    1
+   ]
+  ],
+  "lenses": [
+   [
+    "theory-swiss-cheese",
+    "Permit to work, handover, design and emergency response defences all failed together."
+   ],
+   [
+    "theory-normal-accidents",
+    "Interconnected platforms and pipelines spread the disaster in ways no one controlled."
+   ]
+  ],
+  "methods": [
+   "term-hazop",
+   "term-bow-tie",
+   "term-eta"
+  ],
+  "terms": [
+   "term-safety-case",
+   "term-sms",
+   "term-mitigation"
+  ],
+  "after": "The Offshore Installations (Safety Case) Regulations 1992 required operators to submit safety cases to the regulator, now HSE. Piper Alpha is why goal based safety cases are central to UK high hazard industry.",
+  "q": [
+   "Why was the permit to work failure a management system failure, not just a human error?",
+   "How did the connected platforms turn an incident into a catastrophe?",
+   "Trace the line from the Cullen Report to the defence safety case. What did defence borrow?"
+  ],
+  "sector": "Offshore",
+  "d": "1988-07-06"
+ },
+ {
+  "id": "case-herald",
+  "title": "Herald of Free Enterprise",
+  "short": "Herald",
+  "year": 1987,
+  "date": "6 March 1987",
+  "domain": "Maritime ferry",
+  "track": "civil",
+  "v": "to_verify",
+  "source": "Department of Transport formal investigation (Sheen Report, 1987)",
+  "summary": "The roll on roll off ferry Herald of Free Enterprise capsized just outside Zeebrugge harbour because she sailed with her bow doors open. Water flooded the vehicle deck and 193 people died.",
+  "org": "Townsend Thoresen. The assistant bosun responsible for closing the doors had fallen asleep in his cabin during a break. The chief officer, who should have made sure the doors were closed, left for the bridge, and the master sailed without knowing they were open. There was no indicator on the bridge.",
+  "tl": [
+   [
+    "October 1983",
+    "On sister ship Pride of Free Enterprise an assistant bosun falls asleep and the ferry leaves Dover with bow and stern doors open. No disaster follows.",
+    1
+   ],
+   [
+    "Before 1987",
+    "Masters ask for bow door indicator lights on the bridge. The requests are not acted on.",
+    1
+   ],
+   [
+    "6 March 1987",
+    "The ferry leaves Zeebrugge with the bow doors open.",
+    1
+   ],
+   [
+    "Minutes later",
+    "Water floods the vehicle deck and the ship capsizes.",
+    1
+   ],
+   [
+    "1987",
+    "The inquiry finds serious negligence by the master, chief officer and assistant bosun, and fault by the owners, describing a company infected with a disease of sloppiness.",
+    1
+   ]
+  ],
+  "lenses": [
+   [
+    "theory-swiss-cheese",
+    "An asleep crew member was only the last of many holes, from management to design."
+   ],
+   [
+    "theory-heinrich",
+    "A domino reading would stop at the crew member. That is the trap."
+   ],
+   [
+    "theory-just-culture",
+    "Shows why system failures should not be pinned on the sharp end."
+   ],
+   [
+    "theory-safety-ii",
+    "Work as done depended on assumed checks that work as imagined never specified."
+   ],
+   [
+    "theory-normalisation",
+    "The 1983 near miss on a sister ship produced no change to the system."
+   ]
+  ],
+  "methods": [
+   "term-hazop",
+   "term-fmea"
+  ],
+  "terms": [
+   "term-sms",
+   "term-spf",
+   "term-mitigation"
+  ],
+  "after": "Indicator lights and monitoring were required on ro-ro ferries, and the disaster fed into international safety management rules for shipping. The failed corporate manslaughter prosecution fed into the later Corporate Manslaughter and Corporate Homicide Act 2007.",
+  "q": [
+   "Why was relying on one person to close and report the doors a design flaw?",
+   "What does the ignored request for indicator lights tell you about the safety management system?",
+   "How would you apply just culture principles to the assistant bosun?"
+  ],
+  "sector": "Maritime",
+  "d": "1987-03-06"
+ },
+ {
+  "id": "case-buncefield",
+  "title": "Buncefield oil storage depot explosion",
+  "short": "Buncefield",
+  "year": 2005,
+  "date": "11 December 2005",
+  "domain": "Process, fuel storage",
+  "track": "civil",
+  "v": "to_verify",
+  "source": "Buncefield Major Incident Investigation Board reports (2006 to 2008)",
+  "summary": "A fuel storage tank at the Buncefield depot in Hertfordshire overfilled with petrol early on a Sunday morning. The vapour cloud ignited in a massive explosion and fire. 43 people were injured and, by fortune of timing, no one was killed.",
+  "org": "Hertfordshire Oil Storage Ltd. The tank's automatic gauge had stuck, so it showed a constant level while filling continued. The independent high level switch, the last automatic barrier, was inoperable.",
+  "tl": [
+   [
+    "Before December 2005",
+    "The tank gauge sticks on several occasions. The faults are not properly resolved.",
+    1
+   ],
+   [
+    "11 December 2005, night",
+    "Tank 912 fills with petrol while the gauge shows no change.",
+    1
+   ],
+   [
+    "About 06:00",
+    "The high level switch fails to stop the flow, petrol overflows and forms a vapour cloud.",
+    1
+   ],
+   [
+    "Shortly after 06:00",
+    "The vapour cloud ignites, causing a huge explosion and fire.",
+    1
+   ]
+  ],
+  "lenses": [
+   [
+    "theory-swiss-cheese",
+    "Gauge, switch, operator monitoring and containment barriers all failed."
+   ],
+   [
+    "theory-rasmussen",
+    "Increased throughput and workload pushed operations towards the safety boundary."
+   ]
+  ],
+  "methods": [
+   "term-bow-tie",
+   "term-hazop",
+   "term-fta"
+  ],
+  "terms": [
+   "term-sil",
+   "term-safety-integrity",
+   "term-ccf",
+   "term-fracas"
+  ],
+  "after": "Overfill protection was brought under functional safety standards with SIL assessment, and vapour cloud explosion understanding was revised. It is a key case for safety integrity and barrier management.",
+  "q": [
+   "Why should a recurring stuck gauge have been treated as safety evidence?",
+   "What would SIL assessment of the overfill protection have demanded?",
+   "How independent were the gauge and the high level switch really?"
+  ],
+  "sector": "Process and chemical",
+  "d": "2005-12-11"
+ },
+ {
+  "id": "case-737-max",
+  "title": "Boeing 737 MAX MCAS accidents",
+  "short": "737 MAX",
+  "year": 2019,
+  "date": "29 October 2018 and 10 March 2019",
+  "domain": "Civil aviation",
+  "track": "civil",
+  "v": "to_verify",
+  "source": "Indonesian KNKT and Ethiopian investigation reports; US congressional and regulatory reviews",
+  "summary": "Two new Boeing 737 MAX aircraft, Lion Air 610 and Ethiopian Airlines 302, crashed within five months, killing 346 people. In both, a faulty angle of attack reading caused the MCAS flight control software to push the nose down repeatedly.",
+  "org": "Boeing and the US Federal Aviation Administration, which delegated much certification work to Boeing. MCAS took its input from a single sensor and was not described in pilot manuals.",
+  "tl": [
+   [
+    "Development",
+    "MCAS is added and later made more powerful, relying on one angle of attack sensor.",
+    1
+   ],
+   [
+    "29 October 2018",
+    "Lion Air 610 crashes after repeated MCAS activation.",
+    1
+   ],
+   [
+    "10 March 2019",
+    "Ethiopian Airlines 302 crashes in similar circumstances.",
+    1
+   ],
+   [
+    "March 2019",
+    "The 737 MAX is grounded worldwide.",
+    1
+   ],
+   [
+    "November 2020",
+    "The FAA approves the aircraft's return after software and training changes.",
+    1
+   ]
+  ],
+  "lenses": [
+   [
+    "theory-stamp",
+    "Flawed process models in software and pilots, and weak control by the regulator over delegated certification."
+   ],
+   [
+    "theory-rasmussen",
+    "Commercial pressure to minimise pilot retraining pushed design choices towards the boundary."
+   ],
+   [
+    "theory-drift",
+    "Changes to MCAS's authority during development were not fully reflected in the safety assessment."
+   ]
+  ],
+  "methods": [
+   "term-stpa",
+   "term-fmea",
+   "term-fta"
+  ],
+  "terms": [
+   "term-spf",
+   "term-ccf",
+   "term-safety-requirement",
+   "term-safety-integrity"
+  ],
+  "after": "MCAS was redesigned to use both sensors and to activate only once per event, pilot training changed, and US certification law was reformed. The case is now a staple for software safety, human factors and regulatory independence.",
+  "q": [
+   "Why is a single sensor input to flight control software a safety red flag?",
+   "How did keeping MCAS out of the manuals affect the crews' ability to recover?",
+   "What does the case teach about delegated assurance and regulator independence?"
+  ],
+  "sector": "Aviation",
+  "d": "2018-10-29"
+ },
+ {
+  "id": "case-therac-25",
+  "title": "Therac-25 radiation overdoses",
+  "short": "Therac-25",
+  "year": 1986,
+  "date": "1985 to 1987",
+  "domain": "Medical devices",
+  "track": "civil",
+  "v": "to_verify",
+  "source": "Leveson and Turner, An Investigation of the Therac-25 Accidents, IEEE Computer (1993)",
+  "summary": "The Therac-25 radiation therapy machine gave massive overdoses to patients in six known accidents between 1985 and 1987, several of them fatal. Software faults let the machine fire a high power beam without the safeguards in place.",
+  "org": "Atomic Energy of Canada Limited (AECL). Earlier models had hardware interlocks. The Therac-25 relied on software alone, reusing code from older machines, and the company was slow to accept that its software was at fault.",
+  "tl": [
+   [
+    "Design",
+    "Hardware interlocks from earlier models are removed and safety is entrusted to software.",
+    1
+   ],
+   [
+    "1985",
+    "The first overdoses occur. The manufacturer doubts the machine could be the cause.",
+    1
+   ],
+   [
+    "1986",
+    "A race condition is found. Fast operator editing could set up the beam wrongly.",
+    1
+   ],
+   [
+    "1987",
+    "After further accidents the machine is recalled for major changes.",
+    1
+   ],
+   [
+    "1993",
+    "Leveson and Turner publish the definitive analysis.",
+    1
+   ]
+  ],
+  "lenses": [
+   [
+    "theory-stamp",
+    "Leveson's own case. Unsafe control by software, with no independent constraint enforcement."
+   ],
+   [
+    "theory-swiss-cheese",
+    "Removing hardware interlocks took away a whole slice of defence."
+   ]
+  ],
+  "methods": [
+   "term-stpa",
+   "term-fta",
+   "term-fmea"
+  ],
+  "terms": [
+   "term-spf",
+   "term-safety-integrity",
+   "term-safety-evidence",
+   "term-incident"
+  ],
+  "after": "Therac-25 became the founding case study for software safety. It shaped expectations that safety critical software is independently analysed and that hardware interlocks are not removed lightly.",
+  "q": [
+   "Why was removing the hardware interlocks such a significant decision?",
+   "What should have happened after the first unexplained overdose report?",
+   "Why is software reused from an older machine not automatically proven safe?"
+  ],
+  "sector": "Medical",
+  "d": "1985-06-01"
+ }
+]
