@@ -82,10 +82,12 @@ const SORD=["Defence","Space","Aviation","Maritime","Rail","Nuclear","Process an
 let tsec="All",TK={acc:1,law:1,rep:1,the:1},ukOnly=0;const MK={law:"law",report:"rep",theory:"the",standard:"the",defence:"the"};const MLAB=m=>m.k=="law"?m.j+" law":{report:"Report",theory:"Theory",standard:"Standard",defence:"Defence"}[m.k];
 const first=s=>(s.match(/^.*?\.(?=\s|$)/)||[s])[0];
 const similar=c=>D.cases.filter(x=>x.id!=c.id).map(x=>({x,s:x.lenses.filter(l=>c.lenses.some(m=>m[0]==l[0])).length*2+x.terms.filter(t=>c.terms.includes(t)).length+(x.sector==c.sector?1:0)})).filter(o=>o.s>1).sort((a,b)=>b.s-a.s).slice(0,4).map(o=>o.x.id);
-const V=[["drill","Quiz<span class=\"nx\">&nbsp;&amp; Exam</span>"],["cases","Cases"],["theory","Theories"],["tracks","Study Tracks"],["tools","Tools<span class=\"nx\">&nbsp;&amp; Labs</span>"],["glossary","Glossary"]];
+const V=[["drill","Quiz<span class=\"nx\">&nbsp;&amp; Exam</span>"],["cases","Cases"],["tracks","<span class=\"nx\">Study&nbsp;</span>Tracks"],["theory","Theories"],["tools","<span class=\"nx\">Tools&nbsp;&amp;&nbsp;</span>Labs"],["glossary","Glossary"]];
 const NAVOF={timeline:"cases",confusion:"glossary"};
 const APP_VER="v6.3.0",APP_DATE="13 Dec 2026";
 function getUiMode(){try{return localStorage.getItem("st_ui_mode")==="disco"?"disco":"clean"}catch(e){return"clean"}}
+function isStartModalHidden(){try{return localStorage.getItem("st_hide_start_modal")==="1"}catch(e){return false}}
+function setStartModalHidden(v){try{if(v)localStorage.setItem("st_hide_start_modal","1");else localStorage.removeItem("st_hide_start_modal")}catch(e){}}
 function syncUiMode(){
   const m=getUiMode(),isDisco=m==="disco",h=document.documentElement;
   h.dataset.uiMode=m;h.classList.toggle("disco-mode",isDisco);
@@ -95,13 +97,19 @@ function syncUiMode(){
     btn.classList.toggle("on",isDisco);
     btn.innerHTML=isDisco?'<span>[ DISCO<span class="hl"> NEON</span> ]</span>':'<span>[ CLEAN<span class="hl"> MODE</span> ]</span>';
   }
+  const mbtn=document.getElementById("smodal-mode-btn");
+  if(mbtn){
+    mbtn.setAttribute("aria-pressed",String(isDisco));
+    mbtn.classList.toggle("on",isDisco);
+    mbtn.textContent=isDisco?"[ DISCO ]":"[ CLEAN ]";
+  }
 }
 function setUiMode(m){
   const v=m==="disco"?"disco":"clean";
   try{localStorage.setItem("st_ui_mode",v)}catch(e){}
   syncUiMode();
 }
-window.getUiMode=getUiMode;window.setUiMode=setUiMode;
+window.getUiMode=getUiMode;window.setUiMode=setUiMode;window.isStartModalHidden=isStartModalHidden;window.setStartModalHidden=setStartModalHidden;
 syncUiMode();
 
 /* ===== v4: calculations, practice lab, mock exam, CPD log, notes, reading ===== */

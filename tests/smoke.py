@@ -109,32 +109,90 @@ def test_smoke():
             pg=page(1280,860)
             pg.goto(BASE+"#home");pg.wait_for_selector(".hero",timeout=15000)
 
-            # v6.3.0: Clean vs Disco Mode toggle (st_ui_mode), telemetry ticker, What's New launchpad, popping dropdowns
+            # Helper to verify centered modal geometry, 2-col 44px buttons, and zero clipping/overlap
+            def _check_modal(p_obj, label):
+                info=p_obj.evaluate("""()=>{
+                    const ov=document.getElementById('start-modal');
+                    const dlg=document.getElementById('start-modal-dlg');
+                    const cs=getComputedStyle(ov);
+                    const r=dlg.getBoundingClientRect();
+                    const btns=[...dlg.querySelectorAll('.smodal-btn')].map(b=>{
+                        const br=b.getBoundingClientRect();
+                        return {t:b.textContent.trim(),l:br.left,r:br.right,top:br.top,bot:br.bottom,h:br.height,w:br.width};
+                    });
+                    const overlaps=[];
+                    for(let i=0;i<btns.length;i++){
+                        for(let j=i+1;j<btns.length;j++){
+                            const a=btns[i],b=btns[j];
+                            if(a.l<b.r-1&&a.r>b.l+1&&a.top<b.bot-1&&a.bot>b.top+1)overlaps.push([a.t,b.t]);
+                        }
+                    }
+                    const cols=new Set(btns.map(b=>Math.round(b.l/10))).size;
+                    return {
+                        hidden:ov.hidden,pos:cs.position,disp:cs.display,z:cs.zIndex,
+                        iw:window.innerWidth,sw:document.documentElement.scrollWidth,
+                        left:r.left,right:r.right,width:r.width,height:r.height,
+                        title:(document.getElementById('smodal-title')||{}).textContent||'',
+                        ticker:(dlg.querySelector('.smodal-ticker')||{}).textContent||'',
+                        note:!!dlg.querySelector('.smodal-note'),
+                        btns,cols,overlaps
+                    };
+                }""")
+                assert not info["hidden"] and info["pos"]=="fixed" and info["disp"]=="grid" and info["z"]=="1000", f"{label}: modal overlay CSS wrong: {info}"
+                assert info["left"]>=10 and info["right"]<=info["iw"]-10 and info["width"]<=541, f"{label}: modal clipped or too wide: {info}"
+                assert abs((info["left"]+(info["iw"]-info["right"]))/2 - info["left"])<=3, f"{label}: modal not centered: {info}"
+                assert info["sw"]<=info["iw"]+1, f"{label}: horizontal overflow {info['sw']}/{info['iw']}"
+                assert "SAFETY_TRAINER // v6.3.0 (13 Dec 2026)" in info["title"], f"{label}: bad title {info['title']}"
+                assert "53 CASE STUDIES" in info["ticker"] and "788 EXAM QUESTIONS" in info["ticker"] and "140 PRACTICE LABS" in info["ticker"] and "6 STUDY TRACKS" in info["ticker"], f"{label}: bad ticker {info['ticker']}"
+                assert info["note"] and len(info["btns"])==8 and info["cols"]==2 and not info["overlaps"], f"{label}: modal grid/buttons bad: {info}"
+                for bt in info["btns"]:
+                    assert bt["h"]>=43.5 and bt["l"]>=info["left"]-1 and bt["r"]<=info["right"]+1, f"{label}: modal button clipped or <44px: {bt}"
+
+            # v6.3.0: Auto-open centered start modal, Clean vs Disco Mode toggle (st_ui_mode), telemetry ticker, What's New launchpad
             assert pg.evaluate("document.documentElement.dataset.uiMode")=="clean"
-            _check_home_no_overlap(pg, "home-clean-desktop")
-            pg.screenshot(path=out+"/home-clean-desktop.png",full_page=True)
-            pg.click("#ui-mode-btn");pg.wait_for_timeout(150)
+            _check_modal(pg, "modal-clean-desktop")
+            pg.screenshot(path=out+"/modal-clean-desktop.png",full_page=False)
+            # Toggle Disco Mode directly inside modal (modal stays open & updates)
+            pg.click("#smodal-mode-btn");pg.wait_for_timeout(150)
             assert pg.evaluate("localStorage.getItem('st_ui_mode')")=="disco"
             assert pg.evaluate("document.documentElement.classList.contains('disco-mode')")
-            assert "DISCO NEON" in pg.inner_text("#ui-mode-btn")
-            pg.reload();pg.wait_for_selector(".hero",timeout=15000)
-            assert pg.evaluate("document.documentElement.classList.contains('disco-mode')"), "Disco mode did not persist across reload"
+            assert not pg.evaluate("document.getElementById('start-modal').hidden")
+            assert "[ DISCO ]" in pg.inner_text("#smodal-mode-btn")
+            _check_modal(pg, "modal-disco-desktop")
+            pg.screenshot(path=out+"/modal-disco-desktop.png",full_page=False)
+            # Escape closes modal
+            pg.keyboard.press("Escape");pg.wait_for_timeout(100)
+            assert pg.evaluate("document.getElementById('start-modal').hidden")
             _check_home_no_overlap(pg, "home-disco-desktop")
             pg.screenshot(path=out+"/home-disco-desktop.png",full_page=True)
-            # Test popping dropdown menus (Study Tracks & Tools & Labs)
-            pg.hover(".nav-dd:first-of-type");pg.wait_for_timeout(100)
-            assert pg.evaluate("getComputedStyle(document.querySelector('.nav-dd .nav-dd-menu')).display")=="flex"
-            pg.click(".nav-dd .nav-dd-menu [data-go-track='ethics'][data-go-e='E5']");pg.wait_for_timeout(150)
+            # Reopen via [ MENU ], close via dark backdrop click
+            pg.click("#menu-btn");pg.wait_for_timeout(120)
+            assert not pg.evaluate("document.getElementById('start-modal').hidden")
+            pg.mouse.click(16,16);pg.wait_for_timeout(100)
+            assert pg.evaluate("document.getElementById('start-modal').hidden")
+            # Reopen via [ MENU ], enable "Don't show on startup", verify reload respects localStorage + Disco persists
+            pg.click("#menu-btn");pg.wait_for_timeout(100)
+            pg.check("#smodal-nostart");pg.wait_for_timeout(80)
+            assert pg.evaluate("localStorage.getItem('st_hide_start_modal')")=="1"
+            pg.reload();pg.wait_for_selector(".hero",timeout=15000)
+            assert pg.evaluate("document.getElementById('start-modal').hidden"), "Modal should stay hidden on startup when st_hide_start_modal=1"
+            assert pg.evaluate("document.documentElement.classList.contains('disco-mode')"), "Disco mode did not persist across reload"
+            # Reopen via [ MENU ] and test quick-launch buttons close modal automatically
+            pg.click("#menu-btn");pg.wait_for_timeout(100)
+            pg.click("#start-modal [data-go-track='ethics'][data-go-e='E5']");pg.wait_for_timeout(150)
+            assert pg.evaluate("document.getElementById('start-modal').hidden")
             assert pg.evaluate("location.hash")=="#tracks" and pg.evaluate("__t('TRS.tab')")=="ethics" and pg.evaluate("__t('TRS.e')")=="E5"
-            pg.hover(".nav-dd-r");pg.wait_for_timeout(100)
-            assert pg.evaluate("getComputedStyle(document.querySelector('.nav-dd-r .nav-dd-menu')).display")=="flex"
-            pg.click(".nav-dd-r .nav-dd-menu [data-labgo='area-14-bowtie-sandbox']");pg.wait_for_timeout(150)
+            pg.click("#menu-btn");pg.wait_for_timeout(100)
+            pg.click("#start-modal [data-labgo='area-14-bowtie-sandbox']");pg.wait_for_timeout(150)
+            assert pg.evaluate("document.getElementById('start-modal').hidden")
             assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('mode')")=="lab" and pg.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
-            # Switch back to Clean Mode and verify all 5 What's New quick-launch buttons
+            # Switch back to Clean Mode and verify all 5 What's New quick-launch buttons on Home
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(120)
             pg.click("#ui-mode-btn");pg.wait_for_timeout(100)
             assert pg.evaluate("localStorage.getItem('st_ui_mode')")=="clean"
             assert not pg.evaluate("document.documentElement.classList.contains('disco-mode')")
+            _check_home_no_overlap(pg, "home-clean-desktop")
+            pg.screenshot(path=out+"/home-clean-desktop.png",full_page=True)
             pg.click("#whats-new [data-go-track='ethics'][data-go-e='E5']");pg.wait_for_timeout(120)
             assert pg.evaluate("location.hash")=="#tracks" and pg.evaluate("__t('TRS.e')")=="E5"
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
@@ -151,7 +209,7 @@ def test_smoke():
             pg.click("#whats-new [data-weak]");pg.wait_for_timeout(120)
             assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('QZ && QZ.lab')")=="Review Weak Areas"
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
-            print("v6.3.0 Clean/Disco Mode, dropdowns, telemetry ticker & What's New launchpad ok")
+            print("v6.3.0 Centered Start Modal, Clean/Disco Mode, telemetry ticker & What's New launchpad ok")
 
             ids=pg.evaluate("__t('Object.keys(ALL)')")
             views=["home","glossary","cases","theory","tools","drill","timeline","progress","cpd","saved","confusion"]
@@ -318,48 +376,67 @@ def test_smoke():
             pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(150);pg.click("#main [data-labgo]");pg.wait_for_timeout(250)
             print("lab link:",pg.evaluate("location.hash"),pg.evaluate("__t('mode+\\' \\'+LB.ex')"))
 
-            # Mobile phone checks: Home (Clean & Disco), mobile popping dropdowns, Tracks, Compare Cases zero-overlap, dark/light
-            m0=page(390,844);m0.goto(BASE+"#home");m0.wait_for_selector(".telemetry-ticker",timeout=15000)
-            _check_home_no_overlap(m0, "home-clean-mobile")
-            m0.screenshot(path=f"{out}/home-clean-mobile.png",full_page=False)
-            # Clean Mode mobile dropdown check
-            m0.click(".nav-dd:first-of-type .nav-dd-a");m0.wait_for_timeout(100)
-            m0.screenshot(path=f"{out}/mobile-dd-clean.png",full_page=False)
-            m0.click(".nav-dd:first-of-type .nav-dd-a");m0.wait_for_timeout(80)
-            assert m0.evaluate("document.querySelector('.nav-dd.open')") is None, "Second tap did not close mobile dropdown"
-            # Switch to Disco Mode and verify both mobile popping dropdowns fit 390px viewport and close cleanly
-            m0.click("#ui-mode-btn");m0.wait_for_timeout(150)
+            # Mobile phone checks: Centered start modal (Clean & Disco), single-row 6 tabs, Risk Matrix headers, Home, Tracks, Compare Cases, dark/light
+            m0=page(390,844);m0.goto(BASE+"#home");m0.wait_for_selector("#start-modal-dlg .smodal-grid",timeout=15000)
+            _check_modal(m0, "modal-clean-mobile")
+            m0.screenshot(path=f"{out}/modal-clean-mobile.png",full_page=False)
+            # Toggle Disco Mode inside mobile modal and verify zero clipping/overlap
+            m0.click("#smodal-mode-btn");m0.wait_for_timeout(150)
             assert m0.evaluate("document.documentElement.classList.contains('disco-mode')")
+            _check_modal(m0, "modal-disco-mobile")
+            m0.screenshot(path=f"{out}/modal-disco-mobile.png",full_page=False)
+            # Close via [ X ] button
+            m0.click("#smodal-close");m0.wait_for_timeout(100)
+            assert m0.evaluate("document.getElementById('start-modal').hidden"), "[ X ] did not close mobile modal"
             _check_home_no_overlap(m0, "home-disco-mobile")
             m0.screenshot(path=f"{out}/home-disco-mobile.png",full_page=False)
-            for dd_sel, shot_name in [(".nav-dd:first-of-type", "mobile-dd-tracks.png"), (".nav-dd-r", "mobile-dd-tools.png")]:
-                m0.click(f"{dd_sel} .nav-dd-a");m0.wait_for_timeout(120)
-                dd_info=m0.evaluate(f"""()=>{{
-                    const dd=document.querySelector('{dd_sel}');
-                    const menu=dd.querySelector('.nav-dd-menu');
-                    const r=menu.getBoundingClientRect();
-                    const items=[...menu.querySelectorAll('a,button')].map(el=>{{const b=el.getBoundingClientRect();return{{t:el.textContent.trim(),l:b.left,r:b.right,h:b.height,top:b.top,bot:b.bottom}}}});
-                    return{{open:dd.classList.contains('open'),openCount:document.querySelectorAll('.nav-dd.open').length,disp:getComputedStyle(menu).display,left:r.left,right:r.right,width:r.width,sw:document.documentElement.scrollWidth,items}};
-                }}""")
-                assert dd_info["open"] and dd_info["openCount"]==1 and dd_info["disp"]=="flex", f"Mobile dropdown {dd_sel} failed to open exclusively: {dd_info}"
-                assert dd_info["left"]>=-0.5 and dd_info["right"]<=390.5 and dd_info["width"]>=300, f"Mobile dropdown {dd_sel} clipped or misaligned: {dd_info}"
-                assert dd_info["sw"]<=391, f"Mobile dropdown {dd_sel} caused horizontal overflow: {dd_info['sw']}"
-                for idx_i, it in enumerate(dd_info["items"]):
-                    assert it["h"]>=39.5 and it["l"]>=dd_info["left"]-1 and it["r"]<=dd_info["right"]+1, f"Bad mobile dropdown item bounds in {dd_sel}: {it}"
-                    if idx_i>0: assert it["top"]>=dd_info["items"][idx_i-1]["bot"]-1, f"Overlapping items in {dd_sel}: {dd_info['items']}"
-                m0.screenshot(path=f"{out}/{shot_name}",full_page=False)
-            # Tap outside (below the open dropdown menu) closes open mobile dropdown
-            m0.mouse.click(200,760);m0.wait_for_timeout(100)
-            assert m0.evaluate("document.querySelector('.nav-dd.open')") is None, "Outside tap did not close mobile dropdown"
-            assert m0.evaluate("getComputedStyle(document.querySelector('.nav-dd-r .nav-dd-menu')).display")=="none"
-            # Tap a menu item navigates and closes the menu (never stays stuck over page)
-            m0.click(".nav-dd-r .nav-dd-a");m0.wait_for_timeout(100)
-            m0.click(".nav-dd-r .nav-dd-menu [data-labgo='area-14-bowtie-sandbox']");m0.wait_for_timeout(150)
+            # Verify 6 top tabs stay on ONE non-wrapping single row on 390px mobile
+            nav_info=m0.evaluate("""()=>{
+                const nav=document.getElementById('nav');
+                const tabs=[...nav.querySelectorAll(':scope > a')].map(a=>{
+                    const r=a.getBoundingClientRect();
+                    return {t:a.innerText.trim(),l:r.left,r:r.right,top:r.top,bot:r.bottom,w:r.width,h:r.height};
+                });
+                return {tabs,navSw:nav.scrollWidth,navCw:nav.clientWidth,sw:document.documentElement.scrollWidth};
+            }""")
+            assert [t["t"] for t in nav_info["tabs"]]==["Quiz","Cases","Tracks","Theories","Labs","Glossary"], f"Unexpected mobile tabs: {nav_info}"
+            bots=[t["bot"] for t in nav_info["tabs"]]
+            tops=[t["top"] for t in nav_info["tabs"]]
+            assert max(bots)-min(bots)<=2 and max(tops)-min(tops)<=10, f"Mobile top tabs wrapped onto multiple rows: {nav_info}"
+            assert nav_info["navSw"]<=nav_info["navCw"]+1 and nav_info["sw"]<=391, f"Mobile top tabs overflowed: {nav_info}"
+            for t in nav_info["tabs"]:
+                assert t["l"]>=-0.5 and t["r"]<=390.5, f"Mobile tab clipped: {t}"
+            print("Mobile single-row 6-tab bar ok:", [t["t"] for t in nav_info["tabs"]])
+            # Switch to Clean Mode, capture home-clean-mobile, then verify Risk Matrix headers on #tools at 390px
+            m0.click("#ui-mode-btn");m0.wait_for_timeout(120)
+            assert not m0.evaluate("document.documentElement.classList.contains('disco-mode')")
+            _check_home_no_overlap(m0, "home-clean-mobile")
+            m0.screenshot(path=f"{out}/home-clean-mobile.png",full_page=False)
+            m0.click("#nav a[href='#tools']");m0.wait_for_selector(".mx .h-col",timeout=10000);m0.wait_for_timeout(150)
+            mx_info=m0.evaluate("""()=>{
+                const cols=[...document.querySelectorAll('.mx .h-col')].map(el=>{
+                    const r=el.getBoundingClientRect(),cs=getComputedStyle(el);
+                    return {t:el.textContent.trim(),ws:cs.whiteSpace,h:r.height,w:r.width,sw:el.scrollWidth,cw:el.clientWidth};
+                });
+                const rows=[...document.querySelectorAll('.mx .h-row')].map(el=>{
+                    const r=el.getBoundingClientRect(),cs=getComputedStyle(el);
+                    return {t:el.textContent.trim(),ws:cs.whiteSpace,h:r.height,sw:el.scrollWidth,cw:el.clientWidth};
+                });
+                return {cols,rows,sw:document.documentElement.scrollWidth};
+            }""")
+            assert [c["t"] for c in mx_info["cols"]]==["Catastrophic","Critical","Marginal","Negligible"], f"Unexpected Risk Matrix cols: {mx_info}"
+            for c in mx_info["cols"]:
+                assert c["ws"]=="nowrap" and c["h"]<=30 and c["sw"]<=c["cw"]+1, f"Risk Matrix col header broke or clipped: {c}"
+            assert mx_info["sw"]<=391, f"Risk Matrix caused page overflow on 390px: {mx_info['sw']}"
+            m0.locator("#sec-rm").scroll_into_view_if_needed();m0.wait_for_timeout(100)
+            m0.screenshot(path=f"{out}/tools-risk-matrix-mobile.png",full_page=False)
+            print("Mobile Risk Matrix non-breaking headers ok")
+            # Reopen modal via [ MENU ] from #tools and launch Area 14
+            m0.click("#menu-btn");m0.wait_for_timeout(100)
+            assert not m0.evaluate("document.getElementById('start-modal').hidden")
+            m0.click("#start-modal [data-labgo='area-14-bowtie-sandbox']");m0.wait_for_timeout(150)
+            assert m0.evaluate("document.getElementById('start-modal').hidden")
             assert m0.evaluate("location.hash")=="#drill" and m0.evaluate("__t('mode')")=="lab" and m0.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
-            assert m0.evaluate("document.querySelector('.nav-dd.open')") is None and m0.evaluate("getComputedStyle(document.querySelector('.nav-dd-r .nav-dd-menu')).display")=="none"
-            print("Mobile popping dropdown bounds, touch toggle & auto-close ok")
-            m0.evaluate("location.hash='home'");m0.wait_for_timeout(120)
-            m0.click("#ui-mode-btn");m0.wait_for_timeout(100)
             m0.evaluate("location.hash='tracks'");m0.wait_for_selector("[data-trtab]")
             m0.click("[data-cmp-preset='case-challenger,case-columbia,case-titan']");m0.wait_for_timeout(150)
             _check_compare_no_overlap(m0, "tracks-3-mobile")
