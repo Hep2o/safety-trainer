@@ -65,3 +65,7 @@ All 32 remaining cases imported as full case files (to verify). Every case is no
 
 ## 13 December 2026, final pass
 Confirmed recommendation counts and legislation links added; Gemini figures that could not be confirmed are shown as unconfirmed. 201 of 231 timeline rows still at Tier ?; the full list is in section 24 of the log for Gemini to tier row by row. Report: docs/verification/2026-12-13-final-pass.md.
+
+
+## 13 December 2026, study tracks
+All six roadmap tracks built (section 26 of the log): data/tracks.json, js/views/tracks.js, 60 new lab exercises (130 in 13 areas). UK-SPEC tags use the fourth edition numbering: E1 codes, E2 safe systems, E3 sustainability, E5 ethics (E4 is CPD). Gemini's roadmap labelled E4 as ethics, which is wrong.

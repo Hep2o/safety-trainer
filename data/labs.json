@@ -2099,5 +2099,1516 @@
     "w": "Overflow needs the controller to fail AND the alarm layer to fail. The alarm layer fails if the alarm OR the operator fails. Expanding gives two pairs, each including the controller. This is the logic LOPA uses for independent layers."
    }
   ]
+ },
+ {
+  "id": "escalate",
+  "name": "Ethics and escalation",
+  "kind": "fields",
+  "unit": "scenario",
+  "prompt": "Choose what a professional engineer should do at each step.",
+  "links": [
+   "theory-just-culture",
+   "term-duty-holder"
+  ],
+  "items": [
+   {
+    "t": "Cold weather launch",
+    "q": "You are a booster engineer. Your data suggests the seals may not work at tonight's forecast temperature. Managers want a launch recommendation within the hour.",
+    "f": [
+     [
+      "First action",
+      [
+       "Put the concern and the data in writing and recommend no launch until it is resolved",
+       "Sign the launch recommendation, since the decision is managers' to make",
+       "Say nothing because the data is incomplete",
+       "Tell the press about the risk"
+      ]
+     ],
+     [
+      "Escalate to",
+      [
+       "The programme's independent safety and mission assurance authority",
+       "A colleague in another team",
+       "The customer's procurement office",
+       "Nobody, the meeting decides"
+      ]
+     ],
+     [
+      "If you are overruled",
+      [
+       "Record your dissent formally and use the organisation's whistleblowing route",
+       "Accept the decision and delete your notes",
+       "Resign without saying why",
+       "Quietly change the data to support the decision"
+      ]
+     ]
+    ],
+    "w": "Challenger: Thiokol engineers argued against launch but were overruled in the teleconference. A written, escalated dissent is the minimum professional duty."
+   },
+   {
+    "t": "Recurring tank gauge fault",
+    "q": "A tank level gauge at a fuel depot has stuck several times this month. Each time it is freed and filling carries on.",
+    "f": [
+     [
+      "First action",
+      [
+       "Report it as a safety-critical defect and stop relying on it until the cause is fixed",
+       "Free it again and carry on",
+       "Ask operators to watch the gauge more closely",
+       "Turn off the high level alarm to stop nuisance trips"
+      ]
+     ],
+     [
+      "Escalate to",
+      [
+       "The site manager responsible for the COMAH safety report",
+       "The tank cleaning contractor",
+       "The fuel customer",
+       "The local newspaper"
+      ]
+     ],
+     [
+      "If you are overruled",
+      [
+       "Raise it with the regulator if the risk stays uncontrolled",
+       "Keep freeing the gauge each shift",
+       "Stop reporting the fault to save paperwork",
+       "Fit a second gauge without telling anyone"
+      ]
+     ]
+    ],
+    "w": "Buncefield: the gauge had stuck repeatedly and the independent high level switch was inoperable. Repeated defects on a safety function are a warning, not a nuisance."
+   },
+   {
+    "t": "Temporary bypass",
+    "q": "A reactor has cracked. Production wants a temporary pipe fitted between the two neighbouring reactors so the plant can restart tomorrow.",
+    "f": [
+     [
+      "First action",
+      [
+       "Insist on a management of change review with a proper engineering design",
+       "Approve it because it is only temporary",
+       "Let the fitters design it on site",
+       "Restart and plan a review next month"
+      ]
+     ],
+     [
+      "Escalate to",
+      [
+       "A chartered mechanical engineer with pipe stress competence",
+       "The shift foreman",
+       "The sales director",
+       "The insurer"
+      ]
+     ],
+     [
+      "If you are overruled",
+      [
+       "Refuse to sign the change off and escalate to the plant director",
+       "Sign it off to avoid delay",
+       "Fit it and keep it off the drawings",
+       "Ask for a bigger pipe"
+      ]
+     ]
+    ],
+    "w": "Flixborough: a temporary bypass was built without design calculations or a works engineer in post. It failed and killed 28 people."
+   },
+   {
+    "t": "Cladding substitution",
+    "q": "On a refurbishment you see the cladding has been changed to a cheaper product. You are not sure it meets the fire requirements for a tall building.",
+    "f": [
+     [
+      "First action",
+      [
+       "Ask for the fire test evidence for the exact product and system",
+       "Assume the supplier knows best",
+       "Approve it because it saves money",
+       "Leave it for building control"
+      ]
+     ],
+     [
+      "Escalate to",
+      [
+       "The principal designer and the building safety regulator",
+       "The cladding salesperson",
+       "The residents' newsletter",
+       "The scaffolding firm"
+      ]
+     ],
+     [
+      "If you are overruled",
+      [
+       "Put your concern in writing and refuse to certify what you cannot verify",
+       "Sign the completion certificate anyway",
+       "Stay silent to protect the client relationship",
+       "Change the specification afterwards"
+      ]
+     ]
+    ],
+    "w": "Grenfell: the Phase 2 report found that marketing claims and weak testing let combustible cladding onto tall buildings."
+   },
+   {
+    "t": "Safety case written to a deadline",
+    "q": "You are asked to finish a safety case for an aircraft modification. Many hazards are marked open, and the deadline is next week.",
+    "f": [
+     [
+      "First action",
+      [
+       "Report that open hazards mean the case cannot yet support the claim",
+       "Close the hazards as unlikely to meet the date",
+       "Copy the conclusions from an older aircraft",
+       "Let the contractor sign for you"
+      ]
+     ],
+     [
+      "Escalate to",
+      [
+       "The Duty Holder and the airworthiness authority",
+       "The project's finance team",
+       "A friend in another squadron",
+       "Nobody, deadlines are fixed"
+      ]
+     ],
+     [
+      "If you are overruled",
+      [
+       "Record the open hazards formally so the Duty Holder accepts the risk knowingly",
+       "Delete the open hazards from the log",
+       "Finish on time and hope",
+       "Pass the work to a junior engineer"
+      ]
+     ]
+    ],
+    "w": "Nimrod XV230: the Haddon-Cave review found the safety case was a paper exercise done to a deadline, with hazards left open."
+   },
+   {
+    "t": "Crew reporting symptoms",
+    "q": "Trials crews of a new armoured vehicle report hearing loss and joint pain after driving it. The programme is behind schedule.",
+    "f": [
+     [
+      "First action",
+      [
+       "Pause the trials and get the noise and vibration measured",
+       "Issue more ear defenders and carry on",
+       "Tell the crews it is normal for new vehicles",
+       "Wait for the next design review"
+      ]
+     ],
+     [
+      "Escalate to",
+      [
+       "The programme's safety authority and the responsible senior officer",
+       "The vehicle paint supplier",
+       "The media",
+       "The crews' families"
+      ]
+     ],
+     [
+      "If you are overruled",
+      [
+       "Escalate through the chain and the department's raising concerns route",
+       "Keep trialling to protect the schedule",
+       "Remove the symptoms from the reports",
+       "Let the crews decide for themselves"
+      ]
+     ]
+    ],
+    "w": "Ajax: trials were paused in 2020 after crews reported symptoms; the Sheldon review found a marked failure to escalate problems."
+   },
+   {
+    "t": "Unsafe repair",
+    "q": "A structural survey of a residential tower shows major damage under the pool deck. The owners' association is arguing about the cost.",
+    "f": [
+     [
+      "First action",
+      [
+       "Report clearly that the damage needs urgent repair and set a deadline",
+       "Say it can wait a few years",
+       "Only mention it to the board chair",
+       "Recommend repainting"
+      ]
+     ],
+     [
+      "Escalate to",
+      [
+       "The building official responsible for safety",
+       "The pool cleaning company",
+       "Prospective buyers",
+       "The insurer's marketing team"
+      ]
+     ],
+     [
+      "If you are overruled",
+      [
+       "Escalate to the authority if the risk is left uncontrolled",
+       "Accept the delay because they are paying",
+       "Withdraw the report",
+       "Change the wording to sound less urgent"
+      ]
+     ]
+    ],
+    "w": "Surfside: a 2018 engineering report warned of major structural damage, but repairs were still being debated when the building collapsed in 2021."
+   },
+   {
+    "t": "Experimental hull",
+    "q": "You work for a company building a deep sea submersible. You think the hull needs independent classification and more testing before carrying passengers.",
+    "f": [
+     [
+      "First action",
+      [
+       "Put your concern in writing to the company with your evidence",
+       "Keep quiet because the founder is confident",
+       "Post it on social media first",
+       "Quit without saying anything"
+      ]
+     ],
+     [
+      "Escalate to",
+      [
+       "An independent classification society or the relevant safety regulator",
+       "A rival company",
+       "The passengers' travel agent",
+       "Nobody, it is the founder's risk"
+      ]
+     ],
+     [
+      "If you are overruled",
+      [
+       "Use legal whistleblowing protection to report to the authorities",
+       "Sign a waiver and carry on",
+       "Help remove the warnings from the brochure",
+       "Delete your files"
+      ]
+     ]
+    ],
+    "w": "Titan: concerns raised inside the company about the hull and the lack of classification were dismissed. US and Canadian investigators found the loss was preventable."
+   },
+   {
+    "t": "Software from an earlier rocket",
+    "q": "Your team reuses flight software from an earlier launcher. Nobody has checked it against the new rocket's flight profile because of time.",
+    "f": [
+     [
+      "First action",
+      [
+       "Require the reused software to be checked against the new flight profile",
+       "Assume it works because it flew before",
+       "Leave it out of testing to save time",
+       "Turn off exception handling"
+      ]
+     ],
+     [
+      "Escalate to",
+      [
+       "The programme's independent software qualification board",
+       "The marketing team",
+       "The launch site caterers",
+       "The payload customer"
+      ]
+     ],
+     [
+      "If you are overruled",
+      [
+       "Record it as an open risk the programme must accept formally",
+       "Delete the test plan",
+       "Sign it off as tested",
+       "Rewrite it overnight without review"
+      ]
+     ]
+    ],
+    "w": "Ariane 5 Flight 501: reused Ariane 4 software overflowed on the new trajectory. The Inquiry Board recommended reviewing all flight software and its assumptions."
+   },
+   {
+    "t": "Signal passed at danger, again",
+    "q": "A signal on your route has been passed at danger several times. A report on signal sighting is still waiting for action.",
+    "f": [
+     [
+      "First action",
+      [
+       "Treat it as a serious precursor and press for the sighting review to be done",
+       "Remind drivers to pay attention",
+       "Wait for a more serious event",
+       "Repaint the signal post"
+      ]
+     ],
+     [
+      "Escalate to",
+      [
+       "The infrastructure manager's safety directorate and the rail regulator",
+       "The station shop",
+       "Passengers",
+       "The train's caterer"
+      ]
+     ],
+     [
+      "If you are overruled",
+      [
+       "Record it formally and report it to the regulator",
+       "Accept that drivers will learn",
+       "Remove the signal from the reports",
+       "Stop running trains on the line yourself"
+      ]
+     ]
+    ],
+    "w": "Ladbroke Grove: signal SN109 had been passed at danger eight times before the 1999 collision. Lord Cullen criticised the failure to act on the warnings."
+   }
+  ]
+ },
+ {
+  "id": "sectorreg",
+  "name": "Sector regulators",
+  "kind": "sort",
+  "unit": "set",
+  "prompt": "Match each body, rule or accident to its sector.",
+  "cats": [
+   "Aviation",
+   "Defence",
+   "Maritime",
+   "Nuclear",
+   "Process and chemical",
+   "Rail"
+  ],
+  "note": "Each sector has its own investigator, regulator and standards. Knowing who does what tells you where safety evidence must go.",
+  "links": [
+   "term-duty-holder"
+  ],
+  "items": [
+   {
+    "t": "Investigators 1",
+    "rows": [
+     [
+      "Air Accidents Investigation Branch (AAIB)",
+      "Aviation"
+     ],
+     [
+      "Rail Accident Investigation Branch (RAIB)",
+      "Rail"
+     ],
+     [
+      "Marine Accident Investigation Branch (MAIB)",
+      "Maritime"
+     ],
+     [
+      "Defence Accident Investigation Branch (DAIB)",
+      "Defence"
+     ]
+    ]
+   },
+   {
+    "t": "Regulators 1",
+    "rows": [
+     [
+      "Office for Nuclear Regulation (ONR)",
+      "Nuclear"
+     ],
+     [
+      "Office of Rail and Road (ORR)",
+      "Rail"
+     ],
+     [
+      "Civil Aviation Authority (CAA)",
+      "Aviation"
+     ],
+     [
+      "Military Aviation Authority (MAA)",
+      "Defence"
+     ]
+    ]
+   },
+   {
+    "t": "Regulations 1",
+    "rows": [
+     [
+      "Control of Major Accident Hazards Regulations (COMAH)",
+      "Process and chemical"
+     ],
+     [
+      "Railways and Other Guided Transport Systems (Safety) Regulations (ROGS)",
+      "Rail"
+     ],
+     [
+      "Nuclear Installations Act 1965",
+      "Nuclear"
+     ],
+     [
+      "International Convention for the Safety of Life at Sea (SOLAS)",
+      "Maritime"
+     ]
+    ]
+   },
+   {
+    "t": "Standards 1",
+    "rows": [
+     [
+      "IEC 61511, safety instrumented systems for the process industries",
+      "Process and chemical"
+     ],
+     [
+      "EN 50126, railway RAMS",
+      "Rail"
+     ],
+     [
+      "Def Stan 00-056, safety management for defence systems",
+      "Defence"
+     ],
+     [
+      "IEC 61513, instrumentation and control for nuclear plants",
+      "Nuclear"
+     ]
+    ]
+   },
+   {
+    "t": "International bodies",
+    "rows": [
+     [
+      "International Atomic Energy Agency (IAEA)",
+      "Nuclear"
+     ],
+     [
+      "International Civil Aviation Organization (ICAO)",
+      "Aviation"
+     ],
+     [
+      "International Maritime Organization (IMO)",
+      "Maritime"
+     ],
+     [
+      "NATO standardisation agreements (STANAGs)",
+      "Defence"
+     ]
+    ]
+   },
+   {
+    "t": "Policy and rules",
+    "rows": [
+     [
+      "JSP 815, defence safety management",
+      "Defence"
+     ],
+     [
+      "ICAO Annex 13, aircraft accident investigation",
+      "Aviation"
+     ],
+     [
+      "ISM Code, safety management for ships",
+      "Maritime"
+     ],
+     [
+      "Railway Safety Regulations 1999, train protection (TPWS)",
+      "Rail"
+     ]
+    ]
+   },
+   {
+    "t": "Sector regulators 2",
+    "rows": [
+     [
+      "Defence Nuclear Safety Regulator (DNSR)",
+      "Defence"
+     ],
+     [
+      "COMAH Competent Authority (HSE with the environment agencies)",
+      "Process and chemical"
+     ],
+     [
+      "European Union Aviation Safety Agency (EASA)",
+      "Aviation"
+     ],
+     [
+      "Maritime and Coastguard Agency (MCA)",
+      "Maritime"
+     ]
+    ]
+   },
+   {
+    "t": "Signature accidents 1",
+    "rows": [
+     [
+      "Buncefield fuel depot",
+      "Process and chemical"
+     ],
+     [
+      "Clapham Junction",
+      "Rail"
+     ],
+     [
+      "Herald of Free Enterprise",
+      "Maritime"
+     ],
+     [
+      "Nimrod XV230",
+      "Defence"
+     ]
+    ]
+   },
+   {
+    "t": "Signature accidents 2",
+    "rows": [
+     [
+      "Three Mile Island",
+      "Nuclear"
+     ],
+     [
+      "Tenerife runway collision",
+      "Aviation"
+     ],
+     [
+      "Flixborough",
+      "Process and chemical"
+     ],
+     [
+      "Ladbroke Grove",
+      "Rail"
+     ]
+    ]
+   },
+   {
+    "t": "Key concepts",
+    "rows": [
+     [
+      "Safety case under the site licence",
+      "Nuclear"
+     ],
+     [
+      "Signal passed at danger (SPAD)",
+      "Rail"
+     ],
+     [
+      "Layer of protection analysis (LOPA)",
+      "Process and chemical"
+     ],
+     [
+      "Military airworthiness release to service",
+      "Defence"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "errtype",
+  "name": "Human error types",
+  "kind": "sort",
+  "unit": "case",
+  "prompt": "Classify each act or condition using Reason's error types, or as an interface design flaw.",
+  "cats": [
+   "Slip or lapse",
+   "Mistake",
+   "Violation",
+   "Interface design flaw"
+  ],
+  "note": "Slips and lapses are good plans done wrongly. Mistakes are wrong plans. Violations are deliberate departures from a rule. Interface flaws are traps built into the design.",
+  "links": [
+   "theory-swiss-cheese",
+   "term-hfi"
+  ],
+  "items": [
+   {
+    "t": "Three Mile Island",
+    "rows": [
+     [
+      "Operators throttle emergency cooling because they believe the system is full of water",
+      "Mistake"
+     ],
+     [
+      "A panel light shows the relief valve commanded closed, not actually closed",
+      "Interface design flaw"
+     ],
+     [
+      "More than a hundred alarms sound in the first minutes",
+      "Interface design flaw"
+     ],
+     [
+      "A maintenance tag hides an indicator that auxiliary feed valves are shut",
+      "Interface design flaw"
+     ]
+    ]
+   },
+   {
+    "t": "Herald of Free Enterprise",
+    "rows": [
+     [
+      "The assistant bosun is asleep and does not close the bow doors",
+      "Slip or lapse"
+     ],
+     [
+      "The master has no indicator on the bridge to show the doors are shut",
+      "Interface design flaw"
+     ],
+     [
+      "Sailing with doors open had happened before without consequence",
+      "Violation"
+     ],
+     [
+      "The chief officer assumes someone else has closed the doors",
+      "Mistake"
+     ]
+    ]
+   },
+   {
+    "t": "Chernobyl",
+    "rows": [
+     [
+      "Operators continue the test with the reactor below the power the programme set",
+      "Violation"
+     ],
+     [
+      "Operators do not understand the positive void coefficient at low power",
+      "Mistake"
+     ],
+     [
+      "Safety systems are disabled to complete the test",
+      "Violation"
+     ],
+     [
+      "The panel gives no direct reading of the reactor's operating reactivity margin",
+      "Interface design flaw"
+     ]
+    ]
+   },
+   {
+    "t": "AF447",
+    "rows": [
+     [
+      "The pilot flying keeps pulling back on the stick during the stall",
+      "Mistake"
+     ],
+     [
+      "The stall warning stops when airspeed reads very low, then sounds again as the nose lowers",
+      "Interface design flaw"
+     ],
+     [
+      "The two side sticks do not show each pilot what the other is doing",
+      "Interface design flaw"
+     ],
+     [
+      "The crew does not call out the unreliable airspeed procedure",
+      "Slip or lapse"
+     ]
+    ]
+   },
+   {
+    "t": "Clapham Junction",
+    "rows": [
+     [
+      "A technician leaves an old wire connected after a wiring change",
+      "Slip or lapse"
+     ],
+     [
+      "No independent wire count is done after the work",
+      "Violation"
+     ],
+     [
+      "The technician does not cut back the old wire as he usually would",
+      "Slip or lapse"
+     ],
+     [
+      "The supervisor believes testing is someone else's job",
+      "Mistake"
+     ]
+    ]
+   },
+   {
+    "t": "Tenerife",
+    "rows": [
+     [
+      "The KLM captain believes take-off clearance has been given",
+      "Mistake"
+     ],
+     [
+      "Two radio calls at the same moment block each other",
+      "Interface design flaw"
+     ],
+     [
+      "The first officer's doubt is not pressed home",
+      "Mistake"
+     ],
+     [
+      "The KLM crew begins take-off without a clear take-off clearance",
+      "Violation"
+     ]
+    ]
+   },
+   {
+    "t": "Texas City 2005",
+    "rows": [
+     [
+      "Operators keep filling the tower past the normal level during start-up",
+      "Mistake"
+     ],
+     [
+      "The level indicator reads falling when the tower is filling",
+      "Interface design flaw"
+     ],
+     [
+      "Shift handover misses key information",
+      "Slip or lapse"
+     ],
+     [
+      "The start-up procedure is not followed as written",
+      "Violation"
+     ]
+    ]
+   },
+   {
+    "t": "Lewisham and Ladbroke Grove",
+    "rows": [
+     [
+      "At Lewisham the driver misses signals in fog",
+      "Slip or lapse"
+     ],
+     [
+      "At Ladbroke Grove signal SN109 is hard to see behind gantries",
+      "Interface design flaw"
+     ],
+     [
+      "At Ladbroke Grove a newly qualified driver passes the red signal",
+      "Mistake"
+     ],
+     [
+      "The Lewisham locomotive has no automatic warning system fitted",
+      "Interface design flaw"
+     ]
+    ]
+   },
+   {
+    "t": "Medical and control rooms",
+    "rows": [
+     [
+      "Therac-25 shows only Malfunction 54 when it overdoses a patient",
+      "Interface design flaw"
+     ],
+     [
+      "An operator edits treatment data quickly and the machine accepts the wrong set-up",
+      "Interface design flaw"
+     ],
+     [
+      "Staff resume treatment after the cryptic error because it often happened",
+      "Violation"
+     ],
+     [
+      "The manufacturer insists the machine cannot overdose",
+      "Mistake"
+     ]
+    ]
+   },
+   {
+    "t": "Defence and offshore",
+    "rows": [
+     [
+      "The bolt vent axial is not refitted before firing",
+      "Slip or lapse"
+     ],
+     [
+      "The gun can fire without the BVA present",
+      "Interface design flaw"
+     ],
+     [
+      "A crew member assumes the BVA has been refitted",
+      "Mistake"
+     ],
+     [
+      "At Piper Alpha the night shift is not told a relief valve has been removed",
+      "Slip or lapse"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "barrier",
+  "name": "Barrier degradation",
+  "kind": "sort",
+  "unit": "case",
+  "prompt": "Why was each barrier weak or missing?",
+  "cats": [
+   "Poor maintenance",
+   "Defeated or bypassed",
+   "Never tested",
+   "Inadequate design"
+  ],
+  "note": "Most barriers are lost slowly: maintenance slips, someone bypasses them, nobody proves they work, or they were never good enough. Proof testing reveals hidden failures.",
+  "links": [
+   "term-bow-tie",
+   "term-proof-test"
+  ],
+  "items": [
+   {
+    "t": "Buncefield",
+    "rows": [
+     [
+      "The tank gauge sticks repeatedly and is not properly fixed",
+      "Poor maintenance"
+     ],
+     [
+      "The independent high level switch is left unable to work after a test",
+      "Defeated or bypassed"
+     ],
+     [
+      "Nobody checks the switch would trip on a real high level",
+      "Never tested"
+     ],
+     [
+      "The bund walls are not liquid tight when the fire comes",
+      "Inadequate design"
+     ]
+    ]
+   },
+   {
+    "t": "Bhopal",
+    "rows": [
+     [
+      "The refrigeration unit for tank 610 is switched off",
+      "Defeated or bypassed"
+     ],
+     [
+      "The vent gas scrubber is out of service",
+      "Poor maintenance"
+     ],
+     [
+      "The flare tower is under repair",
+      "Poor maintenance"
+     ],
+     [
+      "The water curtain cannot reach the height of the gas release",
+      "Inadequate design"
+     ]
+    ]
+   },
+   {
+    "t": "Piper Alpha",
+    "rows": [
+     [
+      "A pump is restarted while its relief valve is removed",
+      "Defeated or bypassed"
+     ],
+     [
+      "Fire pumps are on manual control because divers are in the water",
+      "Defeated or bypassed"
+     ],
+     [
+      "Firewalls are designed for fire but not blast",
+      "Inadequate design"
+     ],
+     [
+      "Deluge nozzles are blocked by corrosion",
+      "Poor maintenance"
+     ]
+    ]
+   },
+   {
+    "t": "Texas City 2005",
+    "rows": [
+     [
+      "A high level alarm on the tower does not sound",
+      "Poor maintenance"
+     ],
+     [
+      "Blowdown vents hydrocarbons to air with no flare",
+      "Inadequate design"
+     ],
+     [
+      "Trailers are sited close to the unit",
+      "Inadequate design"
+     ],
+     [
+      "Instruments known to be faulty are not repaired before start-up",
+      "Poor maintenance"
+     ]
+    ]
+   },
+   {
+    "t": "Deepwater Horizon",
+    "rows": [
+     [
+      "The blind shear ram cannot cut the buckled drill pipe",
+      "Inadequate design"
+     ],
+     [
+      "A blowout preventer control pod has a dead battery",
+      "Poor maintenance"
+     ],
+     [
+      "The negative pressure test is accepted despite warning readings",
+      "Defeated or bypassed"
+     ],
+     [
+      "Gas alarms are inhibited to avoid false alarms",
+      "Defeated or bypassed"
+     ]
+    ]
+   },
+   {
+    "t": "Bhopal and Seveso",
+    "rows": [
+     [
+      "At Seveso the reactor has no catch tank behind the bursting disc",
+      "Inadequate design"
+     ],
+     [
+      "At Bhopal the tank's temperature alarm is not reset",
+      "Defeated or bypassed"
+     ],
+     [
+      "At Seveso the reactor has no automatic cooling on shutdown",
+      "Inadequate design"
+     ],
+     [
+      "At Bhopal gauges are known to be unreliable",
+      "Poor maintenance"
+     ]
+    ]
+   },
+   {
+    "t": "Fire and rail",
+    "rows": [
+     [
+      "At King's Cross grease and fluff build up under the escalator",
+      "Poor maintenance"
+     ],
+     [
+      "At King's Cross the water fog system is not turned on",
+      "Defeated or bypassed"
+     ],
+     [
+      "At Clapham the new wiring is not tested independently",
+      "Never tested"
+     ],
+     [
+      "At Lewisham the steam engine has no automatic warning system",
+      "Inadequate design"
+     ]
+    ]
+   },
+   {
+    "t": "Aviation and space",
+    "rows": [
+     [
+      "Comet windows have corner cut-outs that concentrate stress",
+      "Inadequate design"
+     ],
+     [
+      "Challenger's joint was never qualified for such cold temperatures",
+      "Never tested"
+     ],
+     [
+      "Comet's full fuselage is not fatigue tested before service",
+      "Never tested"
+     ],
+     [
+      "Nimrod's hot air ducts sit next to fuel couplings that leak",
+      "Inadequate design"
+     ]
+    ]
+   },
+   {
+    "t": "Structures",
+    "rows": [
+     [
+      "Surfside's pool deck damage is reported but not repaired",
+      "Poor maintenance"
+     ],
+     [
+      "Ronan Point's joints have no alternative load path",
+      "Inadequate design"
+     ],
+     [
+      "The Quebec Bridge's real weight is not recalculated after the span grows",
+      "Never tested"
+     ],
+     [
+      "St Francis Dam's foundation rock is not investigated",
+      "Inadequate design"
+     ]
+    ]
+   },
+   {
+    "t": "Process plant",
+    "rows": [
+     [
+      "At Longford there is no low temperature trip on the heat exchanger",
+      "Inadequate design"
+     ],
+     [
+      "At Flixborough the bypass pipe has no bellows restraint",
+      "Inadequate design"
+     ],
+     [
+      "At Flixborough no drawing or calculation is made for the bypass",
+      "Inadequate design"
+     ],
+     [
+      "At Texas City 2005 alarms are not checked before start-up",
+      "Never tested"
+     ],
+     [
+      "At Texas City 1947 the fire is fought with steam to save the cargo",
+      "Defeated or bypassed"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "seedstage",
+  "name": "Where the failure started",
+  "kind": "sort",
+  "unit": "set",
+  "prompt": "Put each failure in the lifecycle stage where it was seeded.",
+  "cats": [
+   "Design",
+   "Trials and acceptance",
+   "Operations",
+   "Maintenance",
+   "Modification"
+  ],
+  "note": "Accidents happen in operation, but their causes are often seeded much earlier. Management of change and verification are how later stages catch earlier errors.",
+  "links": [
+   "term-cadmid",
+   "term-isa",
+   "term-sms"
+  ],
+  "items": [
+   {
+    "t": "Set 1",
+    "rows": [
+     [
+      "Comet's square-cornered window cut-outs",
+      "Design"
+     ],
+     [
+      "Flixborough's temporary bypass pipe",
+      "Modification"
+     ],
+     [
+      "Piper Alpha's permit to work on a pump",
+      "Maintenance"
+     ],
+     [
+      "Herald of Free Enterprise sailing with bow doors open",
+      "Operations"
+     ]
+    ]
+   },
+   {
+    "t": "Set 2",
+    "rows": [
+     [
+      "Ariane 5 reusing Ariane 4 software",
+      "Design"
+     ],
+     [
+      "R101 flying to India before full trials",
+      "Trials and acceptance"
+     ],
+     [
+      "Clapham Junction's resignalling work",
+      "Modification"
+     ],
+     [
+      "Bhopal's safety systems out of service",
+      "Maintenance"
+     ]
+    ]
+   },
+   {
+    "t": "Set 3",
+    "rows": [
+     [
+      "Therac-25 removing hardware interlocks",
+      "Design"
+     ],
+     [
+      "Chinook ZD576's release to service with known software concerns",
+      "Trials and acceptance"
+     ],
+     [
+      "Grenfell's refurbishment with new cladding",
+      "Modification"
+     ],
+     [
+      "Surfside's unrepaired pool deck",
+      "Maintenance"
+     ]
+    ]
+   },
+   {
+    "t": "Set 4",
+    "rows": [
+     [
+      "Fukushima's sea wall height",
+      "Design"
+     ],
+     [
+      "Ajax trials continuing despite crew symptoms",
+      "Trials and acceptance"
+     ],
+     [
+      "Chernobyl's turbine rundown test",
+      "Operations"
+     ],
+     [
+      "Thresher's shipyard overhaul with poor pipe joints",
+      "Maintenance"
+     ]
+    ]
+   },
+   {
+    "t": "Set 5",
+    "rows": [
+     [
+      "Ronan Point's large panel joints",
+      "Design"
+     ],
+     [
+      "Nimrod's added hot air duct and safety case",
+      "Modification"
+     ],
+     [
+      "Tenerife's take-off in fog",
+      "Operations"
+     ],
+     [
+      "King's Cross's escalator cleaning",
+      "Maintenance"
+     ]
+    ]
+   },
+   {
+    "t": "Set 6",
+    "rows": [
+     [
+      "Titan's carbon fibre hull",
+      "Design"
+     ],
+     [
+      "Oppau's switch to spray dried fertiliser",
+      "Modification"
+     ],
+     [
+      "Texas City 2005's start-up",
+      "Operations"
+     ],
+     [
+      "Buncefield's stuck tank gauge",
+      "Maintenance"
+     ]
+    ]
+   },
+   {
+    "t": "Set 7",
+    "rows": [
+     [
+      "St Francis Dam's site and foundations",
+      "Design"
+     ],
+     [
+      "New London School's switch to residue gas",
+      "Modification"
+     ],
+     [
+      "Deepwater Horizon's negative pressure test",
+      "Operations"
+     ],
+     [
+      "Seveso's reactor left heating over the weekend shutdown",
+      "Operations"
+     ]
+    ]
+   },
+   {
+    "t": "Set 8",
+    "rows": [
+     [
+      "737 MAX's MCAS relying on one sensor",
+      "Design"
+     ],
+     [
+      "Challenger launching in the cold",
+      "Operations"
+     ],
+     [
+      "Longford's lost engineering support after a reorganisation",
+      "Modification"
+     ],
+     [
+      "Comet's lack of a full fatigue test",
+      "Trials and acceptance"
+     ]
+    ]
+   },
+   {
+    "t": "Set 9",
+    "rows": [
+     [
+      "Apollo 1's pure oxygen cabin and inward hatch",
+      "Design"
+     ],
+     [
+      "Columbia's foam strike accepted in flight",
+      "Operations"
+     ],
+     [
+      "Flixborough's missing works engineer post",
+      "Modification"
+     ],
+     [
+      "Piper Alpha's removed relief valve",
+      "Maintenance"
+     ]
+    ]
+   },
+   {
+    "t": "Set 10",
+    "rows": [
+     [
+      "Hindenburg's hydrogen lift gas",
+      "Design"
+     ],
+     [
+      "TMI's operators throttling cooling",
+      "Operations"
+     ],
+     [
+      "Ajax's acceptance into service",
+      "Trials and acceptance"
+     ],
+     [
+      "Bhopal's broken refrigeration unit",
+      "Maintenance"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "warnsign",
+  "name": "Management warning signs",
+  "kind": "sort",
+  "unit": "set",
+  "prompt": "Name the organisational warning sign each fact shows.",
+  "cats": [
+   "Schedule pressure",
+   "Cost pressure",
+   "Ignored warning",
+   "Dissent not heard",
+   "Normalised deviance"
+  ],
+  "note": "Turner's incubation, Vaughan's normalisation of deviance and Rasmussen's drift all describe the same thing: the warnings were there, and the organisation was set up not to hear them.",
+  "links": [
+   "theory-turner",
+   "theory-normalisation"
+  ],
+  "items": [
+   {
+    "t": "Space",
+    "rows": [
+     [
+      "Challenger's launch date had already slipped several times",
+      "Schedule pressure"
+     ],
+     [
+      "Seal erosion was seen on earlier flights and accepted",
+      "Normalised deviance"
+     ],
+     [
+      "Thiokol engineers were overruled in the teleconference",
+      "Dissent not heard"
+     ],
+     [
+      "Columbia engineers' requests for imagery were not acted on",
+      "Dissent not heard"
+     ]
+    ]
+   },
+   {
+    "t": "Airships",
+    "rows": [
+     [
+      "R101 left for India to meet a political timetable",
+      "Schedule pressure"
+     ],
+     [
+      "R101's trials had shown gas bag chafing",
+      "Ignored warning"
+     ],
+     [
+      "Helium was unavailable for Hindenburg",
+      "Cost pressure"
+     ],
+     [
+      "Concerns about R101's lift were not allowed to delay the flight",
+      "Dissent not heard"
+     ]
+    ]
+   },
+   {
+    "t": "Offshore",
+    "rows": [
+     [
+      "Deepwater Horizon's well was weeks behind schedule and over budget",
+      "Schedule pressure"
+     ],
+     [
+      "Tartan and Claymore kept pumping oil to Piper Alpha after the fire began",
+      "Cost pressure"
+     ],
+     [
+      "Deepwater Horizon's odd pressure readings were explained away",
+      "Normalised deviance"
+     ],
+     [
+      "Earlier well control incidents were not shared across the fleet",
+      "Ignored warning"
+     ]
+    ]
+   },
+   {
+    "t": "Process",
+    "rows": [
+     [
+      "Bhopal cut staff and safety systems as the plant lost money",
+      "Cost pressure"
+     ],
+     [
+      "Texas City 2005 had had earlier releases from the blowdown drum",
+      "Ignored warning"
+     ],
+     [
+      "Flixborough restarted quickly after the reactor cracked",
+      "Schedule pressure"
+     ],
+     [
+      "Ice on Longford's heat exchanger had become a normal sight",
+      "Normalised deviance"
+     ]
+    ]
+   },
+   {
+    "t": "Buildings",
+    "rows": [
+     [
+      "Surfside's owners argued over the cost of repairs",
+      "Cost pressure"
+     ],
+     [
+      "Grenfell's cladding was changed to save money",
+      "Cost pressure"
+     ],
+     [
+      "Fire risk from cladding was known from earlier fires",
+      "Ignored warning"
+     ],
+     [
+      "Ronan Point's system building was used for speed and cost",
+      "Cost pressure"
+     ]
+    ]
+   },
+   {
+    "t": "Defence",
+    "rows": [
+     [
+      "Nimrod's safety case was finished to a deadline",
+      "Schedule pressure"
+     ],
+     [
+      "Ajax trials crews' symptoms were not escalated",
+      "Ignored warning"
+     ],
+     [
+      "Chinook test pilots' concerns about the software were set aside",
+      "Dissent not heard"
+     ],
+     [
+      "Port Chicago sailors were pushed to load faster",
+      "Schedule pressure"
+     ]
+    ]
+   },
+   {
+    "t": "Rail and sea",
+    "rows": [
+     [
+      "Signal SN109 had been passed at danger eight times",
+      "Ignored warning"
+     ],
+     [
+      "Herald's officers asked for bow door indicators and were refused",
+      "Dissent not heard"
+     ],
+     [
+      "Herald sailed early to keep to a tight timetable",
+      "Schedule pressure"
+     ],
+     [
+      "Escalator fires at King's Cross were called smoulderings",
+      "Normalised deviance"
+     ]
+    ]
+   },
+   {
+    "t": "Aviation",
+    "rows": [
+     [
+      "737 MAX was designed to avoid new pilot simulator training",
+      "Cost pressure"
+     ],
+     [
+      "Pitot icing on the A330 had happened before AF447",
+      "Ignored warning"
+     ],
+     [
+      "Comet entered service quickly to beat rivals",
+      "Schedule pressure"
+     ],
+     [
+      "The KLM crew were close to their duty time limit at Tenerife",
+      "Schedule pressure"
+     ]
+    ]
+   },
+   {
+    "t": "Nuclear",
+    "rows": [
+     [
+      "A similar valve event at Davis-Besse was not acted on before TMI",
+      "Ignored warning"
+     ],
+     [
+      "Windscale ran hard to produce material for weapons",
+      "Schedule pressure"
+     ],
+     [
+      "Larger tsunami studies for Fukushima were not acted on",
+      "Ignored warning"
+     ],
+     [
+      "Chernobyl's test had been put off several times and was rushed",
+      "Schedule pressure"
+     ]
+    ]
+   },
+   {
+    "t": "Mining and early industry",
+    "rows": [
+     [
+      "Aberfan's tip slips had happened before",
+      "Ignored warning"
+     ],
+     [
+      "Tipping over springs carried on for years",
+      "Normalised deviance"
+     ],
+     [
+      "Quebec Bridge's chord bending was reported but work continued",
+      "Ignored warning"
+     ],
+     [
+      "Triangle's owners locked doors to stop theft and breaks",
+      "Cost pressure"
+     ]
+    ]
+   }
+  ]
  }
 ]

@@ -101,6 +101,26 @@ with sync_playwright() as p:
         pg.evaluate(f"location.hash='{v}'");pg.wait_for_timeout(250);pg.screenshot(path=f"{out}/{v}-desktop.png")
     # flashcards space
     pg.evaluate("location.hash='drill'");pg.wait_for_timeout(150);pg.evaluate("__t(`mode='flash';fc=null;draw()`)");pg.keyboard.press("Space");pg.wait_for_timeout(100);print("flash flipped:",pg.evaluate("__t('shown')"))
+    # study tracks: every tab renders, filters work, practice opens, sector quiz and lab links work
+    pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(250)
+    print("tracks nav on:",pg.inner_text("#nav a.on"))
+    for tab in ["ethics","sectors","hf","ram","life","mgmt"]:
+        pg.click(f"[data-trtab='{tab}']");pg.wait_for_timeout(120)
+        f=pg.query_selector("[data-trf][data-v]:not([data-v=''])")
+        if f: f.click();pg.wait_for_timeout(120)
+        n=pg.evaluate("document.querySelectorAll('#main .tile,#main .trm tbody tr,#main .grid2 .card,#main .stack tbody tr').length")
+        if not n: errs.append(f"tracks {tab}: nothing rendered after filter")
+        pg.screenshot(path=f"{out}/tracks-{tab}.png",full_page=False);print("track",tab,"items",n)
+    pg.click("[data-trtab='ethics']");pg.wait_for_timeout(100);pg.click("[data-tropen]");pg.wait_for_timeout(120);pg.click("[data-trshow]");pg.wait_for_timeout(120)
+    if not pg.query_selector("#trprac .sec"): errs.append("tracks: marking guide did not open")
+    pg.click("[data-trtab='mgmt']");pg.wait_for_timeout(100);pg.click(".trm [data-tropen]");pg.wait_for_timeout(120)
+    if not pg.query_selector("#trbrief"): errs.append("tracks: executive brief did not open")
+    pg.click("[data-trtab='sectors']");pg.wait_for_timeout(100);pg.evaluate("__t(`TRS.sec='Defence';draw()`)");pg.wait_for_timeout(100);pg.click("[data-trq]");pg.wait_for_timeout(250)
+    print("sector quiz:",pg.evaluate("location.hash"),pg.evaluate("__t('QZ&&QZ.lab')"))
+    pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(150);pg.click("[data-labgo]");pg.wait_for_timeout(250)
+    print("lab link:",pg.evaluate("location.hash"),pg.evaluate("__t('mode+\\' \\'+LB.ex')"))
+    m0=page(390,844);m0.goto(BASE+"#tracks");m0.wait_for_selector("[data-trtab]");m0.click("[data-trtab='mgmt']");m0.wait_for_timeout(200)
+    print("tracks phone scrollWidth",m0.evaluate("document.documentElement.scrollWidth"));m0.screenshot(path=f"{out}/tracks-phone.png")
     # dark, phone
     for scheme in ["dark","light"]:
         m=page(390,844,scheme)

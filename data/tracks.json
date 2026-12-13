@@ -1,0 +1,1028 @@
+{
+ "ukspec": {
+  "E1": [
+   "Codes of conduct",
+   "Understand and comply with relevant codes of conduct, standards and law."
+  ],
+  "E2": [
+   "Safe systems of work",
+   "Understand the safety implications of your role and manage, apply and improve safe systems of work."
+  ],
+  "E3": [
+   "Sustainable development",
+   "Understand the principles of sustainable development and apply them, including effects on people and the environment."
+  ],
+  "E5": [
+   "Ethical conduct",
+   "Understand the ethical issues that may arise in your role and carry out your responsibilities ethically."
+  ]
+ },
+ "ukspec_note": "UK-SPEC fourth edition (2020), Competence E. E4 (continuing professional development) is about your own learning, so cases are not tagged to it. Wording is paraphrased: check the Engineering Council text before quoting it.",
+ "stages": [
+  "Concept",
+  "Design",
+  "Construction",
+  "Trials and acceptance",
+  "Operations",
+  "Maintenance",
+  "Modification"
+ ],
+ "stage_note": {
+  "Concept": "The basic choice of solution, site or technology.",
+  "Design": "Detailed design, including choosing materials, margins and software.",
+  "Construction": "Building, manufacturing and installing.",
+  "Trials and acceptance": "Testing, certification and release into service.",
+  "Operations": "Running the system day to day, including emergencies.",
+  "Maintenance": "Inspection, repair, overhaul and proof testing.",
+  "Modification": "Changes to plant, process, software or organisation after entry into service."
+ },
+ "org": {
+  "sched": [
+   "Schedule pressure",
+   "Deadlines, launch dates or production targets pushed safety work aside."
+  ],
+  "cost": [
+   "Cost pressure",
+   "Budgets, savings or commercial terms cut into safety margins, staffing or maintenance."
+  ],
+  "warn": [
+   "Ignored warnings",
+   "Earlier incidents, reports or precursors were known but not acted on."
+  ],
+  "norm": [
+   "Normalised deviance",
+   "Something abnormal was seen so often it came to be treated as normal."
+  ],
+  "dissent": [
+   "Dissent not heard",
+   "Engineers or staff raised concerns that were overruled, ignored or not escalated."
+  ],
+  "reg": [
+   "Weak oversight",
+   "Regulation, inspection or independent assurance was missing, captured or too weak."
+  ],
+  "contract": [
+   "Contractor interfaces",
+   "Responsibility was split across companies or contracts and fell through the gaps."
+  ],
+  "restruct": [
+   "Organisational change",
+   "Restructuring, staff moves or lost posts removed knowledge or supervision."
+  ],
+  "comms": [
+   "Poor communication",
+   "Information did not reach the people who needed it, including at handovers."
+  ]
+ },
+ "hf": {
+  "slip": [
+   "Slip or lapse",
+   "A skilled person intends the right thing but does it wrongly or forgets a step."
+  ],
+  "mistake": [
+   "Mistake",
+   "The plan itself is wrong, often from a wrong picture of what is happening."
+  ],
+  "violation": [
+   "Violation",
+   "A rule or procedure is knowingly not followed, often for routine or production reasons."
+  ],
+  "hmi": [
+   "Interface design",
+   "Displays, controls or layout made the right action hard or the wrong one easy."
+  ],
+  "alarm": [
+   "Alarms and warnings",
+   "Alarms were missing, confusing, flooded or not believed."
+  ],
+  "crm": [
+   "Crew and team working",
+   "Hierarchy, phraseology or teamwork broke down between people."
+  ],
+  "fatigue": [
+   "Fatigue and workload",
+   "Long hours, overload or time pressure on the people at the sharp end."
+  ],
+  "proc": [
+   "Procedures and training",
+   "Procedures or training were missing, wrong or not used."
+  ]
+ },
+ "hf_note": "Error types follow James Reason's classification (slips, lapses, mistakes and violations). The other tags are the conditions that set people up to fail.",
+ "cases": {
+  "case-courrieres": {
+   "sectors": [
+    "Mining"
+   ],
+   "e": [
+    "E2",
+    "E5"
+   ],
+   "seed": "Operations",
+   "org": [
+    "warn",
+    "norm"
+   ],
+   "hf": [
+    "proc"
+   ]
+  },
+  "case-quebec-bridge": {
+   "sectors": [
+    "Civil engineering"
+   ],
+   "e": [
+    "E1",
+    "E2",
+    "E5"
+   ],
+   "seed": "Design",
+   "org": [
+    "warn",
+    "dissent",
+    "comms"
+   ],
+   "hf": [
+    "mistake"
+   ]
+  },
+  "case-monongah": {
+   "sectors": [
+    "Mining"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "warn",
+    "reg"
+   ],
+   "hf": [
+    "proc"
+   ]
+  },
+  "case-triangle": {
+   "sectors": [
+    "Manufacturing",
+    "Buildings"
+   ],
+   "e": [
+    "E2",
+    "E5"
+   ],
+   "seed": "Operations",
+   "org": [
+    "cost",
+    "reg"
+   ],
+   "hf": []
+  },
+  "case-titanic": {
+   "sectors": [
+    "Maritime"
+   ],
+   "e": [
+    "E1",
+    "E2"
+   ],
+   "seed": "Design",
+   "org": [
+    "sched",
+    "reg",
+    "warn",
+    "comms"
+   ],
+   "hf": [
+    "alarm"
+   ]
+  },
+  "case-halifax": {
+   "sectors": [
+    "Defence",
+    "Maritime"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "sched",
+    "reg",
+    "comms"
+   ],
+   "hf": [
+    "crm",
+    "mistake"
+   ]
+  },
+  "case-oppau": {
+   "sectors": [
+    "Process and chemical"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Modification",
+   "org": [
+    "norm",
+    "warn"
+   ],
+   "hf": [
+    "mistake"
+   ]
+  },
+  "case-st-francis-dam": {
+   "sectors": [
+    "Civil engineering"
+   ],
+   "e": [
+    "E1",
+    "E2",
+    "E5"
+   ],
+   "seed": "Design",
+   "org": [
+    "warn",
+    "reg"
+   ],
+   "hf": [
+    "mistake"
+   ]
+  },
+  "case-cleveland-clinic": {
+   "sectors": [
+    "Medical",
+    "Buildings"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "reg"
+   ],
+   "hf": []
+  },
+  "case-r101": {
+   "sectors": [
+    "Aviation"
+   ],
+   "e": [
+    "E2",
+    "E5"
+   ],
+   "seed": "Trials and acceptance",
+   "org": [
+    "sched",
+    "dissent",
+    "warn"
+   ],
+   "hf": [
+    "mistake"
+   ]
+  },
+  "case-new-london": {
+   "sectors": [
+    "Buildings",
+    "Process and chemical"
+   ],
+   "e": [
+    "E1",
+    "E2"
+   ],
+   "seed": "Modification",
+   "org": [
+    "cost",
+    "reg"
+   ],
+   "hf": []
+  },
+  "case-hindenburg": {
+   "sectors": [
+    "Aviation"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Design",
+   "org": [
+    "reg",
+    "cost"
+   ],
+   "hf": []
+  },
+  "case-port-chicago": {
+   "sectors": [
+    "Defence",
+    "Maritime"
+   ],
+   "e": [
+    "E2",
+    "E5"
+   ],
+   "seed": "Operations",
+   "org": [
+    "sched",
+    "warn",
+    "dissent"
+   ],
+   "hf": [
+    "proc"
+   ]
+  },
+  "case-cleveland-gas": {
+   "sectors": [
+    "Process and chemical"
+   ],
+   "e": [
+    "E2",
+    "E3"
+   ],
+   "seed": "Design",
+   "org": [
+    "sched",
+    "reg"
+   ],
+   "hf": []
+  },
+  "case-texas-city-1947": {
+   "sectors": [
+    "Process and chemical",
+    "Maritime"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "reg",
+    "norm"
+   ],
+   "hf": [
+    "proc",
+    "mistake"
+   ]
+  },
+  "case-comet": {
+   "sectors": [
+    "Aviation"
+   ],
+   "e": [
+    "E1",
+    "E2"
+   ],
+   "seed": "Design",
+   "org": [
+    "sched"
+   ],
+   "hf": []
+  },
+  "case-windscale": {
+   "sectors": [
+    "Nuclear",
+    "Defence"
+   ],
+   "e": [
+    "E2",
+    "E5"
+   ],
+   "seed": "Operations",
+   "org": [
+    "sched",
+    "reg"
+   ],
+   "hf": [
+    "mistake",
+    "hmi"
+   ]
+  },
+  "case-lewisham": {
+   "sectors": [
+    "Rail"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "reg"
+   ],
+   "hf": [
+    "slip"
+   ]
+  },
+  "case-thresher": {
+   "sectors": [
+    "Defence",
+    "Maritime"
+   ],
+   "e": [
+    "E1",
+    "E2"
+   ],
+   "seed": "Maintenance",
+   "org": [
+    "sched",
+    "reg"
+   ],
+   "hf": []
+  },
+  "case-aberfan": {
+   "sectors": [
+    "Mining"
+   ],
+   "e": [
+    "E2",
+    "E3",
+    "E5"
+   ],
+   "seed": "Operations",
+   "org": [
+    "warn",
+    "norm",
+    "reg"
+   ],
+   "hf": []
+  },
+  "case-apollo-1": {
+   "sectors": [
+    "Space"
+   ],
+   "e": [
+    "E2",
+    "E5"
+   ],
+   "seed": "Design",
+   "org": [
+    "sched",
+    "warn",
+    "contract"
+   ],
+   "hf": []
+  },
+  "case-ronan-point": {
+   "sectors": [
+    "Buildings"
+   ],
+   "e": [
+    "E1",
+    "E2"
+   ],
+   "seed": "Design",
+   "org": [
+    "reg",
+    "cost"
+   ],
+   "hf": []
+  },
+  "case-flixborough": {
+   "sectors": [
+    "Process and chemical"
+   ],
+   "e": [
+    "E1",
+    "E2"
+   ],
+   "seed": "Modification",
+   "org": [
+    "sched",
+    "restruct",
+    "norm"
+   ],
+   "hf": [
+    "mistake"
+   ]
+  },
+  "case-seveso": {
+   "sectors": [
+    "Process and chemical"
+   ],
+   "e": [
+    "E2",
+    "E3",
+    "E5"
+   ],
+   "seed": "Design",
+   "org": [
+    "comms",
+    "reg"
+   ],
+   "hf": []
+  },
+  "case-tenerife": {
+   "sectors": [
+    "Aviation"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "sched",
+    "comms"
+   ],
+   "hf": [
+    "crm",
+    "mistake",
+    "fatigue"
+   ]
+  },
+  "case-tmi": {
+   "sectors": [
+    "Nuclear"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "warn",
+    "reg"
+   ],
+   "hf": [
+    "hmi",
+    "alarm",
+    "mistake",
+    "proc"
+   ]
+  },
+  "case-bhopal": {
+   "sectors": [
+    "Process and chemical"
+   ],
+   "e": [
+    "E2",
+    "E3",
+    "E5"
+   ],
+   "seed": "Maintenance",
+   "org": [
+    "cost",
+    "warn",
+    "reg"
+   ],
+   "hf": [
+    "proc"
+   ]
+  },
+  "case-therac-25": {
+   "sectors": [
+    "Medical"
+   ],
+   "e": [
+    "E1",
+    "E2",
+    "E5"
+   ],
+   "seed": "Design",
+   "org": [
+    "warn"
+   ],
+   "hf": [
+    "hmi"
+   ]
+  },
+  "case-challenger": {
+   "sectors": [
+    "Space"
+   ],
+   "e": [
+    "E2",
+    "E5"
+   ],
+   "seed": "Operations",
+   "org": [
+    "sched",
+    "norm",
+    "dissent",
+    "warn",
+    "contract"
+   ],
+   "hf": []
+  },
+  "case-chernobyl": {
+   "sectors": [
+    "Nuclear"
+   ],
+   "e": [
+    "E2",
+    "E5"
+   ],
+   "seed": "Operations",
+   "org": [
+    "sched",
+    "reg",
+    "norm"
+   ],
+   "hf": [
+    "violation",
+    "mistake"
+   ]
+  },
+  "case-herald": {
+   "sectors": [
+    "Maritime"
+   ],
+   "e": [
+    "E1",
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "sched",
+    "cost",
+    "warn",
+    "comms"
+   ],
+   "hf": [
+    "slip",
+    "fatigue"
+   ]
+  },
+  "case-kings-cross": {
+   "sectors": [
+    "Rail"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Maintenance",
+   "org": [
+    "norm",
+    "warn"
+   ],
+   "hf": [
+    "proc"
+   ]
+  },
+  "case-piper-alpha": {
+   "sectors": [
+    "Offshore"
+   ],
+   "e": [
+    "E1",
+    "E2"
+   ],
+   "seed": "Maintenance",
+   "org": [
+    "cost",
+    "comms",
+    "reg",
+    "contract"
+   ],
+   "hf": [
+    "proc",
+    "slip"
+   ]
+  },
+  "case-clapham": {
+   "sectors": [
+    "Rail"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Modification",
+   "org": [
+    "sched",
+    "warn"
+   ],
+   "hf": [
+    "slip",
+    "fatigue"
+   ]
+  },
+  "case-chinook-zd576": {
+   "sectors": [
+    "Defence",
+    "Aviation"
+   ],
+   "e": [
+    "E1",
+    "E5"
+   ],
+   "seed": "Trials and acceptance",
+   "org": [
+    "dissent",
+    "warn",
+    "reg"
+   ],
+   "hf": []
+  },
+  "case-ariane-5": {
+   "sectors": [
+    "Space"
+   ],
+   "e": [
+    "E1"
+   ],
+   "seed": "Design",
+   "org": [
+    "sched",
+    "cost"
+   ],
+   "hf": []
+  },
+  "case-longford": {
+   "sectors": [
+    "Process and chemical"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "restruct",
+    "cost"
+   ],
+   "hf": [
+    "proc",
+    "mistake",
+    "alarm"
+   ]
+  },
+  "case-ladbroke-grove": {
+   "sectors": [
+    "Rail"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "warn",
+    "restruct",
+    "contract"
+   ],
+   "hf": [
+    "slip",
+    "hmi",
+    "proc"
+   ]
+  },
+  "case-columbia": {
+   "sectors": [
+    "Space"
+   ],
+   "e": [
+    "E2",
+    "E5"
+   ],
+   "seed": "Operations",
+   "org": [
+    "norm",
+    "sched",
+    "dissent",
+    "warn"
+   ],
+   "hf": []
+  },
+  "case-texas-city": {
+   "sectors": [
+    "Process and chemical"
+   ],
+   "e": [
+    "E1",
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "cost",
+    "warn",
+    "norm"
+   ],
+   "hf": [
+    "fatigue",
+    "proc",
+    "hmi"
+   ]
+  },
+  "case-buncefield": {
+   "sectors": [
+    "Process and chemical"
+   ],
+   "e": [
+    "E2",
+    "E3"
+   ],
+   "seed": "Maintenance",
+   "org": [
+    "warn",
+    "contract",
+    "comms"
+   ],
+   "hf": [
+    "alarm"
+   ]
+  },
+  "case-nimrod-xv230": {
+   "sectors": [
+    "Defence",
+    "Aviation"
+   ],
+   "e": [
+    "E1",
+    "E5"
+   ],
+   "seed": "Modification",
+   "org": [
+    "cost",
+    "restruct",
+    "contract",
+    "reg"
+   ],
+   "hf": []
+  },
+  "case-tireless": {
+   "sectors": [
+    "Defence",
+    "Maritime"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "warn"
+   ],
+   "hf": []
+  },
+  "case-af447": {
+   "sectors": [
+    "Aviation"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Operations",
+   "org": [
+    "warn"
+   ],
+   "hf": [
+    "mistake",
+    "crm",
+    "alarm",
+    "hmi"
+   ]
+  },
+  "case-deepwater-horizon": {
+   "sectors": [
+    "Offshore"
+   ],
+   "e": [
+    "E2",
+    "E3",
+    "E5"
+   ],
+   "seed": "Operations",
+   "org": [
+    "sched",
+    "cost",
+    "contract",
+    "norm"
+   ],
+   "hf": [
+    "mistake",
+    "proc"
+   ]
+  },
+  "case-fukushima": {
+   "sectors": [
+    "Nuclear"
+   ],
+   "e": [
+    "E2",
+    "E3",
+    "E5"
+   ],
+   "seed": "Design",
+   "org": [
+    "reg",
+    "warn"
+   ],
+   "hf": []
+  },
+  "case-castlemartin": {
+   "sectors": [
+    "Defence"
+   ],
+   "e": [
+    "E2"
+   ],
+   "seed": "Design",
+   "org": [
+    "warn"
+   ],
+   "hf": [
+    "slip",
+    "proc"
+   ]
+  },
+  "case-grenfell": {
+   "sectors": [
+    "Buildings"
+   ],
+   "e": [
+    "E1",
+    "E2",
+    "E5"
+   ],
+   "seed": "Modification",
+   "org": [
+    "cost",
+    "reg",
+    "warn",
+    "contract"
+   ],
+   "hf": []
+  },
+  "case-737-max": {
+   "sectors": [
+    "Aviation"
+   ],
+   "e": [
+    "E1",
+    "E2",
+    "E5"
+   ],
+   "seed": "Design",
+   "org": [
+    "sched",
+    "cost",
+    "reg"
+   ],
+   "hf": [
+    "hmi",
+    "alarm"
+   ]
+  },
+  "case-beirut": {
+   "sectors": [
+    "Process and chemical",
+    "Maritime"
+   ],
+   "e": [
+    "E2",
+    "E3",
+    "E5"
+   ],
+   "seed": "Operations",
+   "org": [
+    "warn",
+    "reg",
+    "comms"
+   ],
+   "hf": []
+  },
+  "case-surfside": {
+   "sectors": [
+    "Buildings"
+   ],
+   "e": [
+    "E1",
+    "E2"
+   ],
+   "seed": "Maintenance",
+   "org": [
+    "cost",
+    "warn"
+   ],
+   "hf": []
+  },
+  "case-ajax": {
+   "sectors": [
+    "Defence"
+   ],
+   "e": [
+    "E2",
+    "E5"
+   ],
+   "seed": "Trials and acceptance",
+   "org": [
+    "sched",
+    "warn",
+    "dissent",
+    "contract"
+   ],
+   "hf": []
+  },
+  "case-titan": {
+   "sectors": [
+    "Maritime"
+   ],
+   "e": [
+    "E1",
+    "E2",
+    "E5"
+   ],
+   "seed": "Design",
+   "org": [
+    "reg",
+    "dissent",
+    "warn"
+   ],
+   "hf": []
+  }
+ }
+}

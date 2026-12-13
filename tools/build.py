@@ -139,6 +139,29 @@ for L in load("data/labs.json"):
             for f in lst(it, "f", wi):
                 if len(f) != 2 or len(f[1]) < 2 or len(set(f[1])) != len(f[1]): err(wi, f"field must be [label, [correct first, then other distinct options]]: {f[0] if f else f}")
 
+# Study tracks (data/tracks.json): every case tagged, every tag valid
+TRK = load("data/tracks.json")
+SORD = {"Defence","Space","Aviation","Maritime","Rail","Nuclear","Process and chemical","Offshore","Mining","Manufacturing","Civil engineering","Buildings","Medical"}
+case_ids = {c["id"]: c for _, c in cases}
+for cid in case_ids:
+    if cid not in TRK["cases"]: err("data/tracks.json", f"{cid} has no track tags")
+for cid, t in TRK["cases"].items():
+    w = f"data/tracks.json {cid}"
+    if cid not in case_ids: err(w, "no such case"); continue
+    if not t["sectors"] or t["sectors"][0] != case_ids[cid]["sector"]: err(w, "first sector must match the case's sector")
+    for s in t["sectors"]:
+        if s not in SORD: err(w, f"unknown sector {s}")
+    if not t["e"]: err(w, "needs at least one UK-SPEC E tag")
+    for x in t["e"]:
+        if x not in TRK["ukspec"]: err(w, f"unknown UK-SPEC tag {x}")
+    if t["seed"] not in TRK["stages"]: err(w, f"unknown lifecycle stage {t['seed']}")
+    for x in t["org"]:
+        if x not in TRK["org"]: err(w, f"unknown organisational indicator {x}")
+    for x in t["hf"]:
+        if x not in TRK["hf"]: err(w, f"unknown human factors tag {x}")
+    c = case_ids[cid]
+    if "t2" in c and not (c["t2"].get("hook") and c["t2"].get("essay", {}).get("q")): err(w, "chartership prep needs an interview hook and essay question")
+
 qfiles = sorted(glob.glob("data/q[0-9].json"))
 for f in qfiles:
     for i, q in enumerate(load(f)): check_q(q, f"{f} item {i+1}")

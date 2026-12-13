@@ -32,3 +32,8 @@ A static web app with no server and no build step for the code. It works offline
 - A new page is a new file in `js/views/` that adds itself with `Object.assign(views,{name(){...}})`.
 - After any change, run `python3 tools/build.py`, then `python3 tests/smoke.py`. Both must be clean before pushing.
 - Saved progress lives in the browser under `safety-progress-v2`. Keep existing keys working.
+
+## Study tracks (added 13 December 2026)
+- data/tracks.json: per-case tags for the six tracks (sectors, UK-SPEC E1/E2/E3/E5, lifecycle stage where the failure was seeded, organisational warning signs, human factors tags) plus the tag definitions. tools/build.py checks every case is tagged and every tag is valid; the first sector must match the case's own sector.
+- js/views/tracks.js: the #tracks page, reached from Tools & Labs and Cases. Tabs: Chartership prep (interview hook, notes, marking guide), Sectors (multi-sector filter and sector quiz), Human factors, Barriers (every bow-tie barrier by state), Lifecycle (cases by seed stage, method entries mapped to a standard stage), Management (warning sign matrix and executive briefs).
+- data/labs.json: six new practice areas, 10 exercises each: escalate (fields), sectorreg, errtype, barrier, seedstage, warnsign (sort).
