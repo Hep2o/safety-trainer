@@ -61,3 +61,7 @@ Texas City 1947, Oppau, Courrières and Monongah imported as full case files (to
 
 ## 13 December 2026, Batches 5 to 12
 All 32 remaining cases imported as full case files (to verify). Every case is now full: 53 cases, 788 questions. Corrections in docs/verification/2026-12-13-batches-5-12.md. Castlemartin is live (HSE Crown Censure authorised July 2026). Final pass asks: page references, recommendation counts, named rules for lines marked to confirm, timeline tiers.
+
+
+## 13 December 2026, final pass
+Confirmed recommendation counts and legislation links added; Gemini figures that could not be confirmed are shown as unconfirmed. 201 of 231 timeline rows still at Tier ?; the full list is in section 24 of the log for Gemini to tier row by row. Report: docs/verification/2026-12-13-final-pass.md.
