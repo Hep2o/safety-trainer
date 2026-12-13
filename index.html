@@ -599,7 +599,7 @@ const tierPill=x=>`<span class="tier t${x}" title="${TIERT[x]||""}">Tier ${x}</s
 function caseV2(c){const t=c.t2,det=(title,body,open)=>`<details class="cs"${open?" open":""}><summary><h2>${title}</h2></summary><div class="csb">${body}</div></details>`;
 return`<div class="two dt"><div class="card"><span class="pill">${esc(c.domain)}. ${esc(c.date)}</span><h1>${esc(c.title)}</h1>${pbar(c.id)}
 <div class="badges"><span class="pill stp">${esc(t.status)}</span><span class="pill okp">✓ Checked ${nice(c.lc||"2026-12-13")}</span>${tierPill(t.src[0][3])}</div>
-<p class="big">${L(c.summary,c.id)}</p>
+${t.tnote?`<p class="chkb chk-txt" style="margin-top:0">${esc(t.tnote)}</p>`:""}<p class="big">${L(c.summary,c.id)}</p>
 <table class="kf"><tbody>${t.kf.map(k=>`<tr><th scope="row">${esc(k[0])}</th><td>${L(k[1],c.id)}<div class="ref">${esc(k[2])} ${tierPill(k[3])}</div></td></tr>`).join("")}</tbody></table>
 ${det("What failed physically",`<p>${L(t.tech,c.id)}</p>`,1)}
 ${det("Why it was allowed to happen",`<p>${L(t.why,c.id)}</p>`,1)}

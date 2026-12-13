@@ -1,16 +1,212 @@
 [
-["Cases","A team is asked to bring a 30 year old aircraft's safety case up to date. Most hazards are still marked Open. What does Nimrod suggest they do first?",["Test each hazard against current in-service data","Close hazards with no recent accidents","Copy the original design safety case","Wait for the regulator to raise concerns"],"The Nimrod Safety Case left hazards Open or Unclassified and relied on a belief the aircraft was safe. Real in-service data, including defects, must drive the hazard log.",["case-nimrod-xv230","term-hazard-log"],"s"],
-["Cases","Which two components shared the No. 7 Tank Dry Bay on Nimrod XV230?",["Fuel system parts and a hot air duct","Oxygen bottles and radar wiring","Hydraulic pumps and a battery","Weapons and a fire bottle"],"The review found fuel collected in the dry bay and ignited on the Cross-Feed/SCP hot air duct (Ch 1 paras 4 and 5).",["case-nimrod-xv230","term-zha"]],
-["Cases","Why was the 1995 finding against the Chinook ZD576 pilots set aside?",["The required standard of proof was not met","FADEC was proven to have caused the crash","New recorder data cleared the pilots","The Board of Inquiry was not properly formed"],"The review found the reviewing officers had not applied the test of no doubt whatsoever. It did not find a technical cause (1.4.9, 1.4.27).",["case-chinook-zd576","theory-just-culture"]],
-["Cases","How did the review compare the RAF standard for blaming dead aircrew with the criminal standard?",["It was stricter than beyond reasonable doubt","It was the same as beyond reasonable doubt","It was the civil balance of probabilities","It was left to the reviewing officers"],"The review said the test of no doubt whatsoever was stricter than the criminal standard (1.4.13).",["case-chinook-zd576"]],
-["Cases","A trials authority has stopped flying a new variant because faults are not understood, but it is already deployed. What should the safety engineer advise?",["Raise the open concerns with the Duty Holder now","Keep flying until a fault causes an incident","Leave it to the trials authority to decide","Update the manual and close the issue"],"Shortly before ZD576 was lost, Boscombe Down stopped HC2 flying while the aircraft was deployed. Open concerns must reach the person who owns the risk.",["case-chinook-zd576","term-duty-holder"],"s"],
-["Cases","Which body took over offshore safety regulation after the Cullen Report?",["The Health and Safety Executive","The Department of Energy","The Civil Aviation Authority","The Marine Accident Investigation Branch"],"Cullen recommended a single regulator within HSE, separate from the department responsible for production.",["case-piper-alpha"]],
-["Cases","What did Lord Cullen find were the underlying causes of Piper Alpha?",["Failures of communication and of management control","A single operator's error at the pump","Unforeseeable weather and sea conditions","A design fault in the accommodation module"],"The Commons statement of 12 November 1990 reported these underlying causes.",["case-piper-alpha","term-sms"]],
-["Cases","A maintenance team removes a relief valve and the next shift is not told. Which barrier has failed, in Piper Alpha terms?",["The permit to work and shift handover","The fire and gas detection system","The emergency shutdown valves","The deluge system"],"Piper Alpha's permit to work and handover failed to carry the status of the removed valve to the people who started the pump.",["case-piper-alpha","term-bow-tie"],"s"],
-["Cases","How many recommendations did the Columbia board make, and how many before return to flight?",["29, with 15 before return to flight","106, with 57 for the regulator","12, all before return to flight","40, with 30 still open"],"The CAIB report made 29 recommendations, 15 of them to be met before the shuttle flew again.",["case-columbia"]],
-["Cases","Engineers suspect launch damage on a vehicle but their request for an inspection is turned down. What does Columbia teach?",["Give engineering concerns a route to decision makers","Trust managers who have more flight experience","Wait for the vehicle to return for inspection","Record the concern and take no further action"],"Three imagery requests during Columbia's mission did not lead to images. The board found barriers kept safety information from decision makers.",["case-columbia","theory-hro"],"s"],
-["Cases","Where on Columbia's left wing did the foam strike?",["Near the lower half of RCC panel 8","On the main landing gear door","On the vertical tail fin","On the payload bay doors"],"The Executive Summary places the strike near the lower half of reinforced carbon-carbon panel 8.",["case-columbia"]],
-["Cases","How many lives did the Herald court's decision record as lost at the time?",["188","193","150","38"],"The court recorded 188. The MAIB report page gives 193, which is the figure usually quoted today.",["case-herald"]],
-["Cases","A safety critical step depends on one crew member remembering to do it, with no indicator. What does the Herald case say this is?",["A single point of failure in the system","An acceptable risk if crews are trained","A problem only for that crew member","A matter for the next audit"],"No one checked the doors and the bridge had no indicator. One person's lapse was enough to capsize the ship.",["case-herald","term-spf","term-hfi"],"s"],
-["Cases","Which organisation was formed in 1989 as one outcome of the Herald investigation?",["The Marine Accident Investigation Branch","The Health and Safety Executive","The Military Aviation Authority","The Defence Safety Authority"],"The MAIB report page lists its formation in 1989 as an outcome.",["case-herald"]]
+[
+"Cases",
+"A team is asked to bring a 30 year old aircraft's safety case up to date. Most hazards are still marked Open. What does Nimrod suggest they do first?",
+[
+"Test each hazard against current in-service data",
+"Close hazards with no recent accidents",
+"Copy the original design safety case",
+"Wait for the regulator to raise concerns"
+],
+"The Nimrod Safety Case left hazards Open or Unclassified and relied on a belief the aircraft was safe. Real in-service data, including defects, must drive the hazard log.",
+[
+"case-nimrod-xv230",
+"term-hazard-log"
+],
+"s"
+],
+[
+"Cases",
+"Which two components shared the No. 7 Tank Dry Bay on Nimrod XV230?",
+[
+"Fuel system parts and a hot air duct",
+"Oxygen bottles and radar wiring",
+"Hydraulic pumps and a battery",
+"Weapons and a fire bottle"
+],
+"The review found fuel collected in the dry bay and ignited on the Cross-Feed/SCP hot air duct (Ch 1 paras 4 and 5).",
+[
+"case-nimrod-xv230",
+"term-zha"
+]
+],
+[
+"Cases",
+"What could the Boscombe Down trials team not do with the Chinook HC2's FADEC before the crash?",
+[
+"Read and assess its engine control software",
+"Fly the aircraft in daylight trials",
+"Weigh the aircraft for its load limit",
+"Start the engines in cold weather"
+],
+"The review found the trials team did not have the tools to read the FADEC software, and it later stopped HC2 flying because the malfunctions were not understood (7.1.4 to 7.1.8).",
+[
+"case-chinook-zd576",
+"term-software-assurance"
+]
+],
+[
+"Cases",
+"How did the review compare the RAF standard for blaming dead aircrew with the criminal standard?",
+[
+"It was stricter than beyond reasonable doubt",
+"It was the same as beyond reasonable doubt",
+"It was the civil balance of probabilities",
+"It was left to the reviewing officers"
+],
+"The review said the test of no doubt whatsoever was stricter than the criminal standard (1.4.13).",
+[
+"case-chinook-zd576"
+]
+],
+[
+"Cases",
+"A trials authority has stopped flying a new variant because faults are not understood, but it is already deployed. What should the safety engineer advise?",
+[
+"Raise the open concerns with the Duty Holder now",
+"Keep flying until a fault causes an incident",
+"Leave it to the trials authority to decide",
+"Update the manual and close the issue"
+],
+"Shortly before ZD576 was lost, Boscombe Down stopped HC2 flying while the aircraft was deployed. Open concerns must reach the person who owns the risk.",
+[
+"case-chinook-zd576",
+"term-duty-holder"
+],
+"s"
+],
+[
+"Cases",
+"Which body took over offshore safety regulation after the Cullen Report?",
+[
+"The Health and Safety Executive",
+"The Department of Energy",
+"The Civil Aviation Authority",
+"The Marine Accident Investigation Branch"
+],
+"Cullen recommended a single regulator within HSE, separate from the department responsible for production.",
+[
+"case-piper-alpha"
+]
+],
+[
+"Cases",
+"What did Lord Cullen find were the underlying causes of Piper Alpha?",
+[
+"Failures of communication and of management control",
+"A single operator's error at the pump",
+"Unforeseeable weather and sea conditions",
+"A design fault in the accommodation module"
+],
+"The Commons statement of 12 November 1990 reported these underlying causes.",
+[
+"case-piper-alpha",
+"term-sms"
+]
+],
+[
+"Cases",
+"A maintenance team removes a relief valve and the next shift is not told. Which barrier has failed, in Piper Alpha terms?",
+[
+"The permit to work and shift handover",
+"The fire and gas detection system",
+"The emergency shutdown valves",
+"The deluge system"
+],
+"Piper Alpha's permit to work and handover failed to carry the status of the removed valve to the people who started the pump.",
+[
+"case-piper-alpha",
+"term-bow-tie"
+],
+"s"
+],
+[
+"Cases",
+"How many recommendations did the Columbia board make, and how many before return to flight?",
+[
+"29, with 15 before return to flight",
+"106, with 57 for the regulator",
+"12, all before return to flight",
+"40, with 30 still open"
+],
+"The CAIB report made 29 recommendations, 15 of them to be met before the shuttle flew again.",
+[
+"case-columbia"
+]
+],
+[
+"Cases",
+"Engineers suspect launch damage on a vehicle but their request for an inspection is turned down. What does Columbia teach?",
+[
+"Give engineering concerns a route to decision makers",
+"Trust managers who have more flight experience",
+"Wait for the vehicle to return for inspection",
+"Record the concern and take no further action"
+],
+"Three imagery requests during Columbia's mission did not lead to images. The board found barriers kept safety information from decision makers.",
+[
+"case-columbia",
+"theory-hro"
+],
+"s"
+],
+[
+"Cases",
+"Where on Columbia's left wing did the foam strike?",
+[
+"Near the lower half of RCC panel 8",
+"On the main landing gear door",
+"On the vertical tail fin",
+"On the payload bay doors"
+],
+"The Executive Summary places the strike near the lower half of reinforced carbon-carbon panel 8.",
+[
+"case-columbia"
+]
+],
+[
+"Cases",
+"How many lives did the Herald court's decision record as lost at the time?",
+[
+"188",
+"193",
+"150",
+"38"
+],
+"The court recorded 188. The MAIB report page gives 193, which is the figure usually quoted today.",
+[
+"case-herald"
+]
+],
+[
+"Cases",
+"A safety critical step depends on one crew member remembering to do it, with no indicator. What does the Herald case say this is?",
+[
+"A single point of failure in the system",
+"An acceptable risk if crews are trained",
+"A problem only for that crew member",
+"A matter for the next audit"
+],
+"No one checked the doors and the bridge had no indicator. One person's lapse was enough to capsize the ship.",
+[
+"case-herald",
+"term-spf",
+"term-hfi"
+],
+"s"
+],
+[
+"Cases",
+"Which organisation was formed in 1989 as one outcome of the Herald investigation?",
+[
+"The Marine Accident Investigation Branch",
+"The Health and Safety Executive",
+"The Military Aviation Authority",
+"The Defence Safety Authority"
+],
+"The MAIB report page lists its formation in 1989 as an outcome.",
+[
+"case-herald"
+]
+]
 ]

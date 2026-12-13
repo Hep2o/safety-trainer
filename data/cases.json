@@ -116,6 +116,12 @@
 "A"
 ],
 [
+"Operator",
+"Royal Air Force",
+"Review title page",
+"A"
+],
+[
 "Aircraft",
 "RAF Nimrod MR2 XV230",
 "Review title page",
@@ -377,8 +383,14 @@
 "kf": [
 [
 "Date and time",
-"2 June 1994, 16:59 GMT",
+"2 June 1994, 16:59 GMT (17:59 BST)",
 "Review 1.4.1, 2.1.1",
+"A"
+],
+[
+"Operator",
+"Royal Air Force",
+"Review 1.4.1",
 "A"
 ],
 [
@@ -619,7 +631,7 @@ null
 "26 August 2003",
 "The Columbia Accident Investigation Board publishes its report with 29 recommendations.",
 1,
-"NASA synopsis; CRS synopsis"
+"NASA synopsis; Return to Flight Task Group report"
 ]
 ],
 "lenses": [
@@ -675,10 +687,10 @@ null
 "B"
 ],
 [
-"Congressional Research Service synopsis RS21606",
-"2003",
-"https://stuff.mit.edu/afs/sipb.mit.edu/contrib/wikileaks-crs/wikileaks-crs-reports/RS21606.pdf",
-"B"
+"Final Report of the Return to Flight Task Group, NASA",
+"2005",
+"https://ntrs.nasa.gov/citations/20050201800",
+"A"
 ]
 ],
 "kf": [
@@ -695,10 +707,16 @@ null
 "A"
 ],
 [
+"Operator",
+"NASA, Space Shuttle mission STS-107",
+"CAIB Report",
+"A"
+],
+[
 "Deaths",
 "7 crew",
-"CRS synopsis",
-"B"
+"Return to Flight Task Group report",
+"A"
 ],
 [
 "Strike",
@@ -715,8 +733,8 @@ null
 [
 "Recommendations",
 "29, of which 15 before return to flight",
-"CRS synopsis",
-"B"
+"Return to Flight Task Group report",
+"A"
 ]
 ],
 "tech": "About 81.7 seconds after launch, a piece of foam insulation broke away from the left bipod ramp on the external tank and struck the leading edge of the left wing, near the lower half of reinforced carbon-carbon panel 8. On re-entry, superheated air passed through the breach, melted the aluminium structure of the wing and weakened it until aerodynamic forces caused loss of control, failure of the wing and break-up of the orbiter.",
@@ -777,7 +795,7 @@ null
 "Chapter 2 section 2.5; Chapter 6"
 ]
 ],
-"nrec": "29 recommendations, 15 to be met before return to flight (CRS synopsis).",
+"nrec": "29 recommendations, 15 to be met before return to flight (Return to Flight Task Group report).",
 "changed": [
 [
 "Return to flight work covered preventing foam loss, better imaging of the vehicle and on-orbit inspection and repair of the thermal protection system.",
@@ -983,9 +1001,15 @@ null
 "status": "Final. Report published November 1990",
 "src": [
 [
-"The Public Inquiry into the Piper Alpha Disaster, Lord Cullen. Not freely available online",
+"The Public Inquiry into the Piper Alpha Disaster, Lord Cullen, Cm 1310, Volume 1",
 "1990",
-"",
+"https://www.hse.gov.uk/offshore/assets/docs/piper-alpha-public-inquiry-volume1.pdf",
+"A"
+],
+[
+"The Public Inquiry into the Piper Alpha Disaster, Volume 2, recommendations",
+"1990",
+"https://www.hse.gov.uk/offshore/assets/docs/piper-alpha-public-inquiry-volume2.pdf",
 "A"
 ],
 [
@@ -1163,10 +1187,11 @@ null
 },
 "cx": [
 "theory-just-culture"
-]
+],
+"tnote": "The full Cullen Report is on HSE's website, but only as a scanned copy without searchable text. Key facts are checked against the Commons statement on the report and official summaries (tier B). Paragraph references to the report will be added when they can be confirmed."
 },
 "lc": "2026-12-13",
-"url": "https://api.parliament.uk/historic-hansard/commons/1990/nov/12/piper-alpha"
+"url": "https://www.hse.gov.uk/offshore/piper-alpha-disaster-public-inquiry.htm"
 },
 {
 "id": "case-herald",
@@ -1281,6 +1306,12 @@ null
 "1990",
 "https://learningonscreen.ac.uk/lbc/search/index.php/segment/0010400580004",
 "C"
+],
+[
+"Hansard written answer naming Townsend Thoresen Ltd",
+"1987",
+"https://api.parliament.uk/historic-hansard/written-answers/1987/nov/02/herald-of-free-enterprise",
+"B"
 ]
 ],
 "kf": [
@@ -1294,6 +1325,12 @@ null
 "Place",
 "Leaving the port of Zeebrugge, Belgium",
 "MAIB report page",
+"A"
+],
+[
+"Operator",
+"Townsend Car Ferries Limited, trading as Townsend Thoresen",
+"Formal Investigation, Court's decision; Hansard written answer, 2 November 1987",
 "A"
 ],
 [
