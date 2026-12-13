@@ -16,32 +16,47 @@
   [
    "Before 1921",
    "Blasting caked fertiliser with small charges becomes routine.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "21 September 1921",
    "A blast in the silo sets off a massive explosion.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "After",
    "Investigations find the mixture's explosive properties had been underestimated.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normalisation",
-   "Thousands of successful blasts made a deadly practice look safe."
+   "Repeated use of blasting charges without mishap transformed an unsafe shortcut into standard operational practice."
   ],
   [
    "theory-drift",
-   "Changes to the mixture and handling crept in without a fresh hazard assessment."
+   "Operational success drifted into dangerous exposure as manufacturing methods shifted toward faster spray drying without re-evaluating safety."
+  ],
+  [
+   "theory-turner",
+   "Management accumulated unrecognised risk during an incubation period where commercial production changes altered physical sensitivities."
+  ],
+  [
+   "theory-safety-ii",
+   "Safety-II emphasizes worker adaptability to maintain productivity, but informal improvisation in using dynamite to loosen fertilizer bypassed underlying physical explosion thresholds."
   ]
  ],
  "methods": [
   "term-hazop",
-  "term-pha"
+  "term-pha",
+  "term-fmea"
  ],
  "terms": [
   "term-hazard",
@@ -52,5 +67,261 @@
  "q": [
   "Why is a practice that has worked thousands of times not proof of safety?",
   "How should a change to a material's composition trigger a new hazard assessment?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Facts follow the inquiry record as reported by Kast (1925 to 1926), BASF and the FFI reassessment. Inquiry page references are still to confirm.",
+  "src": [
+   [
+    "Bavarian Parliamentary Inquiry Commission Report on the Oppau Explosion, 1921-1922",
+    "1922",
+    "",
+    "A"
+   ],
+   [
+    "Reichstag Inquiry Records on the Oppau Catastrophe, 1921",
+    "1921",
+    "",
+    "A"
+   ],
+   [
+    "US Bureau of Mines / Chemical Warfare Service technical summary notes on the Oppau explosion, 1922",
+    "1922",
+    "",
+    "B"
+   ],
+   [
+    "Kast, H., Die Explosion in Oppau am 21. September 1921, Zeitschrift fur das gesamte Schiess- und Sprengstoffwesen, 1925-1926",
+    "1926",
+    "",
+    "C"
+   ],
+   [
+    "BASF corporate history, The Oppau explosion of 1921",
+    "2021",
+    "https://www.basf.com/global/en/who-we-are/history/Oppau1921",
+    "B"
+   ],
+   [
+    "Norwegian Defence Research Establishment (FFI), A factual clarification and chemical-technical reassessment of the 1921 Oppau explosion disaster",
+    "1921",
+    "https://kudos.dfo.no/documents/52306/files/34756.pdf",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "21 September 1921, approximately 07:32 local time",
+    "Bavarian Inquiry Report",
+    "A"
+   ],
+   [
+    "Location",
+    "BASF Oppau plant, Ludwigshafen, Germany",
+    "Bavarian Inquiry Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Badische Anilin- und Soda-Fabrik (BASF)",
+    "Reichstag Records",
+    "A"
+   ],
+   [
+    "Stored Material",
+    "4,500 tonnes of 50:50 ammonium sulfate and ammonium nitrate fertilizer in Silo 110",
+    "Bavarian Inquiry Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "507 to 561 killed (figures differ by source); about 1,900 injured; a crater roughly 90 to 96 m wide, 125 to 165 m long and 19 m deep; about 700 nearby houses destroyed",
+    "Bavarian Inquiry Report",
+    "A"
+   ]
+  ],
+  "tech": "Silo 110 contained 4,500 tonnes of an ammonium sulfate and ammonium nitrate mixture that had hardened into a dense cake. BASF routinely used blasting cartridges to break up caked fertilizer, relying on testing that indicated 50:50 mixtures were non-explosive. A recent manufacturing modification replaced wet crystallization with spray drying to speed output. Spray drying created localized pockets of lower density and higher ammonium nitrate concentration. When workers fired blasting charges to break the cake, a pocket detonated, propagating through roughly 450 tonnes of material.",
+  "why": "Plant managers relied on approximately 20,000 prior blasting operations without incident to justify blasting caked fertilizer. They did not recognise that modifying the drying process altered the physical properties and detonation sensitivity of the stored mass. Storing thousands of tonnes of chemically reactive compound beside worker communities created catastrophic vulnerability.",
+  "bow": {
+   "threats": [
+    "Explosive blasting charges used to break caked fertilizer",
+    "Variations in chemical composition"
+   ],
+   "prev": [
+    [
+     "Prohibition of high-explosive blasting in chemical storage",
+     "missing"
+    ],
+    [
+     "Strict batch composition verification",
+     "failed"
+    ],
+    [
+     "Maintenance of uniform moisture content",
+     "failed"
+    ]
+   ],
+   "top": "Detonation of bulk fertilizer stockpile in Silo 110",
+   "rec": [
+    [
+     "Reinforced bunker compartmentalisation",
+     "failed"
+    ],
+    [
+     "Buffer separation between chemical silo and residential housing",
+     "failed"
+    ],
+    [
+     "Blast wave deflection bunds",
+     "missing"
+    ]
+   ],
+   "cons": [
+    "Over 500 fatalities",
+    "Destruction of Oppau",
+    "Creation of a massive explosion crater"
+   ],
+   "hazard": "Bulk stockpiles of ammonium nitrate mixtures"
+  },
+  "finds": [
+   [
+    "A spray drying process introduced in early 1921 produced a porous, less uniform salt, with snow-like pockets richer in nitrate",
+    "BASF history; Kast investigation"
+   ],
+   [
+    "Blasting charges initiated detonation in regions with localized ammonium nitrate enrichment",
+    "Bavarian Inquiry Report"
+   ],
+   [
+    "Historical operational success was mistakenly interpreted as technical proof of absolute safety",
+    "Bavarian Inquiry Report"
+   ]
+  ],
+  "nrec": "The Reichstag and Bavarian inquiries made findings rather than a numbered list of recommendations. Their records are still to confirm.",
+  "changed": [
+   [
+    "BASF stopped making ammonium sulphate nitrate fertiliser and did not resume until 1940, using a modified process",
+    ""
+   ],
+   [
+    "Blasting to loosen caked ammonium nitrate mixtures was abandoned (the exact national rule is still to confirm)",
+    ""
+   ],
+   [
+    "The explosive properties of ammonium nitrate mixtures became a standing subject of research and storage limits",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazop",
+    "Would have examined the deviation of composition heterogeneity resulting from the spray-drying process modification.",
+    "Detailed Design"
+   ],
+   [
+    "term-pha",
+    "Would have flagged blasting charges in chemical storage warehouses as an unacceptable hazard.",
+    "Concept"
+   ],
+   [
+    "term-fmea",
+    "Would have analysed failure modes where non-uniform crystallization produced localized explosive concentrations.",
+    "Operations"
+   ]
+  ],
+  "defl": "A track record of repeated operations without accident does not guarantee safety when underlying process conditions change.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you manage changes in operational processes when teams point to thousands of successful prior operations as proof of safety?",
+  "contested": [
+   "Casualty figures differ by source, from 507 (the figure used by Kast and by EU accident studies) to 561.",
+   "The technical debate on whether detonation began in spray-dried material pockets or due to a higher-energy blasting cap."
+  ],
+  "essay": {
+   "q": "Analyse how the Oppau explosion illustrates the failure of empirical operational history to substitute for rigorous process hazard analysis.",
+   "guide": [
+    "Explain the reliance on roughly 20,000 successful blasting shots",
+    "Identify the role of the spray-drying process change in altering mixture sensitivity",
+    "Apply Vaughan's normalisation of deviance to routine blasting practices"
+   ]
+  },
+  "cx": [
+   "theory-safety-ii"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "Why did BASF plant workers routinely use explosives inside Silo 110?",
+   [
+    "To break up fertilizer salt mixtures that had caked into a solid rock-like mass",
+    "To clear clogged slurry pipelines leading to the crystallization basins",
+    "To test the chemical stability of finished fertilizer batches before packaging",
+    "To excavate new underground storage chambers beneath the factory foundations"
+   ],
+   "Hygroscopic fertilizer salts set into hard masses that manual labor could not easily break, prompting the use of blasting charges.",
+   [
+    "case-oppau"
+   ]
+  ],
+  [
+   "Cases",
+   "What operational change prior to the disaster altered the material's sensitivity?",
+   [
+    "Transitioning from wet crystallization to spray drying to accelerate output",
+    "Adding organic petroleum stabilizers to improve long-term storage shelf life",
+    "Replacing ammonium sulfate with pure potassium nitrate in the blend",
+    "Heating the storage warehouse with open steam coils to prevent freezing"
+   ],
+   "Spray drying produced pockets of lower density and non-uniform chemical distribution that made localized areas detonable.",
+   [
+    "case-oppau"
+   ]
+  ],
+  [
+   "Cases",
+   "Approximately how much of the stored fertilizer stockpile detonated?",
+   [
+    "Roughly 450 tonnes out of the 4,500 tonnes stored in the silo",
+    "The entire 4,500 tonnes detonated simultaneously in one blast",
+    "Less than 10 tonnes detonated while the rest caught fire",
+    "Exactly half the stockpile detonated leaving the other silo undamaged"
+   ],
+   "Official investigations calculated that approximately 10 percent of the material detonated, while the remaining mass dispersed.",
+   [
+    "case-oppau"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did plant management believe blasting the mixture was entirely safe?",
+   [
+    "Around 20,000 previous blasting operations had occurred without an explosion",
+    "Imperial German mining authorities had issued a formal safety exemption",
+    "Laboratory tests indicated ammonium nitrate was completely inert to shock",
+    "The blasting cartridges contained non-explosive compressed carbon dioxide"
+   ],
+   "Extensive accident-free operational history convinced management that a 50:50 mixture could not be initiated by small blasting charges.",
+   [
+    "case-oppau"
+   ]
+  ],
+  [
+   "Cases",
+   "How did BASF respond to the Oppau explosion in its fertiliser production?",
+   [
+    "It stopped making ammonium sulphate nitrate and resumed only in 1940 with a modified process",
+    "It moved all fertiliser production to the United States",
+    "It switched to blasting with larger, more powerful charges",
+    "It continued production unchanged once the silo was rebuilt"
+   ],
+   "BASF ended production of the mixed salt after the explosion and only restarted in 1940 with a modified process, according to its own company history.",
+   [
+    "case-oppau"
+   ]
+  ]
  ]
 }

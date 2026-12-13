@@ -16,37 +16,54 @@
   [
    "Days before",
    "An underground fire is being fought in one seam while work continues elsewhere.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "10 March 1906",
    "A coal dust explosion spreads through the workings.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Following days",
    "German rescue teams with breathing apparatus help in the search.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "30 March 1906",
    "Thirteen survivors emerge after 20 days underground.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normal-accidents",
-   "Coal dust turned a local ignition into a mine-wide explosion, a tightly coupled chain."
+   "The extensive physical interconnection of four pit networks created tight coupling that allowed localized failure to destroy the entire complex."
+  ],
+  [
+   "theory-turner",
+   "Management operated under a rigid preconception that coal dust alone could not explode, ignoring evidence from smaller precursors."
   ],
   [
    "theory-swiss-cheese",
-   "Fire management, dust control and rescue capability all failed."
+   "An active fire, open flame lamps, dusty haulage ways, and interconnected shafts aligned to produce catastrophe."
+  ],
+  [
+   "theory-hro",
+   "HRO theory requires deep deference to technical frontline expertise, but mine management prioritized rapid coal extraction and dismissed miner warnings about fire spread."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-eta"
+  "term-eta",
+  "term-zha"
  ],
  "terms": [
   "term-hazard",
@@ -58,5 +75,244 @@
   "Why does continuing work near a known underground fire raise the risk so sharply?",
   "How does coal dust change the severity of an ignition?",
   "Why are trained rescue teams a recovery barrier, not a prevention barrier?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Facts follow the British Home Office report by Cunynghame and Atkinson (1906) and French accounts. The French Corps des Mines folios are still to confirm.",
+  "src": [
+   [
+    "French Ministry of Public Works / Corps des Mines Official Inquiry Report on the Courrieres Mine Disaster, 1906",
+    "1906",
+    "",
+    "A"
+   ],
+   [
+    "Report to the Secretary of State for the Home Department by H. Cunynghame and W. N. Atkinson on the mining disaster at Courrieres, Pas de Calais, France, on 10th March 1906 (presented 1906; command paper number to confirm)",
+    "1906",
+    "",
+    "A"
+   ],
+   [
+    "Neville, R. G., The Courrieres Colliery Disaster, 1906, Journal of Contemporary History, 1978",
+    "1978",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "10 March 1906, approximately 06:30 local time",
+    "Cunynghame and Atkinson report",
+    "A"
+   ],
+   [
+    "Location",
+    "Courrieres coal mines near Lens, Pas-de-Calais, France",
+    "Cunynghame and Atkinson report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Compagnie des mines de houille de Courrieres",
+    "Corps des Mines Report",
+    "A"
+   ],
+   [
+    "Interconnected Workings",
+    "Four pits (Pits 2, 3, 4/11, and 10) connected underground across extensive galleries",
+    "Cunynghame and Atkinson report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "1,099 miners killed; 13 survivors rescued after 20 days and 1 survivor after 25 days",
+    "Cunynghame and Atkinson report",
+    "A"
+   ]
+  ],
+  "tech": "An underground fire had been sealed off in Pit 3 on 6 March. On the morning of 10 March, an ignition event, attributed to an open flame miner lamp or an unconfined explosive shot, disturbed and ignited fine coal dust. The coal-dust explosion propagated through more than 100 kilometers of dry, interconnected haulage galleries linking Pits 2, 3, 4/11, and 10. The flame front and pressure wave caused massive physical destruction, while suffocating carbon monoxide afterdamp spread through the ventilation circuits, killing the vast majority of miners.",
+  "why": "Contemporary engineering consensus held that coal dust alone could not propagate an explosion without significant methane gas. The four pits had been interconnected to ease ventilation and haulage without installing explosion barriers. Open-flame lamps and conventional explosives were permitted because the mine was classed as non-gassy. Rescue operations were abandoned prematurely while miners remained alive underground.",
+  "bow": {
+   "threats": [
+    "Open-flame miners lamps",
+    "Blasting shot firing",
+    "Sealed underground fire breakout"
+   ],
+   "prev": [
+    [
+     "Safety lamps in dusty workings",
+     "missing"
+    ],
+    [
+     "Stone dusting and roadway wetting",
+     "missing"
+    ],
+    [
+     "Isolation stoppings between interconnected shafts",
+     "missing"
+    ]
+   ],
+   "top": "Ignition and propagation of a widespread coal-dust explosion",
+   "rec": [
+    [
+     "Underground explosion barriers",
+     "missing"
+    ],
+    [
+     "Self-contained breathing apparatus for rescue teams",
+     "failed"
+    ],
+    [
+     "Sustained post-disaster search and ventilation recovery",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "1,099 fatalities",
+    "Extensive underground gallery destruction",
+    "Severe social unrest"
+   ],
+   "hazard": "Accumulations of combustible coal dust in underground workings"
+  },
+  "finds": [
+   [
+    "The explosion was a coal dust explosion, with no evidence that firedamp (methane) was present",
+    "Cunynghame and Atkinson report"
+   ],
+   [
+    "Connecting multiple mine pits without explosion barriers allowed the explosion to engulf all four workings",
+    "Cunynghame and Atkinson report"
+   ],
+   [
+    "Rescuers lacked modern breathing equipment, which delayed exploration and rescue",
+    "Cunynghame and Atkinson report"
+   ]
+  ],
+  "nrec": "The British report recommended watering to stop coal dust spreading an explosion. Other recommendations are still to confirm.",
+  "changed": [
+   [
+    "European mining regulations made stone-dusting and water barriers mandatory to prevent coal-dust propagation",
+    ""
+   ],
+   [
+    "Centralized mine rescue stations equipped with self-contained breathing apparatus were established in France and the UK",
+    ""
+   ],
+   [
+    "Safety lamps and controls on shot firing in dusty mines were debated in the UK Parliament after the report (resulting rules still to confirm)",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-zha",
+    "Would have highlighted that linking four pit galleries compromised independent ventilation zones and created common-mode vulnerability.",
+    "Detailed Design"
+   ],
+   [
+    "term-hazid",
+    "Would have identified coal-dust accumulations along main haulage roads as a catastrophic hazard.",
+    "Operations"
+   ],
+   [
+    "term-eta",
+    "Would have mapped how the absence of explosion barriers led from a local ignition to total mine engulfment.",
+    "Concept"
+   ]
+  ],
+  "defl": "Do not interconnect independent operating systems without passive isolation barriers to prevent cascading failures.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you convince leadership to implement barriers against hazards that contemporary industry dogma claims are physically impossible?",
+  "contested": [
+   "The specific ignition trigger between an open-flame naked lamp, an unconfined blasting shot, or breakthrough from the sealed Pit 3 fire.",
+   "Severe public and labor controversy regarding the company decision to halt rescue efforts after three days, highlighted by survivors walking out weeks later."
+  ],
+  "essay": {
+   "q": "Discuss how the Courrieres disaster transformed the scientific understanding of coal-dust explosibility and mine compartmentalisation.",
+   "guide": [
+    "Outline the prevailing 1906 scientific belief regarding methane and coal dust",
+    "Explain the role of underground pit interconnections in propagating the blast wave",
+    "Detail the technological reforms that followed in rescue equipment and stone dusting"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What scientific misconception among contemporary engineers contributed to the scale of the Courrieres disaster?",
+   [
+    "Belief that coal dust could not explode without significant quantities of methane",
+    "Assumption that carbon monoxide afterdamp could be neutralized by spraying water",
+    "Belief that ventilation fans should always be reversed immediately during an explosion",
+    "Conviction that brick stopping walls were immune to physical shockwaves"
+   ],
+   "Many engineers believed coal dust was inert without firedamp gas, so dust suppression was neglected.",
+   [
+    "case-courrieres"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the explosion propagate across four distinct mine pits?",
+   [
+    "Pits were interconnected underground without isolation or explosion barriers",
+    "The surface coal sorting plant detonated and collapsed into all four shafts",
+    "High-voltage electrical power lines arced between the four headframes",
+    "Natural gas migrated simultaneously through an overlying shared geological fault"
+   ],
+   "Extensive underground roadways linked Pits 2, 3, 4/11, and 10, allowing the shock and dust cloud to spread unhindered.",
+   [
+    "case-courrieres"
+   ]
+  ],
+  [
+   "Cases",
+   "What occurred twenty days after the explosion that created intense public outcry?",
+   [
+    "A group of 13 surviving miners found their own way to the surface",
+    "A second major explosion destroyed the surface rescue headquarters",
+    "An underground lake flooded the workings and submerged the remaining coal seams",
+    "French military forces took over executive control of the mining company"
+   ],
+   "Thirteen miners survived in trapped pockets and emerged weeks after company officials had abandoned life rescue efforts.",
+   [
+    "case-courrieres"
+   ]
+  ],
+  [
+   "Cases",
+   "What breathing equipment innovation was introduced to mine rescue following Courrieres?",
+   [
+    "Self-contained breathing apparatus using compressed oxygen cylinders",
+    "Wet cloth masks dipped in dilute vinegar solutions",
+    "Bellows-powered surface air hoses made of reinforced leather",
+    "Canister respirators containing activated charcoal pellets"
+   ],
+   "The arrival of German rescue teams equipped with early self-contained breathing sets demonstrated the necessity of modern respiratory apparatus.",
+   [
+    "case-courrieres"
+   ]
+  ],
+  [
+   "Cases",
+   "What mitigation method became standard in European coal mines to arrest dust explosions?",
+   [
+    "Stone dusting to dilute combustible coal dust with non-flammable inert powder",
+    "Continuous pumping of carbon dioxide into active working faces",
+    "Lining all underground timber supports with fireproof sheet metal",
+    "Evacuating all personnel whenever haulage dust levels rose above zero"
+   ],
+   "Spreading non-combustible stone dust prevents coal dust from propagating a flame front.",
+   [
+    "case-courrieres"
+   ]
+  ]
  ]
 }

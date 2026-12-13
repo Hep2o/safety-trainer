@@ -12,7 +12,7 @@ Everything imported is marked to_verify until Claude has checked it. The report 
 names it could not match to a theory or method, and every 'Could not confirm' line,
 which becomes the verification to-do list.
 """
-import json, os, re, sys, glob
+import unicodedata, json, os, re, sys, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 THEORY = {"normalisation of deviance": "theory-normalisation", "migration to the boundary": "theory-rasmussen",
@@ -22,8 +22,8 @@ THEORY = {"normalisation of deviance": "theory-normalisation", "migration to the
           "heinrich": "theory-heinrich", "domino": "theory-heinrich", "man-made": "theory-turner", "turner": "theory-turner"}
 METHOD = [("task analysis", "term-task-analysis"), ("human factors", "term-hfi"), ("hfi", "term-hfi"), ("hazard log", "term-hazard-log"),
           ("fracas", "term-fracas"), ("independent safety", "term-isa"), ("isa", "term-isa"), ("hazop", "term-hazop"),
-          ("fmea", "term-fmea"), ("failure modes", "term-fmea"), ("zonal", "term-zha"), ("event tree", "term-eta"), ("fault tree", "term-fta"),
-          ("hazid", "term-hazid"), ("safety management system", "term-sms"), ("stpa", "term-stpa"), ("system-theoretic", "term-stpa"),
+          ("fmea", "term-fmea"), ("failure modes", "term-fmea"), ("zonal", "term-zha"), ("event tree", "term-eta"), ("eta", "term-eta"), ("fault tree", "term-fta"),
+          ("hazid", "term-hazid"), ("safety management system", "term-sms"), ("sms", "term-sms"), ("stpa", "term-stpa"), ("system-theoretic", "term-stpa"),
           ("lopa", "term-lopa"), ("bow", "term-bow-tie"), ("pha", "term-pha")]
 
 def theory_id(name):
@@ -207,12 +207,19 @@ def sections18(md):
         out[title] = p
     return out
 
+def _fold(s):                                # lower case without accents, so Courrieres matches Courrières
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+
 def match_case(title, cases):
-    t = re.sub(r",\s*\d{4}.*$", "", title).lower()
-    for p, c in cases:                      # a case's short name inside the brief title wins
-        if re.search(r"\b" + re.escape(c["short"].lower()) + r"\b", t): return p, c
-    for p, c in cases:
-        if c["title"].lower() in t or t in c["title"].lower(): return p, c
+    yr = re.findall(r"\b(1[6-9]\d\d|20\d\d)\b", title)
+    t = _fold(re.sub(r",\s*\d{4}.*$", "", title))
+    same = [pc for pc in cases if yr and str(pc[1].get("year")) == yr[-1]]
+    for pool in (same, cases):              # cases from the brief's year first (Texas City 1947 against 2005)
+        for p, c in pool:                   # a case's short name inside the brief title wins
+            if re.search(r"\b" + re.escape(_fold(c["short"])) + r"\b", t): return p, c
+        for p, c in pool:
+            ct = re.sub(r",?\s*\d{4}$", "", _fold(c["title"]))
+            if ct in t or t in ct: return p, c
 
 def main():
     md = open(sys.argv[1], encoding="utf-8").read(); write = "--write" in sys.argv

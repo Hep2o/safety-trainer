@@ -16,32 +16,48 @@
   [
    "6 December 1907",
    "Explosions rip through mines 6 and 8.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "December 1907",
    "December becomes the deadliest month in US mining history, with several other disasters.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1910",
    "The US Bureau of Mines is created to research mine safety.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
-   "theory-swiss-cheese",
-   "Ventilation, ignition control and dust management all failed together."
+   "theory-heinrich",
+   "A sequence of unsafe mechanical conditions and electrical hazards directly produced a chain reaction of catastrophic failures."
   ],
   [
-   "theory-heinrich",
-   "An era when accidents were widely blamed on individual miners."
+   "theory-rasmussen",
+   "Intense commercial pressure for high-volume coal extraction pushed operating margins past safe dust and electrical boundaries."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Inadequate dust control, open trolley lines, black powder blasting, and uncompartmentalised shafts aligned simultaneously."
+  ],
+  [
+   "theory-stamp",
+   "Monongah reveals an absence of hierarchical safety feedback loops at federal and state levels rather than a failure of individual components, demonstrating the need for institutional regulatory enforcement."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-fta"
+  "term-fta",
+  "term-zha",
+  "term-sms"
  ],
  "terms": [
   "term-hazard",
@@ -52,5 +68,248 @@
  "q": [
   "Why did incomplete records of who was underground matter?",
   "What does Monongah show about connected systems spreading harm?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Facts follow the West Virginia Department of Mines report, the Federal Geological Survey investigation and MSHA historical records. Page references are still to confirm.",
+  "src": [
+   [
+    "West Virginia Department of Mines Annual Report / Official Investigation into the Monongah Mines No. 6 and No. 8 Explosion, 1907-1908",
+    "1908",
+    "",
+    "A"
+   ],
+   [
+    "US Geological Survey (Technologic Branch) Bulletin / Report on Coal-Mine Accidents, 1908",
+    "1908",
+    "",
+    "A"
+   ],
+   [
+    "US Bureau of Mines historical summary on the Monongah disaster and creation of the Bureau of Mines (1910), MSHA / CDC NIOSH historical records",
+    "1910",
+    "",
+    "B"
+   ],
+   [
+    "McAteer, J. D., Monongah: The Tragic Story of the 1907 Monongah Mine Disaster, West Virginia University Press, 2007",
+    "2007",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "6 December 1907, approximately 10:28 local time",
+    "WV Dept of Mines Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Fairmont Coal Company Mines No. 6 and No. 8, Monongah, Marion County, West Virginia, USA",
+    "WV Dept of Mines Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Fairmont Coal Company",
+    "WV Dept of Mines Report",
+    "A"
+   ],
+   [
+    "Interconnected Workings",
+    "Underground entries and ventilation headings physically connecting Mine No. 6 and Mine No. 8",
+    "WV Dept of Mines Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "362 officially recorded deaths (some sources give 361); the true toll is thought to be higher because unrecorded helpers went underground",
+    "USGS Report",
+    "B"
+   ]
+  ],
+  "tech": "A massive explosion ripped through the interconnected underground workings of Fairmont Coal Company Mines No. 6 and No. 8 at 10:28 AM. The disaster was likely initiated either by a runaway trip of loaded coal cars that severed electric trolley wires and created an intense electric arc in a dusty heading, or by a blown-out black powder shot firing into coal dust. The shockwave dispersed fine bituminous coal dust, propagating a massive explosion throughout both interconnected mines, destroying ventilation equipment and filling the workings with lethal afterdamp.",
+  "why": "Rapid industrial coal production operated without federal safety regulations, relying on uninsulated direct-current trolley wires and black powder blasting in dry, dusty mine environments. The physical interconnection of Mines No. 6 and No. 8 allowed an explosion in one mine to destroy both. Casual employment practices meant managers did not even maintain an accurate record of who was underground.",
+  "bow": {
+   "threats": [
+    "Runaway coal cars arcing electrical wires",
+    "Blown-out black powder blasting shots"
+   ],
+   "prev": [
+    [
+     "Mechanical runaway car derails and drags",
+     "failed"
+    ],
+    [
+     "Permissible explosives standards",
+     "missing"
+    ],
+    [
+     "Dust suppression by watering or stone dusting",
+     "missing"
+    ]
+   ],
+   "top": "Ignition and propagation of a violent coal-dust explosion across interconnected mines",
+   "rec": [
+    [
+     "Explosion barriers between interconnected mines",
+     "missing"
+    ],
+    [
+     "Explosion-proof ventilation fan installations",
+     "failed"
+    ],
+    [
+     "Self-contained self-rescuers for miners",
+     "missing"
+    ]
+   ],
+   "cons": [
+    "Between 362 and 500+ miners killed",
+    "Destruction of mine surface and underground infrastructure"
+   ],
+   "hazard": "Combustible coal dust and methane in underground coal headings"
+  },
+  "finds": [
+   [
+    "Dry bituminous coal dust propagated the explosion throughout both mines",
+    "WV Dept of Mines Report"
+   ],
+   [
+    "No official cause was determined; theories included an electrical spark from torn trolley wires, an open flame lamp and a blown out shot",
+    "USGS Report"
+   ],
+   [
+    "The physical interconnection between Mine No. 6 and Mine No. 8 permitted common-mode destruction",
+    "WV Dept of Mines Report"
+   ]
+  ],
+  "nrec": "No single official cause was found, so the investigations made general findings. The Federal Geological Survey work fed into the Bureau of Mines, created in 1910.",
+  "changed": [
+   [
+    "The US Congress established the US Bureau of Mines in 1910 to conduct safety research and test permissible explosives",
+    ""
+   ],
+   [
+    "Checks on who was underground and stricter control of electrical equipment and explosives followed in state law (details still to confirm)",
+    ""
+   ],
+   [
+    "State mining codes mandated regular roadway watering and stone-dust applications",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Would have recognized that connecting two large production mines created an unmitigated common-mode disaster hazard.",
+    "Concept"
+   ],
+   [
+    "term-zha",
+    "Would have highlighted that uninsulated electric trolley cables running alongside coal haulage created severe ignition zones.",
+    "Detailed Design"
+   ],
+   [
+    "term-sms",
+    "Would have enforced mandatory miner tracking rosters and prohibited black powder blasting during active shifts.",
+    "Operations"
+   ]
+  ],
+  "defl": "A safety management system must maintain an accurate accountability of personnel inside high-hazard environments at all times.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you ensure accountability and risk assessment when managing contract or informal personnel in safety-critical spaces?",
+  "contested": [
+   "The true death toll is contested between the official record of 362 and estimates exceeding 500 due to undocumented immigrant helpers.",
+   "The technical debate over whether ignition initiated from runaway car electrical arcing or a blown-out blasting shot."
+  ],
+  "essay": {
+   "q": "Explain how the Monongah disaster catalyzed the creation of federal mining safety oversight and the US Bureau of Mines.",
+   "guide": [
+    "Identify the conditions of rapid industrialisation and unregulated production in 1907",
+    "Describe how coal dust and uninsulated electric traction combined to create catastrophic risk",
+    "Detail the establishment and mandate of the US Bureau of Mines in 1910"
+   ]
+  },
+  "cx": [
+   "theory-stamp"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What federal regulatory body was established in 1910 largely in response to the Monongah disaster?",
+   [
+    "The United States Bureau of Mines",
+    "The Occupational Safety and Health Administration",
+    "The Federal Coal Mine Health and Safety Board",
+    "The Chemical Safety and Hazard Investigation Board"
+   ],
+   "Congress created the US Bureau of Mines in 1910 to conduct scientific investigations and establish permissible mining standards.",
+   [
+    "case-monongah"
+   ]
+  ],
+  [
+   "Cases",
+   "Why is the true death toll of the Monongah disaster believed to be higher than the official tally of 362?",
+   [
+    "Many immigrant miners took unrecorded family members and children into the mine to assist",
+    "Surface warehouse workers were excluded from official industrial casualty lists",
+    "Rescuers intentionally concealed bodies to protect local company liability",
+    "The state mining inspector died before completing the county death ledger"
+   ],
+   "Casual employment and tonnage rates led miners to bring unlisted family members underground.",
+   [
+    "case-monongah"
+   ]
+  ],
+  [
+   "Cases",
+   "Which two mines were simultaneously destroyed in the explosion?",
+   [
+    "Fairmont Coal Company Mines No. 6 and No. 8",
+    "West Virginia Consolidation Pits No. 1 and No. 2",
+    "Monongahela River Drift Mines A and B",
+    "Marion County Deep Colliery Pits 4 and 5"
+   ],
+   "Mine No. 6 and Mine No. 8 were connected underground, allowing the blast wave to sweep through both complexes.",
+   [
+    "case-monongah"
+   ]
+  ],
+  [
+   "Cases",
+   "Which event in the minutes before the explosion is one of the leading theories for how it started?",
+   [
+    "Runaway trip of loaded coal cars severing electric trolley cables",
+    "Rupture of a steam locomotive boiler inside the main haulage entry",
+    "Collapse of the wooden surface headframe onto the main downcast shaft",
+    "Friction spark from an emergency mechanical elevator braking shoe"
+   ],
+   "A runaway trip of loaded cars ran back into the mine and may have torn down electric cables. No official cause was ever determined.",
+   [
+    "case-monongah"
+   ]
+  ],
+  [
+   "Cases",
+   "What technological explosive reform resulted from federal investigation of the disaster?",
+   [
+    "Adoption of tested permissible explosives instead of black powder",
+    "Complete elimination of all blasting across underground coal extraction",
+    "Use of liquid nitrogen fracturing cartridges instead of chemical shots",
+    "Mandating manual pick-axe extraction for all coal seams under dry covers"
+   ],
+   "The Bureau of Mines tested and certified permissible explosives designed to prevent ignition of coal dust.",
+   [
+    "case-monongah"
+   ]
+  ]
  ]
 }

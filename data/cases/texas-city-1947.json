@@ -16,32 +16,48 @@
   [
    "16 April 1947, morning",
    "Fire breaks out in Grandcamp's hold. Steam is used to try to put it out.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "09:12",
    "The cargo explodes, setting the port and nearby plants alight.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "17 April 1947",
    "A second ship carrying ammonium nitrate explodes.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normal-accidents",
-   "Port, ships and chemical plants were tightly coupled, spreading the disaster."
+   "The tight coupling between ship cargo, chemical processing plants, and oil storage made catastrophic escalation unavoidable once detonation occurred."
   ],
   [
-   "theory-normalisation",
-   "The cargo was treated as ordinary fertiliser rather than an explosive."
+   "theory-drift",
+   "Post-war shipping operations treated hazardous military munitions plant outputs as harmless farm fertilizer across thousands of tons."
+  ],
+  [
+   "theory-turner",
+   "Warnings regarding ammonium nitrate explosive hazards during prior decades were overlooked during post-war agricultural distribution."
+  ],
+  [
+   "theory-hro",
+   "HRO principles require sensitivity to operations and preoccupation with failure, but port loading operations operated with casual administrative assumptions and no real-time technical oversight."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-eta"
+  "term-eta",
+  "term-zha",
+  "term-bow-tie"
  ],
  "terms": [
   "term-hazard",
@@ -52,5 +68,256 @@
  "q": [
   "Why did crowds near the burning ship add to the death toll?",
   "Why should dangerous cargo be kept away from other major hazards?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Facts follow the NBFU fire report, the US Coast Guard Board of Investigation and Dalehite v. United States. Paragraph references are still to confirm.",
+  "src": [
+   [
+    "Fire Prevention and Engineering Bureau of Texas and National Board of Fire Underwriters, Texas City, Texas, Disaster, April 16, 17, 1947, 1947",
+    "1947",
+    "",
+    "A"
+   ],
+   [
+    "US Coast Guard, Record of Proceedings of Board of Investigation inquiring into losses by fires and explosions of the French steamship Grandcamp and US steamships Highflyer and Wilson B. Keene at Texas City, 16 and 17 April 1947",
+    "1947",
+    "",
+    "A"
+   ],
+   [
+    "Dalehite v. United States, 346 U.S. 15, Supreme Court of the United States, 1953",
+    "1953",
+    "",
+    "A"
+   ],
+   [
+    "US Bureau of Mines Report of Investigations 4245, Investigation of Explosion at Texas City, Texas, April 16, 1947, 1948",
+    "1948",
+    "",
+    "B"
+   ],
+   [
+    "Stephens, H. W., The Texas City Disaster, 1947, University of Texas Press, 1997",
+    "1997",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "16 April 1947, followed by SS High Flyer explosion early 17 April 1947",
+    "NBFU report",
+    "A"
+   ],
+   [
+    "Location",
+    "Port of Texas City, Galveston Bay, Texas, USA",
+    "NBFU report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "French Line / Compagnie Generale Transatlantique; Lykes Bros. Steamship Co.; Monsanto Chemical Company; US Army Ordnance Corps",
+    "Dalehite v. United States",
+    "A"
+   ],
+   [
+    "Cargo and Hazard",
+    "Fertiliser grade ammonium nitrate (FGAN) coated with wax, about 2,300 short tons on SS Grandcamp; SS High Flyer carried about 960 short tons of ammonium nitrate plus sulphur",
+    "US Coast Guard Board of Investigation record",
+    "A"
+   ],
+   [
+    "Consequences",
+    "At least 576 killed, with 581 the figure most often given; 27 of the 28 Texas City volunteer firefighters killed; thousands injured (often given as about 5,000)",
+    "NBFU report",
+    "A"
+   ]
+  ],
+  "tech": "A fire started in Hold 4 of the SS Grandcamp, loaded with bagged ammonium nitrate fertilizer coated with petroleum wax to prevent caking. The crew battened down hatches and injected steam to smother the fire rather than applying large volumes of water. The confined steam raised temperatures and accelerated decomposition. Pressure built until the ship detonated violently at 09:12, destroying the dock area and igniting Monsanto chemical facilities and oil storage tanks. Fires spread to the nearby SS High Flyer, which also detonated 16 hours later.",
+  "why": "Wax-coated ammonium nitrate was handled as ordinary commercial fertilizer without adequate explosive hazard warnings. Smoking rules in cargo holds were poorly enforced. When fire broke out, ship officers attempted steam smothering, a procedure effective for combustible solids but disastrous for chemical oxidisers containing their own oxygen supply.",
+  "bow": {
+   "threats": [
+    "Discarded smoking materials in cargo hold",
+    "Chemical self-heating in warm stowage"
+   ],
+   "prev": [
+    [
+     "Cargo hold smoking prohibition",
+     "failed"
+    ],
+    [
+     "Inert organic coating selection",
+     "missing"
+    ],
+    [
+     "Hazard labelling and stevedore briefing",
+     "missing"
+    ]
+   ],
+   "top": "Uncontrolled thermal runaway and detonation of ammonium nitrate in cargo hold",
+   "rec": [
+    [
+     "Water flooding of burning hold",
+     "missing"
+    ],
+    [
+     "Evacuation of dockside spectators and firefighters",
+     "failed"
+    ],
+    [
+     "Separation distance between moored ammunition and cargo vessels",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "Over 560 deaths",
+    "Total destruction of port facilities",
+    "Sympathetic detonation of SS High Flyer"
+   ],
+   "hazard": "Bulk ammonium nitrate fertilizer coated with combustible wax"
+  },
+  "finds": [
+   [
+    "Bagged fertilizer grade ammonium nitrate coated with wax was sensitive to fire and confinement",
+    "US Coast Guard report"
+   ],
+   [
+    "Steam smothering increased temperature and confinement instead of extinguishing the fire",
+    "NBFU report"
+   ],
+   [
+    "Spectators and responders were unaware of the catastrophic detonation hazard",
+    "NBFU report"
+   ]
+  ],
+  "nrec": "The US Coast Guard Board of Investigation and the NBFU report made findings on cargo handling and firefighting. Numbered recommendations are still to confirm.",
+  "changed": [
+   [
+    "Ammonium nitrate fertiliser was reclassified and handled as a hazardous cargo, with restrictions on stowage and on loading in congested ports (exact regulation to confirm)",
+    ""
+   ],
+   [
+    "The US Supreme Court Dalehite v. United States ruling established discretionary function immunity under the Federal Tort Claims Act",
+    ""
+   ],
+   [
+    "Port industrial facilities developed reciprocal mutual aid emergency coordination systems",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Would have highlighted that adding combustible wax to ammonium nitrate oxidisers creates a detonable composite mixture.",
+    "Concept"
+   ],
+   [
+    "term-zha",
+    "Would have shown that mooring two ammunition-scale fertilizer ships directly beside chemical and oil refineries created intolerable domino blast risks.",
+    "Operations"
+   ],
+   [
+    "term-bow-tie",
+    "Would have shown that steam smothering was an invalid barrier for self-oxidising chemical decomposition.",
+    "Detailed Design"
+   ]
+  ],
+  "defl": "Treat high-volume oxidisers with the same strict containment and fire prevention standards as high explosives.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you ensure that standard operating procedures for firefighting match the specific chemical properties of cargo?",
+  "contested": [
+   "The death toll: 576 to 581 are the usual figures, and the true number is thought to be higher because many itinerant dock workers were never identified.",
+   "Exact ignition origin in Hold 4 between discarded smoking materials or spontaneous internal reaction.",
+   "Legal dispute over federal governmental liability resolved by sovereign immunity in Dalehite v. United States."
+  ],
+  "essay": {
+   "q": "Using the Texas City disaster, evaluate how misidentifying an oxidiser as inert cargo defeated both preventive and mitigative barriers.",
+   "guide": [
+    "Identify the role of organic wax coatings in sensitising ammonium nitrate",
+    "Explain why steam smothering accelerated the decomposition reaction",
+    "Discuss how failure to warn led to catastrophic emergency response positioning"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "Why did the captain of the SS Grandcamp order steam injection into Hold 4 rather than using water hoses?",
+   [
+    "To avoid water damage to commercial cargo while attempting to smother the flames",
+    "Because port water pumps had failed due to low electrical supply",
+    "Because Coast Guard rules prohibited water on all maritime fertilizer fires",
+    "To wash chemical residue into the bilge tanks before opening hatch covers"
+   ],
+   "Ship officers sought to preserve the cargo by smothering the fire with steam, unaware that ammonium nitrate supplies its own oxygen.",
+   [
+    "case-texas-city-1947"
+   ]
+  ],
+  [
+   "Cases",
+   "What compound added to the ammonium nitrate significantly increased its explosive sensitivity?",
+   [
+    "Petroleum wax coating applied to prevent moisture absorption and caking",
+    "Granular calcium carbonate blended to neutralize acidic moisture",
+    "Finely ground sulfur powder added as an agricultural soil nutrient",
+    "Sodium chloride mixed to lower the critical crystallization temperature"
+   ],
+   "Paraffin and petrolatum wax coatings functioned as a fuel source that sensitized the oxidiser to detonation.",
+   [
+    "case-texas-city-1947"
+   ]
+  ],
+  [
+   "Cases",
+   "What secondary explosion occurred 16 hours after the Grandcamp blast?",
+   [
+    "Detonation of the SS High Flyer carrying ammonium nitrate and sulfur",
+    "Rupture of the municipal water storage tanks in central Texas City",
+    "Explosion of a railroad tank car train carrying compressed propane",
+    "Blast from an underground natural gas pipeline supply terminal"
+   ],
+   "The SS High Flyer caught fire from flying debris and detonated early the following morning.",
+   [
+    "case-texas-city-1947"
+   ]
+  ],
+  [
+   "Cases",
+   "What legal precedent emerged from Dalehite v. United States regarding federal liability?",
+   [
+    "The government was shielded by discretionary function immunity under the FTCA",
+    "Federal agencies were held strictly liable for chemical export packaging",
+    "Maritime shipping companies were granted full immunity from dockside damage",
+    "Sovereign immunity was entirely abolished for commercial harbor operations"
+   ],
+   "The Supreme Court ruled that government planning decisions regarding fertilizer manufacture fell within the discretionary function exception.",
+   [
+    "case-texas-city-1947"
+   ]
+  ],
+  [
+   "Cases",
+   "Why was the volunteer fire department wiped out during the response?",
+   [
+    "Responders and spectators were positioned immediately adjacent to the ship",
+    "Their firefighting gear caught fire from chemical residue on the wharf",
+    "An offshore wave capsized the emergency response vessels in the slip",
+    "Toxic gas incapacitated the crew before they could lay out water lines"
+   ],
+   "Firefighters and spectators gathered at the dock to fight and watch the fire, with no idea that the burning cargo could detonate. 27 of the 28 volunteer firefighters died.",
+   [
+    "case-texas-city-1947"
+   ]
+  ]
  ]
 }
