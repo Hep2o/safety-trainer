@@ -1,14 +1,31 @@
 /* Router, drawing, click handling, install prompt, offline cache and content loading. Loaded last. */
 const supify=h=>h.replace(/10([⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g,(m,x)=>"10<sup>"+x.split("").map(c=>UNSUP[c]).join("")+"</sup>");
 const route=()=>{const h=location.hash.slice(1);if(ALL[h])return h;return views[h]&&!["term","theoryd","case"].includes(h)?h:"home"};
+const NAV_TRACKS=[["ethics","Chartership & Ethics (UK-SPEC E)",""],["ethics","Ethics Focus: UK-SPEC E5","E5"],["sectors","Sectors",""],["hf","Human Factors",""],["ram","Barriers & RAM Explorer",""],["life","Lifecycle Assurance",""],["mgmt","Management & Exec Briefs",""]];
+function navHtml(nk){
+  const item=([v,l])=>{
+    const on=v==nk;
+    if(v=="tracks"){
+      return`<div class="nav-dd"><a href="#tracks" class="nav-dd-a${on?" on":""}"${on?' aria-current="page"':""}>Study Tracks <span class="caret" aria-hidden="true">▾</span></a><div class="nav-dd-menu" role="menu" aria-label="Study Tracks">${NAV_TRACKS.map(([t,lbl,e])=>`<button role="menuitem" data-go-track="${t}"${e?` data-go-e="${e}"`:""}>${esc(lbl)}</button>`).join("")}</div></div>`;
+    }
+    if(v=="tools"){
+      return`<div class="nav-dd nav-dd-r"><a href="#tools" class="nav-dd-a${on?" on":""}"${on?' aria-current="page"':""}>Tools<span class="nx">&nbsp;&amp; Labs</span> <span class="caret" aria-hidden="true">▾</span></a><div class="nav-dd-menu" role="menu" aria-label="Tools and Labs"><a role="menuitem" href="#tools">Tools &amp; Cheat Sheets</a><button role="menuitem" data-mode2="lab">Practice Lab (14 Areas)</button><button role="menuitem" data-labgo="area-14-bowtie-sandbox">Area 14: Bow-Tie Sandbox</button><button role="menuitem" data-go-compare>Compare Cases Matrix</button><button role="menuitem" data-mode2="calc">Calculations Drill</button><button role="menuitem" data-mode2="exam">Mock Exam</button><a role="menuitem" href="#timeline">Historical Timeline</a></div></div>`;
+    }
+    return`<a href="#${v}" class="${on?"on":""}"${on?' aria-current="page"':""}>${l}</a>`;
+  };
+  return V.map(item).join("");
+}
 function draw(){const r=route(),k=ALL[r]?.k,navk=k=="term"?"glossary":k=="theory"?"theory":k=="case"?"cases":r;
-const nk=NAVOF[navk]||navk;nav.innerHTML=V.map(([v,l])=>`<a href="#${v}" class="${v==nk?"on":""}"${v==nk?' aria-current="page"':""}>${l}</a>`).join("");document.getElementById("cpdb").classList.toggle("on",["progress","cpd","saved"].includes(r));statusDraw(r,k);
+const nk=NAVOF[navk]||navk;nav.innerHTML=navHtml(nk);syncUiMode();document.getElementById("cpdb").classList.toggle("on",["progress","cpd","saved"].includes(r));statusDraw(r,k);
 main.innerHTML=supify(k?views[k=="theory"?"theoryd":k](ALL[r].o):views[r]());retDraw(r);const hs=document.getElementById("hs");if(hs){const y=HSY==null?(hs.clientWidth<700?1900:1820):HSY;hs.scrollLeft=(y-1760)*PX;hs.addEventListener("scroll",()=>{HSY=hs.scrollLeft/PX+1760},{passive:true});let px=null,sl=0,mv=false;hs.addEventListener("pointerdown",e=>{if(e.pointerType!="mouse")return;px=e.clientX;sl=hs.scrollLeft;mv=false});hs.addEventListener("pointermove",e=>{if(px==null)return;const dx=e.clientX-px;if(Math.abs(dx)>5)mv=true;if(mv)hs.scrollLeft=sl-dx});["pointerup","pointerleave"].forEach(t=>hs.addEventListener(t,()=>{px=null}));hs.addEventListener("click",e=>{if(mv){e.stopPropagation();e.preventDefault();mv=false}},true);hs.addEventListener("keydown",e=>{if(e.key=="ArrowRight")hs.scrollLeft+=240;if(e.key=="ArrowLeft")hs.scrollLeft-=240})}
 const gi=document.getElementById("gq");if(gi&&gq){gi.focus();gi.setSelectionRange(gq.length,gq.length)}nudgeSync(r,k)}
 let LASTR="";window.addEventListener("hashchange",()=>{closeSheet();gway="plain";const r=route();if(r!=LASTR){CTAB=0;CEXP=false}LASTR=r;draw();window.scrollTo(0,0)});
 
 const answer=(ok,xp,kd)=>{const d=S.days[today()]||{n:0,c:0};d.n++;if(ok){d.c++;S.xp+=xp}S.days[today()]=d;cpdQ(ok,kd);save()};
 function click(e){const b=e.target.closest("button,a");if(!b)return;const d=b.dataset;
+if(b.hasAttribute("data-ui-mode")){setUiMode(getUiMode()==="disco"?"clean":"disco");draw();return}
+if(d.goTrack){TRS.tab=d.goTrack;TRS.e=d.goE||"";TRS.open="";TRS.show=false;if(location.hash=="#tracks")draw();else location.hash="tracks";window.scrollTo(0,0);return}
+if(b.hasAttribute("data-go-compare")){if(CMP.length<2)CMP=["case-piper-alpha","case-buncefield"];if(location.hash=="#cases")draw();else location.hash="cases";setTimeout(()=>{const m=document.getElementById("compare-matrix")||document.querySelector(".cmp-bar");m&&m.scrollIntoView({block:"start"})},60);return}
 if(d.retmode){mode=d.retmode;if(location.hash=="#drill"){e.preventDefault();draw();window.scrollTo(0,0)}return}
 if(b.hasAttribute("data-rd")){const p=document.getElementById("rdp");const o=!p.classList.contains("open");p.classList.toggle("open",o);b.setAttribute("aria-expanded",o);if(o)rdDraw();return}
 if(d.rfs!=null){S.rd.fs=+d.rfs;save();applyRd();rdDraw();return}if(d.rls!=null){S.rd.ls=+d.rls;save();applyRd();rdDraw();return}if(b.hasAttribute("data-rdx")){S.rd.dx=S.rd.dx?0:1;save();applyRd();rdDraw();return}if(b.hasAttribute("data-rdclose")){document.getElementById("rdp").classList.remove("open");return}
