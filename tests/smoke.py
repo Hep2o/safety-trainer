@@ -318,14 +318,47 @@ def test_smoke():
             pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(150);pg.click("#main [data-labgo]");pg.wait_for_timeout(250)
             print("lab link:",pg.evaluate("location.hash"),pg.evaluate("__t('mode+\\' \\'+LB.ex')"))
 
-            # Mobile phone checks: Home (Clean & Disco), Tracks, Compare Cases zero-overlap, dark/light
+            # Mobile phone checks: Home (Clean & Disco), mobile popping dropdowns, Tracks, Compare Cases zero-overlap, dark/light
             m0=page(390,844);m0.goto(BASE+"#home");m0.wait_for_selector(".telemetry-ticker",timeout=15000)
             _check_home_no_overlap(m0, "home-clean-mobile")
             m0.screenshot(path=f"{out}/home-clean-mobile.png",full_page=False)
+            # Clean Mode mobile dropdown check
+            m0.click(".nav-dd:first-of-type .nav-dd-a");m0.wait_for_timeout(100)
+            m0.screenshot(path=f"{out}/mobile-dd-clean.png",full_page=False)
+            m0.click(".nav-dd:first-of-type .nav-dd-a");m0.wait_for_timeout(80)
+            assert m0.evaluate("document.querySelector('.nav-dd.open')") is None, "Second tap did not close mobile dropdown"
+            # Switch to Disco Mode and verify both mobile popping dropdowns fit 390px viewport and close cleanly
             m0.click("#ui-mode-btn");m0.wait_for_timeout(150)
             assert m0.evaluate("document.documentElement.classList.contains('disco-mode')")
             _check_home_no_overlap(m0, "home-disco-mobile")
             m0.screenshot(path=f"{out}/home-disco-mobile.png",full_page=False)
+            for dd_sel, shot_name in [(".nav-dd:first-of-type", "mobile-dd-tracks.png"), (".nav-dd-r", "mobile-dd-tools.png")]:
+                m0.click(f"{dd_sel} .nav-dd-a");m0.wait_for_timeout(120)
+                dd_info=m0.evaluate(f"""()=>{{
+                    const dd=document.querySelector('{dd_sel}');
+                    const menu=dd.querySelector('.nav-dd-menu');
+                    const r=menu.getBoundingClientRect();
+                    const items=[...menu.querySelectorAll('a,button')].map(el=>{{const b=el.getBoundingClientRect();return{{t:el.textContent.trim(),l:b.left,r:b.right,h:b.height,top:b.top,bot:b.bottom}}}});
+                    return{{open:dd.classList.contains('open'),openCount:document.querySelectorAll('.nav-dd.open').length,disp:getComputedStyle(menu).display,left:r.left,right:r.right,width:r.width,sw:document.documentElement.scrollWidth,items}};
+                }}""")
+                assert dd_info["open"] and dd_info["openCount"]==1 and dd_info["disp"]=="flex", f"Mobile dropdown {dd_sel} failed to open exclusively: {dd_info}"
+                assert dd_info["left"]>=-0.5 and dd_info["right"]<=390.5 and dd_info["width"]>=300, f"Mobile dropdown {dd_sel} clipped or misaligned: {dd_info}"
+                assert dd_info["sw"]<=391, f"Mobile dropdown {dd_sel} caused horizontal overflow: {dd_info['sw']}"
+                for idx_i, it in enumerate(dd_info["items"]):
+                    assert it["h"]>=39.5 and it["l"]>=dd_info["left"]-1 and it["r"]<=dd_info["right"]+1, f"Bad mobile dropdown item bounds in {dd_sel}: {it}"
+                    if idx_i>0: assert it["top"]>=dd_info["items"][idx_i-1]["bot"]-1, f"Overlapping items in {dd_sel}: {dd_info['items']}"
+                m0.screenshot(path=f"{out}/{shot_name}",full_page=False)
+            # Tap outside (below the open dropdown menu) closes open mobile dropdown
+            m0.mouse.click(200,760);m0.wait_for_timeout(100)
+            assert m0.evaluate("document.querySelector('.nav-dd.open')") is None, "Outside tap did not close mobile dropdown"
+            assert m0.evaluate("getComputedStyle(document.querySelector('.nav-dd-r .nav-dd-menu')).display")=="none"
+            # Tap a menu item navigates and closes the menu (never stays stuck over page)
+            m0.click(".nav-dd-r .nav-dd-a");m0.wait_for_timeout(100)
+            m0.click(".nav-dd-r .nav-dd-menu [data-labgo='area-14-bowtie-sandbox']");m0.wait_for_timeout(150)
+            assert m0.evaluate("location.hash")=="#drill" and m0.evaluate("__t('mode')")=="lab" and m0.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
+            assert m0.evaluate("document.querySelector('.nav-dd.open')") is None and m0.evaluate("getComputedStyle(document.querySelector('.nav-dd-r .nav-dd-menu')).display")=="none"
+            print("Mobile popping dropdown bounds, touch toggle & auto-close ok")
+            m0.evaluate("location.hash='home'");m0.wait_for_timeout(120)
             m0.click("#ui-mode-btn");m0.wait_for_timeout(100)
             m0.evaluate("location.hash='tracks'");m0.wait_for_selector("[data-trtab]")
             m0.click("[data-cmp-preset='case-challenger,case-columbia,case-titan']");m0.wait_for_timeout(150)
