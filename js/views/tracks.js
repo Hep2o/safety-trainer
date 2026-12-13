@@ -96,9 +96,10 @@ return`<p class="mut">The commercial, schedule and cultural forces behind the ac
 
 Object.assign(views,{
 tracks(){if(!TR)return'<p class="mut">The study tracks did not load.</p>';const f={ethics:trEthics,sectors:trSectors,hf:trHF,ram:trRAM,life:trLife,mgmt:trMgmt}[TRS.tab]||trEthics,curTab=(TRTABS.find(([k])=>k==TRS.tab)||TRTABS[0])[1];
-return`<h1 style="font-size:clamp(28px,4vw,40px)">Study tracks</h1><p class="mut">Six ways through the same ${D.cases.length} cases: for chartership, for your sector, and for human factors, reliability, lifecycle assurance and management.</p>
-<div class="seg ftabs" role="tablist">${TRTABS.map(([k,n])=>`<button role="tab" data-trtab="${k}" aria-selected="${k==TRS.tab}" class="${k==TRS.tab?"on":""}">${n}</button>`).join("")}</div>
-<h2 class="tr-subhead" style="font-size:22px;margin:14px 0 6px">${esc(curTab)}${TRS.tab=="ethics"&&TRS.e?` — UK-SPEC ${esc(TRS.e)}`:""}</h2>${f()}`}
+return`<div class="seg ftabs subtabs" role="tablist" aria-label="Study tracks">${TRTABS.map(([k,n])=>`<button role="tab" data-trtab="${k}" aria-selected="${k==TRS.tab}" class="${k==TRS.tab?"on":""}">${n}</button>`).join("")}</div>
+<h1 style="font-size:clamp(28px,4vw,40px)">Study</h1>
+<h2 class="tr-subhead" style="font-size:22px;margin:8px 0 6px">${esc(curTab)}${TRS.tab=="ethics"&&TRS.e?` — UK-SPEC ${esc(TRS.e)}`:""}</h2>
+<p class="mut" style="margin-top:0">Six ways through the same ${D.cases.length} cases: for chartership, for your sector, and for human factors, reliability, lifecycle assurance and management.</p>${f()}`}
 });
 
 document.addEventListener("click",e=>{const b=e.target.closest("button,a");if(!b||!TR)return;const d=b.dataset;

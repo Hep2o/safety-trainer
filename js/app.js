@@ -48,7 +48,7 @@ if(b.hasAttribute("data-csub")&&CZ&&!CZ.r){const v=(document.getElementById("cin
 if(d.cch!=null&&CZ&&!CZ.r){calcDone(+d.cch==CZ.g.ci,"",+d.cch);return}
 if(b.hasAttribute("data-cnext")){CZ=null;CMSG="";draw();const i=document.getElementById("cin");i&&i.focus();return}
 if(d.mode2){mode=d.mode2;CZ=null;closeSheet();if(location.hash=="#drill")draw();else location.hash="drill";return}
-if(d.gosec){e.preventDefault();const f=()=>{const el=document.getElementById(d.gosec);el&&el.scrollIntoView({block:"start"})};if(location.hash!="#tools"){location.hash="tools";setTimeout(f,80)}else f();return}
+if(d.gosec){e.preventDefault();if(typeof TL_SEC_TAB!=="undefined"&&TL_SEC_TAB[d.gosec])TLS.tab=TL_SEC_TAB[d.gosec];const f=()=>{const el=document.getElementById(d.gosec);el&&el.scrollIntoView({block:"start"})};if(location.hash!="#tools"){location.hash="tools";setTimeout(f,80)}else{draw();setTimeout(f,30)}return}
 if(d.labex){labNew(d.labex,0);draw();return}
 if(b.hasAttribute("data-labchk")){labCheck();return}if(b.hasAttribute("data-labnext")){labNew(LB.ex,LB.i+1);draw();window.scrollTo(0,0);return}
 if(b.hasAttribute("data-exgo")){exStart();window.scrollTo(0,0);return}if(b.hasAttribute("data-exreset")){EX=null;draw();return}
