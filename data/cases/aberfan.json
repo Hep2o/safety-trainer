@@ -89,10 +89,16 @@
   "tnote": "Draft, last verified 13 Dec 2026.",
   "src": [
    [
-    "Report of the Tribunal appointed to inquire into the Disaster at Aberfan on October 21st, 1966, Lord Justice Edmund Davies, HL 316 / HC 553, HMSO, 1967 (",
+    "Report of the Tribunal appointed to inquire into the Disaster at Aberfan on October 21st, 1966, Lord Justice Edmund Davies, HL 316 / HC 553, HMSO, 1967",
     "1967",
     "https://www.gov.uk/government/publications/report-of-the-tribunal-appointed-to-inquire-into-the-disaster-at-aberfan-on-october-21st-1966",
     "A"
+   ],
+   [
+    "Report of the Tribunal appointed to inquire into the Disaster at Aberfan, Part VII Summary (items X–XVIII, pp. 131–132; Nuffield College transcript)",
+    "1967",
+    "https://www.nuffield.ox.ac.uk/politics/aberfan/sum.htm",
+    "B"
    ],
    [
     "House of Commons Hansard Debate on the Aberfan Tribunal Report, 26 October 1967 (",
@@ -203,7 +209,7 @@
     "Davies Tribunal Report"
    ]
   ],
-  "nrec": "The Tribunal report (HC 553, published 3 August 1967) made findings and recommendations accepted by the government; (Gemini's final pass gives 9, not yet confirmed.)",
+  "nrec": "The Davies Tribunal report (HL 316 / HC 553, published 3 August 1967) made 9 numbered recommendations (Part VII Summary, items X–XVIII, pp. 131–132), accepted by the government.",
   "changed": [
    [
     "Passage of the Mines and Quarries (Tips) Act 1969 establishing statutory safety rules and inspection duties for mine waste heaps",

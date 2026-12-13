@@ -103,6 +103,12 @@
     "A"
    ],
    [
+    "US Chemical Safety and Hazard Investigation Board, Board Action Report, Notation Item 2024-60 (Macondo Blowout and Explosion, 2010-10-I-OS)",
+    "2024",
+    "https://www.csb.gov/assets/record/board_action_report_-_notation_item_2024-60.pdf",
+    "A"
+   ],
+   [
     "Report Regarding the Causes of the April 20, 2010 Macondo Well Blowout, Bureau of Ocean Energy Management, Regulation and Enforcement / US Coast Guard Joint Investigation Team, 2011 (",
     "2011",
     "https://www.bsee.gov/",
@@ -212,7 +218,7 @@
     "CSB Report"
    ]
   ],
-  "nrec": "The National Commission (2011) and the CSB (2016) both made recommendations; (Gemini's final pass gives 15 and 16, not yet confirmed.)",
+  "nrec": "The CSB (2016, Report No. 2010-10-I-OS) issued 16 recommendations (confirmed in CSB Board Action Report, Notation Item 2024-60). The National Commission (2011) also made recommendations; (Gemini's final pass gives 15 for the National Commission, not yet confirmed.)",
   "changed": [
    [
     "The US Department of the Interior abolished the Minerals Management Service and established the independent Bureau of Safety and Environmental Enforcement (BSEE)",

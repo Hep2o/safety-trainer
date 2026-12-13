@@ -84,10 +84,16 @@
   "tnote": "Draft, last verified 13 Dec 2026.",
   "src": [
    [
-    "Report of the President's Commission on the Accident at Three Mile Island, John G. Kemeny, US Government Printing Office, 1979 (",
+    "Report of the President's Commission on the Accident at Three Mile Island, John G. Kemeny, US Government Printing Office, 1979",
     "1979",
-    "https://www.nrc.gov/reading-rm/doc-collections/tmi/",
+    "https://www.nrc.gov/docs/ml1930/ML19308A726.pdf",
     "A"
+   ],
+   [
+    "US Nuclear Regulatory Commission, Three Mile Island Accident of 1979 Knowledge Management Digest (NUREG/KM-0001, ML12340A344)",
+    "2012",
+    "https://www.nrc.gov/docs/ml1234/ML12340A344.pdf",
+    "B"
    ],
    [
     "Three Mile Island: A Report to the Commissioners and to the Public, Mitchell Rogovin, Nuclear Regulatory Commission Special Inquiry Group, NUREG/CR-1250, 1980 (",
@@ -205,7 +211,7 @@
     "Rogovin Report"
    ]
   ],
-  "nrec": "The Kemeny Commission (1979) made recommendations across the NRC, utilities, training and control rooms; (Gemini's final pass gives 44, not yet confirmed.)",
+  "nrec": "The Kemeny Commission (October 1979) made 44 recommendations across the NRC, utilities, operator training, and control-room design (confirmed in NRC Knowledge Management Digest, ML12340A344).",
   "changed": [
    [
     "The US nuclear industry established the Institute of Nuclear Power Operations (INPO) in 1979 to set operational standards and evaluate reactor performance",
