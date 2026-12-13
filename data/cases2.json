@@ -1,993 +1,993 @@
 [
- {
-  "id": "case-titanic",
-  "title": "RMS Titanic",
-  "short": "Titanic",
-  "year": 1912,
-  "date": "15 April 1912",
-  "domain": "Maritime, passenger liner",
-  "sector": "Maritime",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "British Wreck Commissioner's Inquiry and US Senate Inquiry (1912)",
-  "summary": "The liner Titanic struck an iceberg in the North Atlantic on her maiden voyage and sank in under three hours. More than 1,500 people died, many because there were lifeboats for only around half of those on board.",
-  "org": "White Star Line, operating under Board of Trade lifeboat rules that scaled with ship tonnage and had not kept pace with much larger ships. The ship kept a high speed despite ice warnings, and wireless was not staffed around the clock on all nearby ships.",
-  "tl": [
-   [
-    "Before 1912",
-    "Lifeboat rules are based on tonnage bands set years earlier, long before ships of Titanic's size.",
-    1
-   ],
-   [
-    "14 April 1912",
-    "Several ice warnings are received. The ship continues at high speed.",
-    1
-   ],
-   [
-    "Night of 14 to 15 April",
-    "Titanic strikes an iceberg. Water floods more watertight compartments than the design could survive.",
-    1
-   ],
-   [
-    "15 April 1912",
-    "The ship sinks. Many lifeboats leave partly full.",
-    1
-   ],
-   [
-    "1914",
-    "The first International Convention for the Safety of Life at Sea (SOLAS) is agreed.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-normalisation",
-    "High speed in ice areas was normal practice and had not caused disaster before."
-   ],
-   [
-    "theory-swiss-cheese",
-    "Outdated rules, speed, missed warnings, radio practice and lifeboat drill all had holes."
-   ]
-  ],
-  "methods": [
-   "term-eta",
-   "term-hazid"
-  ],
-  "terms": [
-   "term-residual-risk",
-   "term-mitigation",
-   "term-safety-requirement",
-   "term-tolerability"
-  ],
-  "after": "SOLAS required lifeboat places for everyone on board, round the clock radio watch and the International Ice Patrol. It is still the foundation of international ship safety law.",
-  "q": [
-   "Why is meeting the regulations not the same as being safe, as Titanic showed?",
-   "Which mitigations were missing, and which would have reduced the severity of the outcome?",
-   "How do lagging regulations still create risk in fast moving technologies today?"
-  ],
-  "d": "1912-04-15"
- },
- {
-  "id": "case-thresher",
-  "title": "Loss of USS Thresher",
-  "short": "USS Thresher",
-  "year": 1963,
-  "date": "10 April 1963",
-  "domain": "Defence, submarine",
-  "sector": "Defence",
-  "track": "defence",
-  "v": "to_verify",
-  "source": "US Navy Court of Inquiry (1963); SUBSAFE programme records",
-  "summary": "The nuclear submarine USS Thresher was lost with all 129 people on board during deep diving trials off New England. The Navy concluded the most likely cause was a failed piping joint flooding the engine room, followed by loss of propulsion and failure to blow the ballast tanks.",
-  "org": "US Navy, shortly after Thresher's shipyard overhaul. Records of piping joint quality were incomplete, and the emergency ballast system was later found prone to icing in its strainers.",
-  "tl": [
-   [
-    "1961 to 1963",
-    "Thresher undergoes a shipyard overhaul with known concerns over piping joint quality.",
-    0
-   ],
-   [
-    "10 April 1963",
-    "During deep dive trials the submarine reports problems and is lost.",
-    1
-   ],
-   [
-    "1963",
-    "The Court of Inquiry points to a probable piping failure and flooding.",
-    1
-   ],
-   [
-    "December 1963",
-    "The SUBSAFE programme is set up to certify submarine systems with objective quality evidence.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-hro",
-    "SUBSAFE became a classic example of a high reliability programme, with no SUBSAFE certified submarine lost since."
-   ],
-   [
-    "theory-swiss-cheese",
-    "Joint quality, records, ballast system design and recovery all failed together."
-   ]
-  ],
-  "methods": [
-   "term-fmea",
-   "term-fta"
-  ],
-  "terms": [
-   "term-safety-evidence",
-   "term-safety-requirement",
-   "term-safety-integrity",
-   "term-hazard-log"
-  ],
-  "after": "SUBSAFE demands objective quality evidence for every certified item and audits it independently. It is often cited, including in defence safety training, as proof that disciplined evidence based assurance works.",
-  "q": [
-   "What is objective quality evidence, and why did SUBSAFE insist on it?",
-   "How does SUBSAFE compare with the paper safety culture found on Nimrod?",
-   "Which parts of SUBSAFE could you apply to an equipment safety case today?"
-  ],
-  "d": "1963-04-10"
- },
- {
-  "id": "case-aberfan",
-  "title": "Aberfan disaster",
-  "short": "Aberfan",
-  "year": 1966,
-  "date": "21 October 1966",
-  "domain": "Mining, colliery spoil tip",
-  "sector": "Mining",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "Report of the Tribunal appointed to inquire into the Disaster at Aberfan (1967)",
-  "summary": "A colliery spoil tip above the Welsh village of Aberfan slid down the hillside and engulfed Pantglas Junior School and nearby houses. 144 people died, 116 of them children.",
-  "org": "The National Coal Board. The tip had been placed over springs on the hillside, there had been earlier slips, and local concerns had been raised.",
-  "tl": [
-   [
-    "Before 1966",
-    "Spoil is tipped on the hillside, including over natural springs.",
-    1
-   ],
-   [
-    "Earlier years",
-    "Smaller slips occur and local concerns are raised.",
-    1
-   ],
-   [
-    "21 October 1966",
-    "After heavy rain, tip number 7 slides onto the school and houses.",
-    1
-   ],
-   [
-    "1967",
-    "The tribunal places responsibility on the National Coal Board.",
-    1
-   ],
-   [
-    "1969",
-    "The Mines and Quarries (Tips) Act regulates tip safety.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-normalisation",
-    "Earlier slips were not treated as warnings of a catastrophic one."
-   ],
-   [
-    "theory-drift",
-    "Tipping practice continued for years without anyone owning the geotechnical risk."
-   ]
-  ],
-  "methods": [
-   "term-hazid",
-   "term-pha"
-  ],
-  "terms": [
-   "term-hazard",
-   "term-near-miss",
-   "term-duty-holder"
-  ],
-  "after": "Tip safety was brought under law and engineering control, and the disaster changed how UK public bodies are held to account for hazards they create.",
-  "q": [
-   "Why were earlier slips near misses that should have triggered action?",
-   "Who should have owned the geotechnical risk of the tip?",
-   "What would a hazard identification of the tip site have found?"
-  ],
-  "d": "1966-10-21"
- },
- {
-  "id": "case-flixborough",
-  "title": "Flixborough chemical plant explosion",
-  "short": "Flixborough",
-  "year": 1974,
-  "date": "1 June 1974",
-  "domain": "Chemical process",
-  "sector": "Process and chemical",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "The Flixborough Disaster, Report of the Court of Inquiry (1975)",
-  "summary": "A temporary bypass pipe failed at the Nypro chemical plant near Flixborough, releasing a large cloud of cyclohexane that ignited in a massive explosion. 28 people on site were killed and the plant was destroyed.",
-  "org": "Nypro (UK). A cracked reactor was removed and a temporary bypass pipe fitted between the neighbouring reactors to keep production going. The modification was not properly designed or assessed by a qualified engineer.",
-  "tl": [
-   [
-    "March 1974",
-    "A crack is found in one of six reactors. It is removed to keep the plant running.",
-    1
-   ],
-   [
-    "Shortly after",
-    "A temporary bypass pipe with bellows is fitted, without full engineering design or assessment.",
-    1
-   ],
-   [
-    "1 June 1974",
-    "The bypass fails and cyclohexane vapour ignites.",
-    1
-   ],
-   [
-    "1975",
-    "The inquiry reports. An Advisory Committee on Major Hazards is formed.",
-    1
-   ],
-   [
-    "1984",
-    "The CIMAH Regulations bring major hazard sites under control, later followed by COMAH.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-rasmussen",
-    "Pressure to restart production pushed a modification through without engineering control."
-   ],
-   [
-    "theory-swiss-cheese",
-    "Design, management of change and site competence defences all failed."
-   ]
-  ],
-  "methods": [
-   "term-hazop",
-   "term-fmea"
-  ],
-  "terms": [
-   "term-mitigation",
-   "term-safety-requirement",
-   "term-sms"
-  ],
-  "after": "Flixborough made management of change a core part of process safety, and it led to UK major hazard regulation that became COMAH. HAZOP became standard practice in the industry.",
-  "q": [
-   "Why is a temporary modification just as much a design change as a permanent one?",
-   "What would a management of change process have required before the bypass was fitted?",
-   "How does Flixborough relate to modifications on defence platforms?"
-  ],
-  "d": "1974-06-01"
- },
- {
-  "id": "case-tenerife",
-  "title": "Tenerife airport disaster",
-  "short": "Tenerife",
-  "year": 1977,
-  "date": "27 March 1977",
-  "domain": "Civil aviation, runway collision",
-  "sector": "Aviation",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "Spanish Ministry of Transport and Netherlands Aviation Safety Board reports",
-  "summary": "Two Boeing 747s collided on the fog covered runway at Los Rodeos airport, Tenerife, when a KLM aircraft began its take-off while a Pan Am aircraft was still on the runway. 583 people died, the deadliest accident in aviation history.",
-  "org": "Both aircraft had been diverted to a small, congested airport after an incident at Gran Canaria. Fog, unclear radio phrases, a blocked simultaneous transmission and a steep authority gradient on the KLM flight deck combined.",
-  "tl": [
-   [
-    "27 March 1977",
-    "Flights divert to Los Rodeos, which becomes congested.",
-    1
-   ],
-   [
-    "Afternoon",
-    "Fog reduces visibility as both 747s backtrack along the runway.",
-    1
-   ],
-   [
-    "Moments before",
-    "Ambiguous radio exchanges about take-off clearance, and one transmission blocks another.",
-    1
-   ],
-   [
-    "Seconds later",
-    "The KLM aircraft begins its take-off roll and collides with the Pan Am aircraft.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-swiss-cheese",
-    "Diversion, fog, congestion, phraseology and flight deck dynamics lined up."
-   ],
-   [
-    "theory-hro",
-    "Deference to expertise failed when the flight engineer's doubt was not acted on."
-   ]
-  ],
-  "methods": [
-   "term-stpa",
-   "term-hazid"
-  ],
-  "terms": [
-   "term-mitigation",
-   "term-safety-requirement",
-   "term-incident"
-  ],
-  "after": "Standard radio phraseology was tightened, including restricting the phrase take-off to clearances. The accident was a major driver of crew resource management training, now used across aviation and defence.",
-  "q": [
-   "Why is unambiguous phraseology a safety barrier?",
-   "How does crew resource management address the authority gradient seen here?",
-   "Which of these lessons apply to defence flight decks and control rooms?"
-  ],
-  "d": "1977-03-27"
- },
- {
-  "id": "case-tmi",
-  "title": "Three Mile Island",
-  "short": "Three Mile Island",
-  "year": 1979,
-  "date": "28 March 1979",
-  "domain": "Nuclear power",
-  "sector": "Nuclear",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "Report of the President's Commission on the Accident at Three Mile Island (Kemeny, 1979)",
-  "summary": "Unit 2 at Three Mile Island in Pennsylvania suffered a partial core meltdown after a relief valve stuck open and operators, misled by their instruments, cut back emergency cooling. No one was killed, but it was the most serious accident in US commercial nuclear history.",
-  "org": "Metropolitan Edison. A control panel light showed that the relief valve had been commanded shut, not that it actually was. Operators had been trained to avoid overfilling the system and acted on a wrong picture of the plant.",
-  "tl": [
-   [
-    "28 March 1979, early hours",
-    "A feedwater problem trips the plant and a relief valve opens, then fails to close.",
-    1
-   ],
-   [
-    "Minutes later",
-    "The panel shows the valve commanded closed. Operators believe the system is full and throttle emergency cooling.",
-    1
-   ],
-   [
-    "Following hours",
-    "Coolant is lost and the core partially melts.",
-    1
-   ],
-   [
-    "October 1979",
-    "The Kemeny Commission reports on equipment, operators, training and regulation.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-normal-accidents",
-    "Perrow's book drew directly on TMI as a case of complex, tightly coupled interaction."
-   ],
-   [
-    "theory-stamp",
-    "Operators acted on a process model that did not match the real plant state."
-   ]
-  ],
-  "methods": [
-   "term-fta",
-   "term-stpa",
-   "term-fmea"
-  ],
-  "terms": [
-   "term-safety-integrity",
-   "term-spf",
-   "term-incident"
-  ],
-  "after": "Control room design, operator training and human factors became central to nuclear safety, and the industry set up shared operating experience programmes.",
-  "q": [
-   "Why is showing a command rather than a measured state dangerous?",
-   "How did operators' training lead them to make things worse?",
-   "Which lessons from TMI apply to cockpit and control system displays?"
-  ],
-  "d": "1979-03-28"
- },
- {
-  "id": "case-bhopal",
-  "title": "Bhopal gas tragedy",
-  "short": "Bhopal",
-  "year": 1984,
-  "date": "2 to 3 December 1984",
-  "domain": "Chemical, pesticide plant",
-  "sector": "Process and chemical",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "Indian government and independent investigations; academic analyses",
-  "summary": "Water entered a storage tank of methyl isocyanate at the Union Carbide India pesticide plant in Bhopal, causing a runaway reaction and a release of toxic gas over a densely populated city. Thousands died in the following days and many more were harmed over the long term.",
-  "org": "Union Carbide India Limited. Several safety systems, including the refrigeration, gas scrubber and flare, were out of service or not able to cope, and the plant sat close to housing.",
-  "tl": [
-   [
-    "Before 1984",
-    "The plant faces losses and cost cutting. Safety systems and staffing are reduced.",
-    1
-   ],
-   [
-    "Night of 2 December 1984",
-    "Water enters tank 610 and a runaway reaction begins.",
-    1
-   ],
-   [
-    "Early 3 December",
-    "Toxic gas escapes and spreads over the city.",
-    1
-   ],
-   [
-    "Afterwards",
-    "Death toll estimates vary widely, and legal and health consequences continue for decades.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-rasmussen",
-    "Cost pressure pushed the plant across the safety boundary as barriers were reduced."
-   ],
-   [
-    "theory-swiss-cheese",
-    "Multiple barriers were missing or degraded at the same time."
-   ]
-  ],
-  "methods": [
-   "term-hazop",
-   "term-bow-tie",
-   "term-eta"
-  ],
-  "terms": [
-   "term-mitigation",
-   "term-sms",
-   "term-residual-risk"
-  ],
-  "after": "Bhopal reshaped process safety worldwide, including industry codes on responsible chemical management and community right to know laws, and it remains the worst industrial disaster on record.",
-  "q": [
-   "Why is it dangerous to run a plant while several safety systems are out of service?",
-   "How should land use planning account for major hazard sites?",
-   "What does Bhopal teach about cost cutting and safety barriers?"
-  ],
-  "d": "1984-12-03"
- },
- {
-  "id": "case-chernobyl",
-  "title": "Chernobyl",
-  "short": "Chernobyl",
-  "year": 1986,
-  "date": "26 April 1986",
-  "domain": "Nuclear power",
-  "sector": "Nuclear",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "IAEA INSAG-1 (1986) and INSAG-7 (1992)",
-  "summary": "During a safety test at low power, reactor 4 at the Chernobyl plant in Soviet Ukraine suffered a power surge, steam explosion and graphite fire, releasing large amounts of radioactivity across Europe. 31 people died in the immediate aftermath, and the long term toll is still debated.",
-  "org": "Soviet nuclear authorities and plant operators. The RBMK design had a positive void coefficient, so reactivity rose as steam formed, and graphite tipped control rods that briefly added reactivity when inserted from fully withdrawn. Operators ran the reactor outside safe limits to complete the test.",
-  "tl": [
-   [
-    "25 April 1986",
-    "A turbine rundown safety test is delayed, and the reactor runs at unstable low power.",
-    1
-   ],
-   [
-    "26 April 1986, 01:23",
-    "The test begins. Power surges, the reactor explodes and a fire starts.",
-    1
-   ],
-   [
-    "Following days",
-    "Firefighters and workers suffer severe radiation exposure. Pripyat is evacuated.",
-    1
-   ],
-   [
-    "1986",
-    "INSAG-1 introduces the term safety culture.",
-    1
-   ],
-   [
-    "1992",
-    "INSAG-7 revises the findings to give more weight to design flaws.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-normal-accidents",
-    "A complex, tightly coupled reactor behaved in ways operators did not anticipate."
-   ],
-   [
-    "theory-just-culture",
-    "The first report blamed operators. The later one recognised design and organisational causes."
-   ]
-  ],
-  "methods": [
-   "term-fta",
-   "term-stpa"
-  ],
-  "terms": [
-   "term-sms",
-   "term-safety-requirement",
-   "term-tolerability"
-  ],
-  "after": "Chernobyl gave the world the idea of safety culture and led to stronger international nuclear safety cooperation, including peer review and conventions on early notification.",
-  "q": [
-   "Why did the second IAEA report shift the emphasis away from the operators?",
-   "What does safety culture mean, and why did it emerge from Chernobyl?",
-   "How should a safety test itself be risk assessed?"
-  ],
-  "d": "1986-04-26"
- },
- {
-  "id": "case-kings-cross",
-  "title": "King's Cross Underground fire",
-  "short": "King's Cross",
-  "year": 1987,
-  "date": "18 November 1987",
-  "domain": "Rail, underground station",
-  "sector": "Rail",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "Investigation into the King's Cross Underground Fire (Fennell, 1988)",
-  "summary": "A fire under a wooden escalator at King's Cross St Pancras Underground station grew and erupted into the ticket hall in a flashover. 31 people died.",
-  "org": "London Underground. Small escalator fires were common enough to be called smoulderings and treated as routine. Grease and debris had built up under the escalators.",
-  "tl": [
-   [
-    "Before 1987",
-    "Many small escalator fires occur and are seen as a normal part of operations.",
-    1
-   ],
-   [
-    "18 November 1987, evening",
-    "A fire starts beneath a Piccadilly line escalator, probably from a discarded match.",
-    1
-   ],
-   [
-    "About 20 minutes later",
-    "A flashover sends fire into the ticket hall.",
-    1
-   ],
-   [
-    "1988",
-    "The Fennell investigation reports on culture, maintenance and fire safety.",
-    1
-   ],
-   [
-    "After",
-    "Research identifies the trench effect, a previously unknown fire behaviour.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-normalisation",
-    "Calling fires smoulderings normalised a deadly hazard."
-   ],
-   [
-    "theory-swiss-cheese",
-    "Maintenance, materials, staff training and emergency response all had holes."
-   ]
-  ],
-  "methods": [
-   "term-hazid",
-   "term-eta"
-  ],
-  "terms": [
-   "term-near-miss",
-   "term-hazard",
-   "term-mitigation"
-  ],
-  "after": "Wooden escalators were replaced, smoking was banned on the Underground, and sub-surface station fire regulations followed. The trench effect changed fire science.",
-  "q": [
-   "What does the word smoulderings tell you about the culture?",
-   "How should repeated small fires have been treated?",
-   "Why can an unknown physical phenomenon defeat a safety case?"
-  ],
-  "d": "1987-11-18"
- },
- {
-  "id": "case-clapham",
-  "title": "Clapham Junction rail crash",
-  "short": "Clapham Junction",
-  "year": 1988,
-  "date": "12 December 1988",
-  "domain": "Rail, signalling",
-  "sector": "Rail",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "Investigation into the Clapham Junction Railway Accident (Hidden, 1989)",
-  "summary": "A crowded commuter train ran into the back of another near Clapham Junction, and a third train hit the wreckage. 35 people died. A signal had shown a false proceed aspect because of a wiring fault.",
-  "org": "British Rail. During resignalling work an old wire was left connected and uninsulated. The technician had been working long hours over many weeks, and no independent wire count or test was done.",
-  "tl": [
-   [
-    "Weeks before",
-    "Resignalling work proceeds with staff working very long hours.",
-    1
-   ],
-   [
-    "Late November 1988",
-    "An old wire is left connected, creating a wrong side signal failure.",
-    1
-   ],
-   [
-    "12 December 1988",
-    "A signal shows proceed when it should show danger, and trains collide.",
-    1
-   ],
-   [
-    "1989",
-    "The Hidden report criticises working hours, testing and supervision.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-swiss-cheese",
-    "Fatigue, absent independent testing and weak supervision lined up behind one wiring error."
-   ],
-   [
-    "theory-just-culture",
-    "The technician's error was the product of the system he worked in."
-   ]
-  ],
-  "methods": [
-   "term-fmea",
-   "term-fta"
-  ],
-  "terms": [
-   "term-safety-integrity",
-   "term-isa",
-   "term-safety-evidence"
-  ],
-  "after": "Independent testing of signalling work and limits on working hours became standard. Hidden's report is an early landmark on fatigue and on testing as safety evidence.",
-  "q": [
-   "Why does a wrong side failure matter more than a right side one?",
-   "What would independent testing have provided as safety evidence?",
-   "How should fatigue be managed as a safety risk?"
-  ],
-  "d": "1988-12-12"
- },
- {
-  "id": "case-texas-city",
-  "title": "Texas City refinery explosion",
-  "short": "Texas City",
-  "year": 2005,
-  "date": "23 March 2005",
-  "domain": "Oil refining",
-  "sector": "Process and chemical",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "US Chemical Safety Board investigation report (2007); Baker Panel report (2007)",
-  "summary": "During start-up of a unit at BP's Texas City refinery a distillation tower was overfilled, and hydrocarbons spilled from a vent stack and ignited. 15 people were killed and around 180 injured, many of them in temporary trailers nearby.",
-  "org": "BP. Level instruments and alarms did not work as needed, the vent stack design was outdated, and trailers were sited close to process units. The site had strong personal injury statistics but weak process safety management.",
-  "tl": [
-   [
-    "Before 2005",
-    "Cost pressure and maintenance backlogs at the refinery.",
-    1
-   ],
-   [
-    "23 March 2005, morning",
-    "Start-up of the isomerisation unit begins, and the tower is overfilled.",
-    1
-   ],
-   [
-    "About 13:20",
-    "Hydrocarbons spill from the blowdown stack and ignite.",
-    1
-   ],
-   [
-    "2007",
-    "The Chemical Safety Board and the Baker Panel report on process safety culture.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-rasmussen",
-    "Cost and production pressure moved operations towards the safety boundary."
-   ],
-   [
-    "theory-drift",
-    "Good lost time injury figures hid the erosion of process safety."
-   ],
-   [
-    "theory-normalisation",
-    "Running towers above their alarm levels during start-up had become normal."
-   ]
-  ],
-  "methods": [
-   "term-hazop",
-   "term-bow-tie"
-  ],
-  "terms": [
-   "term-sms",
-   "term-sil",
-   "term-mitigation",
-   "term-fracas"
-  ],
-  "after": "Texas City made the difference between personal safety and process safety famous, and led to process safety indicators that do not rely on injury rates.",
-  "q": [
-   "Why can good injury statistics hide a major hazard?",
-   "What process safety indicators would have warned of this?",
-   "Why were the trailers' locations a safety decision, not just an office decision?"
-  ],
-  "d": "2005-03-23"
- },
- {
-  "id": "case-af447",
-  "title": "Air France Flight 447",
-  "short": "AF447",
-  "year": 2009,
-  "date": "1 June 2009",
-  "domain": "Civil aviation, automation",
-  "sector": "Aviation",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "BEA final report on the accident to Airbus A330 F-GZCP (2012)",
-  "summary": "An Airbus A330 flying from Rio de Janeiro to Paris stalled and fell into the Atlantic after its airspeed sensors iced up. All 228 people on board died.",
-  "org": "Air France and Airbus. Ice crystals blocked the pitot probes, giving inconsistent airspeed. The autopilot disconnected and the crew, surprised and without a clear picture, held the aircraft in a stall.",
-  "tl": [
-   [
-    "Before 2009",
-    "Several cases of pitot probe icing on the type are reported.",
-    1
-   ],
-   [
-    "1 June 2009",
-    "At cruise the probes ice, airspeed readings become inconsistent and the autopilot disconnects.",
-    1
-   ],
-   [
-    "Minutes later",
-    "The aircraft climbs, stalls and descends to the sea.",
-    1
-   ],
-   [
-    "2011",
-    "The flight recorders are recovered from the ocean floor.",
-    1
-   ],
-   [
-    "2012",
-    "The BEA publishes its final report.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-stamp",
-    "The crew's process model of the aircraft broke down when automation handed back control."
-   ],
-   [
-    "theory-normalisation",
-    "Earlier pitot icing events had not led to decisive action."
-   ]
-  ],
-  "methods": [
-   "term-stpa",
-   "term-fta"
-  ],
-  "terms": [
-   "term-ccf",
-   "term-safety-requirement",
-   "term-near-miss"
-  ],
-  "after": "Pitot probes were replaced, and training on manual flying, upset recovery and handling unreliable airspeed was strengthened.",
-  "q": [
-   "Why is icing of all pitot probes a common cause failure?",
-   "What does AF447 teach about handing control from automation to people?",
-   "How should earlier icing events have been treated?"
-  ],
-  "d": "2009-06-01"
- },
- {
-  "id": "case-deepwater-horizon",
-  "title": "Deepwater Horizon",
-  "short": "Deepwater Horizon",
-  "year": 2010,
-  "date": "20 April 2010",
-  "domain": "Offshore drilling",
-  "sector": "Offshore",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "National Commission on the BP Deepwater Horizon Oil Spill and Offshore Drilling (2011)",
-  "summary": "A blowout of the Macondo well in the Gulf of Mexico caused explosions and fire on the Deepwater Horizon rig, killing 11 workers. Oil flowed into the sea for 87 days, the largest marine oil spill in history.",
-  "org": "BP, rig owner Transocean and cement contractor Halliburton. The cement barrier failed, a pressure test was misread as a success, and the blowout preventer failed to seal the well.",
-  "tl": [
-   [
-    "April 2010",
-    "The well runs behind schedule and over budget.",
-    1
-   ],
-   [
-    "20 April 2010",
-    "A negative pressure test gives warning signs but is accepted.",
-    1
-   ],
-   [
-    "Evening",
-    "Hydrocarbons flow up the well, ignite, and the blowout preventer fails to seal.",
-    1
-   ],
-   [
-    "22 April 2010",
-    "The rig sinks.",
-    1
-   ],
-   [
-    "15 July 2010",
-    "The well is capped after 87 days.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-swiss-cheese",
-    "Cement, testing, monitoring, the blowout preventer and emergency systems all failed."
-   ],
-   [
-    "theory-normalisation",
-    "Anomalous test results were explained away."
-   ],
-   [
-    "theory-rasmussen",
-    "Schedule and cost pressure shaped decisions on the well design."
-   ]
-  ],
-  "methods": [
-   "term-bow-tie",
-   "term-fta",
-   "term-eta"
-  ],
-  "terms": [
-   "term-mitigation",
-   "term-ccf",
-   "term-safety-evidence"
-  ],
-  "after": "US offshore regulation was reorganised and strengthened, and barrier management and well control became major industry priorities.",
-  "q": [
-   "Why was the misread pressure test such a critical failure?",
-   "Which barriers in a bow-tie of this event failed?",
-   "How did schedule pressure enter safety decisions?"
-  ],
-  "d": "2010-04-20"
- },
- {
-  "id": "case-fukushima",
-  "title": "Fukushima Daiichi",
-  "short": "Fukushima",
-  "year": 2011,
-  "date": "11 March 2011",
-  "domain": "Nuclear power",
-  "sector": "Nuclear",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "Fukushima Nuclear Accident Independent Investigation Commission (2012); IAEA report (2015)",
-  "summary": "A tsunami following the Great East Japan Earthquake overtopped the seawall at Fukushima Daiichi, flooding backup power and causing meltdowns in three reactors and hydrogen explosions. Large areas were evacuated.",
-  "org": "Tokyo Electric Power Company and Japanese regulators. The plant's defences were designed for a smaller tsunami, and backup generators and switchgear were vulnerable to flooding. Warnings about larger tsunamis had been raised before.",
-  "tl": [
-   [
-    "Before 2011",
-    "Studies suggest larger tsunamis are possible. Defences are not upgraded.",
-    1
-   ],
-   [
-    "11 March 2011",
-    "The earthquake cuts off-site power and the reactors shut down.",
-    1
-   ],
-   [
-    "About 50 minutes later",
-    "The tsunami floods the site, knocking out backup power.",
-    1
-   ],
-   [
-    "Following days",
-    "Cooling is lost, cores melt and hydrogen explosions damage buildings.",
-    1
-   ],
-   [
-    "2012",
-    "The independent commission calls it a disaster made by people, not just nature.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-normal-accidents",
-    "Tight coupling turned loss of power into multiple meltdowns."
-   ],
-   [
-    "theory-drift",
-    "Warnings about the tsunami design basis were not acted on over years."
-   ]
-  ],
-  "methods": [
-   "term-eta",
-   "term-zha",
-   "term-fta"
-  ],
-  "terms": [
-   "term-ccf",
-   "term-safety-requirement",
-   "term-tolerability"
-  ],
-  "after": "Nuclear regulators worldwide reassessed extreme external events and protection against total loss of power, and Japan reformed its nuclear regulator.",
-  "q": [
-   "Why did flooding create a common cause failure of the backup systems?",
-   "How should a design basis event be chosen and reviewed?",
-   "What does the commission's verdict imply about natural disasters and safety?"
-  ],
-  "d": "2011-03-11"
- },
- {
-  "id": "case-grenfell",
-  "title": "Grenfell Tower fire",
-  "short": "Grenfell",
-  "year": 2017,
-  "date": "14 June 2017",
-  "domain": "Buildings, residential tower",
-  "sector": "Buildings",
-  "track": "civil",
-  "v": "to_verify",
-  "source": "Independent Review of Building Regulations and Fire Safety (Hackitt, 2018); Grenfell Tower Inquiry (2019 and 2024)",
-  "summary": "A fire that started in a flat in Grenfell Tower in west London spread rapidly up the outside of the building through its cladding. 72 people died.",
-  "org": "The building had been refurbished with aluminium composite cladding and insulation that helped the fire spread. Residents were advised to stay put. The inquiry found failures across government, industry and the building's management.",
-  "tl": [
-   [
-    "Years before",
-    "Warnings about combustible cladding are not acted on in regulation.",
-    1
-   ],
-   [
-    "2016",
-    "Refurbishment adds new cladding and insulation.",
-    1
-   ],
-   [
-    "14 June 2017",
-    "A fire in a flat spreads up the exterior and across the building.",
-    1
-   ],
-   [
-    "2018",
-    "The Hackitt review finds the building safety system not fit for purpose.",
-    1
-   ],
-   [
-    "2022",
-    "The Building Safety Act introduces a new regime, including safety case reports for higher risk buildings.",
-    1
-   ]
-  ],
-  "lenses": [
-   [
-    "theory-drift",
-    "Years of small decisions on products, testing and regulation added up to a catastrophe."
-   ],
-   [
-    "theory-rasmussen",
-    "Cost and commercial pressure shaped product choices and testing."
-   ]
-  ],
-  "methods": [
-   "term-hazid",
-   "term-bow-tie"
-  ],
-  "terms": [
-   "term-safety-case-report",
-   "term-safety-case",
-   "term-duty-holder",
-   "term-tolerability"
-  ],
-  "after": "The Building Safety Act 2022 created a new regulator and accountable persons for high rise residential buildings, who must hold safety case reports. The idea of the safety case reached housing.",
-  "q": [
-   "Why is the Building Safety Act's use of safety case reports significant?",
-   "How does the accountable person compare with the defence Duty Holder?",
-   "What does Grenfell teach about trusting product test results?"
-  ],
-  "d": "2017-06-14"
- }
+{
+"id": "case-titanic",
+"title": "RMS Titanic",
+"short": "Titanic",
+"year": 1912,
+"date": "15 April 1912",
+"domain": "Maritime, passenger liner",
+"sector": "Maritime",
+"track": "civil",
+"v": "to_verify",
+"source": "British Wreck Commissioner's Inquiry and US Senate Inquiry (1912)",
+"summary": "The liner Titanic struck an iceberg in the North Atlantic on her maiden voyage and sank in under three hours. More than 1,500 people died, many because there were lifeboats for only around half of those on board.",
+"org": "White Star Line, operating under Board of Trade lifeboat rules that scaled with ship tonnage and had not kept pace with much larger ships. The ship kept a high speed despite ice warnings, and wireless was not staffed around the clock on all nearby ships.",
+"tl": [
+[
+"Before 1912",
+"Lifeboat rules are based on tonnage bands set years earlier, long before ships of Titanic's size.",
+1
+],
+[
+"14 April 1912",
+"Several ice warnings are received. The ship continues at high speed.",
+1
+],
+[
+"Night of 14 to 15 April",
+"Titanic strikes an iceberg. Water floods more watertight compartments than the design could survive.",
+1
+],
+[
+"15 April 1912",
+"The ship sinks. Many lifeboats leave partly full.",
+1
+],
+[
+"1914",
+"The first International Convention for the Safety of Life at Sea (SOLAS) is agreed.",
+1
+]
+],
+"lenses": [
+[
+"theory-normalisation",
+"High speed in ice areas was normal practice and had not caused disaster before."
+],
+[
+"theory-swiss-cheese",
+"Outdated rules, speed, missed warnings, radio practice and lifeboat drill all had holes."
+]
+],
+"methods": [
+"term-eta",
+"term-hazid"
+],
+"terms": [
+"term-residual-risk",
+"term-mitigation",
+"term-safety-requirement",
+"term-tolerability"
+],
+"after": "SOLAS required lifeboat places for everyone on board, round the clock radio watch and the International Ice Patrol. It is still the foundation of international ship safety law.",
+"q": [
+"Why is meeting the regulations not the same as being safe, as Titanic showed?",
+"Which mitigations were missing, and which would have reduced the severity of the outcome?",
+"How do lagging regulations still create risk in fast moving technologies today?"
+],
+"d": "1912-04-15"
+},
+{
+"id": "case-thresher",
+"title": "Loss of USS Thresher",
+"short": "USS Thresher",
+"year": 1963,
+"date": "10 April 1963",
+"domain": "Defence, submarine",
+"sector": "Defence",
+"track": "defence",
+"v": "to_verify",
+"source": "US Navy Court of Inquiry (1963); SUBSAFE programme records",
+"summary": "The nuclear submarine USS Thresher was lost with all 129 people on board during deep diving trials off New England. The Navy concluded the most likely cause was a failed piping joint flooding the engine room, followed by loss of propulsion and failure to blow the ballast tanks.",
+"org": "US Navy, shortly after Thresher's shipyard overhaul. Records of piping joint quality were incomplete, and the emergency ballast system was later found prone to icing in its strainers.",
+"tl": [
+[
+"1961 to 1963",
+"Thresher undergoes a shipyard overhaul with known concerns over piping joint quality.",
+0
+],
+[
+"10 April 1963",
+"During deep dive trials the submarine reports problems and is lost.",
+1
+],
+[
+"1963",
+"The Court of Inquiry points to a probable piping failure and flooding.",
+1
+],
+[
+"December 1963",
+"The SUBSAFE programme is set up to certify submarine systems with objective quality evidence.",
+1
+]
+],
+"lenses": [
+[
+"theory-hro",
+"SUBSAFE became a classic example of a high reliability programme, with no SUBSAFE certified submarine lost since."
+],
+[
+"theory-swiss-cheese",
+"Joint quality, records, ballast system design and recovery all failed together."
+]
+],
+"methods": [
+"term-fmea",
+"term-fta"
+],
+"terms": [
+"term-safety-evidence",
+"term-safety-requirement",
+"term-safety-integrity",
+"term-hazard-log"
+],
+"after": "SUBSAFE demands objective quality evidence for every certified item and audits it independently. It is often cited, including in defence safety training, as proof that disciplined evidence based assurance works.",
+"q": [
+"What is objective quality evidence, and why did SUBSAFE insist on it?",
+"How does SUBSAFE compare with the paper safety culture found on Nimrod?",
+"Which parts of SUBSAFE could you apply to an equipment safety case today?"
+],
+"d": "1963-04-10"
+},
+{
+"id": "case-aberfan",
+"title": "Aberfan disaster",
+"short": "Aberfan",
+"year": 1966,
+"date": "21 October 1966",
+"domain": "Mining, colliery spoil tip",
+"sector": "Mining",
+"track": "civil",
+"v": "to_verify",
+"source": "Report of the Tribunal appointed to inquire into the Disaster at Aberfan (1967)",
+"summary": "A colliery spoil tip above the Welsh village of Aberfan slid down the hillside and engulfed Pantglas Junior School and nearby houses. 144 people died, 116 of them children.",
+"org": "The National Coal Board. The tip had been placed over springs on the hillside, there had been earlier slips, and local concerns had been raised.",
+"tl": [
+[
+"Before 1966",
+"Spoil is tipped on the hillside, including over natural springs.",
+1
+],
+[
+"Earlier years",
+"Smaller slips occur and local concerns are raised.",
+1
+],
+[
+"21 October 1966",
+"After heavy rain, tip number 7 slides onto the school and houses.",
+1
+],
+[
+"1967",
+"The tribunal places responsibility on the National Coal Board.",
+1
+],
+[
+"1969",
+"The Mines and Quarries (Tips) Act regulates tip safety.",
+1
+]
+],
+"lenses": [
+[
+"theory-normalisation",
+"Earlier slips were not treated as warnings of a catastrophic one."
+],
+[
+"theory-drift",
+"Tipping practice continued for years without anyone owning the geotechnical risk."
+]
+],
+"methods": [
+"term-hazid",
+"term-pha"
+],
+"terms": [
+"term-hazard",
+"term-near-miss",
+"term-duty-holder"
+],
+"after": "Tip safety was brought under law and engineering control, and the disaster changed how UK public bodies are held to account for hazards they create.",
+"q": [
+"Why were earlier slips near misses that should have triggered action?",
+"Who should have owned the geotechnical risk of the tip?",
+"What would a hazard identification of the tip site have found?"
+],
+"d": "1966-10-21"
+},
+{
+"id": "case-flixborough",
+"title": "Flixborough chemical plant explosion",
+"short": "Flixborough",
+"year": 1974,
+"date": "1 June 1974",
+"domain": "Chemical process",
+"sector": "Process and chemical",
+"track": "civil",
+"v": "to_verify",
+"source": "The Flixborough Disaster, Report of the Court of Inquiry (1975)",
+"summary": "A temporary bypass pipe failed at the Nypro chemical plant near Flixborough, releasing a large cloud of cyclohexane that ignited in a massive explosion. 28 people on site were killed and the plant was destroyed.",
+"org": "Nypro (UK). A cracked reactor was removed and a temporary bypass pipe fitted between the neighbouring reactors to keep production going. The modification was not properly designed or assessed by a qualified engineer.",
+"tl": [
+[
+"March 1974",
+"A crack is found in one of six reactors. It is removed to keep the plant running.",
+1
+],
+[
+"Shortly after",
+"A temporary bypass pipe with bellows is fitted, without full engineering design or assessment.",
+1
+],
+[
+"1 June 1974",
+"The bypass fails and cyclohexane vapour ignites.",
+1
+],
+[
+"1975",
+"The inquiry reports. An Advisory Committee on Major Hazards is formed.",
+1
+],
+[
+"1984",
+"The CIMAH Regulations bring major hazard sites under control, later followed by COMAH.",
+1
+]
+],
+"lenses": [
+[
+"theory-rasmussen",
+"Pressure to restart production pushed a modification through without engineering control."
+],
+[
+"theory-swiss-cheese",
+"Design, management of change and site competence defences all failed."
+]
+],
+"methods": [
+"term-hazop",
+"term-fmea"
+],
+"terms": [
+"term-mitigation",
+"term-safety-requirement",
+"term-sms"
+],
+"after": "Flixborough made management of change a core part of process safety, and it led to UK major hazard regulation that became COMAH. HAZOP became standard practice in the industry.",
+"q": [
+"Why is a temporary modification just as much a design change as a permanent one?",
+"What would a management of change process have required before the bypass was fitted?",
+"How does Flixborough relate to modifications on defence platforms?"
+],
+"d": "1974-06-01"
+},
+{
+"id": "case-tenerife",
+"title": "Tenerife airport disaster",
+"short": "Tenerife",
+"year": 1977,
+"date": "27 March 1977",
+"domain": "Civil aviation, runway collision",
+"sector": "Aviation",
+"track": "civil",
+"v": "to_verify",
+"source": "Spanish Ministry of Transport and Netherlands Aviation Safety Board reports",
+"summary": "Two Boeing 747s collided on the fog covered runway at Los Rodeos airport, Tenerife, when a KLM aircraft began its take-off while a Pan Am aircraft was still on the runway. 583 people died, the deadliest accident in aviation history.",
+"org": "Both aircraft had been diverted to a small, congested airport after an incident at Gran Canaria. Fog, unclear radio phrases, a blocked simultaneous transmission and a steep authority gradient on the KLM flight deck combined.",
+"tl": [
+[
+"27 March 1977",
+"Flights divert to Los Rodeos, which becomes congested.",
+1
+],
+[
+"Afternoon",
+"Fog reduces visibility as both 747s backtrack along the runway.",
+1
+],
+[
+"Moments before",
+"Ambiguous radio exchanges about take-off clearance, and one transmission blocks another.",
+1
+],
+[
+"Seconds later",
+"The KLM aircraft begins its take-off roll and collides with the Pan Am aircraft.",
+1
+]
+],
+"lenses": [
+[
+"theory-swiss-cheese",
+"Diversion, fog, congestion, phraseology and flight deck dynamics lined up."
+],
+[
+"theory-hro",
+"Deference to expertise failed when the flight engineer's doubt was not acted on."
+]
+],
+"methods": [
+"term-stpa",
+"term-hazid"
+],
+"terms": [
+"term-mitigation",
+"term-safety-requirement",
+"term-incident"
+],
+"after": "Standard radio phraseology was tightened, including restricting the phrase take-off to clearances. The accident was a major driver of crew resource management training, now used across aviation and defence.",
+"q": [
+"Why is unambiguous phraseology a safety barrier?",
+"How does crew resource management address the authority gradient seen here?",
+"Which of these lessons apply to defence flight decks and control rooms?"
+],
+"d": "1977-03-27"
+},
+{
+"id": "case-tmi",
+"title": "Three Mile Island",
+"short": "Three Mile Island",
+"year": 1979,
+"date": "28 March 1979",
+"domain": "Nuclear power",
+"sector": "Nuclear",
+"track": "civil",
+"v": "to_verify",
+"source": "Report of the President's Commission on the Accident at Three Mile Island (Kemeny, 1979)",
+"summary": "Unit 2 at Three Mile Island in Pennsylvania suffered a partial core meltdown after a relief valve stuck open and operators, misled by their instruments, cut back emergency cooling. No one was killed, but it was the most serious accident in US commercial nuclear history.",
+"org": "Metropolitan Edison. A control panel light showed that the relief valve had been commanded shut, not that it actually was. Operators had been trained to avoid overfilling the system and acted on a wrong picture of the plant.",
+"tl": [
+[
+"28 March 1979, early hours",
+"A feedwater problem trips the plant and a relief valve opens, then fails to close.",
+1
+],
+[
+"Minutes later",
+"The panel shows the valve commanded closed. Operators believe the system is full and throttle emergency cooling.",
+1
+],
+[
+"Following hours",
+"Coolant is lost and the core partially melts.",
+1
+],
+[
+"October 1979",
+"The Kemeny Commission reports on equipment, operators, training and regulation.",
+1
+]
+],
+"lenses": [
+[
+"theory-normal-accidents",
+"Perrow's book drew directly on TMI as a case of complex, tightly coupled interaction."
+],
+[
+"theory-stamp",
+"Operators acted on a process model that did not match the real plant state."
+]
+],
+"methods": [
+"term-fta",
+"term-stpa",
+"term-fmea"
+],
+"terms": [
+"term-safety-integrity",
+"term-spf",
+"term-incident"
+],
+"after": "Control room design, operator training and human factors became central to nuclear safety, and the industry set up shared operating experience programmes.",
+"q": [
+"Why is showing a command rather than a measured state dangerous?",
+"How did operators' training lead them to make things worse?",
+"Which lessons from TMI apply to cockpit and control system displays?"
+],
+"d": "1979-03-28"
+},
+{
+"id": "case-bhopal",
+"title": "Bhopal gas tragedy",
+"short": "Bhopal",
+"year": 1984,
+"date": "2 to 3 December 1984",
+"domain": "Chemical, pesticide plant",
+"sector": "Process and chemical",
+"track": "civil",
+"v": "to_verify",
+"source": "Indian government and independent investigations; academic analyses",
+"summary": "Water entered a storage tank of methyl isocyanate at the Union Carbide India pesticide plant in Bhopal, causing a runaway reaction and a release of toxic gas over a densely populated city. Thousands died in the following days and many more were harmed over the long term.",
+"org": "Union Carbide India Limited. Several safety systems, including the refrigeration, gas scrubber and flare, were out of service or not able to cope, and the plant sat close to housing.",
+"tl": [
+[
+"Before 1984",
+"The plant faces losses and cost cutting. Safety systems and staffing are reduced.",
+1
+],
+[
+"Night of 2 December 1984",
+"Water enters tank 610 and a runaway reaction begins.",
+1
+],
+[
+"Early 3 December",
+"Toxic gas escapes and spreads over the city.",
+1
+],
+[
+"Afterwards",
+"Death toll estimates vary widely, and legal and health consequences continue for decades.",
+1
+]
+],
+"lenses": [
+[
+"theory-rasmussen",
+"Cost pressure pushed the plant across the safety boundary as barriers were reduced."
+],
+[
+"theory-swiss-cheese",
+"Multiple barriers were missing or degraded at the same time."
+]
+],
+"methods": [
+"term-hazop",
+"term-bow-tie",
+"term-eta"
+],
+"terms": [
+"term-mitigation",
+"term-sms",
+"term-residual-risk"
+],
+"after": "Bhopal reshaped process safety worldwide, including industry codes on responsible chemical management and community right to know laws, and it remains the worst industrial disaster on record.",
+"q": [
+"Why is it dangerous to run a plant while several safety systems are out of service?",
+"How should land use planning account for major hazard sites?",
+"What does Bhopal teach about cost cutting and safety barriers?"
+],
+"d": "1984-12-03"
+},
+{
+"id": "case-chernobyl",
+"title": "Chernobyl",
+"short": "Chernobyl",
+"year": 1986,
+"date": "26 April 1986",
+"domain": "Nuclear power",
+"sector": "Nuclear",
+"track": "civil",
+"v": "to_verify",
+"source": "IAEA INSAG-1 (1986) and INSAG-7 (1992)",
+"summary": "During a safety test at low power, reactor 4 at the Chernobyl plant in Soviet Ukraine suffered a power surge, steam explosion and graphite fire, releasing large amounts of radioactivity across Europe. 31 people died in the immediate aftermath, and the long term toll is still debated.",
+"org": "Soviet nuclear authorities and plant operators. The RBMK design had a positive void coefficient, so reactivity rose as steam formed, and graphite tipped control rods that briefly added reactivity when inserted from fully withdrawn. Operators ran the reactor outside safe limits to complete the test.",
+"tl": [
+[
+"25 April 1986",
+"A turbine rundown safety test is delayed, and the reactor runs at unstable low power.",
+1
+],
+[
+"26 April 1986, 01:23",
+"The test begins. Power surges, the reactor explodes and a fire starts.",
+1
+],
+[
+"Following days",
+"Firefighters and workers suffer severe radiation exposure. Pripyat is evacuated.",
+1
+],
+[
+"1986",
+"INSAG-1 introduces the term safety culture.",
+1
+],
+[
+"1992",
+"INSAG-7 revises the findings to give more weight to design flaws.",
+1
+]
+],
+"lenses": [
+[
+"theory-normal-accidents",
+"A complex, tightly coupled reactor behaved in ways operators did not anticipate."
+],
+[
+"theory-just-culture",
+"The first report blamed operators. The later one recognised design and organisational causes."
+]
+],
+"methods": [
+"term-fta",
+"term-stpa"
+],
+"terms": [
+"term-sms",
+"term-safety-requirement",
+"term-tolerability"
+],
+"after": "Chernobyl gave the world the idea of safety culture and led to stronger international nuclear safety cooperation, including peer review and conventions on early notification.",
+"q": [
+"Why did the second IAEA report shift the emphasis away from the operators?",
+"What does safety culture mean, and why did it emerge from Chernobyl?",
+"How should a safety test itself be risk assessed?"
+],
+"d": "1986-04-26"
+},
+{
+"id": "case-kings-cross",
+"title": "King's Cross Underground fire",
+"short": "King's Cross",
+"year": 1987,
+"date": "18 November 1987",
+"domain": "Rail, underground station",
+"sector": "Rail",
+"track": "civil",
+"v": "to_verify",
+"source": "Investigation into the King's Cross Underground Fire (Fennell, 1988)",
+"summary": "A fire under a wooden escalator at King's Cross St Pancras Underground station grew and erupted into the ticket hall in a flashover. 31 people died.",
+"org": "London Underground. Small escalator fires were common enough to be called smoulderings and treated as routine. Grease and debris had built up under the escalators.",
+"tl": [
+[
+"Before 1987",
+"Many small escalator fires occur and are seen as a normal part of operations.",
+1
+],
+[
+"18 November 1987, evening",
+"A fire starts beneath a Piccadilly line escalator, probably from a discarded match.",
+1
+],
+[
+"About 20 minutes later",
+"A flashover sends fire into the ticket hall.",
+1
+],
+[
+"1988",
+"The Fennell investigation reports on culture, maintenance and fire safety.",
+1
+],
+[
+"After",
+"Research identifies the trench effect, a previously unknown fire behaviour.",
+1
+]
+],
+"lenses": [
+[
+"theory-normalisation",
+"Calling fires smoulderings normalised a deadly hazard."
+],
+[
+"theory-swiss-cheese",
+"Maintenance, materials, staff training and emergency response all had holes."
+]
+],
+"methods": [
+"term-hazid",
+"term-eta"
+],
+"terms": [
+"term-near-miss",
+"term-hazard",
+"term-mitigation"
+],
+"after": "Wooden escalators were replaced, smoking was banned on the Underground, and sub-surface station fire regulations followed. The trench effect changed fire science.",
+"q": [
+"What does the word smoulderings tell you about the culture?",
+"How should repeated small fires have been treated?",
+"Why can an unknown physical phenomenon defeat a safety case?"
+],
+"d": "1987-11-18"
+},
+{
+"id": "case-clapham",
+"title": "Clapham Junction rail crash",
+"short": "Clapham Junction",
+"year": 1988,
+"date": "12 December 1988",
+"domain": "Rail, signalling",
+"sector": "Rail",
+"track": "civil",
+"v": "to_verify",
+"source": "Investigation into the Clapham Junction Railway Accident (Hidden, 1989)",
+"summary": "A crowded commuter train ran into the back of another near Clapham Junction, and a third train hit the wreckage. 35 people died. A signal had shown a false proceed aspect because of a wiring fault.",
+"org": "British Rail. During resignalling work an old wire was left connected and uninsulated. The technician had been working long hours over many weeks, and no independent wire count or test was done.",
+"tl": [
+[
+"Weeks before",
+"Resignalling work proceeds with staff working very long hours.",
+1
+],
+[
+"Late November 1988",
+"An old wire is left connected, creating a wrong side signal failure.",
+1
+],
+[
+"12 December 1988",
+"A signal shows proceed when it should show danger, and trains collide.",
+1
+],
+[
+"1989",
+"The Hidden report criticises working hours, testing and supervision.",
+1
+]
+],
+"lenses": [
+[
+"theory-swiss-cheese",
+"Fatigue, absent independent testing and weak supervision lined up behind one wiring error."
+],
+[
+"theory-just-culture",
+"The technician's error was the product of the system he worked in."
+]
+],
+"methods": [
+"term-fmea",
+"term-fta"
+],
+"terms": [
+"term-safety-integrity",
+"term-isa",
+"term-safety-evidence"
+],
+"after": "Independent testing of signalling work and limits on working hours became standard. Hidden's report is an early landmark on fatigue and on testing as safety evidence.",
+"q": [
+"Why does a wrong side failure matter more than a right side one?",
+"What would independent testing have provided as safety evidence?",
+"How should fatigue be managed as a safety risk?"
+],
+"d": "1988-12-12"
+},
+{
+"id": "case-texas-city",
+"title": "Texas City refinery explosion",
+"short": "Texas City",
+"year": 2005,
+"date": "23 March 2005",
+"domain": "Oil refining",
+"sector": "Process and chemical",
+"track": "civil",
+"v": "to_verify",
+"source": "US Chemical Safety Board investigation report (2007); Baker Panel report (2007)",
+"summary": "During start-up of a unit at BP's Texas City refinery a distillation tower was overfilled, and hydrocarbons spilled from a vent stack and ignited. 15 people were killed and around 180 injured, many of them in temporary trailers nearby.",
+"org": "BP. Level instruments and alarms did not work as needed, the vent stack design was outdated, and trailers were sited close to process units. The site had strong personal injury statistics but weak process safety management.",
+"tl": [
+[
+"Before 2005",
+"Cost pressure and maintenance backlogs at the refinery.",
+1
+],
+[
+"23 March 2005, morning",
+"Start-up of the isomerisation unit begins, and the tower is overfilled.",
+1
+],
+[
+"About 13:20",
+"Hydrocarbons spill from the blowdown stack and ignite.",
+1
+],
+[
+"2007",
+"The Chemical Safety Board and the Baker Panel report on process safety culture.",
+1
+]
+],
+"lenses": [
+[
+"theory-rasmussen",
+"Cost and production pressure moved operations towards the safety boundary."
+],
+[
+"theory-drift",
+"Good lost time injury figures hid the erosion of process safety."
+],
+[
+"theory-normalisation",
+"Running towers above their alarm levels during start-up had become normal."
+]
+],
+"methods": [
+"term-hazop",
+"term-bow-tie"
+],
+"terms": [
+"term-sms",
+"term-sil",
+"term-mitigation",
+"term-fracas"
+],
+"after": "Texas City made the difference between personal safety and process safety famous, and led to process safety indicators that do not rely on injury rates.",
+"q": [
+"Why can good injury statistics hide a major hazard?",
+"What process safety indicators would have warned of this?",
+"Why were the trailers' locations a safety decision, not just an office decision?"
+],
+"d": "2005-03-23"
+},
+{
+"id": "case-af447",
+"title": "Air France Flight 447",
+"short": "AF447",
+"year": 2009,
+"date": "1 June 2009",
+"domain": "Civil aviation, automation",
+"sector": "Aviation",
+"track": "civil",
+"v": "to_verify",
+"source": "BEA final report on the accident to Airbus A330 F-GZCP (2012)",
+"summary": "An Airbus A330 flying from Rio de Janeiro to Paris stalled and fell into the Atlantic after its airspeed sensors iced up. All 228 people on board died.",
+"org": "Air France and Airbus. Ice crystals blocked the pitot probes, giving inconsistent airspeed. The autopilot disconnected and the crew, surprised and without a clear picture, held the aircraft in a stall.",
+"tl": [
+[
+"Before 2009",
+"Several cases of pitot probe icing on the type are reported.",
+1
+],
+[
+"1 June 2009",
+"At cruise the probes ice, airspeed readings become inconsistent and the autopilot disconnects.",
+1
+],
+[
+"Minutes later",
+"The aircraft climbs, stalls and descends to the sea.",
+1
+],
+[
+"2011",
+"The flight recorders are recovered from the ocean floor.",
+1
+],
+[
+"2012",
+"The BEA publishes its final report.",
+1
+]
+],
+"lenses": [
+[
+"theory-stamp",
+"The crew's process model of the aircraft broke down when automation handed back control."
+],
+[
+"theory-normalisation",
+"Earlier pitot icing events had not led to decisive action."
+]
+],
+"methods": [
+"term-stpa",
+"term-fta"
+],
+"terms": [
+"term-ccf",
+"term-safety-requirement",
+"term-near-miss"
+],
+"after": "Pitot probes were replaced, and training on manual flying, upset recovery and handling unreliable airspeed was strengthened.",
+"q": [
+"Why is icing of all pitot probes a common cause failure?",
+"What does AF447 teach about handing control from automation to people?",
+"How should earlier icing events have been treated?"
+],
+"d": "2009-06-01"
+},
+{
+"id": "case-deepwater-horizon",
+"title": "Deepwater Horizon",
+"short": "Deepwater Horizon",
+"year": 2010,
+"date": "20 April 2010",
+"domain": "Offshore drilling",
+"sector": "Offshore",
+"track": "civil",
+"v": "to_verify",
+"source": "National Commission on the BP Deepwater Horizon Oil Spill and Offshore Drilling (2011)",
+"summary": "A blowout of the Macondo well in the Gulf of Mexico caused explosions and fire on the Deepwater Horizon rig, killing 11 workers. Oil flowed into the sea for 87 days, the largest marine oil spill in history.",
+"org": "BP, rig owner Transocean and cement contractor Halliburton. The cement barrier failed, a pressure test was misread as a success, and the blowout preventer failed to seal the well.",
+"tl": [
+[
+"April 2010",
+"The well runs behind schedule and over budget.",
+1
+],
+[
+"20 April 2010",
+"A negative pressure test gives warning signs but is accepted.",
+1
+],
+[
+"Evening",
+"Hydrocarbons flow up the well, ignite, and the blowout preventer fails to seal.",
+1
+],
+[
+"22 April 2010",
+"The rig sinks.",
+1
+],
+[
+"15 July 2010",
+"The well is capped after 87 days.",
+1
+]
+],
+"lenses": [
+[
+"theory-swiss-cheese",
+"Cement, testing, monitoring, the blowout preventer and emergency systems all failed."
+],
+[
+"theory-normalisation",
+"Anomalous test results were explained away."
+],
+[
+"theory-rasmussen",
+"Schedule and cost pressure shaped decisions on the well design."
+]
+],
+"methods": [
+"term-bow-tie",
+"term-fta",
+"term-eta"
+],
+"terms": [
+"term-mitigation",
+"term-ccf",
+"term-safety-evidence"
+],
+"after": "US offshore regulation was reorganised and strengthened, and barrier management and well control became major industry priorities.",
+"q": [
+"Why was the misread pressure test such a critical failure?",
+"Which barriers in a bow-tie of this event failed?",
+"How did schedule pressure enter safety decisions?"
+],
+"d": "2010-04-20"
+},
+{
+"id": "case-fukushima",
+"title": "Fukushima Daiichi",
+"short": "Fukushima",
+"year": 2011,
+"date": "11 March 2011",
+"domain": "Nuclear power",
+"sector": "Nuclear",
+"track": "civil",
+"v": "to_verify",
+"source": "Fukushima Nuclear Accident Independent Investigation Commission (2012); IAEA report (2015)",
+"summary": "A tsunami following the Great East Japan Earthquake overtopped the seawall at Fukushima Daiichi, flooding backup power and causing meltdowns in three reactors and hydrogen explosions. Large areas were evacuated.",
+"org": "Tokyo Electric Power Company and Japanese regulators. The plant's defences were designed for a smaller tsunami, and backup generators and switchgear were vulnerable to flooding. Warnings about larger tsunamis had been raised before.",
+"tl": [
+[
+"Before 2011",
+"Studies suggest larger tsunamis are possible. Defences are not upgraded.",
+1
+],
+[
+"11 March 2011",
+"The earthquake cuts off-site power and the reactors shut down.",
+1
+],
+[
+"About 50 minutes later",
+"The tsunami floods the site, knocking out backup power.",
+1
+],
+[
+"Following days",
+"Cooling is lost, cores melt and hydrogen explosions damage buildings.",
+1
+],
+[
+"2012",
+"The independent commission calls it a disaster made by people, not just nature.",
+1
+]
+],
+"lenses": [
+[
+"theory-normal-accidents",
+"Tight coupling turned loss of power into multiple meltdowns."
+],
+[
+"theory-drift",
+"Warnings about the tsunami design basis were not acted on over years."
+]
+],
+"methods": [
+"term-eta",
+"term-zha",
+"term-fta"
+],
+"terms": [
+"term-ccf",
+"term-safety-requirement",
+"term-tolerability"
+],
+"after": "Nuclear regulators worldwide reassessed extreme external events and protection against total loss of power, and Japan reformed its nuclear regulator.",
+"q": [
+"Why did flooding create a common cause failure of the backup systems?",
+"How should a design basis event be chosen and reviewed?",
+"What does the commission's verdict imply about natural disasters and safety?"
+],
+"d": "2011-03-11"
+},
+{
+"id": "case-grenfell",
+"title": "Grenfell Tower fire",
+"short": "Grenfell",
+"year": 2017,
+"date": "14 June 2017",
+"domain": "Buildings, residential tower",
+"sector": "Buildings",
+"track": "civil",
+"v": "to_verify",
+"source": "Independent Review of Building Regulations and Fire Safety (Hackitt, 2018); Grenfell Tower Inquiry (2019 and 2024)",
+"summary": "A fire that started in a flat in Grenfell Tower in west London spread rapidly up the outside of the building through its cladding. 72 people died.",
+"org": "The building had been refurbished with aluminium composite cladding and insulation that helped the fire spread. Residents were advised to stay put. The inquiry found failures across government, industry and the building's management.",
+"tl": [
+[
+"Years before",
+"Warnings about combustible cladding are not acted on in regulation.",
+1
+],
+[
+"2016",
+"Refurbishment adds new cladding and insulation.",
+1
+],
+[
+"14 June 2017",
+"A fire in a flat spreads up the exterior and across the building.",
+1
+],
+[
+"2018",
+"The Hackitt review finds the building safety system not fit for purpose.",
+1
+],
+[
+"2022",
+"The Building Safety Act introduces a new regime, including safety case reports for higher risk buildings.",
+1
+]
+],
+"lenses": [
+[
+"theory-drift",
+"Years of small decisions on products, testing and regulation added up to a catastrophe."
+],
+[
+"theory-rasmussen",
+"Cost and commercial pressure shaped product choices and testing."
+]
+],
+"methods": [
+"term-hazid",
+"term-bow-tie"
+],
+"terms": [
+"term-safety-case-report",
+"term-safety-case",
+"term-duty-holder",
+"term-tolerability"
+],
+"after": "The Building Safety Act 2022 created a new regulator and accountable persons for high rise residential buildings, who must hold safety case reports. The idea of the safety case reached housing.",
+"q": [
+"Why is the Building Safety Act's use of safety case reports significant?",
+"How does the accountable person compare with the defence Duty Holder?",
+"What does Grenfell teach about trusting product test results?"
+],
+"d": "2017-06-14"
+}
 ]
