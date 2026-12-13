@@ -4,7 +4,9 @@
     python3 tools/import_brief.py path/to/brief.md            # report only, writes nothing
     python3 tools/import_brief.py path/to/brief.md --write    # update data/cases/<id>.json
 
-Each '## CASE <title>, <year>' section becomes the full 11-part record (t2) plus questions,
+Reads Gemini's 18-part template (each case starts '### 1. CASE'), see docs/CASE-TEMPLATE.md.
+The older '## CASE <title>, <year>' format used for Batches 1 to 3 is still read.
+Each case becomes the full 11-part record (t2) plus questions,
 merged into the existing case file when one matches, or a new file otherwise.
 Everything imported is marked to_verify until Claude has checked it. The report lists
 names it could not match to a theory or method, and every 'Could not confirm' line,
@@ -17,7 +19,7 @@ THEORY = {"normalisation of deviance": "theory-normalisation", "migration to the
           "rasmussen": "theory-rasmussen", "stamp": "theory-stamp", "swiss cheese": "theory-swiss-cheese",
           "high reliability": "theory-hro", "normal accident": "theory-normal-accidents", "drift into failure": "theory-drift",
           "just culture": "theory-just-culture", "safety-ii": "theory-safety-ii", "safety ii": "theory-safety-ii",
-          "heinrich": "theory-heinrich", "domino": "theory-heinrich"}
+          "heinrich": "theory-heinrich", "domino": "theory-heinrich", "man-made": "theory-turner", "turner": "theory-turner"}
 METHOD = [("task analysis", "term-task-analysis"), ("human factors", "term-hfi"), ("hfi", "term-hfi"), ("hazard log", "term-hazard-log"),
           ("fracas", "term-fracas"), ("independent safety", "term-isa"), ("isa", "term-isa"), ("hazop", "term-hazop"),
           ("fmea", "term-fmea"), ("failure modes", "term-fmea"), ("zonal", "term-zha"), ("event tree", "term-eta"), ("fault tree", "term-fta"),
@@ -49,7 +51,7 @@ def tier(t):
 def paren_ref(t):
     """'value (Report, para 3, Tier A)' -> value, 'Report, para 3', tier"""
     m = re.search(r"\(([^()]*Tier [ABC][^()]*)\)\s*\.?$", t)
-    if not m: return t.strip().rstrip("."), "", "C"
+    if not m: return t.strip().rstrip("."), "Reference to confirm", "?"
     inner = m.group(1); ref = re.sub(r",?\s*Tier [ABC].*$", "", inner).strip(" ,;")
     ref = re.sub(r",?\s*reference not confirmed", ", reference to confirm", ref).strip(" ,")
     return t[:m.start()].strip().rstrip("."), ref or "Reference to confirm", tier(inner)
@@ -77,14 +79,15 @@ def build(title, p, cid, todo):
         out = []
         for m in re.finditer(r"([^.()\[\]]+?)\s*[\(\[]([^)\]]*)[\)\]]\.?", t):
             st = m.group(2).lower(); k = next((s for s in ("failed", "missing", "overwhelmed", "weak", "held") if s in st), None)
-            if k: out.append([m.group(1).strip(" ."), k])
+            if k: out.append([m.group(1).strip(" .;,"), k])
             else: todo.append(f"{w}: barrier status not understood: {m.group(0)}")
         return out
     for b in bullets(p.get("BOW TIE", "")):
         k, _, t = b.partition(":"); k = k.lower(); t = t.strip()
-        sent = [x.strip() + "." for x in re.split(r"(?<=\.)\s+", t) if x.strip()]
+        sent = [x.strip() + "." for x in re.split(r"(?<=\.)\s+|;\s*", t) if x.strip()]
         sent = [x.rstrip(".") .rstrip(".") for x in sent]
-        if k.startswith("threat"): bow["threats"] += sent
+        if k.startswith("hazard"): bow["hazard"] = t.rstrip(".")
+        elif k.startswith("threat"): bow["threats"] += sent
         elif k.startswith("prevention") or k.startswith("preventive"): bow["prev"] += barriers(t)
         elif k.startswith("top"): bow["top"] = t.rstrip(".")
         elif k.startswith("recovery") or k.startswith("mitigat"): bow["rec"] += barriers(t)
@@ -114,6 +117,7 @@ def build(title, p, cid, todo):
         if i: mx.append([i, t.strip(), re.sub(r"\s*stages?$", "", stage.strip())])
         else: todo.append(f"{w}: method not matched: {name}")
     cont = bullets(p.get("CONTESTED POINTS", "")) or [x.strip() for x in p.get("CONTESTED POINTS", "").split("\n") if x.strip()]
+    cont = [x for x in cont if not x.lower().startswith("none recorded")]
     ess = p.get("ESSAY", "")
     eq = ess.split("\n")[0].strip()
     g = re.search(r"Marking guide:\*?\s*(.*)", ess, re.S)
@@ -142,6 +146,67 @@ def build(title, p, cid, todo):
           "hook": p.get("INTERVIEW HOOK", ""), "contested": cont, "essay": {"q": eq, "guide": guide}, "cx": cx}
     return t2, lenses, qs
 
+H18 = {"CASE", "RECORD STATUS", "SOURCES", "KEY FACTS", "TECHNICAL SUMMARY", "WHY IT HAPPENED", "BOW TIE", "FINDINGS", "WHAT CHANGED",
+       "LENSES", "COUNTER LENS", "METHODS", "KEY LESSON", "INTERVIEW HOOK", "CONTESTED POINTS", "ESSAY", "QUESTIONS", "CONFIDENCE"}
+SEC18 = re.compile(r"^\s*(?:#{1,4}\s*)?\**\s*(\d{1,2})\.\s+([A-Z][A-Z ]+?)\s*\**\s*$", re.M)
+
+def sections18(md):
+    """Gemini's 18-part template, converted to the parts that build() reads."""
+    out = {}
+    md = re.sub(r"^\s*[*\u2022]\s+", "- ", md, flags=re.M)          # * and bullet characters become -
+    starts = [m for m in SEC18.finditer(md) if m.group(2).strip() == "CASE" and m.group(1) == "1"]
+    for n, m0 in enumerate(starts):
+        end = starts[n + 1].start() if n + 1 < len(starts) else len(md)
+        block = md[m0.start():end]
+        secs = {}
+        heads = [m for m in SEC18.finditer(block) if m.group(2).strip() in H18]
+        for k, m in enumerate(heads):
+            e = heads[k + 1].start() if k + 1 < len(heads) else len(block)
+            secs[m.group(2).strip()] = block[m.end():e].strip().strip("`").strip()
+        title = next((l.strip(" -") for l in secs.get("CASE", "").split("\n") if l.strip()), "Untitled")
+        p = {k: v for k, v in secs.items() if k not in ("SOURCES", "METHODS", "ESSAY", "QUESTIONS")}
+        rs = secs.get("RECORD STATUS", "")
+        if "LIVE:" in rs: p["RECORD STATUS"] = "LIVE:" + rs.split("LIVE:", 1)[1]
+        src, tr = [], "C"                                                # Tier A: / Tier B: / Tier C: subheadings
+        for l in secs.get("SOURCES", "").split("\n"):
+            h = re.match(r"^\s*-?\s*\**Tier ([ABC])\b[^:]*:\**\s*$", l)
+            if h: tr = h.group(1); continue
+            if l.strip().startswith("- "):
+                b = l.strip()[2:]
+                src.append("- " + (b if "Tier " in b else b.rstrip(".") + f", Tier {tr}."))
+        p["SOURCES"] = "\n".join(src)
+        meth, cur = [], {}                                               # Method / Applicable Lifecycle Stage / Mechanism of Detection
+        for l in secs.get("METHODS", "").split("\n"):
+            mm = re.match(r"^\s*-?\s*(Method|Applicable Lifecycle Stage|Lifecycle Stage|Mechanism of Detection)\s*:\s*(.+)$", l, re.I)
+            if not mm: continue
+            key = mm.group(1).lower()
+            if key == "method" and cur: meth.append(cur); cur = {}
+            cur["m" if key == "method" else "s" if "stage" in key else "d"] = mm.group(2).strip()
+        if cur: meth.append(cur)
+        p["METHODS"] = "\n".join(f"- {x.get('m','')}, {x.get('s','')} stages: {x.get('d','')}" for x in meth)
+        es = secs.get("ESSAY", "")
+        pr = re.search(r"Prompt\s*:\s*(.+)", es)
+        rb = re.search(r"Marking Rubric\s*:\s*(.*)", es, re.S)
+        if pr:
+            rub = rb.group(1).strip() if rb else ""
+            rub = " ".join(x.strip()[2:].rstrip(".") + "." if x.strip().startswith("- ") else x.strip() for x in rub.split("\n") if x.strip())
+            p["ESSAY"] = pr.group(1).strip() + ("\n- *Marking guide:* " + rub if rub else "")
+        qs = []                                                          # A) to D), then Answer: X and Rationale:
+        for m in re.finditer(r"^\s*(\d+)\.\s+(.+?)\n(.*?)(?=^\s*\d+\.\s|\Z)", secs.get("QUESTIONS", ""), re.S | re.M):
+            body = m.group(3)
+            opts = re.findall(r"^\s*-?\s*([A-D])\)\s+(.+)$", body, re.M)
+            ans = re.search(r"Answer\s*:\s*\(?([A-D])\b", body)
+            rat = re.search(r"Rationale\s*:\s*(.+)", body)
+            lines = []
+            for letter, text in opts:
+                mark = "[CORRECT]" in text or (ans and ans.group(1) == letter)
+                lines.append(f"   - {letter}) " + text.replace("**[CORRECT]**", "").replace("[CORRECT]", "").strip() + (" **[CORRECT]**" if mark else ""))
+            if rat: lines.append("   - *Explanation:* " + rat.group(1).strip())
+            qs.append(f"{m.group(1)}. {m.group(2).strip()}\n" + "\n".join(lines))
+        p["QUESTIONS"] = "\n".join(qs)
+        out[title] = p
+    return out
+
 def match_case(title, cases):
     t = re.sub(r",\s*\d{4}.*$", "", title).lower()
     for p, c in cases:                      # a case's short name inside the brief title wins
@@ -153,7 +218,8 @@ def main():
     md = open(sys.argv[1], encoding="utf-8").read(); write = "--write" in sys.argv
     cases = [(p, json.load(open(p, encoding="utf-8"))) for p in sorted(glob.glob(os.path.join(ROOT, "data/cases/*.json")))]
     todo = []
-    for title, parts in sections(md).items():
+    parts_by_case = sections18(md) if SEC18.search(md) and re.search(r"^\s*(?:#{1,4}\s*)?\**\s*1\.\s+CASE\b", md, re.M) else sections(md)
+    for title, parts in parts_by_case.items():
         m = match_case(title, cases)
         if not m: todo.append(f"{title}: no existing case matched; create the file by hand first"); continue
         p, c = m
@@ -164,6 +230,9 @@ def main():
             rs = parts.get("RECORD STATUS", "")
             if rs.upper().startswith("LIVE:"): c["live"] = rs[5:].strip()
             c["methods"] = list(dict.fromkeys(c.get("methods", []) + [x[0] for x in t2["mx"]]))
+            for r in c["tl"]:                                            # full case timelines carry a tier, ? until confirmed
+                while len(r) < 4: r.append(1 if len(r) == 2 else "")
+                if len(r) < 5: r.append("?")
             json.dump(c, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("\nTO VERIFY OR FIX\n" + "\n".join(" - " + t for t in todo))
 

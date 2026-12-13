@@ -17,13 +17,13 @@ head("Recovery barriers");if(b.rec.length)b.rec.forEach(brow);else{o+=T(10,y+12,
 head("Consequences");b.cons.forEach(s=>box(s,'fill="var(--bad)" fill-opacity=".12" stroke="var(--bad)"'));
 return`<figure class="dg"><svg viewBox="0 0 ${W} ${y+4}" role="img" aria-label="Bow tie. Top event ${esc(b.top)}" xmlns="http://www.w3.org/2000/svg">${o}</svg><figcaption>Read top to bottom. Prevention barriers stop the top event. Recovery barriers limit the consequences. Colours show how each barrier performed.</figcaption></figure>`}
 const TIERT={A:"Official report",B:"Official secondary record",C:"Specialist source"};
-const tierPill=x=>`<span class="tier t${x}" title="${TIERT[x]||""}">Tier ${x}</span>`;
+const tierPill=x=>x=="?"?'<span class="tier tq" title="Source tier still to confirm">Tier ?</span>':`<span class="tier t${x}" title="${TIERT[x]||""}">Tier ${x}</span>`;
 /* ===== v6: folder-tab case file, joined-up links, return bar, status bar, 30 second nudge, keyboard ===== */
 let CTAB=0,CEXP=false;
 const KN={case:"Case",term:"Term",theory:"Theory"};
 const tabsFor=c=>c.t2?["Overview & Facts","Bow-Tie & Analysis","Lenses & Methods","Study & Sources"]:["Overview & Facts","Analysis","Lenses & Methods","Study & Sources"];
 function caseV3(c){const t=c.t2,n=qFor(c.id).length,sec=(h,b)=>`<div class="sec"><h2>${h}</h2>${b}</div>`,tabs=tabsFor(c);
-const tl=`<ul class="tl">${c.tl.map(x=>`<li><b>${esc(x[0])}</b><br>${L(x[1],c.id)}${t?(x[3]?` <span class="ref">${esc(x[3])}</span>`:""):(x[2]?"":' <span class="mut sm">(to verify)</span>')}</li>`).join("")}</ul>`;
+const tl=`<ul class="tl">${c.tl.map(x=>`<li><b>${esc(x[0])}</b><br>${L(x[1],c.id)}${t?`${x[3]?` <span class="ref">${esc(x[3])}</span>`:""} ${x[4]&&x[4]!="?"?tierPill(x[4]):'<span class="tier tq" title="Source tier still to confirm">Tier ?</span>'}`:(x[2]?"":' <span class="mut sm">(to verify)</span>')}</li>`).join("")}</ul>`;
 const lens=c.lenses.map(l=>`<div class="lens">${t&&(t.cx||[]).includes(l[0])?'<span class="pill cxp">[Counter lens]</span> ':""}<a class="lk" href="#${l[0]}" data-peek="${l[0]}"><b>${esc(label(l[0]))}</b></a>. ${L(l[1],c.id)}</div>`).join("");
 const refl=c.q.map((x,i)=>`<p style="margin-bottom:6px">${L(x,c.id)}</p><textarea rows="3" data-note="${c.id}:${i}" aria-label="Your answer">${esc(S.notes[c.id+":"+i]||"")}</textarea>`).join("");
 const P=t?[

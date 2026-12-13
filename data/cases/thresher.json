@@ -15,22 +15,30 @@
   [
    "1961 to 1963",
    "Thresher undergoes a shipyard overhaul with known concerns over piping joint quality.",
-   0
+   0,
+   "",
+   "?"
   ],
   [
    "10 April 1963",
    "During deep dive trials the submarine reports problems and is lost.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1963",
    "The Court of Inquiry points to a probable piping failure and flooding.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "June 1963",
    "The SUBSAFE programme is set up to certify submarine systems with objective quality evidence.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [

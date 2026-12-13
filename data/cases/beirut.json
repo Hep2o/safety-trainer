@@ -16,17 +16,23 @@
   [
    "2014",
    "Ammonium nitrate is unloaded from the ship Rhosus and stored in a warehouse.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "2014 to 2020",
    "Repeated warnings about the cargo are sent between officials.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "4 August 2020",
    "A fire in the warehouse sets off a huge explosion.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
@@ -45,6 +51,10 @@
   [
    "theory-safety-ii",
    "Safety-II values everyday adaptation, but at Beirut years of informal coping inside a broken system let a latent hazard sit unchallenged."
+  ],
+  [
+   "theory-turner",
+   "Six years of letters and reports about the stored ammonium nitrate were an incubation period, with warnings lost between agencies until a fire exposed the hazard."
   ]
  ],
  "methods": [

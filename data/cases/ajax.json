@@ -18,40 +18,51 @@
   [
    "2010s",
    "Ajax is ordered to replace the ageing CVR(T) fleet.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "2020",
    "Trials crews report noise and vibration symptoms, and trials are paused.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "December 2021",
    "An internal health and safety review finds warnings were not acted on.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "June 2023",
    "The Sheldon review reports systemic and institutional failures, including a marked failure to escalate problems.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "6 November 2025",
    "The MOD declares Initial Operating Capability.",
    1,
-   "GOV.UK press release"
+   "GOV.UK press release",
+   "B"
   ],
   [
    "Late November 2025",
    "About 30 personnel show noise and vibration symptoms after an exercise, and all Ajax training is paused for two weeks.",
    1,
-   "MOD statement"
+   "MOD statement",
+   "B"
   ],
   [
    "30 November 2026",
    "The Simcock review finds Initial Operating Capability was declared prematurely. The budget rises by £2.2bn.",
    1,
-   "GOV.UK"
+   "GOV.UK",
+   "B"
   ]
  ],
  "lenses": [

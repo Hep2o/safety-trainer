@@ -16,27 +16,37 @@
   [
    "1981",
    "The building is completed.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "2018",
    "An engineering report warns of major structural damage.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "2018 to 2021",
    "Repair plans and funding are debated.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "24 June 2021",
    "Part of the building collapses.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "June 2026",
    "NIST releases its technical findings. It finds the collapse began with punching shear failures and that safety margins were too narrow from the start. Its final report is still being written.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
@@ -55,6 +65,10 @@
   [
    "theory-hro",
    "High reliability thinking expects deference to expertise, but here life-safety decisions sat with elected lay residents, whose strongest incentive was to avoid large assessments."
+  ],
+  [
+   "theory-turner",
+   "The 2018 survey and years of visible deterioration formed an incubation period in which the warnings were known but not acted on."
   ]
  ],
  "methods": [

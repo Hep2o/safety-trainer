@@ -235,5 +235,31 @@
    "term-near-miss",
    "term-incident"
   ]
+ },
+ {
+  "id": "theory-turner",
+  "name": "Man-made disasters",
+  "who": "Barry Turner",
+  "year": "1978",
+  "src": "Man-Made Disasters (1978); second edition with Nick Pidgeon (1997)",
+  "idea": "Disasters are not sudden acts of fate. They end a long incubation period in which warning signs build up inside organisations, unnoticed or explained away, until a trigger exposes them. Turner called this a failure of foresight.",
+  "key": [
+   "Six stages: a notionally normal starting point, an incubation period, a precipitating event, onset, rescue and salvage, and full cultural readjustment",
+   "During incubation, events build up that clash with accepted beliefs about the hazard, but they go unnoticed or are explained away",
+   "Recurring features include rigid beliefs, decoy problems that draw attention elsewhere, complaints from outsiders being dismissed, information lost between organisations, and rules that are out of date or not followed",
+   "Built from British public inquiry reports, with Aberfan studied in depth"
+  ],
+  "use": "Supports treating weak signals, outsider complaints and long-standing defects as safety evidence, and asking during a safety case review what the organisation might be failing to see.",
+  "critique": "It explains disasters well after the event but is harder to use beforehand, because warning signs often look obvious only in hindsight. It says less about how to tell a real signal from noise.",
+  "cases": [
+   "case-aberfan",
+   "case-beirut",
+   "case-surfside"
+  ],
+  "rel": [
+   "term-hindsight-bias",
+   "term-near-miss",
+   "term-latent-failure"
+  ]
  }
 ]

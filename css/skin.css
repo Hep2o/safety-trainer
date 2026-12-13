@@ -104,3 +104,4 @@ nav a.on{background:var(--bg);color:var(--ink);min-height:44px;padding-bottom:10
 .ndis{min-height:30px;width:30px;padding:0;margin-left:8px;font-size:16px;line-height:1;box-shadow:1px 1px 0 var(--ink);flex:none}
 @media print{.ftabs,.actbar,.dock,.ndis,.status,#retbar,.hrow .hbtns{display:none!important}.cpanel[hidden]{display:block!important}.ptitle{display:block!important}.card{box-shadow:none!important}}
 .pill.livep{background:var(--accent-alert);color:#fff;border-color:var(--accent-alert)}.chkb.livenote{border-color:var(--accent-alert);background:var(--bad-tint)}
+.tier.tq{color:var(--mut);border-color:var(--mut);border-style:dashed}

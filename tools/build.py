@@ -79,6 +79,7 @@ for p, c in cases:
     if "live" in c and not isinstance(c["live"], str): err(w, "'live' must be a short note saying what is still moving")
     for x in lst(c, "tl", w):
         if not (isinstance(x, list) and len(x) >= 2): err(w, "timeline rows are [when, what, verified 1 or 0, optional reference]")
+        elif "t2" in c and (len(x) < 5 or x[4] not in ("A", "B", "C", "?")): err(w, f"full case timeline rows need a tier (A, B, C or ? to confirm) as the fifth item: {x[0]}")
     for l in lst(c, "lenses", w):
         if l[0] not in THEORY: err(w, f"lens '{l[0]}' is not a theory")
     for i in lst(c, "methods", w) + lst(c, "terms", w): ref(i, w)
@@ -90,7 +91,7 @@ for p, c in cases:
         for x in lst(t, "src", w2):
             if len(x) != 4 or x[3] not in TIERS: err(w2, f"source must be [title, year, url or '', tier A/B/C]: {x}")
         for x in lst(t, "kf", w2):
-            if len(x) != 4 or x[3] not in TIERS: err(w2, f"key fact must be [label, value, reference, tier]: {x}")
+            if len(x) != 4 or x[3] not in TIERS | {"?"}: err(w2, f"key fact must be [label, value, reference, tier A/B/C or ?]: {x}")
         b = t.get("bow") or {}
         for k in ("threats", "prev", "top", "rec", "cons"):
             if k not in b: err(w2, f"bow tie missing '{k}'")
