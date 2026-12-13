@@ -104,6 +104,12 @@
     "2001",
     "",
     "C"
+   ],
+   [
+    "Railways and Transport Safety Act 2003",
+    "2003",
+    "https://www.legislation.gov.uk/ukpga/2003/20/contents",
+    "A"
    ]
   ],
   "kf": [
@@ -198,7 +204,7 @@
     "Cullen Inquiry Part 1 Report"
    ]
   ],
-  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "nrec": "Lord Cullen's Part 1 report (2001) made 89 recommendations and Part 2 made 74, 163 in total.",
   "changed": [
    [
     "The Railway Safety Regulations 1999, already made after Southall (1997), required TPWS fitment by the end of 2003; Ladbroke Grove added pressure for faster train protection",

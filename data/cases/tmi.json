@@ -106,6 +106,12 @@
     "1984",
     "",
     "C"
+   ],
+   [
+    "NUREG-0737, Clarification of TMI Action Plan Requirements",
+    "1980",
+    "https://www.nrc.gov/reading-rm/doc-collections/nureg/staff/sr0737/",
+    "A"
    ]
   ],
   "kf": [
@@ -199,7 +205,7 @@
     "Rogovin Report"
    ]
   ],
-  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "nrec": "The Kemeny Commission (1979) made recommendations across the NRC, utilities, training and control rooms; (Gemini's final pass gives 44, not yet confirmed.)",
   "changed": [
    [
     "The US nuclear industry established the Institute of Nuclear Power Operations (INPO) in 1979 to set operational standards and evaluate reactor performance",

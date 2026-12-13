@@ -116,6 +116,12 @@
     "1984",
     "",
     "C"
+   ],
+   [
+    "Nuclear Installations Act 1965",
+    "1965",
+    "https://www.legislation.gov.uk/ukpga/1965/57/contents",
+    "A"
    ]
   ],
   "kf": [
@@ -213,7 +219,7 @@
     "Penney Report, para 23"
    ]
   ],
-  "nrec": "See the Penney Report and the 1957 White Paper. The White Paper published only a summary.",
+  "nrec": "See the Penney Report (1957); (Gemini's final pass gives 14, not yet confirmed.)",
   "changed": [
    [
     "Both Windscale Piles No. 1 and No. 2 were permanently shut down",

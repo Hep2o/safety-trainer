@@ -100,6 +100,12 @@
     "2012",
     "",
     "C"
+   ],
+   [
+    "MIIB, The Buncefield Incident 11 December 2005: The final report of the Major Incident Investigation Board",
+    "2008",
+    "https://www.hse.gov.uk/comah/buncefield/",
+    "A"
    ]
   ],
   "kf": [
@@ -193,7 +199,7 @@
     "MIIB Final Report Vol 1"
    ]
   ],
-  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "nrec": "The Major Incident Investigation Board made 78 recommendations across its reports, brought together in its final report (December 2008).",
   "changed": [
    [
     "The Process Safety Leadership Group (PSLG) published safety and environmental standards for fuel storage sites in 2009, mandating automated overfill prevention systems",

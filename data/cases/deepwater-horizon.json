@@ -113,6 +113,12 @@
     "2012",
     "",
     "C"
+   ],
+   [
+    "30 CFR Part 250 Subpart S, Safety and Environmental Management Systems",
+    "2010",
+    "https://www.ecfr.gov/current/title-30/chapter-II/subchapter-B/part-250/subpart-S",
+    "A"
    ]
   ],
   "kf": [
@@ -206,7 +212,7 @@
     "CSB Report"
    ]
   ],
-  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "nrec": "The National Commission (2011) and the CSB (2016) both made recommendations; (Gemini's final pass gives 15 and 16, not yet confirmed.)",
   "changed": [
    [
     "The US Department of the Interior abolished the Minerals Management Service and established the independent Bureau of Safety and Environmental Enforcement (BSEE)",

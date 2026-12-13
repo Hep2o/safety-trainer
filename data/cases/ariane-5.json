@@ -98,6 +98,12 @@
     "1997",
     "",
     "C"
+   ],
+   [
+    "ESA Bulletin 89, The Inquiry Board's Recommendations",
+    "1997",
+    "https://esa.int/esapub/bulletin/bullet89/recom89.htm",
+    "B"
    ]
   ],
   "kf": [
@@ -190,10 +196,10 @@
     "Lions Inquiry Board Report"
    ]
   ],
-  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "nrec": "The Inquiry Board made 14 recommendations (R1 to R14).",
   "changed": [
    [
-    "The Inquiry Board (Lions report) recommended testing the whole system with real equipment and reviewing all flight software (named rule still to confirm)",
+    "Inquiry Board recommendations R1 to R14, including switching off unneeded software in flight (R1) and reviewing all flight software and its assumptions (R5)",
     ""
    ],
    [
