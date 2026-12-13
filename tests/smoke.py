@@ -47,6 +47,50 @@ def _check_compare_no_overlap(pg, label):
     assert any(st in res["text"] for st in ("[Failed]", "[Missing]", "[Weak]", "[Overwhelmed]", "[Held]")), (label, "missing bow-tie barrier states")
     print(f"compare ok ({label}): {res['rows']} rows, {res['cellCount']} cells, scrollWidth {res['sw']}/{res['vw']}, 0 overlaps")
 
+def _check_home_no_overlap(pg, label):
+    """Verify Home hero, telemetry ticker, What's New panel, launch buttons, and header have zero overflow and zero DOM overlaps."""
+    pg.wait_for_selector(".telemetry-ticker", timeout=5000)
+    res = pg.evaluate("""() => {
+      const vw = window.innerWidth, sw = document.documentElement.scrollWidth;
+      const ticker = document.querySelector('.telemetry-ticker')?.textContent || '';
+      const mainTxt = document.getElementById('main')?.textContent || '';
+      function groupOverlaps(selector) {
+        const els = [...document.querySelectorAll(selector)].filter(el => {
+          const st = getComputedStyle(el);
+          const r = el.getBoundingClientRect();
+          return st.display !== 'none' && st.visibility !== 'hidden' && r.width > 0 && r.height > 0;
+        });
+        const rects = els.map(el => {
+          const r = el.getBoundingClientRect();
+          return { l: r.left, t: r.top, r: r.right, b: r.bottom, tag: el.className || el.id || el.tagName };
+        });
+        const ov = [];
+        for (let i = 0; i < rects.length; i++) {
+          for (let j = i + 1; j < rects.length; j++) {
+            const a = rects[i], b = rects[j];
+            const ow = Math.min(a.r, b.r) - Math.max(a.l, b.l);
+            const oh = Math.min(a.b, b.b) - Math.max(a.t, b.t);
+            if (ow > 1.5 && oh > 1.5) ov.push([a.tag, b.tag, ow, oh]);
+          }
+        }
+        return ov;
+      }
+      return {
+        vw, sw, ticker, mainTxt,
+        secOv: groupOverlaps('#main > section, #main > .telemetry-ticker, #main > .today'),
+        btnOv: groupOverlaps('.launch-deck .launch-btn'),
+        hdrOv: groupOverlaps('.htools > button:not([hidden]), .htools > a:not([hidden])')
+      };
+    }""")
+    assert res["sw"] <= res["vw"] + 1, (label, "horizontal overflow", res["sw"], res["vw"])
+    assert not res["secOv"], (label, "section overlap", res["secOv"])
+    assert not res["btnOv"], (label, "launch button overlap", res["btnOv"])
+    assert not res["hdrOv"], (label, "header tool overlap", res["hdrOv"])
+    for tok in ("53 CASE STUDIES", "788 EXAM QUESTIONS", "140 PRACTICE LABS", "6 STUDY TRACKS", "ZERO TIER-? CITATIONS"):
+        assert tok in res["ticker"], (label, f"missing '{tok}' in telemetry ticker")
+    assert "v6.3.0 (13 Dec 2026)" in res["mainTxt"], (label, "missing v6.3.0 (13 Dec 2026) on start screen")
+    print(f"home ok ({label}): scrollWidth {res['sw']}/{res['vw']}, 0 overlaps")
+
 def test_smoke():
     srv=subprocess.Popen([sys.executable,"-m","http.server","8767"],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     time.sleep(1)
@@ -64,6 +108,51 @@ def test_smoke():
                 return pg
             pg=page(1280,860)
             pg.goto(BASE+"#home");pg.wait_for_selector(".hero",timeout=15000)
+
+            # v6.3.0: Clean vs Disco Mode toggle (st_ui_mode), telemetry ticker, What's New launchpad, popping dropdowns
+            assert pg.evaluate("document.documentElement.dataset.uiMode")=="clean"
+            _check_home_no_overlap(pg, "home-clean-desktop")
+            pg.screenshot(path=out+"/home-clean-desktop.png",full_page=True)
+            pg.click("#ui-mode-btn");pg.wait_for_timeout(150)
+            assert pg.evaluate("localStorage.getItem('st_ui_mode')")=="disco"
+            assert pg.evaluate("document.documentElement.classList.contains('disco-mode')")
+            assert "DISCO NEON" in pg.inner_text("#ui-mode-btn")
+            pg.reload();pg.wait_for_selector(".hero",timeout=15000)
+            assert pg.evaluate("document.documentElement.classList.contains('disco-mode')"), "Disco mode did not persist across reload"
+            _check_home_no_overlap(pg, "home-disco-desktop")
+            pg.screenshot(path=out+"/home-disco-desktop.png",full_page=True)
+            # Test popping dropdown menus (Study Tracks & Tools & Labs)
+            pg.hover(".nav-dd:first-of-type");pg.wait_for_timeout(100)
+            assert pg.evaluate("getComputedStyle(document.querySelector('.nav-dd .nav-dd-menu')).display")=="flex"
+            pg.click(".nav-dd .nav-dd-menu [data-go-track='ethics'][data-go-e='E5']");pg.wait_for_timeout(150)
+            assert pg.evaluate("location.hash")=="#tracks" and pg.evaluate("__t('TRS.tab')")=="ethics" and pg.evaluate("__t('TRS.e')")=="E5"
+            pg.hover(".nav-dd-r");pg.wait_for_timeout(100)
+            assert pg.evaluate("getComputedStyle(document.querySelector('.nav-dd-r .nav-dd-menu')).display")=="flex"
+            pg.click(".nav-dd-r .nav-dd-menu [data-labgo='area-14-bowtie-sandbox']");pg.wait_for_timeout(150)
+            assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('mode')")=="lab" and pg.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
+            # Switch back to Clean Mode and verify all 5 What's New quick-launch buttons
+            pg.evaluate("location.hash='home'");pg.wait_for_timeout(120)
+            pg.click("#ui-mode-btn");pg.wait_for_timeout(100)
+            assert pg.evaluate("localStorage.getItem('st_ui_mode')")=="clean"
+            assert not pg.evaluate("document.documentElement.classList.contains('disco-mode')")
+            pg.click("#whats-new [data-go-track='ethics'][data-go-e='E5']");pg.wait_for_timeout(120)
+            assert pg.evaluate("location.hash")=="#tracks" and pg.evaluate("__t('TRS.e')")=="E5"
+            pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
+            pg.click("#whats-new [data-go-track='ram']");pg.wait_for_timeout(120)
+            assert pg.evaluate("location.hash")=="#tracks" and pg.evaluate("__t('TRS.tab')")=="ram"
+            pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
+            pg.click("#whats-new [data-labgo='area-14-bowtie-sandbox']");pg.wait_for_timeout(120)
+            assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
+            pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
+            pg.click("#whats-new [data-go-compare]");pg.wait_for_timeout(150)
+            assert pg.evaluate("location.hash")=="#cases" and pg.query_selector("#compare-matrix table.cmp-table") is not None
+            pg.click("[data-cmp-clear]");pg.wait_for_timeout(80)
+            pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
+            pg.click("#whats-new [data-weak]");pg.wait_for_timeout(120)
+            assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('QZ && QZ.lab')")=="Review Weak Areas"
+            pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
+            print("v6.3.0 Clean/Disco Mode, dropdowns, telemetry ticker & What's New launchpad ok")
+
             ids=pg.evaluate("__t('Object.keys(ALL)')")
             views=["home","glossary","cases","theory","tools","drill","timeline","progress","cpd","saved","confusion"]
             for v in views:
@@ -226,11 +315,19 @@ def test_smoke():
 
             pg.click("[data-trtab='sectors']");pg.wait_for_timeout(100);pg.evaluate("__t(`TRS.sec='Defence';draw()`)");pg.wait_for_timeout(100);pg.click("[data-trq]");pg.wait_for_timeout(250)
             print("sector quiz:",pg.evaluate("location.hash"),pg.evaluate("__t('QZ&&QZ.lab')"))
-            pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(150);pg.click("[data-labgo]");pg.wait_for_timeout(250)
+            pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(150);pg.click("#main [data-labgo]");pg.wait_for_timeout(250)
             print("lab link:",pg.evaluate("location.hash"),pg.evaluate("__t('mode+\\' \\'+LB.ex')"))
 
-            # Mobile phone checks: Tracks, Compare Cases zero-overlap, dark/light
-            m0=page(390,844);m0.goto(BASE+"#tracks");m0.wait_for_selector("[data-trtab]")
+            # Mobile phone checks: Home (Clean & Disco), Tracks, Compare Cases zero-overlap, dark/light
+            m0=page(390,844);m0.goto(BASE+"#home");m0.wait_for_selector(".telemetry-ticker",timeout=15000)
+            _check_home_no_overlap(m0, "home-clean-mobile")
+            m0.screenshot(path=f"{out}/home-clean-mobile.png",full_page=False)
+            m0.click("#ui-mode-btn");m0.wait_for_timeout(150)
+            assert m0.evaluate("document.documentElement.classList.contains('disco-mode')")
+            _check_home_no_overlap(m0, "home-disco-mobile")
+            m0.screenshot(path=f"{out}/home-disco-mobile.png",full_page=False)
+            m0.click("#ui-mode-btn");m0.wait_for_timeout(100)
+            m0.evaluate("location.hash='tracks'");m0.wait_for_selector("[data-trtab]")
             m0.click("[data-cmp-preset='case-challenger,case-columbia,case-titan']");m0.wait_for_timeout(150)
             _check_compare_no_overlap(m0, "tracks-3-mobile")
             m0.screenshot(path=f"{out}/compare-mobile.png")
