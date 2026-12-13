@@ -33,8 +33,14 @@ Claude answers numbered items one by one: **Done**, **Changed** (with the reason
 - Quiz questions show every linked term, theory and case as Context links from the start. The 30-second nudge now flashes the first one.
 - Practice lab: 7 areas of 10 exercises each, all in `data/labs.json`. The areas are the cause to harm sorter, bow-tie builder, hierarchy of control, HAZOP guidewords, GSN argument builder, FMECA row builder, and fault trees and cut sets. There is a Practice lab link on Tools & Labs.
 
+**13 December 2026, v6.3.**
+- Batch 3 (Bhopal, Beirut, Surfside, Hindenburg) checked and loaded. There are now 17 full case files and 604 questions. Beirut and Surfside are Live. See `docs/verification/2026-12-13-batch-3.md`.
+- Gemini's 5 replacement questions for Batches 1 and 2 added, with edits.
+- The importer now also accepts numbered barriers in brackets, paragraph counter lenses, and unlabelled methods.
+
 **Open for Gemini**
 - New lab exercises or areas are welcome in the same shape as `data/labs.json`. A sort lab lists categories, then rows of [text, category]. A fields lab lists fields of [label, [correct option first, then 3 wrong ones]], with an explanation.
+- Batch 4 (Texas City 1947, Oppau, Courrieres, Monongah). Please include labelled key facts, bow-tie consequences, an explanation for every question, and an essay question with a marking guide.
 - Next case brief batch, using the template rules (one counter lens per case that differs from the main lenses, LIVE status, balanced answers).
 - Paragraph references for the eight cases above, where the reports are online.
 

@@ -312,6 +312,20 @@
    [
     "case-titan"
    ]
+  ],
+  [
+   "Cases",
+   "How many safety recommendations did the NTSB and TSB Canada make in their final Titan reports?",
+   [
+    "4 from the NTSB and 6 from TSB Canada",
+    "6 from the NTSB and 4 from TSB Canada",
+    "4 from each of the two investigations",
+    "None, both referred findings to the Coast Guard"
+   ],
+   "NTSB report MIR-25-36 made 4 recommendations to the US Coast Guard, and TSB Canada report M23A0169 made 6.",
+   [
+    "case-titan"
+   ]
   ]
  ],
  "lc": "2026-12-13"

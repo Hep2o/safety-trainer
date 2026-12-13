@@ -36,17 +36,27 @@
  "lenses": [
   [
    "theory-rasmussen",
-   "Cost pressure pushed the plant across the safety boundary as barriers were reduced."
+   "Economic losses led management to systematically degrade operating margins and deactivate safety systems."
   ],
   [
-   "theory-swiss-cheese",
-   "Multiple barriers were missing or degraded at the same time."
+   "theory-normal-accidents",
+   "Tight coupling between cooling, scrubber, and venting pathways created rapid cascade dynamics."
+  ],
+  [
+   "theory-stamp",
+   "Hierarchical safety feedback between the US parent corporation, local subsidiary, and municipal regulators broke down completely."
+  ],
+  [
+   "theory-heinrich",
+   "The domino and pyramid view puts the focus on frontline slips, but Bhopal shows catastrophic loss coming from barriers removed by management decisions, not from individual errors."
   ]
  ],
  "methods": [
   "term-hazop",
   "term-bow-tie",
-  "term-eta"
+  "term-eta",
+  "term-lopa",
+  "term-isa"
  ],
  "terms": [
   "term-mitigation",
@@ -59,5 +69,258 @@
   "How should land use planning account for major hazard sites?",
   "What does Bhopal teach about cost cutting and safety barriers?"
  ],
- "d": "1984-12-03"
+ "d": "1984-12-03",
+ "t2": {
+  "status": "Final. Compensation case closed March 2023",
+  "tnote": "No single official inquiry report covers Bhopal, so facts come from Indian government, court and scientific records. Death figures differ between sources and are given as a range. References are still to confirm.",
+  "src": [
+   [
+    "Report on scientific studies on the factors related to Bhopal toxic gas leakage, CSIR",
+    "1985",
+    "",
+    "A"
+   ],
+   [
+    "Indian Council of Medical Research epidemiological reports",
+    "1985 to 1994",
+    "",
+    "A"
+   ],
+   [
+    "Union of India v Union Carbide Corporation, curative petition judgment, Supreme Court of India",
+    "2023",
+    "",
+    "A"
+   ],
+   [
+    "Union Carbide / Arthur D. Little investigation (Kalelkar)",
+    "1988",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "Night of 2 to 3 December 1984",
+    "Reference to confirm",
+    "B"
+   ],
+   [
+    "Location",
+    "Union Carbide India Limited pesticide plant, Bhopal, Madhya Pradesh, India",
+    "Reference to confirm",
+    "B"
+   ],
+   [
+    "Operator or owner",
+    "Union Carbide India Limited, majority owned by Union Carbide Corporation (USA)",
+    "Reference to confirm",
+    "B"
+   ],
+   [
+    "Release",
+    "About 40 tonnes of methyl isocyanate from Tank 610",
+    "CBI charge sheet, reference to confirm",
+    "A"
+   ],
+   [
+    "Deaths and injuries",
+    "The Madhya Pradesh government confirmed 3,787 deaths. The Government of India's curative petition gave 5,295 deaths and 527,894 injuries. Other estimates are far higher",
+    "Supreme Court of India proceedings, 2023",
+    "B"
+   ],
+   [
+    "Legal outcome",
+    "A US$470 million settlement in 1989. The Supreme Court dismissed the government's petition for more compensation on 14 March 2023",
+    "Supreme Court of India, 14 March 2023",
+    "B"
+   ]
+  ],
+  "tech": "Water entered Tank 610, initiating a vigorous, highly exothermic chemical reaction with stored methyl isocyanate. Contaminants including rust and metallic salts accelerated the reaction. Temperatures climbed past 200 degrees Celsius and pressure exceeded 40 psi, blowing the safety relief valve and discharging toxic vapour into the calm night air over densely populated informal settlements.",
+  "why": "Severe cost-cutting, declining corporate oversight, deferred maintenance, and deactivated safety systems left the toxic storage without functional containment. Staffing cuts stripped experienced operators from the control room, and safety instrumentation readings were dismissed as faulty.",
+  "bow": {
+   "threats": [
+    "Ingress of water into concentrated methyl isocyanate bulk storage tank"
+   ],
+   "prev": [
+    [
+     "Slip-blind isolation during pipe washing routines",
+     "missing"
+    ],
+    [
+     "Continuous refrigeration unit maintaining liquid below zero degrees",
+     "failed"
+    ],
+    [
+     "Tank pressure and temperature monitoring with operational alarms",
+     "failed"
+    ]
+   ],
+   "top": "Loss of primary containment from Tank 610 safety relief valve",
+   "rec": [
+    [
+     "Caustic soda vent gas scrubber",
+     "failed"
+    ],
+    [
+     "Flare tower combustion system",
+     "missing"
+    ],
+    [
+     "Perimeter water curtain spray system",
+     "overwhelmed"
+    ],
+    [
+     "Community emergency warning siren and evacuation guidance",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "Thousands killed and hundreds of thousands injured in the surrounding settlements",
+    "Long-term illness and ongoing site contamination"
+   ]
+  },
+  "finds": [
+   [
+    "Refrigeration of the MIC storage had been shut down months earlier, and the vent gas scrubber and flare were not in service on the night.",
+    "CSIR 1985, reference to confirm"
+   ],
+   [
+    "Large bulk storage of an extremely toxic intermediate was not needed for production.",
+    "Reference to confirm"
+   ],
+   [
+    "Dense settlements had grown up against the plant boundary.",
+    "Reference to confirm"
+   ]
+  ],
+  "nrec": "There was no single inquiry with formal recommendations. See the CSIR scientific report (1985) and the legislation that followed.",
+  "changed": [
+   [
+    "US OSHA's Process Safety Management standard (1992) and EPA Risk Management Program rules drew on the lessons of Bhopal.",
+    ""
+   ],
+   [
+    "Inherently safer design, cutting toxic inventories at source, became a central process safety principle.",
+    ""
+   ],
+   [
+    "India passed the Environment (Protection) Act 1986 and the Public Liability Insurance Act 1991.",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazop",
+    "Line connection vulnerabilities during washing and risks of uncooled bulk storage.",
+    "Detailed Design and Operations"
+   ],
+   [
+    "term-lopa",
+    "Complete absence of independent protection layers when scrubber and flare were taken offline.",
+    "Operations"
+   ],
+   [
+    "term-isa",
+    "Persistent non-compliance with parent company safety audit recommendations from 1982.",
+    "Operations"
+   ]
+  ],
+  "defl": "Eliminate large inventories of hazardous intermediates through inherently safer design, because physical and administrative mitigation barriers will eventually degrade under commercial distress.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "Bhopal shows that when management treats safety barriers as operational overhead to be turned off during financial downturns, catastrophic system failure becomes inevitable.",
+  "contested": [
+   "How water entered the tank: Union Carbide argued deliberate sabotage, while Indian investigators concluded it entered through line washing with missing slip-blinds and leaking valves.",
+   "The death toll: official figures range from 3,787 to 5,295, while campaigners and some researchers estimate far more."
+  ],
+  "essay": {
+   "q": "'Bhopal was caused by the removal of barriers, not by the water that entered Tank 610.' Discuss.",
+   "guide": [
+    "Explain the reaction of MIC with water and why refrigeration, the scrubber, the flare and the water curtain mattered",
+    "Show how cost cutting and deferred maintenance left each barrier out of service",
+    "Apply migration to the boundary and STAMP",
+    "Assess inherently safer design as the lesson, and the dispute over how the water got in"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What primary operational decision removed the thermal margin in Tank 610 prior to the runaway reaction?",
+   [
+    "Deactivating the freon refrigeration system to reduce electrical utility costs",
+    "Injecting high pressure steam directly into the storage vessel heating jacket",
+    "Replacing liquid nitrogen blanketing with compressed ambient plant atmosphere",
+    "Operating the recirculation pumps continuously at maximum mechanical capacity"
+   ],
+   "The refrigeration system that kept the MIC cold had been shut down months earlier, so the runaway reaction started from a higher temperature.",
+   [
+    "case-bhopal"
+   ]
+  ],
+  [
+   "Cases",
+   "Which mitigation barrier was mechanically disconnected for maintenance during the release?",
+   [
+    "The pipeline linking the relief header to the plant flare tower",
+    "The emergency caustic dump tank suction lines and circulation spray pumps",
+    "The secondary containment concrete dike walls surrounding the tank farm",
+    "The nitrogen gas pressurisation regulators feeding the auxiliary storage tanks"
+   ],
+   "A section of pipe linking the relief header to the flare had been removed for maintenance, so escaping gas could not be burned off.",
+   [
+    "case-bhopal"
+   ]
+  ],
+  [
+   "Cases",
+   "What is the main dispute regarding the physical initiation of the chemical reaction?",
+   [
+    "Line washing ingress through failed valves versus deliberate sabotage",
+    "Lightning strike electrical discharge versus static generation in pipework",
+    "Defective alloy tank construction versus external ground seismic vibration",
+    "Overfilling of raw chemical stocks versus runaway polymerisation catalysts"
+   ],
+   "Union Carbide argued an employee deliberately added water, while Indian investigators concluded water entered during line washing through leaking valves and missing slip-blinds.",
+   [
+    "case-bhopal"
+   ]
+  ],
+  [
+   "Cases",
+   "Which engineering philosophy was globally popularised in process safety following Bhopal?",
+   [
+    "Inherently Safer Design to minimise toxic inventories at the source",
+    "Behavioural safety audits focusing primarily on frontline technician posture",
+    "Complete replacement of digital control loops with mechanical relief springs",
+    "Total reliance on external municipal firefighting units for primary plant cooling"
+   ],
+   "Bhopal made the case for removing or minimising hazardous inventories at source, rather than relying on add-on protection that can be switched off.",
+   [
+    "case-bhopal"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the perimeter water curtains fail to knock down the escaping MIC gas cloud?",
+   [
+    "The water nozzles lacked adequate hydraulic pressure to reach the stack",
+    "The municipal water mains had been permanently severed by construction crews",
+    "The discharge nozzle orifices were completely clogged by solid polymer crusts",
+    "The water chemical neutralizing pumps were running in reverse direction"
+   ],
+   "The water curtain could not reach the height of the vent stack, so it did not knock down the escaping gas.",
+   [
+    "case-bhopal"
+   ]
+  ]
+ ],
+ "lc": "2026-12-13"
 }

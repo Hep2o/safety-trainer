@@ -75,7 +75,7 @@ def build(title, p, cid, todo):
             why = re.search(r"\((.*)\)", t)
             return [["No recovery barrier" + (": " + why.group(1).rstrip(".") if why else ""), "missing"]]
         out = []
-        for m in re.finditer(r"([^.()]+?)\s*\(([^)]*)\)\.?", t):
+        for m in re.finditer(r"([^.()\[\]]+?)\s*[\(\[]([^)\]]*)[\)\]]\.?", t):
             st = m.group(2).lower(); k = next((s for s in ("failed", "missing", "overwhelmed", "weak", "held") if s in st), None)
             if k: out.append([m.group(1).strip(" ."), k])
             else: todo.append(f"{w}: barrier status not understood: {m.group(0)}")
@@ -84,11 +84,12 @@ def build(title, p, cid, todo):
         k, _, t = b.partition(":"); k = k.lower(); t = t.strip()
         sent = [x.strip() + "." for x in re.split(r"(?<=\.)\s+", t) if x.strip()]
         sent = [x.rstrip(".") .rstrip(".") for x in sent]
-        if k.startswith("threat"): bow["threats"] = sent
-        elif k.startswith("prevention"): bow["prev"] = barriers(t)
+        if k.startswith("threat"): bow["threats"] += sent
+        elif k.startswith("prevention") or k.startswith("preventive"): bow["prev"] += barriers(t)
         elif k.startswith("top"): bow["top"] = t.rstrip(".")
-        elif k.startswith("recovery"): bow["rec"] = barriers(t)
-        elif k.startswith("consequence"): bow["cons"] = sent
+        elif k.startswith("recovery") or k.startswith("mitigat"): bow["rec"] += barriers(t)
+        elif k.startswith("consequence"): bow["cons"] += sent
+    if not bow["cons"]: todo.append(f"{w}: bow tie has no consequences; add them")
     finds = [list(paren_ref(b)[:2]) for b in bullets(p.get("FINDINGS", ""))]
     changed = [[b.rstrip("."), ""] for b in bullets(p.get("WHAT CHANGED", ""))]
     lenses, cx = [], []
@@ -96,7 +97,7 @@ def build(title, p, cid, todo):
         n, _, t = b.partition(":"); i = theory_id(n)
         if i: lenses.append([i, t.strip()])
         else: todo.append(f"{w}: lens not matched: {n}")
-    for b in bullets(p.get("COUNTER LENS", "")):
+    for b in (bullets(p.get("COUNTER LENS", "")) or [x for x in p.get("COUNTER LENS", "").split("\n") if ":" in x]):
         n, _, t = b.partition(":"); i = theory_id(n)
         if not i: todo.append(f"{w}: counter lens not matched: {n}"); continue
         if any(l[0] == i for l in lenses):
@@ -109,6 +110,7 @@ def build(title, p, cid, todo):
     for b in bullets(p.get("METHODS", "")):
         head, _, t = b.partition(":"); name, _, stage = head.partition(",")
         i = method_id(name)
+        t = re.sub(r"^\s*what it could have surfaced:\s*", "", t.strip(), flags=re.I)
         if i: mx.append([i, t.strip(), re.sub(r"\s*stages?$", "", stage.strip())])
         else: todo.append(f"{w}: method not matched: {name}")
     cont = bullets(p.get("CONTESTED POINTS", "")) or [x.strip() for x in p.get("CONTESTED POINTS", "").split("\n") if x.strip()]
@@ -116,14 +118,16 @@ def build(title, p, cid, todo):
     eq = ess.split("\n")[0].strip()
     g = re.search(r"Marking guide:\*?\s*(.*)", ess, re.S)
     guide = [x.strip().rstrip(".") for x in re.split(r"(?<=\.)\s+", g.group(1).strip())] if g else []
+    if not g: todo.append(f"{w}: essay has no question and marking guide; write them")
     qs = []
     for m in re.finditer(r"^\d+\.\s+(.+?)\n(.*?)(?=^\d+\.\s|\Z)", p.get("QUESTIONS", ""), re.S | re.M):
         q, body = m.group(1).strip(), m.group(2)
-        opts = re.findall(r"^\s*-\s+[A-D]\)\s+(.+)$", body, re.M)
-        right = [o.replace("**[CORRECT]**", "").strip() for o in opts if "[CORRECT]" in o]
+        opts = [o for o in re.findall(r"^\s*-\s+(?:[A-D]\)\s+)?(.+)$", body, re.M) if not o.startswith("*Explanation")]
+        right = [o.replace("**[CORRECT]**", "").replace("[CORRECT]", "").strip() for o in opts if "[CORRECT]" in o]
         wrong = [o.strip() for o in opts if "[CORRECT]" not in o]
         ex = re.search(r"\*Explanation:\*\s*(.+)", body)
         if len(right) != 1 or len(wrong) != 3: todo.append(f"{w}: question not parsed: {q[:60]}"); continue
+        if not ex: todo.append(f"{w}: question has no explanation; write one: {q[:50]}")
         qs.append(["Cases", q, [right[0]] + wrong, ex.group(1).strip() if ex else "", [cid]])
     conf = p.get("CONFIDENCE", "")
     for l in conf.split("\n"):

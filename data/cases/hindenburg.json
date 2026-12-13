@@ -32,16 +32,26 @@
  "lenses": [
   [
    "theory-normal-accidents",
-   "A large volume of hydrogen made any ignition catastrophic and fast."
+   "Massive chemical energy and tight aerodynamic coupling made safe recovery impossible once fire began."
+  ],
+  [
+   "theory-rasmussen",
+   "Commercial timetable pressures prompted landing attempts during stormy electrical conditions."
   ],
   [
    "theory-swiss-cheese",
-   "Design choice of lifting gas, weather and landing procedure combined."
+   "Geopolitical helium restrictions, a snapped wire, static charge accumulation, and mooring in bad weather aligned directly."
+  ],
+  [
+   "theory-just-culture",
+   "The inquiries rightly avoided blaming the crew or ground handlers, but fault-finding of any kind misses the point when the design relies on hydrogen."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-fta"
+  "term-fta",
+  "term-fmea",
+  "term-bow-tie"
  ],
  "terms": [
   "term-hazard",
@@ -52,5 +62,242 @@
  "q": [
   "Why is the choice of lifting gas an inherent safety decision?",
   "When is a hazard too severe to be mitigated rather than eliminated?"
- ]
+ ],
+ "t2": {
+  "status": "Final. Historical",
+  "tnote": "Facts follow the 1937 US Commerce Department report. References are still to confirm.",
+  "src": [
+   [
+    "Report on the Hindenburg accident, US Department of Commerce, Bureau of Air Commerce",
+    "1937",
+    "",
+    "A"
+   ],
+   [
+    "Report of the German commission of inquiry",
+    "1937",
+    "",
+    "A"
+   ],
+   [
+    "Bain, the incendiary paint hypothesis",
+    "1997",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "6 May 1937",
+    "US Commerce Department report, 1937",
+    "A"
+   ],
+   [
+    "Location",
+    "Naval Air Station Lakehurst, New Jersey, USA",
+    "US Commerce Department report, 1937",
+    "A"
+   ],
+   [
+    "Operator or owner",
+    "Deutsche Zeppelin-Reederei",
+    "Reference to confirm",
+    "B"
+   ],
+   [
+    "Deaths",
+    "36 died: 13 passengers, 22 crew and 1 member of the ground crew. Most of the 97 on board survived",
+    "US Commerce Department report, 1937",
+    "A"
+   ],
+   [
+    "Lifting gas",
+    "About 200,000 cubic metres of hydrogen. The airship was designed for helium",
+    "Reference to confirm",
+    "B"
+   ]
+  ],
+  "tech": "While maneuvering to moor in an electric thunderstorm environment, hydrogen leaked from an aft cell into the hull space between the cells and the outer skin. When landing lines grounded the duralumin framework, an atmospheric potential difference resulted in an electrostatic brush discharge or coronal discharge that ignited the hydrogen-air mixture, rapidly consuming the airship.",
+  "why": "Operating a passenger transport filled with buoyant, highly flammable hydrogen in stormy atmospheric conditions, combined with electrical potential differences between the skin and airframe, presented an extreme hazard with no remaining margin for safety once gas escaped.",
+  "bow": {
+   "threats": [
+    "Electrostatic potential difference across skin and framework in thunderous atmosphere"
+   ],
+   "prev": [
+    [
+     "Use of an inert lifting gas, helium",
+     "missing"
+    ],
+    [
+     "Hull gas-tightness and bracing wire structural integrity",
+     "failed"
+    ],
+    [
+     "Equal electrical conductivity between outer envelope and metal frame",
+     "failed"
+    ]
+   ],
+   "top": "Ignition of hydrogen-air mixture within the upper hull",
+   "rec": [
+    [
+     "Fire isolation between individual gas cells",
+     "failed"
+    ],
+    [
+     "Fire suppression within the hull",
+     "missing"
+    ],
+    [
+     "Rapid escape on the ground at low height",
+     "weak"
+    ],
+    [
+     "Ground crew rescue and burn care",
+     "held"
+    ]
+   ],
+   "cons": [
+    "36 people killed",
+    "Total loss of the airship"
+   ]
+  },
+  "finds": [
+   [
+    "Hydrogen airships have catastrophic vulnerability to single-point gas leaks in charged environments",
+    ""
+   ],
+   [
+    "Non-conductive cellulose butyrate skin doped with aluminium retained static charges relative to the frame",
+    ""
+   ],
+   [
+    "Commercial passenger transport in hydrogen-filled lighter-than-air craft was inherently unviable",
+    ""
+   ]
+  ],
+  "nrec": "The US report concluded the most probable cause was a brush discharge igniting leaking hydrogen. See the report.",
+  "changed": [
+   [
+    "Passenger travel in rigid airships ended.",
+    ""
+   ],
+   [
+    "Later airships used helium as standard.",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Catastrophic ignition consequences of hydrogen lifting gas under atmospheric static discharge.",
+    "Concept"
+   ],
+   [
+    "term-fmea",
+    "Structural failure of bracing wires cutting adjacent gas cells during high-stress turns.",
+    "Subsystem"
+   ],
+   [
+    "term-bow-tie",
+    "Complete absence of recovery barriers following an uncontrolled hydrogen ignition.",
+    "Design"
+   ]
+  ],
+  "defl": "Inherent safety cannot be engineered into a system through operational care when the foundational material selection carries severe, unmitigated chemical hazards.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "The Hindenburg demonstrates that without inherently safe materials, operational excellence and heroic piloting cannot prevent catastrophic failure once physical boundaries are breached.",
+  "contested": [
+   "The ignition source: a static discharge is the most accepted explanation, but sparks and sabotage have also been proposed.",
+   "The incendiary paint hypothesis: Addison Bain argued the doped outer skin burned first, while most researchers conclude hydrogen ignited first."
+  ],
+  "essay": {
+   "q": "Using the Hindenburg, explain why material choice is an inherent safety decision that operation cannot make up for.",
+   "guide": [
+    "Explain why the airship used hydrogen and how leaking gas could be ignited",
+    "Describe the likely sequence: gas leak, grounding of the frame, static discharge",
+    "Apply normal accidents and the bow tie, noting the absence of effective recovery barriers",
+    "Compare with modern inherently safer design and lifting gas choice"
+   ]
+  },
+  "cx": [
+   "theory-just-culture"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "Why did the LZ 129 Hindenburg operate with flammable hydrogen instead of non-flammable helium?",
+   [
+    "US export embargoes prevented Germany from purchasing commercial helium",
+    "Helium lacked the physical lifting buoyancy needed to carry transatlantic crew",
+    "German designers believed hydrogen was impervious to static spark ignition",
+    "Helium caused rapid chemical embrittlement of the duralumin structural ring ribs"
+   ],
+   "The airship was designed for helium, but US export restrictions meant hydrogen was used.",
+   [
+    "case-hindenburg"
+   ]
+  ],
+  [
+   "Cases",
+   "What electrical phenomenon is most widely accepted as the ignition source?",
+   [
+    "An electrostatic spark discharge between the fabric skin and metal airframe",
+    "An overheated diesel engine exhaust manifold setting fire to aft cabin drapes",
+    "A direct cloud-to-ground lightning stroke rupturing the bow structural nose",
+    "A mechanical friction spark generated by the dropping of the mooring ropes"
+   ],
+   "The accepted explanation is a static discharge between the charged outer skin and the earthed frame, igniting leaking hydrogen.",
+   [
+    "case-hindenburg"
+   ]
+  ],
+  [
+   "Cases",
+   "What mechanical failure inside the hull likely preceded the gas release?",
+   [
+    "A snapped bracing wire puncturing an adjacent internal gas container cell",
+    "A fractured propeller blade shearing through the forward passenger bridge",
+    "The accidental opening of emergency gas venting valves by mooring ground crew",
+    "The structural failure of the main axial walkway under excessive fuel weight"
+   ],
+   "A bracing wire snapping in a sharp turn is a likely way a gas cell was holed, letting hydrogen leak.",
+   [
+    "case-hindenburg"
+   ]
+  ],
+  [
+   "Cases",
+   "What controversial alternative hypothesis was proposed by Addison Bain regarding the disaster?",
+   [
+    "The flammable cellulose and aluminium skin coating ignited the airship first",
+    "A high-frequency radio signal from the ground station detonated munitions onboard",
+    "A crew member accidentally dropped a smoking pipe into the kitchen bilges",
+    "Contaminated ballast water reacted chemically with battery acid in storage"
+   ],
+   "Bain argued the coated fabric skin ignited first, but most researchers conclude hydrogen ignited first.",
+   [
+    "case-hindenburg"
+   ]
+  ],
+  [
+   "Cases",
+   "What broad aviation safety transition immediately followed the Hindenburg loss?",
+   [
+    "The complete abandonment of commercial passenger transport in rigid airships",
+    "Mandatory retrofitting of parachutes for all commercial airline passengers",
+    "The replacement of diesel combustion engines with pure electric motor shafts",
+    "Prohibiting passenger flight operations over urban residential municipalities"
+   ],
+   "After the disaster, passenger travel in rigid airships ended.",
+   [
+    "case-hindenburg"
+   ]
+  ]
+ ],
+ "lc": "2026-12-13"
 }

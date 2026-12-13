@@ -42,16 +42,26 @@
  "lenses": [
   [
    "theory-drift",
-   "Delays in acting on structural warnings over several years."
+   "Ongoing water leaks and spalling concrete in the garage were normalised as nuisance cosmetic problems rather than existential threats."
   ],
   [
-   "theory-rasmussen",
-   "Repair costs for residents pushed decisions towards delay."
+   "theory-normalisation",
+   "Cracking slabs and rusted rebars were lived with for years because the building remained standing."
+  ],
+  [
+   "theory-stamp",
+   "The safety control structure lacked an effective enforcement feedback loop between external engineering consultants, lay board members, and municipal building officials."
+  ],
+  [
+   "theory-hro",
+   "High reliability thinking expects deference to expertise, but here life-safety decisions sat with elected lay residents, whose strongest incentive was to avoid large assessments."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-hazid"
+  "term-hazid",
+  "term-hazard-log",
+  "term-isa"
  ],
  "terms": [
   "term-safety-evidence",
@@ -62,5 +72,228 @@
  "q": [
   "What should happen when an engineering report warns of major damage?",
   "Who should own structural risk in a jointly owned building?"
- ]
+ ],
+ "t2": {
+  "status": "NIST technical findings June 2026. Final report awaited",
+  "tnote": "Checked 13 December 2026 against NIST's June 2026 technical findings and its advisory committee's November 2026 report to Congress.",
+  "src": [
+   [
+    "NCST Champlain Towers South Investigation: Technical Findings, NIST",
+    "2026",
+    "https://www.nist.gov/disaster-failure-studies/champlain-towers-south-collapse",
+    "A"
+   ],
+   [
+    "Morabito Consultants structural field survey report",
+    "2018",
+    "",
+    "B"
+   ],
+   [
+    "Miami-Dade County Grand Jury report on building safety",
+    "2021",
+    "",
+    "B"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "24 June 2021, shortly after 1 a.m.",
+    "NIST technical findings, June 2026",
+    "A"
+   ],
+   [
+    "Location",
+    "Champlain Towers South, Surfside, Florida",
+    "NIST technical findings, June 2026",
+    "A"
+   ],
+   [
+    "Building",
+    "12 storeys plus a penthouse, completed in 1981",
+    "NIST technical findings, June 2026",
+    "A"
+   ],
+   [
+    "Deaths",
+    "98 people died",
+    "NIST technical findings, June 2026",
+    "A"
+   ],
+   [
+    "Main official report",
+    "NIST NCST technical findings, 22 June 2026. Final report in preparation",
+    "NIST",
+    "A"
+   ]
+  ],
+  "tech": "Progressive structural collapse initiated at the pool deck slab level. Long-term water penetration through flat, non-sloped waterproofing membranes caused extensive corrosion of reinforcing steel and delamination of concrete. Punching shear failure developed at severely degraded column-slab junctions, removing lateral support and shedding load to lower basement columns that buckle-failed, causing the residential tower above to collapse progressively.",
+  "why": "Original construction design flaws, poor water drainage design, decades of deferred maintenance in a harsh coastal environment, and governance paralysis within a lay condominium association allowed structural degradation to proceed to catastrophic failure.",
+  "bow": {
+   "threats": [
+    "Long-term corrosion and structural degradation of reinforced concrete members"
+   ],
+   "prev": [
+    [
+     "Adequate initial structural design margins for punching shear",
+     "weak"
+    ],
+    [
+     "Slope-to-drain pool deck waterproofing membrane",
+     "missing"
+    ],
+    [
+     "Timely execution of recommended structural repair works",
+     "failed"
+    ]
+   ],
+   "top": "Punching shear failure and collapse of the pool deck slab",
+   "rec": [
+    [
+     "Alternative load paths and structural redundancy in tower columns",
+     "failed"
+    ],
+    [
+     "Automated structural movement sensing and alarm monitoring",
+     "missing"
+    ],
+    [
+     "Emergency occupant evacuation following pool deck collapse",
+     "overwhelmed"
+    ],
+    [
+     "External urban search and rescue extraction",
+     "held"
+    ]
+   ],
+   "cons": [
+    "98 people killed",
+    "Collapse of the middle and east parts of the building"
+   ]
+  },
+  "finds": [
+   [
+    "The collapse began with punching shear failures at slab-column connections. Safety margins against failure were too narrow from the start.",
+    "NIST technical findings, June 2026"
+   ],
+   [
+    "Design deficiencies, construction that differed from the design, added loads and long-term corrosion together reduced the structure's capacity.",
+    "NIST technical findings, June 2026"
+   ],
+   [
+    "Two connections between garage columns and the pool deck began to fail around early June 2021, weeks before the collapse.",
+    "NIST technical findings, June 2026, as reported"
+   ],
+   [
+    "The 2018 survey reported major structural damage below the pool deck, and repairs were still not under way in 2021.",
+    "Morabito 2018"
+   ]
+  ],
+  "nrec": "NIST's recommendations will be in its final report.",
+  "changed": [
+   [
+    "Florida's Senate Bill 4-D (2022) brought in milestone structural inspections for older condominiums and mandatory structural reserve studies.",
+    ""
+   ],
+   [
+    "NIST's final report is expected to recommend changes to codes, standards and practice.",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazard-log",
+    "Cumulative tracking of escalating structural defects over forty years of maintenance reports.",
+    "In-Service"
+   ],
+   [
+    "term-isa",
+    "Severe punching shear safety factor deficiencies prior to recertification deadlines.",
+    "Recertification"
+   ]
+  ],
+  "defl": "Safety-critical structural infrastructure cannot rely on volunteer, non-expert financial gatekeepers to authorise necessary life-safety repairs.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "Surfside highlights that when technical risk analysis is separated from financial authority, even severe and documented structural warnings will be deferred until the structure fails.",
+  "contested": [
+   "Exactly where the first failure began has been debated. NIST's findings point to slab-column connections below the pool deck.",
+   "How far vibration from neighbouring construction contributed."
+  ],
+  "essay": {
+   "q": "'The Surfside warnings were heard but not acted on.' Assess the technical and governance causes of the collapse.",
+   "guide": [
+    "Explain punching shear and why the margins were narrow from the start (NIST 2026)",
+    "Describe the role of corrosion, added loads and drainage",
+    "Analyse why the 2018 warning did not lead to timely repair",
+    "Apply drift into failure and normalisation of deviance, and assess Florida's 2022 reforms"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What structural failure mechanism initiated the progressive collapse at Champlain Towers South?",
+   [
+    "Punching shear failure of the degraded pool deck slab around columns",
+    "Torsional aerodynamic flutter induced by hurricane-force wind shear forces",
+    "Sudden liquefaction of subterranean sandy limestone bedrock caverns",
+    "Explosive rupture of central underground natural gas utility feeder mains"
+   ],
+   "NIST found the collapse began with punching shear failures at slab-column connections, where the slab punched down around the columns.",
+   [
+    "case-surfside"
+   ]
+  ],
+  [
+   "Cases",
+   "What waterproofing design flaw contributed heavily to long-term reinforcement corrosion?",
+   [
+    "The membrane was installed completely flat without any slope to drain water",
+    "The chemical mastic was incompatible with standard portland cement additives",
+    "The drainage channels discharged directly into active residential elevator shafts",
+    "The expansion joints were sealed using rigid solid aluminium compression bars"
+   ],
+   "A deck that does not drain lets water stand and soak in, which corrodes reinforcement over decades.",
+   [
+    "case-surfside"
+   ]
+  ],
+  [
+   "Cases",
+   "What legislative mandate was enacted in Florida as a direct result of the disaster?",
+   [
+    "Mandatory milestone inspections and non-waivable structural repair reserves",
+    "Complete prohibition of residential concrete buildings exceeding six storeys",
+    "Mandatory installation of seismic isolators on all coastal condominium towers",
+    "Transfer of all private residential properties into federal public housing trusts"
+   ],
+   "Florida's 2022 law brought in milestone inspections and structural reserve funds that boards cannot waive.",
+   [
+    "case-surfside"
+   ]
+  ],
+  [
+   "Cases",
+   "Why was the lay condominium board unable to execute timely structural repairs?",
+   [
+    "Disagreements over assessments and costs led to years of delay and inaction",
+    "The municipal government had placed an active injunction on all repairs",
+    "No registered structural engineers could be found within the entire state",
+    "The insurance company demanded that repairs be deferred until recertification"
+   ],
+   "Arguments over the cost of repairs delayed work for years after the 2018 survey warned of major damage.",
+   [
+    "case-surfside"
+   ]
+  ]
+ ],
+ "live": "NIST's National Construction Safety Team released its technical findings on 22 June 2026 and is preparing its final report, which will include recommendations for codes and standards.",
+ "lc": "2026-12-13"
 }

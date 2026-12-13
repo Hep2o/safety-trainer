@@ -32,16 +32,26 @@
  "lenses": [
   [
    "theory-drift",
-   "Years of passing warnings between bodies without anyone owning the risk."
+   "The presence of 2,750 tonnes of explosives drifted from a temporary legal problem into an accepted everyday background reality over six years."
   ],
   [
-   "theory-normalisation",
-   "A dangerous store became part of the furniture."
+   "theory-swiss-cheese",
+   "Institutional voids, defective paperwork, lack of fire barriers, and unsafe hot work aligned to trigger the catastrophe."
+  ],
+  [
+   "theory-rasmussen",
+   "Complete lack of vertical integration between political leaders, judicial magistrates, customs chiefs, and port dockworkers."
+  ],
+  [
+   "theory-safety-ii",
+   "Safety-II values everyday adaptation, but at Beirut years of informal coping inside a broken system let a latent hazard sit unchallenged."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-bow-tie"
+  "term-bow-tie",
+  "term-zha",
+  "term-isa"
  ],
  "terms": [
   "term-duty-holder",
@@ -52,5 +62,249 @@
  "q": [
   "Why is it dangerous when no single person owns a hazard?",
   "Compare Beirut with Oppau and Texas City 1947. What lesson repeats?"
- ]
+ ],
+ "t2": {
+  "status": "Investigation closed. Indictment awaited",
+  "tnote": "Checked 13 December 2026 against press reports of the Lebanese judicial process. There is no published official investigation report yet, so technical details rely on secondary sources.",
+  "src": [
+   [
+    "They Killed Us from the Inside, Human Rights Watch",
+    "2021",
+    "",
+    "B"
+   ],
+   [
+    "UN OCHA situation reports, Beirut port explosion",
+    "2020",
+    "",
+    "B"
+   ],
+   [
+    "Lebanese State Security report to the President and Prime Minister, July 2020 (as reported)",
+    "2020",
+    "",
+    "B"
+   ],
+   [
+    "Forensic Architecture reconstruction of the explosion",
+    "2020",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "4 August 2020",
+    "Reference to confirm",
+    "B"
+   ],
+   [
+    "Location",
+    "Hangar 12, Port of Beirut, Lebanon",
+    "Reference to confirm",
+    "B"
+   ],
+   [
+    "Material",
+    "About 2,750 tonnes of ammonium nitrate, unloaded from the ship Rhosus and stored at the port from 2014",
+    "Prosecution opinion, as reported September 2026",
+    "C"
+   ],
+   [
+    "Deaths and injuries",
+    "At least 218 killed, with later counts up to 235, and more than 6,500 injured",
+    "Human Rights Watch 2021; press reports 2026",
+    "C"
+   ],
+   [
+    "Investigation",
+    "Closed 30 March 2026 with about 70 people charged. Indictment awaited",
+    "Press reports, March and September 2026",
+    "C"
+   ]
+  ],
+  "tech": "A fire erupted in Hangar 12, likely initiated by hot slag from welding work or electrical fault igniting combustible goods. The fire spread to store-room fireworks, generating intense thermal and pressure conditions that triggered the shock detonation of hundreds of tonnes of contaminated ammonium nitrate, creating a supersonic air blast wave that devastated the city.",
+  "why": "Systemic administrative paralysis, widespread corruption, fragmented institutional authority, and diffused accountability allowed high-hazard explosive cargo to remain abandoned in an unsecured municipal warehouse beside a major urban core for six years despite repeated formal warnings.",
+  "bow": {
+   "threats": [
+    "Outbreak of fire in warehouse containing hazardous chemical stores"
+   ],
+   "prev": [
+    [
+     "Segregated storage preventing flammables and explosives co-location",
+     "failed"
+    ],
+    [
+     "Hot work permit and fire watch during hangar welding",
+     "failed"
+    ],
+    [
+     "Warehouse environmental temperature and access controls",
+     "missing"
+    ]
+   ],
+   "top": "Thermal heating and transition to detonation of bulk ammonium nitrate",
+   "rec": [
+    [
+     "Automatic fire suppression deluge systems in Hangar 12",
+     "missing"
+    ],
+    [
+     "First-responder hazmat alert and timely tactical withdrawal",
+     "failed"
+    ],
+    [
+     "Citywide emergency blast warning and shelter notification",
+     "missing"
+    ],
+    [
+     "Physical separation distance to urban civil population",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "More than 200 killed and thousands injured",
+    "Widespread destruction across central Beirut"
+   ]
+  },
+  "finds": [
+   [
+    "Co-locating fireworks with high explosive precursors created an extreme detonation hazard",
+    ""
+   ],
+   [
+    "Judicial and port agencies bounced responsibility back and forth without executing safety actions",
+    ""
+   ],
+   [
+    "Firefighters were dispatched to Hangar 12 without information regarding the explosive contents",
+    ""
+   ]
+  ],
+  "nrec": "No official findings or recommendations have been published. The judicial case is still open.",
+  "changed": [
+   [
+    "Lebanon's government resigned on 10 August 2020.",
+    ""
+   ],
+   [
+    "The domestic investigation was obstructed for years, then resumed in 2025 and closed in March 2026 with about 70 people charged.",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Incompatible storage risks of fireworks, oxidisers, and liquid hydrocarbons in a single warehouse.",
+    "Storage"
+   ],
+   [
+    "term-zha",
+    "Unacceptable blast radius covering downtown Beirut residential zones.",
+    "Operations"
+   ],
+   [
+    "term-isa",
+    "Complete breakdown of dangerous goods inventory control and absence of basic fire deluge systems.",
+    "Facility"
+   ]
+  ],
+  "defl": "Hazardous material storage requires strict temporal boundaries; abandoned explosive materials cannot be treated as passive legal property disputes.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "The Beirut explosion demonstrates that bureaucratic drift and diffused legal responsibility can be as deadly as engineering miscalculations when hazardous materials are involved.",
+  "contested": [
+   "The ignition source: welding work on the hangar that day, an electrical fault, or a deliberate act.",
+   "How much ammonium nitrate detonated: estimates are well below 2,750 tonnes, raising the question of whether some had been removed over the years."
+  ],
+  "essay": {
+   "q": "Using Beirut, evaluate how diffuse ownership of a hazard can be as dangerous as a technical fault.",
+   "guide": [
+    "Describe the storage of ammonium nitrate alongside fireworks and fuels, and the likely fire and detonation sequence",
+    "Trace the warnings from customs and security officials and why no one acted",
+    "Apply drift into failure and Rasmussen's framework",
+    "Relate the lesson to hazard ownership and duty holders in UK defence"
+   ]
+  },
+  "cx": [
+   "theory-safety-ii"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What hazardous cargo combination was stored inside Hangar 12 prior to the explosion?",
+   [
+    "Ammonium nitrate stored alongside commercial fireworks and liquid fuels",
+    "Liquefied natural gas cylinders stored directly above molten sulfur holding tanks",
+    "Compressed chlorine canisters mixed with concentrated sulfuric acid carboys",
+    "Nuclear medical waste drums positioned alongside bulk industrial grain silos"
+   ],
+   "Hangar 12 held the ammonium nitrate alongside fireworks, fuels and other combustibles, so a fire could reach the oxidiser.",
+   [
+    "case-beirut"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did customs attempts to dispose of the cargo between 2014 and 2017 fail?",
+   [
+    "Judicial inaction and procedural buck-passing prevented legal disposition",
+    "International maritime trade agreements blocked the export of transit fertilizers",
+    "The cargo was classified as military munitions subject to active war secrecy",
+    "The port warehouse possessed a temporary exemption granted by foreign insurers"
+   ],
+   "Customs officials wrote repeatedly to the courts asking for the cargo to be removed or exported, but no decision was acted on.",
+   [
+    "case-beirut"
+   ]
+  ],
+  [
+   "Cases",
+   "What immediate activity was being performed at Hangar 12 earlier on the day of the disaster?",
+   [
+    "Welding repairs on external security doors to fix warehouse openings",
+    "Manual palletisation and transfer of cargo bags onto departing freight trains",
+    "High pressure sandblasting of the internal concrete support structural beams",
+    "Installation of automated infrared heat sensors throughout the storage rafters"
+   ],
+   "Welding repairs were carried out on the hangar earlier that day. Hot work near combustibles is one suspected ignition source.",
+   [
+    "case-beirut"
+   ]
+  ],
+  [
+   "Cases",
+   "How does the Beirut port disaster reflect the concept of Drift into Failure?",
+   [
+    "Severe latent hazards became routine and accepted as normal across years",
+    "Modern automated safety loops over-corrected during a routine power outage",
+    "Frontline technicians actively circumvented flawless administrative barriers",
+    "Strict compliance with international safety protocols introduced unknown risks"
+   ],
+   "Over six years the stored explosives became an accepted part of the background, a classic slow drift towards failure.",
+   [
+    "case-beirut"
+   ]
+  ],
+  [
+   "Cases",
+   "Why were frontline firefighters placed in extreme danger when responding to the blaze?",
+   [
+    "They were dispatched without information about the massive explosive cache",
+    "Their vehicles experienced mechanical failures while navigating narrow alleys",
+    "The local municipal hydrants were using seawater instead of chemical foam",
+    "Protective hazmat equipment was locked inside the burning warehouse locker"
+   ],
+   "Firefighters were sent to Hangar 12 without being told what it contained, so they approached a fire that was about to detonate.",
+   [
+    "case-beirut"
+   ]
+  ]
+ ],
+ "live": "Judge Tarek Bitar closed the investigation on 30 March 2026, with about 70 people charged. The prosecution gave its opinion in September 2026. His indictment, which would send the case to trial, was expected by the end of 2026 and had not been reported as issued when this was checked.",
+ "lc": "2026-12-13"
 }
