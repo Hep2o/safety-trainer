@@ -16,37 +16,55 @@
   [
    "1929 to 1930",
    "Trials reveal problems with lift and gas bag chafing. The airship is lengthened.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Early October 1930",
    "The India flight is scheduled with limited further testing.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "5 October 1930",
    "R101 loses height in bad weather and crashes, and its hydrogen burns.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1931",
    "The inquiry reports. Britain abandons its rigid airship programme.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-rasmussen",
-   "Political deadlines pushed the airship into service before testing was complete."
+   "Extreme political pressure to reach India for the Imperial Conference pushed flight clearance past safe engineering boundaries."
   ],
   [
-   "theory-swiss-cheese",
-   "Late modification, limited trials and bad weather lined up."
+   "theory-drift",
+   "Progressive compromises, including cutting away girder padding and skipping endurance trials, drifted into normal practice to save weight."
+  ],
+  [
+   "theory-stamp",
+   "The safety control structure collapsed because the Air Ministry acted simultaneously as system promoter, operator, and safety regulatory certifier."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich focuses on frontline worker slips, but R101 demonstrates that catastrophic failure was driven by cabinet-level political timetables and structural certification conflicts."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-hazid"
+  "term-hazid",
+  "term-isa",
+  "term-hazard-log"
  ],
  "terms": [
   "term-safety-evidence",
@@ -57,5 +75,244 @@
  "q": [
   "Why is flight testing after a major modification safety evidence, not a formality?",
   "How did senior passengers on board add to the pressure to fly?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report of the R.101 Inquiry, Sir John Simon, Air Ministry, 1931, Cmd. 3825 (",
+    "1931",
+    "https://discovery.nationalarchives.gov.uk/",
+    "A"
+   ],
+   [
+    "House of Commons Hansard Debate on the R.101 Inquiry Report, 1931 (",
+    "1931",
+    "https://api.parliament.uk/historic-hansard/",
+    "B"
+   ],
+   [
+    "Shute, N., Slide Rule: The Autobiography of an Engineer, Heinemann, 1954",
+    "1954",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "5 October 1930, approximately 02:09 local time",
+    "Cmd. 3825",
+    "A"
+   ],
+   [
+    "Location",
+    "Hillside near Allonne, south of Beauvais, Oise, France",
+    "Cmd. 3825",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Royal Airship Works, Cardington / Air Ministry, UK Government",
+    "Cmd. 3825",
+    "A"
+   ],
+   [
+    "Equipment Involved",
+    "HM Airship R101 rigid airship with five Beardmore Tornado diesel engines and hydrogen lifting gas",
+    "Cmd. 3825",
+    "A"
+   ],
+   [
+    "Consequences",
+    "48 killed out of 54 on board, including Secretary of State for Air Lord Thomson and Director of Civil Aviation Sir Sefton Brancker; 6 crew survivors",
+    "Cmd. 3825",
+    "A"
+   ]
+  ],
+  "tech": "HM Airship R101 departed Cardington for India in heavy rain and gusting winds without completing full-speed trials. While flying low over northern France in gale conditions, the vessel suffered a substantial loss of lifting gas from its forward gas bags. The gas loss was caused either by tearing of the deteriorating doped outer cover in heavy turbulence or severe chafing of gas bags against structural girders. The airship pitched into a steep dive, recovered briefly after ballast was dropped, and then dived a second time into a wooded hillside near Beauvais at low forward speed. Upon impact, escaping hydrogen was ignited, likely by contact with hot engine components or severed electrical circuits, rapidly incinerating the hull structure.",
+  "why": "Intense political pressure from Air Minister Lord Thomson mandated departure for the Imperial Conference before flight trials were complete. To overcome excessive weight from experimental diesel engines, the hull was lengthened and protective padding removed, leaving gas bags vulnerable to chafing against sharp girder fittings. The Air Ministry held a conflicting dual role as both developer and airworthiness certifier, issuing a temporary Certificate of Airworthiness despite unproven endurance and known aerodynamic instability in turbulent weather.",
+  "bow": {
+   "threats": [
+    "Outer cover fabric tear in turbulence",
+    "Gas bag puncture from structural chafing",
+    "Inability to maintain pitch trim in stormy winds"
+   ],
+   "prev": [
+    [
+     "Full-speed aerodynamic trial verification",
+     "missing"
+    ],
+    [
+     "Independent airworthiness certification",
+     "failed"
+    ],
+    [
+     "Chafing padding between gas bags and frame girders",
+     "failed"
+    ]
+   ],
+   "top": "Unrecoverable pitch dive and low-altitude terrain collision near Beauvais",
+   "rec": [
+    [
+     "Emergency water ballast release",
+     "weak"
+    ],
+    [
+     "Structural crash impact survival",
+     "held"
+    ],
+    [
+     "Airborne fire containment isolation",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "48 fatalities",
+    "Total loss of the airship",
+    "Complete cancellation of the British Imperial Airship Programme"
+   ],
+   "hazard": "155,000 cubic metres of buoyant hydrogen lifting gas within an experimental rigid airframe"
+  },
+  "finds": [
+   [
+    "The airship suffered a serious loss of gas from forward gas bags in rough weather",
+    "Cmd. 3825"
+   ],
+   [
+    "The Certificate of Airworthiness was granted before full trial flights were completed to meet political deadlines",
+    "Cmd. 3825"
+   ],
+   [
+    "The outer fabric cover had deteriorated and was prone to tearing under aerodynamic flight loads",
+    "Cmd. 3825"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "The British government terminated the state-funded Imperial Airship Scheme and grounded the commercial sister airship R100",
+    ""
+   ],
+   [
+    "Airworthiness certification was later separated from the Air Ministry with the Air Registration Board (1937), but that change followed the Gorell Committee, not R101 directly",
+    ""
+   ],
+   [
+    "Britain abandoned rigid airship development (named rule still to confirm)",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-isa",
+    "An independent safety auditor would have blocked issuance of the Certificate of Airworthiness due to incomplete flight trials.",
+    "Commissioning"
+   ],
+   [
+    "term-fmea",
+    "Would have analysed how the removal of padding allowed girder nuts to chafe through pulsating gas bags.",
+    "Detailed Design"
+   ],
+   [
+    "term-hazard-log",
+    "Would have tracked documented pre-flight gas bag leaks and outer cover fabric degradation as an unresolved catastrophic hazard.",
+    "Operations"
+   ]
+  ],
+  "defl": "Safety certification must remain strictly independent of political champions who possess the authority to override technical trial criteria.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you protect your safety verification criteria when the most senior executive in the organisation demands an immediate operational launch?",
+  "contested": [
+   "The physical initiation of forward gas loss: whether the outer doped envelope ripped open in turbulence or internal gas bags chafed against bare girder rivets.",
+   "The precise ignition trigger upon ground impact: whether hot diesel engine exhaust manifolds, calcium flares, or severed electrical circuits ignited the hydrogen."
+  ],
+  "essay": {
+   "q": "Using the R101 inquiry, evaluate the hazards that emerge when an operating agency also holds the statutory authority to certify safety airworthiness.",
+   "guide": [
+    "Describe the political and schedule constraints imposed by the Air Ministry",
+    "Explain the technical consequences of engine overweight issues, airframe lengthening, and chafing",
+    "Apply Rasmussen's model to demonstrate how certification independence was compromised"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What political milestone drove the rushed departure of HM Airship R101 for India?",
+   [
+    "Delivering Air Minister Lord Thomson to the Imperial Conference in India",
+    "Beating a rival German Zeppelin passenger service across the Mediterranean",
+    "Fulfilling an urgent military supply delivery during a border uprising",
+    "Securing parliamentary re-election funding for the Royal Airship Works"
+   ],
+   "Lord Thomson insisted on arriving in India in time for the Imperial Conference, curtailing trials.",
+   [
+    "case-r101"
+   ]
+  ],
+  [
+   "Cases",
+   "What major modification was made to R101 to compensate for excessive engine weight?",
+   [
+    "The airframe was cut in half and an additional gas bay section was inserted",
+    "All diesel engines were swapped for light gasoline racing engines",
+    "The passenger saloon decks were removed and replaced with canvas hammocks",
+    "The duralumin structural ring ribs were replaced with tubular steel trusses"
+   ],
+   "To provide extra lift for heavy Beardmore engines, R101 was cut in two and lengthened by adding a new bay.",
+   [
+    "case-r101"
+   ]
+  ],
+  [
+   "Cases",
+   "What aerodynamic test was omitted before R101 embarked on its overseas flight?",
+   [
+    "A full-speed endurance flight trial in severe turbulent weather conditions",
+    "Static wind tunnel testing of the redesigned empennage tail fins",
+    "An emergency descent water landing test on open seawater",
+    "Mooring tower hook release trials under nighttime gale winds"
+   ],
+   "R101 never underwent a full-speed trial or prolonged endurance test following its major lengthening refit.",
+   [
+    "case-r101"
+   ]
+  ],
+  [
+   "Cases",
+   "Who chaired the official Court of Inquiry into the R101 disaster?",
+   [
+    "Sir John Simon",
+    "Lord Mersey",
+    "Sir Charles Haddon-Cave",
+    "Lord Cullen"
+   ],
+   "Sir John Simon chaired the public Court of Inquiry that published its findings in command paper Cmd. 3825.",
+   [
+    "case-r101"
+   ]
+  ],
+  [
+   "Cases",
+   "What happened to the Imperial Airship Scheme after the R101 crash?",
+   [
+    "It was abandoned and the sister ship R100 was scrapped",
+    "R101 was rebuilt and flew to India in 1931",
+    "Airships were switched from hydrogen to helium",
+    "The scheme was handed to a private airline"
+   ],
+   "The government ended the airship programme after R101. R100, which had flown to Canada, was scrapped in 1931.",
+   [
+    "case-r101"
+   ]
+  ]
  ]
 }

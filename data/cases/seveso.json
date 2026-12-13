@@ -16,37 +16,55 @@
   [
    "10 July 1976",
    "A reactor making trichlorophenol overheats after shutdown and its relief disc bursts.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Following days",
    "Local people are not warned quickly. Animals die and children develop skin lesions.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Weeks after",
    "Parts of the area are evacuated.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1982",
    "The European Seveso Directive on major accident hazards is adopted.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
+   "theory-normal-accidents",
+   "Tight thermodynamic coupling between the reactor jacket, chemical kinetics, and direct roof venting left zero tolerance for human error."
+  ],
+  [
    "theory-swiss-cheese",
-   "Shutdown practice, relief design and emergency warning all failed."
+   "Agitator shutdown, residual jacket heat, direct atmospheric vent pipe, and missing dump tank aligned to produce catastrophe."
   ],
   [
    "theory-rasmussen",
-   "Production and cost pressure shaped how the plant was run."
+   "Complete lack of vertical integration between the multinational Swiss parent corporation, local plant management, and municipal town mayors."
+  ],
+  [
+   "theory-just-culture",
+   "While criminal sanctions were brought against site executives, focusing solely on individual blame obscured the structural absence of national chemical safety laws in 1970s Italy."
   ]
  ],
  "methods": [
   "term-hazop",
-  "term-bow-tie"
+  "term-bow-tie",
+  "term-pha",
+  "term-sms"
  ],
  "terms": [
   "term-mitigation",
@@ -57,5 +75,245 @@
  "q": [
   "Why is venting a relief system to open air a design decision with consequences?",
   "Why does slow public warning increase harm?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Relazione della Commissione parlamentare di inchiesta sulla fuga di sostanze tossiche avvenuta il 10 luglio 1976 nello stabilimento ICMESA, Camera dei Deputati / Senato della Repubblica, Doc. XXIII n. 18, 1978 (",
+    "1978",
+    "https://www.camera.it/",
+    "A"
+   ],
+   [
+    "Health and Safety Executive, Major Accident Hazards: Seveso background notes, 2015 (",
+    "2015",
+    "https://www.hse.gov.uk/comah/background/seveso.htm",
+    "B"
+   ],
+   [
+    "Kletz, T. A., What Went Wrong? Case Histories of Process Plant Disasters, 5th edition, Gulf Professional Publishing, 2009",
+    "2009",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "10 July 1976, relief valve burst at 12:37 local time",
+    "Italian Parliamentary Inquiry Report",
+    "A"
+   ],
+   [
+    "Location",
+    "ICMESA chemical plant, Meda, affecting Seveso, Meda, Cesano Maderno, and Desio, Lombardy, Italy",
+    "Italian Parliamentary Inquiry Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "ICMESA (Industrie Chimiche Meda Societa Azionaria) / Givaudan / Hoffmann-La Roche",
+    "Italian Parliamentary Inquiry Report",
+    "A"
+   ],
+   [
+    "Toxic Substance",
+    "Approximately 15 to 30 kg of 2,3,7,8-tetrachlorodibenzodioxin (TCDD) dispersed within a cloud of trichlorophenol and sodium hydroxide",
+    "Italian Parliamentary Inquiry Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "0 immediate human fatalities; 193 people afflicted with severe chloracne; over 80,000 farm animals slaughtered; topsoil stripped across 108 hectares in Zone A",
+    "Italian Parliamentary Inquiry Report",
+    "A"
+   ]
+  ],
+  "tech": "During production of 2,4,5-trichlorophenol (TCP) in Reactor B101, operators interrupted the batch process for a weekend shutdown before completing water cooling. Residual superheated exhaust steam at 300 C remained in the outer heating jacket. With the reactor agitator switched off, thermal stratification occurred, causing the upper layers of the reaction mixture to heat past 200 C, triggering an exothermic decomposition reaction. Pressure and temperature escalated until the reactor rupture disc ruptured at 3.5 bar gauge. Because the vent pipe was routed directly through the factory roof without an expansion chamber, scrubber, or catch-tank, a toxic aerosol cloud containing TCDD dioxin discharged directly into the atmosphere, drifting south over residential towns.",
+  "why": "The reactor lacked basic inherently safe design features, such as automatic quenching, cooling interlocks, and containment catchpots. Operating procedures permitted an exothermic chemical reaction to be halted mid-cycle and left unattended over the weekend without agitation or cooling. Plant management failed to identify the hazard of exothermic runaway forming toxic dioxin impurities at high temperatures. Furthermore, the company delayed informing local municipal authorities and public health officials of the nature of the toxic release for several days, leaving citizens in contaminated zones.",
+  "bow": {
+   "threats": [
+    "Thermal runaway from unquenched reaction",
+    "Jacket heat soak after agitator shutdown",
+    "Loss of temperature monitoring"
+   ],
+   "prev": [
+    [
+     "Continuous mechanical agitation during cool-down",
+     "failed"
+    ],
+    [
+     "Interlocked reactor cooling water cycle",
+     "missing"
+    ],
+    [
+     "Automatic temperature limit trip on steam supply",
+     "missing"
+    ]
+   ],
+   "top": "Rupture disc blowout and uncontained atmospheric venting of TCP and TCDD dioxin",
+   "rec": [
+    [
+     "Effluent catch-tank or dump vessel",
+     "missing"
+    ],
+    [
+     "Caustic vent gas scrubber",
+     "missing"
+    ],
+    [
+     "Timely public health warning and civilian evacuation",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "193 cases of chloracne",
+    "80,000+ livestock slaughtered",
+    "Permanent environmental contamination of Zone A",
+    "Mass evacuation of Seveso"
+   ],
+   "hazard": "Exothermic chemical synthesis of trichlorophenol capable of generating lethal TCDD dioxin"
+  },
+  "finds": [
+   [
+    "Residual steam heat in the jacket initiated runaway thermal decomposition after agitation ceased",
+    "Italian Parliamentary Inquiry Report"
+   ],
+   [
+    "The vent line lacked any secondary containment or scrubbing system, exhausting directly outside",
+    "Italian Parliamentary Inquiry Report"
+   ],
+   [
+    "ICMESA delayed notifying public health authorities for days while animals began dying",
+    "Italian Parliamentary Inquiry Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Adoption of European Council Directive 82/501/EEC (the original Seveso Directive), establishing comprehensive major industrial accident prevention across the EEC",
+    ""
+   ],
+   [
+    "Successive revisions under Seveso II (Directive 96/82/EC) and Seveso III (Directive 2012/18/EU) mandating public information sharing and emergency plans",
+    ""
+   ],
+   [
+    "Implementation in the UK through the Control of Industrial Major Accident Hazards Regulations 1984 (CIMAH) and later COMAH Regulations",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazop",
+    "Would have examined the guide word No Agitation and No Cooling, uncovering the potential for thermal runaway during process interruptions.",
+    "Detailed Design"
+   ],
+   [
+    "term-pha",
+    "Would have flagged that venting a trichlorophenol synthesis reactor directly to atmosphere was an unacceptable risk.",
+    "Concept"
+   ],
+   [
+    "term-sms",
+    "Would have enforced mandatory off-site emergency coordination and established protocols for immediate hazardous release notification.",
+    "Operations"
+   ]
+  ],
+  "defl": "Safety relief valves and rupture discs on toxic chemical reactors must discharge into closed containment or neutralization systems, never directly into the environment.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "What measures do you put in place to ensure that batch chemical processes cannot be left in a metastable thermal state during shift or weekend shutdowns?",
+  "contested": [
+   "The precise quantity of TCDD dioxin released, estimated between 300 grams and several dozen kilograms across different academic studies.",
+   "Long-term epidemiological impacts, specifically the exact rate of elevated lymphatic and hematopoietic cancers among exposed cohorts."
+  ],
+  "essay": {
+   "q": "Examine how the Seveso disaster led to the development of European major accident hazard legislation.",
+   "guide": [
+    "Detail the chemical engineering mechanisms of the thermal runaway in Reactor B101",
+    "Explain the failure to notify authorities and its public health consequences in Seveso",
+    "Outline the core principles of Directive 82/501/EEC and its modern successor Seveso III"
+   ]
+  },
+  "cx": [
+   "theory-just-culture"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What extremely toxic chemical impurity was formed during the thermal runaway reaction at ICMESA?",
+   [
+    "2,3,7,8-tetrachlorodibenzodioxin (TCDD)",
+    "Methyl isocyanate gas",
+    "Anhydrous hydrogen fluoride",
+    "Polychlorinated biphenyl plasticizer"
+   ],
+   "Uncontrolled heating of trichlorophenol synthesized TCDD, an extremely toxic and persistent dioxin compound.",
+   [
+    "case-seveso"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did thermal decomposition continue after operators shut down the plant on Friday?",
+   [
+    "Residual heat in the steam jacket soaked into unagitated reaction mass",
+    "An electrical heating element short-circuited and stayed energized all weekend",
+    "Atmospheric air entered through open manways and ignited the raw chemicals",
+    "Highly corrosive acid corroded through cooling coils and mixed with oil"
+   ],
+   "Heat from superheated steam remaining in the jacket transferred into the stagnant upper layer, driving the mixture past its runaway threshold.",
+   [
+    "case-seveso"
+   ]
+  ],
+  [
+   "Cases",
+   "Where was the discharge pipe of the reactor rupture disc routed?",
+   [
+    "Directly through the building roof into the open atmosphere",
+    "Into a submerged caustic neutralization scrubber tank",
+    "To an elevated flare stack equipped with continuous pilot burners",
+    "Into an underground sealed emergency effluent catch-basin"
+   ],
+   "In a severe design flaw, the vent discharged straight into the outside air with no catch-tank or scrubber system.",
+   [
+    "case-seveso"
+   ]
+  ],
+  [
+   "Cases",
+   "What medical condition affected nearly two hundred residents, particularly children, post-release?",
+   [
+    "Chloracne",
+    "Asbestosis",
+    "Acute radiation syndrome",
+    "Silicosis"
+   ],
+   "Exposure to dioxin caused widespread outbreaks of chloracne, a severe and disfiguring skin eruption.",
+   [
+    "case-seveso"
+   ]
+  ],
+  [
+   "Cases",
+   "What major European regulatory framework was named after this industrial disaster?",
+   [
+    "The Seveso Directive on major accident hazards",
+    "The REACH Chemical Registration Regulation",
+    "The European Water Framework Directive",
+    "The Industrial Emissions Directive (IED)"
+   ],
+   "Council Directive 82/501/EEC was enacted following the accident and became known worldwide as the Seveso Directive.",
+   [
+    "case-seveso"
+   ]
+  ]
  ]
 }

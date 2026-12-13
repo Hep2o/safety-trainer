@@ -16,37 +16,55 @@
   [
    "4 December 1957, evening",
    "Fog and delays slow trains on the route.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "About 18:20",
    "The steam train passes caution and danger signals.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Moments later",
    "It strikes the electric train, and the flyover above collapses.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "After",
    "Fitting of an automatic warning system on British lines speeds up.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
-   "theory-swiss-cheese",
-   "Fog, cab design and the lack of a warning system combined."
+   "theory-normal-accidents",
+   "Tight spatial and physical coupling between rail tracks, vulnerable structural bridge piers, and multiple passenger trains made failure fatal."
   ],
   [
-   "theory-just-culture",
-   "The driver's error came from conditions the system had left unprotected."
+   "theory-heinrich",
+   "Heinrich's sequence applies where dense fog led to an uncorrected human driver error that triggered mechanical collision, pier displacement, and structural collapse."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Dense fog, steam locomotive blind spots, lack of AWS equipment, and unshielded structural bridge piers aligned."
+  ],
+  [
+   "theory-hro",
+   "While British Railways operated an intensive schedule, it lacked preoccupation with failure by delaying technical investments in cab warning systems that had been proven for decades."
   ]
  ],
  "methods": [
   "term-fta",
-  "term-eta"
+  "term-eta",
+  "term-hazid",
+  "term-hfi"
  ],
  "terms": [
   "term-mitigation",
@@ -57,5 +75,245 @@
  "q": [
   "Why is relying on a driver seeing signals in fog a single point of failure?",
   "How does an automatic warning system act as a barrier?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report on the Collision which occurred on 4th December 1957 near St Johns Station, Lewisham, Brigadier C. A. Langley, Ministry of Transport and Civil Aviation, HMSO, 1958 (",
+    "1958",
+    "https://www.railwaysarchive.co.uk/docsummary.php?docID=126",
+    "A"
+   ],
+   [
+    "House of Commons Hansard Statement on the Lewisham Railway Accident, 5 December 1957 (",
+    "1957",
+    "https://api.parliament.uk/historic-hansard/",
+    "B"
+   ],
+   [
+    "Rolt, L. T. C., Red for Danger: A History of Railway Accidents and Railway Safety, Bodley Head, 1982",
+    "1982",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "4 December 1957, collision at 18:20 local time",
+    "Langley Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Under Parks Bridge, St Johns, Lewisham, London, UK",
+    "Langley Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "British Railways (Southern Region)",
+    "Langley Report",
+    "A"
+   ],
+   [
+    "Trains Involved",
+    "16:56 Cannon Street to Ramsgate steam passenger train and 17:18 Charing Cross to Hayes electric suburban train",
+    "Langley Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "90 killed; 173 injured; structural collapse of the overhead steel Parks Bridge flyover onto passenger coaches",
+    "Langley Report",
+    "A"
+   ]
+  ],
+  "tech": "In dense freezing fog, the 17:18 electric suburban passenger train was brought to a stand at a red signal on the Lewisham line. The following 16:56 steam express, hauled by Battle of Britain class locomotive 34066 Spitfire, passed two successive colour-light signals displaying caution and danger aspects without the driver reducing speed. The express approached at roughly 30 mph, colliding heavily with the rear of the stationary electric train directly beneath the Parks Bridge flyover carrying the Nunhead-to-Dartford railway. The derailed locomotive dislodged an intermediate steel support pier, causing the heavily loaded 350-ton steel bridge superstructure to collapse downward, crushing two passenger coaches on the trains below minutes before an overhead train crossed.",
+  "why": "The driver of the steam locomotive failed to observe or react to two warning signals due to dense fog that severely restricted visibility. The locomotive lacked automatic cab warning equipment, leaving train safety entirely dependent on visual sighting through the fog. Operating rules permitted trains to run at normal line speeds in foggy conditions without active cab signalling. The bridge support piers lacked structural impact protection against derailed rolling stock, allowing a low-speed derailment to bring down the entire overhead bridge structure.",
+  "bow": {
+   "threats": [
+    "Passing danger signals in dense fog",
+    "Inability of steam driver to sight lineside signals",
+    "Late braking on slippery track"
+   ],
+   "prev": [
+    [
+     "Lineside color-light signal sighting",
+     "failed"
+    ],
+    [
+     "Driver visual vigilance and speed moderation",
+     "failed"
+    ],
+    [
+     "Automatic cab warning system (AWS)",
+     "missing"
+    ]
+   ],
+   "top": "Steam express train passing red signal and colliding with stationary suburban train under bridge",
+   "rec": [
+    [
+     "Overhead bridge pier impact protection",
+     "missing"
+    ],
+    [
+     "Emergency brake application by driver upon seeing tail lamps",
+     "weak"
+    ],
+    [
+     "Emergency evacuation of crushed carriages",
+     "overwhelmed"
+    ]
+   ],
+   "cons": [
+    "90 fatalities",
+    "173 injuries",
+    "Collapse of Parks Bridge flyover",
+    "Crushing of multiple passenger coaches"
+   ],
+   "hazard": "High-frequency commuter rail operations running under dense fog conditions"
+  },
+  "finds": [
+   [
+    "The driver passed a yellow caution signal and a red danger signal without applying brakes",
+    "Langley Report"
+   ],
+   [
+    "Thick fog severely restricted visibility, but line signals were operating correctly",
+    "Langley Report"
+   ],
+   [
+    "The locomotive was not fitted with the Automatic Warning System (AWS), which would have prevented the crash",
+    "Langley Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Acceleration by the British Transport Commission of the mandatory rollout of the Automatic Warning System (AWS) across all main lines",
+    ""
+   ],
+   [
+    "Introduction of British Railways standards requiring robust structural collision deflectors and impact protection around vulnerable bridge piers",
+    ""
+   ],
+   [
+    "Overhaul of Southern Region fog working regulations restricting train movements when lineside signal visibility falls below baseline thresholds",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Would have highlighted that positioning a load-bearing bridge support pier directly between converging tracks created catastrophic common-mode risk.",
+    "Detailed Design"
+   ],
+   [
+    "term-hfi",
+    "Would have identified the extreme visual and perceptual workload imposed on steam locomotive crews attempting to spot lineside signals in heavy fog.",
+    "Operations"
+   ],
+   [
+    "term-eta",
+    "Would have mapped how passing a single caution signal in fog without automatic enforcement escalated into structural bridge collapse.",
+    "Detailed Design"
+   ]
+  ],
+  "defl": "Critical infrastructure supporting secondary transport corridors above active railways must be structurally hardened against direct impact by derailed vehicles.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "When safety depends entirely on human visual observation in adverse environmental conditions, what engineered automatic systems must be introduced as independent back-ups?",
+  "contested": [
+   "Whether the steam locomotive driver suffered a temporary mental lapse or was distracted by duties within the steam cab.",
+   "The criminal trial of the driver for manslaughter, which ended in a jury disagreement and subsequent acquittal."
+  ],
+  "essay": {
+   "q": "Using the Lewisham rail disaster, analyse how environmental degradation defeated human perceptual barriers and accelerated the adoption of AWS.",
+   "guide": [
+    "Describe the role of dense freezing fog in defeating lineside visual signal sighting",
+    "Explain the secondary structural failure mechanism of Parks Bridge flyover",
+    "Evaluate the policy acceleration of the Automatic Warning System (AWS) by the British Transport Commission"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What catastrophic secondary event dramatically increased the death toll at Lewisham?",
+   [
+    "Structural collapse of the overhead Parks Bridge flyover onto passenger coaches",
+    "Rupture of a gas main running parallel to the railway cutting",
+    "An electrical substation explosion that ignited the wooden station platform",
+    "Boiler explosion of the steam locomotive tearing through adjacent streets"
+   ],
+   "The derailed locomotive sheared an intermediate support column, bringing the heavy steel bridge crashing down on top of the passenger cars.",
+   [
+    "case-lewisham"
+   ]
+  ],
+  [
+   "Cases",
+   "What weather condition severely impaired the driver ability to sight signals?",
+   [
+    "Dense freezing fog",
+    "Torrential monsoon rain",
+    "Intense direct sunset glare",
+    "High blizzard snowfall drifting across lenses"
+   ],
+   "Heavy smog and freezing fog enveloped South London, reducing visibility to a few yards.",
+   [
+    "case-lewisham"
+   ]
+  ],
+  [
+   "Cases",
+   "What cab safety technology was accelerated across British Railways following the disaster?",
+   [
+    "Automatic Warning System (AWS)",
+    "Digital radio in-cab communications",
+    "Closed-circuit television obstacle monitors",
+    "Continuous automatic track vacuum brakes"
+   ],
+   "The inquiry strongly criticized the slow rollout of AWS, prompting British Railways to expedite installation across all major lines.",
+   [
+    "case-lewisham"
+   ]
+  ],
+  [
+   "Cases",
+   "What type of locomotive was hauling the colliding express train?",
+   [
+    "A steam locomotive (Battle of Britain class 34066 Spitfire)",
+    "A diesel-electric multiple unit",
+    "An overhead electric mainline locomotive",
+    "A third-rail electric commuter train"
+   ],
+   "The express was hauled by Southern Region steam locomotive 34066 Spitfire, whereas the train it hit was an electric suburban service.",
+   [
+    "case-lewisham"
+   ]
+  ],
+  [
+   "Cases",
+   "What was the outcome of the criminal manslaughter charges brought against the steam train driver?",
+   [
+    "The jury failed to agree and he was formally acquitted at retrial",
+    "He was convicted and sentenced to hard labor",
+    "The Director of Public Prosecutions dismissed charges before trial",
+    "He was pardoned by royal prerogative prior to pleading"
+   ],
+   "Two juries failed to reach a verdict, after which the prosecution offered no evidence and an acquittal was directed.",
+   [
+    "case-lewisham"
+   ]
+  ]
  ]
 }

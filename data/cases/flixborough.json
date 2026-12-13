@@ -15,42 +15,62 @@
   [
    "March 1974",
    "A crack is found in one of six reactors. It is removed to keep the plant running.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Shortly after",
    "A temporary bypass pipe with bellows is fitted, without full engineering design or assessment.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1 June 1974",
    "The bypass fails and cyclohexane vapour ignites.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1975",
    "The inquiry reports. An Advisory Committee on Major Hazards is formed.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1984",
    "The CIMAH Regulations bring major hazard sites under control, later followed by COMAH.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-rasmussen",
-   "Pressure to restart production pushed a modification through without engineering control."
+   "Commercial imperatives to resume caprolactam production led management to bypass rigorous engineering standards and install an unverified temporary modification."
   ],
   [
    "theory-swiss-cheese",
-   "Design, management of change and site competence defences all failed."
+   "Vacant mechanical engineering post, absence of management of change protocols, flawed pipe layout, and lack of bellows tie rods aligned to trigger failure."
+  ],
+  [
+   "theory-normal-accidents",
+   "The chemical reactors operated with high energetic coupling where a mechanical breach immediately produced an uncontrollable vapour cloud explosion."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich focuses on unsafe acts by frontline operators, but Flixborough was driven by systemic organizational and managerial failure to govern plant modifications rather than manual worker error."
   ]
  ],
  "methods": [
   "term-hazop",
-  "term-fmea"
+  "term-fmea",
+  "term-sms",
+  "term-zha"
  ],
  "terms": [
   "term-mitigation",
@@ -63,5 +83,243 @@
   "What would a management of change process have required before the bypass was fitted?",
   "How does Flixborough relate to modifications on defence platforms?"
  ],
- "d": "1974-06-01"
+ "d": "1974-06-01",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "The Flixborough Disaster: Report of the Court of Inquiry, Parker, R. J., Department of Employment, HMSO, 1975 (",
+    "1975",
+    "https://www.hse.gov.uk/comah/sraghso/flxb1975.pdf",
+    "A"
+   ],
+   [
+    "Advisory Committee on Major Hazards: First Report, Health and Safety Commission, HMSO, 1976 (",
+    "1976",
+    "https://www.hse.gov.uk/",
+    "B"
+   ],
+   [
+    "Lees, F. P., Loss Prevention in the Process Industries, Butterworth-Heinemann, 1996",
+    "1996",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "1 June 1974, at 16:53 local time",
+    "Parker Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Nypro (UK) Ltd chemical works, Flixborough, North Lincolnshire, UK",
+    "Parker Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Nypro (UK) Ltd / National Coal Board and DSM joint venture",
+    "Parker Report",
+    "A"
+   ],
+   [
+    "Hazardous Material",
+    "Approximately 30 to 50 tonnes of hot cyclohexane liquid flashing into vapour at 155 C and 8.8 bar gauge",
+    "Parker Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "28 workers killed; 36 injured on site; 53 civilian casualties recorded off-site; almost complete destruction of the installation",
+    "Parker Report",
+    "A"
+   ]
+  ],
+  "tech": "In March 1974, cyclohexane oxidation reactor 5 developed a vertical crack and was removed. To resume caprolactam production rapidly, plant personnel designed and installed a temporary 20-inch dog-leg pipe assembly bridging the gap between reactor 4 and reactor 6. The assembly incorporated existing flexible bellows units at each end but omitted external mechanical tie rods or structural supports to resist internal thrust forces. On 1 June 1974, under normal operating pressure and temperature, squirm buckling of the flexible bellows caused the dog-leg bridge pipe to jackknife and tear away at the flange joints. Between 30 and 50 tonnes of pressurized cyclohexane escaped within seconds, forming an extensive unconfined vapour cloud that ignited 45 seconds later, creating a devastating blast wave equivalent to roughly 15 to 45 tonnes of TNT.",
+  "why": "The temporary modification was designed and constructed without proper engineering calculations, design review, or adherence to relevant British Standards for piping and expansion joints. The plant lacked a qualified mechanical engineer on site at the time because the works engineer had resigned and not been replaced. Management treated the modification as routine pipefitting rather than a major structural engineering alteration on a high-hazard system. No formal management of change procedure existed to evaluate mechanical loads or internal expansion forces.",
+  "bow": {
+   "threats": [
+    "Mechanical squirm and bellows buckling on unanchored temporary bypass line",
+    "Overpressure transients during start-up"
+   ],
+   "prev": [
+    [
+     "Engineering design calculation and structural stress verification",
+     "missing"
+    ],
+    [
+     "Formal Management of Change procedure",
+     "missing"
+    ],
+    [
+     "Professional mechanical engineering review",
+     "failed"
+    ]
+   ],
+   "top": "Massive loss of primary containment of flashing cyclohexane vapour",
+   "rec": [
+    [
+     "Fixed water deluge and fire isolation systems",
+     "overwhelmed"
+    ],
+    [
+     "Blast-resistant control room architecture",
+     "missing"
+    ],
+    [
+     "Site perimeter separation distance to surrounding villages",
+     "weak"
+    ]
+   ],
+   "cons": [
+    "28 fatalities",
+    "Complete demolition of plant",
+    "Widespread off-site blast damage"
+   ],
+   "hazard": "Bulk inventory of superheated flammable cyclohexane under high pressure"
+  },
+  "finds": [
+   [
+    "The primary physical cause was squirm and catastrophic buckling failure of the unsupported 20-inch bypass pipe and bellows assembly",
+    "Parker Report"
+   ],
+   [
+    "No qualified mechanical engineer evaluated the design or recognized the internal axial thrust of roughly 38 tonnes produced across the bellows",
+    "Parker Report"
+   ],
+   [
+    "The 8-inch line pre-existing rupture hypothesis was examined and rejected as a secondary consequence of the main explosion",
+    "Parker Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Establishment of the Health and Safety Commission Advisory Committee on Major Hazards (ACMH) in 1974",
+    ""
+   ],
+   [
+    "Enactment of the Notification of Installations Handling Hazardous Substances Regulations 1982 (NIHHS)",
+    ""
+   ],
+   [
+    "Adoption of the European Seveso Directive 82/501/EEC, implemented in Great Britain as the Control of Industrial Major Accident Hazards Regulations 1984 (CIMAH) and later COMAH Regulations 1999/2015",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazop",
+    "Would have analysed the deviation of abnormal mechanical line loading and identified the missing lateral bellows restraint.",
+    "Modification"
+   ],
+   [
+    "term-sms",
+    "Would have enforced mandatory Management of Change authorization and competence verification before modifying hazardous plant.",
+    "Operations"
+   ],
+   [
+    "term-zha",
+    "Would have demonstrated that placing a fragile, unreinforced control room inside the flammable blast zone created intolerable occupational risk.",
+    "Detailed Design"
+   ]
+  ],
+  "defl": "Any modification to a hazardous processing facility, whether temporary or permanent, must undergo the same rigorous engineering design, calculation, and safety review as a brand-new installation.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you ensure that temporary engineering modifications under tight production schedules undergo full technical assurance rather than informal visual sign-off?",
+  "contested": [
+   "The 20-inch bypass failure theory versus the alternative 8-inch pipe failure hypothesis advocated by Ralph King and others.",
+   "The exact TNT equivalency and blast yield, estimated between 15 and 45 tonnes of TNT."
+  ],
+  "essay": {
+   "q": "Using the Flixborough explosion, explain why formal Management of Change (MoC) systems are essential to process safety management.",
+   "guide": [
+    "Describe the mechanical design deficiencies of the temporary 20-inch bypass pipe and bellows assembly",
+    "Explain the organizational context regarding vacant engineering positions and production pressures",
+    "Detail the regulatory reforms and major hazard committees that emerged from the disaster"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What mechanical component failed, triggering the massive release of cyclohexane at Flixborough?",
+   [
+    "An unanchored 20-inch dog-leg bypass pipe and flexible bellows assembly",
+    "A ruptured high-pressure steam boiler supply line inside the compressor house",
+    "An overfilled bulk storage tank whose primary shell split along a weld seam",
+    "A seized reciprocating slurry pump that ignited liquid nitrogen blanketing"
+   ],
+   "The Parker Court of Inquiry concluded that internal pressure caused squirm buckling of the unconstrained bellows, jackknifing the temporary 20-inch bypass pipe.",
+   [
+    "case-flixborough"
+   ]
+  ],
+  [
+   "Cases",
+   "Why was the temporary bypass pipe installed between reactor 4 and reactor 6?",
+   [
+    "Reactor 5 had developed a vertical crack and was removed for repair",
+    "The plant was converting from cyclohexane oxidation to nitric acid manufacture",
+    "A legal notice required an immediate doubling of total chemical throughput",
+    "Operators needed to bypass catalytic converters during scheduled cleaning"
+   ],
+   "Reactor 5 was unbolted and taken off the train following crack discovery, prompting the temporary bypass.",
+   [
+    "case-flixborough"
+   ]
+  ],
+  [
+   "Cases",
+   "What staffing deficiency existed at Nypro UK Ltd when the bypass was designed?",
+   [
+    "The works engineer post was vacant and held by non-mechanical personnel",
+    "All certified control room operators were engaged in an off-site union dispute",
+    "Health and Safety Executive inspectors had locked down maintenance workshops",
+    "The entire instrument technician team had been permanently decommissioned"
+   ],
+   "The works mechanical engineer had departed, leaving installation oversight to chemical engineers who did not calculate structural thrust loads.",
+   [
+    "case-flixborough"
+   ]
+  ],
+  [
+   "Cases",
+   "What UK advisory committee was established following the Flixborough disaster?",
+   [
+    "The Advisory Committee on Major Hazards",
+    "The Royal Commission on Environmental Pollution",
+    "The Pressure Systems Safety Standards Board",
+    "The National Industrial Fire Prevention Council"
+   ],
+   "The Health and Safety Commission created the Advisory Committee on Major Hazards (ACMH) in 1974 to develop major accident prevention policies.",
+   [
+    "case-flixborough"
+   ]
+  ],
+  [
+   "Cases",
+   "What European legislation emerged from Flixborough and subsequent European process accidents?",
+   [
+    "The Seveso Directive on major industrial accident hazards",
+    "The Dangerous Goods Transportation Code ADR 1980",
+    "The Industrial Emissions and Water Quality Directive",
+    "The Chemical Registration and Restriction Standard"
+   ],
+   "Major European incidents including Flixborough led to the adoption of the original Seveso Directive 82/501/EEC.",
+   [
+    "case-flixborough"
+   ]
+  ]
+ ]
 }

@@ -14,43 +14,64 @@
   [
    "Design",
    "Hardware interlocks from earlier models are removed and safety is entrusted to software.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1985",
    "The first overdoses occur. The manufacturer doubts the machine could be the cause.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1986",
    "A race condition is found. Fast operator editing could set up the beam wrongly.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1987",
    "After further accidents the machine is recalled for major changes.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1993",
    "Leveson and Turner publish the definitive analysis.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-stamp",
-   "Leveson's own case. Unsafe control by software, with no independent constraint enforcement."
+   "Systemic safety control structure failure across AECL, hospital clinics, and the FDA, where feedback regarding software defects was filtered and dismissed."
+  ],
+  [
+   "theory-normalisation",
+   "Cryptic error messages occurred so frequently in clinical practice that operators normalized machine pauses as minor glitches and pressed override keys routinely."
   ],
   [
    "theory-swiss-cheese",
-   "Removing hardware interlocks took away a whole slice of defence."
+   "Removal of hardware interlocks, race conditions, misleading interface design, dismissive vendor culture, and lack of radiation monitors aligned."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich's framework suggests that technician typing habits were the root cause, but Therac-25 proves that blaming operators for fast typing obscured fatal software bugs and missing physical safety barriers."
   ]
  ],
  "methods": [
   "term-stpa",
   "term-fta",
-  "term-fmea"
+  "term-fmea",
+  "term-hazop",
+  "term-fracas",
+  "term-hfi"
  ],
  "terms": [
   "term-spf",
@@ -65,5 +86,244 @@
   "Why is software reused from an older machine not automatically proven safe?"
  ],
  "sector": "Medical",
- "d": "1985-06-01"
+ "d": "1985-06-01",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "US Food and Drug Administration (FDA) Class I Recall Notice and Corrective Action Plan records for Therac-25, Docket 86N-0431, 1986-1987 (",
+    "1987",
+    "https://www.fda.gov/",
+    "A"
+   ],
+   [
+    "Radiation Protection Bureau, Health and Welfare Canada, Investigation of Therac-25 accidents, Environmental Health Directorate Reports, 1987 (",
+    "1987",
+    "https://www.canada.ca/",
+    "B"
+   ],
+   [
+    "Leveson, N. G., and Turner, C. S., An Investigation of the Therac-25 Accidents, IEEE Computer, Vol. 26, No. 7, 1993",
+    "1993",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "Six massive overdose incidents occurring between 3 June 1985 and 17 January 1987",
+    "Leveson and Turner",
+    "C"
+   ],
+   [
+    "Location",
+    "Four treatment centres: Kennestone (Marietta, Georgia), Hamilton (Ontario), Yakima (Washington, two incidents) and East Texas Cancer Center (Tyler, Texas, two incidents)",
+    "FDA records",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Atomic Energy of Canada Limited (AECL)",
+    "FDA records",
+    "A"
+   ],
+   [
+    "Medical Equipment",
+    "Therac-25 dual-mode computer-controlled linear medical accelerator",
+    "FDA records",
+    "A"
+   ],
+   [
+    "Consequences",
+    "Six massive overdoses; three patients died from the overdoses; others suffered serious radiation injuries",
+    "Leveson and Turner",
+    "C"
+   ]
+  ],
+  "tech": "The Therac-25 medical linear accelerator delivered two therapeutic modalities: low-current direct electron beams and high-energy X-ray beams produced by bombarding a high-current 25 MeV electron beam against a tungsten target. In predecessor machines (Therac-6 and Therac-20), physical electromechanical hardware interlocks prevented the high-current beam from firing unless the heavy tungsten target was physically in position. On the Therac-25, engineers removed all physical interlocks, relying entirely on software logic running in PDP-11 assembly code. Multiple software concurrency flaws existed, including race conditions and counter arithmetic overflows. When an experienced operator rapidly edited treatment parameters from X-ray to electron mode within an 8-second window, the software set the magnet collimator for electron mode but left the accelerator gun set to full 25 MeV high-current output. The unattenuated, high-power electron beam struck patients directly, delivering lethal radiation overdoses exceeding a hundred times the prescribed dose.",
+  "why": "AECL design management placed blind faith in software reliability, falsely assuming that computer control eliminated the need for independent hardware safety interlocks. Software was developed by a single programmer without independent code review, structured testing, or software hazard analysis. When clinical hospitals reported the first severe radiation injury accidents in 1985, AECL dismissed operator reports as physically impossible, asserting that software was incapable of causing an overdose. The user interface displayed cryptic error codes (such as Malfunction 54) that gave no indication of radiation overdose, and the machine permitted operators to override error pauses by pressing the spacebar without investigating underlying hardware states.",
+  "bow": {
+   "threats": [
+    "Operator rapid parameter editing race condition",
+    "Software counter roll-over flag bypass",
+    "Removal of physical hardware interlocks"
+   ],
+   "prev": [
+    [
+     "Independent electromechanical target positioning interlocks",
+     "missing"
+    ],
+    [
+     "Software race-condition protection and parameter validation",
+     "failed"
+    ],
+    [
+     "Hardware independent beam current limiters",
+     "missing"
+    ]
+   ],
+   "top": "High-current electron beam firing without target or scattering foil in position",
+   "rec": [
+    [
+     "Real-time ionization chamber beam over-dose trip",
+     "failed"
+    ],
+    [
+     "Meaningful software error diagnostic alarms",
+     "missing"
+    ],
+    [
+     "Operator visual emergency beam cutoff",
+     "weak"
+    ]
+   ],
+   "cons": [
+    "3 to 4 patient deaths",
+    "Severe life-altering radiation burns",
+    "Nationwide recall of radiation equipment"
+   ],
+   "hazard": "25 MeV high-current electron beam capable of generating lethal radiation exposures"
+  },
+  "finds": [
+   [
+    "Physical safety interlocks present on earlier machines were eliminated and replaced by software",
+    "FDA Class I Recall Notice"
+   ],
+   [
+    "Multiple software race conditions and variable counter overflows permitted high-power beam firing in low-power modes",
+    "FDA Class I Recall Notice"
+   ],
+   [
+    "The manufacturer dismissed early hospital accident reports and failed to investigate software failure modes",
+    "FDA Class I Recall Notice"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "US FDA issued Class I recalls and published mandatory Reviewer Guidance for Computer-Controlled Medical Devices Undergoing 510(k) Review in 1991",
+    ""
+   ],
+   [
+    "IEC 62304 (2006) on medical device software life cycles is often linked to the lessons of Therac-25, but it came two decades later",
+    ""
+   ],
+   [
+    "Adoption of the absolute safety engineering requirement that software must never be the sole barrier against catastrophic hazard without independent hardware interlocks",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazop",
+    "Would have examined the guide words Other Than on beam intensity and revealed that software corruption produced catastrophic radiation levels.",
+    "Detailed Design"
+   ],
+   [
+    "term-fracas",
+    "Would have tracked the first 1985 overdose in Marietta as a critical safety event, preventing subsequent patient deaths in Texas and Washington.",
+    "Operations"
+   ],
+   [
+    "term-hfi",
+    "Would have highlighted that obscure error codes like Malfunction 54 gave operators no actionable information regarding dangerous radiation output.",
+    "Detailed Design"
+   ]
+  ],
+  "defl": "Software must never be solely relied upon to ensure safety in life-critical systems; safety-critical barriers must be backed by independent physical hardware interlocks.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "Why is replacing physical electromechanical interlocks with software logic in safety-critical medical hardware considered a catastrophic engineering design failure?",
+  "contested": [
+   "The precise total death toll, contested between 3 and 4 direct fatalities depending on whether underlying oncology terminal progression is isolated from acute radiation sickness.",
+   "AECL initial denials claiming that mechanical hardware failure had occurred rather than admitting the existence of software race conditions."
+  ],
+  "essay": {
+   "q": "Using the Therac-25 accidents, analyse why software testing alone cannot prove safety and how the removal of hardware interlocks violated foundational system safety principles.",
+   "guide": [
+    "Describe the difference in operation between Therac-25 and predecessor machines regarding hardware interlocks",
+    "Explain the technical nature of the software race condition and 1-byte counter roll-over",
+    "Evaluate the regulatory changes enacted by the US FDA and IEC 62304 for software lifecycle verification"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What crucial safety mechanism present on the Therac-20 was removed from the Therac-25?",
+   [
+    "Independent electromechanical hardware safety interlocks",
+    "The primary tungsten electron target conversion plate",
+    "The digital microswitch sensor on the treatment couch elevation rail",
+    "The manual lead collimator positioning handwheels"
+   ],
+   "Earlier machines used hardware circuits to prevent firing in high-power mode without the target in place; Therac-25 removed them and relied entirely on software.",
+   [
+    "case-therac-25"
+   ]
+  ],
+  [
+   "Cases",
+   "What operator action triggered the fatal race condition in the Therac-25 software?",
+   [
+    "Rapidly editing parameter data from X-ray to electron mode within eight seconds",
+    "Entering an invalid patient identification alphanumeric code string",
+    "Holding down the emergency treatment abort button during magnet setup",
+    "Adjusting the gantry angle while the main beam circuit was energised"
+   ],
+   "Fast data entry bypassed incomplete parameter check subroutines, leaving the beam current in high X-ray mode while positioning collimators for electron mode.",
+   [
+    "case-therac-25"
+   ]
+  ],
+  [
+   "Cases",
+   "How did the Therac-25 user interface obscure the severity of the malfunction?",
+   [
+    "It displayed cryptic error codes like Malfunction 54 and allowed easy overrides",
+    "It automatically turned off the monitor screen whenever beam errors occurred",
+    "It sounded a continuous civil defence siren that deafened clinical operators",
+    "It displayed false patient medical history records during radiation delivery"
+   ],
+   "The display showed meaningless numbers without explanation and allowed operators to press the spacebar to resume treatment immediately.",
+   [
+    "case-therac-25"
+   ]
+  ],
+  [
+   "Cases",
+   "What international software standard was developed to govern medical device software development?",
+   [
+    "IEC 62304",
+    "ISO 14001",
+    "IEEE 802.11",
+    "DO-178C"
+   ],
+   "IEC 62304 establishes strict software lifecycle processes, architectural risk analysis, and validation criteria for medical device software.",
+   [
+    "case-therac-25"
+   ]
+  ],
+  [
+   "Cases",
+   "How did the manufacturer AECL respond to the initial hospital reports of massive radiation injuries?",
+   [
+    "They insisted an overdose was physically impossible and that software was defect-free",
+    "They immediately decommissioned all installed units and refunded clinical costs",
+    "They initiated a public criminal prosecution against the treatment technicians",
+    "They redesigned the computer operating system to run exclusively in high-level C"
+   ],
+   "AECL exhibited extreme overconfidence, assuring hospital physicists that multiple redundant safety systems made an overdose impossible.",
+   [
+    "case-therac-25"
+   ]
+  ]
+ ]
 }

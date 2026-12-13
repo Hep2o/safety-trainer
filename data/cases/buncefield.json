@@ -14,38 +14,56 @@
   [
    "Before December 2005",
    "The tank gauge sticks on several occasions. The faults are not properly resolved.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "11 December 2005, night",
    "Tank 912 fills with petrol while the gauge shows no change.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "About 06:00",
    "The high level switch fails to stop the flow, petrol overflows and forms a vapour cloud.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Shortly after 06:00",
    "The vapour cloud ignites, causing a huge explosion and fire.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
-   "theory-swiss-cheese",
-   "Gauge, switch, operator monitoring and containment barriers all failed."
+   "theory-normalisation",
+   "Sticking servo level gauges and running tanks close to overflow margins had become everyday accepted operating conditions."
   ],
   [
-   "theory-rasmussen",
-   "Increased throughput and workload pushed operations towards the safety boundary."
+   "theory-swiss-cheese",
+   "Faulty gauge, mechanically disabled trip switch, flawed bund seals, and congested parking topography aligned to cause catastrophic loss."
+  ],
+  [
+   "theory-drift",
+   "Commercial pressures to accept unscheduled pipeline deliveries led staff to operate with incomplete instrumentation and degraded protection."
+  ],
+  [
+   "theory-hro",
+   "HRO theory assumes continuous preoccupation with failure and redundancy, whereas Buncefield demonstrated that apparent hardware redundancy was disabled through casual testing practices."
   ]
  ],
  "methods": [
   "term-bow-tie",
   "term-hazop",
-  "term-fta"
+  "term-fta",
+  "term-lopa",
+  "term-sms"
  ],
  "terms": [
   "term-sil",
@@ -60,5 +78,245 @@
   "How independent were the gauge and the high level switch really?"
  ],
  "sector": "Process and chemical",
- "d": "2005-12-11"
+ "d": "2005-12-11",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "The Buncefield Incident 11 December 2005: The final report of the Major Incident Investigation Board, Vol 1 & Vol 2, Lord Newton of Braintree, HSE Books, 2008 (",
+    "2008",
+    "https://www.hse.gov.uk/comah/buncefield/miib-final-volume1.pdf",
+    "A"
+   ],
+   [
+    "Safety and environmental standards for fuel storage sites: Process Safety Leadership Group Final Report, Health and Safety Executive, 2009 (",
+    "2009",
+    "https://www.hse.gov.uk/comah/buncefield/fuel-storage-sites.pdf",
+    "B"
+   ],
+   [
+    "Lees, F. P., Loss Prevention in the Process Industries, 4th edition, Butterworth-Heinemann, 2012",
+    "2012",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "11 December 2005, explosion at 06:01 local time",
+    "MIIB Final Report Vol 1",
+    "A"
+   ],
+   [
+    "Location",
+    "Buncefield Oil Storage Depot, Hemel Hempstead, Hertfordshire, UK",
+    "MIIB Final Report Vol 1",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Hertfordshire Oil Storage Ltd (HOSL), a joint venture of Total UK and Chevron",
+    "MIIB Final Report Vol 1",
+    "A"
+   ],
+   [
+    "Hazardous Material",
+    "Unleaded petrol overfilling Tank 912, releasing approximately 300 tonnes of fuel into bund and atmosphere",
+    "MIIB Final Report Vol 1",
+    "A"
+   ],
+   [
+    "Consequences",
+    "0 fatalities; 43 injuries; massive secondary fires burning for five days; destruction of nearby commercial premises; extensive groundwater contamination",
+    "MIIB Final Report Vol 1",
+    "A"
+   ]
+  ],
+  "tech": "During an overnight delivery via pipeline, Tank 912 was overfilled with unleaded motor fuel. The tank primary servo level gauge stuck periodically and ceased transmitting rising level readings to the control room. The independent high-level switch (IHLS) failed to operate because a test lever padlock had been refitted improperly, leaving the switch mechanically locked in the inoperative test position. Unleaded fuel cascaded out of tank roof vents, atomising into a dense, cold vapour and aerosol cloud that spread across the bund walls into off-site commercial parking areas. An unknown electrical or vehicular ignition source triggered a violent vapour cloud explosion with overpressures exceeding 200 kPa in congested areas, igniting 20 major storage tanks.",
+  "why": "The depot operated with systemic process safety management deficiencies. Control room staff routinely worked excessive hours and lacked independent instrumentation to verify tank inventory. The independent safety instrumented system was not functionally independent in practice and lacked proof testing integrity. Management prioritized throughput over maintenance, failing to correct known sticking gauge faults. Secondary and tertiary containment bunds were poorly designed and failed, allowing contaminated firewater and hydrocarbons to escape into surrounding soil and chalk aquifers.",
+  "bow": {
+   "threats": [
+    "Pipeline delivery overfilling",
+    "Stuck tank servo level gauge",
+    "Inadequate operator monitoring"
+   ],
+   "prev": [
+    [
+     "Automated servo level gauge telemetry",
+     "failed"
+    ],
+    [
+     "Control room high-level alarm",
+     "failed"
+    ],
+    [
+     "Independent High-Level Switch (IHLS) automatic pipeline shutdown",
+     "failed"
+    ]
+   ],
+   "top": "Loss of primary containment of petrol via tank roof vents and formation of vapour cloud",
+   "rec": [
+    [
+     "Secondary bund containment",
+     "failed"
+    ],
+    [
+     "Tertiary drainage and firewater catchment lagoons",
+     "failed"
+    ],
+    [
+     "Emergency response foam application",
+     "weak"
+    ]
+   ],
+   "cons": [
+    "43 injuries",
+    "Total loss of depot storage capacity",
+    "Severe soil and chalk aquifer contamination",
+    "Destruction of neighboring business park"
+   ],
+   "hazard": "Bulk inventory of volatile unleaded petrol stored at ambient conditions"
+  },
+  "finds": [
+   [
+    "Tank 912 overfilled because both primary gauging and independent high-level protection failed simultaneously",
+    "MIIB Final Report Vol 1"
+   ],
+   [
+    "The independent high-level switch had its padlock fitted in a way that prevented the switch lever from tripping the emergency shut-off valve",
+    "MIIB Final Report Vol 1"
+   ],
+   [
+    "Secondary concrete and earth bunds cracked and joints burned out, failing to contain fuel and firewater",
+    "MIIB Final Report Vol 1"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "The Process Safety Leadership Group (PSLG) published safety and environmental standards for fuel storage sites in 2009, mandating automated overfill prevention systems",
+    ""
+   ],
+   [
+    "Enactment of the COMAH Competent Authority Containment Policy enforcing strict secondary and tertiary bund impermeability standards",
+    ""
+   ],
+   [
+    "Adoption of BS EN 61511 / IEC 61511 standards for functional safety and safety integrity level (SIL) determination of high-level trip systems at fuel storage sites",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-lopa",
+    "Would have shown that the independent high-level switch did not qualify as an independent protection layer due to shared human testing vulnerability.",
+    "Detailed Design"
+   ],
+   [
+    "term-hazop",
+    "Would have analysed the guide word More on tank level and identified the common-mode failure of level telemetry and trip switches.",
+    "Operations"
+   ],
+   [
+    "term-sms",
+    "Would have tracked chronic equipment defects, managed shift handover logs, and monitored safety-critical maintenance backlogs.",
+    "Operations"
+   ]
+  ],
+  "defl": "Safety instrumented systems must be physically and operationally independent, fail-safe by design, and protected against human testing error.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you prove that an independent safety instrumented system remains truly independent during everyday maintenance and testing?",
+  "contested": [
+   "The mechanism of flame acceleration and whether congestion in the car parks generated deflagration-to-detonation transition (DDT) or high-speed deflagration.",
+   "Allocation of financial liability and contractual duty-holder responsibility between pipeline suppliers, depot operators, and joint venture owners."
+  ],
+  "essay": {
+   "q": "Using the Buncefield explosion, analyse why secondary and tertiary containment barriers failed and how the incident restructured fuel storage regulations.",
+   "guide": [
+    "Detail the mechanical failure of the primary level gauge and the independent high-level switch on Tank 912",
+    "Explain the failure modes of bund walls and site drainage systems during the fire",
+    "Evaluate the recommendations of the Process Safety Leadership Group (PSLG) regarding functional safety and containment"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What physical defeat mechanism prevented the independent high-level switch from tripping on Tank 912?",
+   [
+    "A padlock had been refitted under the test lever, preventing it from activating",
+    "Electrical control wiring had been severed by external mechanical excavators",
+    "The internal float had filled with liquid hydrocarbon and sank to the tank floor",
+    "The emergency pipeline motor-operated isolation valve had lost auxiliary air pressure"
+   ],
+   "The test lever padlock was positioned incorrectly, mechanically locking the switch in a disabled test mode so it could not trip.",
+   [
+    "case-buncefield"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the escaping petrol form an unconfined vapour cloud instead of pooling harmlessly in the bund?",
+   [
+    "Fuel cascaded from high roof vents, creating a fine aerosol and cold vapour cloud",
+    "High-pressure bottom fill lines ruptured and atomized fuel against the concrete wall",
+    "An ambient heatwave rapidly boiled off the light fractions of the stored liquid",
+    "The bund was fitted with an upward forced-air ventilation system to disperse fumes"
+   ],
+   "Falling fuel atomized into droplets and evaporated rapidly, forming a dense, ground-hugging aerosol and vapour mixture.",
+   [
+    "case-buncefield"
+   ]
+  ],
+  [
+   "Cases",
+   "What international functional safety standard was mandated for overfill protection post-Buncefield?",
+   [
+    "BS EN 61511 / IEC 61511",
+    "ISO 9001",
+    "ASME Section VIII",
+    "API 650"
+   ],
+   "The PSLG mandated that automated overfill prevention systems comply with BS EN 61511 functional safety integrity levels.",
+   [
+    "case-buncefield"
+   ]
+  ],
+  [
+   "Cases",
+   "What environmental resource suffered severe long-term contamination following the incident?",
+   [
+    "The underlying chalk aquifer drinking water supply",
+    "A neighboring municipal canal system used for commercial freight",
+    "An adjacent offshore nature reserve and marine bird sanctuary",
+    "An upland peat bog system supplying hydroelectric turbines"
+   ],
+   "Escaping fuel and perfluorinated firefighting foams penetrated the ground, threatening regional chalk aquifer water sources.",
+   [
+    "case-buncefield"
+   ]
+  ],
+  [
+   "Cases",
+   "What leadership group was convened to develop comprehensive safety standards following the blast?",
+   [
+    "The Process Safety Leadership Group (PSLG)",
+    "The Major Hazards Advisory Executive",
+    "The Chemical Storage Safety Council",
+    "The Petroleum Retail Safety Committee"
+   ],
+   "The PSLG was established by industry, unions, and the HSE to produce new safety and environmental standards for fuel storage sites.",
+   [
+    "case-buncefield"
+   ]
+  ]
+ ]
 }

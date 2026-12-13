@@ -15,47 +15,64 @@
   [
    "April 2010",
    "The well runs behind schedule and over budget.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "20 April 2010",
    "A negative pressure test gives warning signs but is accepted.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Evening",
    "Hydrocarbons flow up the well, ignite, and the blowout preventer fails to seal.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "22 April 2010",
    "The rig sinks.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "15 July 2010",
    "The well is capped after 87 days.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
+   "theory-rasmussen",
+   "Compounding multi-million dollar schedule overruns pushed operational managers to make cumulative cost-saving concessions that eliminated safety margins."
+  ],
+  [
    "theory-swiss-cheese",
-   "Cement, testing, monitoring, the blowout preventer and emergency systems all failed."
+   "Flawed cement recipe, absent bond log, misinterpreted negative test, diverter routing, and buckled shear rams aligned."
   ],
   [
    "theory-normalisation",
-   "Anomalous test results were explained away."
+   "Rationalizing anomalous pressure readings during the negative test reflected a culture of explaining away unexpected deviations to maintain schedule."
   ],
   [
-   "theory-rasmussen",
-   "Schedule and cost pressure shaped decisions on the well design."
+   "theory-hro",
+   "HRO principles require a deep reluctance to simplify interpretations, whereas rig leadership accepted a physiologically impossible bladder effect to justify a failed test."
   ]
  ],
  "methods": [
   "term-bow-tie",
   "term-fta",
-  "term-eta"
+  "term-eta",
+  "term-sms",
+  "term-fmea",
+  "term-task-analysis"
  ],
  "terms": [
   "term-mitigation",
@@ -68,5 +85,251 @@
   "Which barriers in a bow-tie of this event failed?",
   "How did schedule pressure enter safety decisions?"
  ],
- "d": "2010-04-20"
+ "d": "2010-04-20",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Deep Water: The Gulf Oil Disaster and the Future of Offshore Drilling, National Commission on the BP Deepwater Horizon Oil Spill and Offshore Drilling, 2011 (",
+    "2011",
+    "https://www.govinfo.gov/app/details/GPO-OILCOMMISSION",
+    "A"
+   ],
+   [
+    "Drilling Rig Explosion and Fire at the Macondo Well, US Chemical Safety and Hazard Investigation Board, Report No. 2010-10-I-OS, 2016 (",
+    "2016",
+    "https://www.csb.gov/macondo-blowout-and-explosion/",
+    "A"
+   ],
+   [
+    "Report Regarding the Causes of the April 20, 2010 Macondo Well Blowout, Bureau of Ocean Energy Management, Regulation and Enforcement / US Coast Guard Joint Investigation Team, 2011 (",
+    "2011",
+    "https://www.bsee.gov/",
+    "B"
+   ],
+   [
+    "Hopkins, A., Disastrous Decisions: The Human and Organisational Causes of the Gulf of Mexico Blowout, CCH Australia, 2012",
+    "2012",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "20 April 2010, initial blowout at 21:49 local time; rig sank 22 April 2010",
+    "National Commission Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Mississippi Canyon Block 252 (Macondo Prospect), Gulf of Mexico, approximately 41 miles off Louisiana, USA",
+    "National Commission Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "BP Exploration & Production Inc. (operator) / Transocean Ltd (drilling contractor) / Halliburton (cementing contractor)",
+    "National Commission Report",
+    "A"
+   ],
+   [
+    "Rig Involved",
+    "Deepwater Horizon dynamically positioned semi-submersible mobile offshore drilling unit (MODU)",
+    "BOEMRE/USCG Report",
+    "B"
+   ],
+   [
+    "Consequences",
+    "11 workers killed; 17 injured; the rig sank; about 4.9 million barrels released by the government estimate, while the court found 3.19 million barrels for penalties; flow lasted 87 days",
+    "National Commission Report",
+    "A"
+   ]
+  ],
+  "tech": "During temporary abandonment operations at the deepwater Macondo well, an unstable, low-density nitrogen-foamed cement slurry pumped at the shoe track failed to achieve zonal isolation, allowing high-pressure hydrocarbons to enter the production casing. Well integrity verification broke down when rig personnel misinterpreted an anomalous negative-pressure test, rationalizing high drill pipe pressure as a bladder effect while ignoring zero flow on the kill line. Hydrocarbons ascended the riser undetected until gas expanded rapidly near the surface, unloading drilling mud onto the drill floor. Mud-gas separators were overwhelmed, venting combustible gas directly onto the deck where it entered main diesel engine air intakes, causing overspeed and ignition. The blind shear rams on the subsea Blowout Preventer (BOP) failed to cut the drill pipe because effective compression loads had caused the drill pipe to buckle and shift off-center within the wellbore, exceeding the shearing geometry of the rams.",
+  "why": "BP management suffered from acute cost and schedule pressure, operating several weeks behind schedule and millions over budget, prompting a sequence of cumulative design shortcuts without formal risk assessment. These included omitting additional casing centralizers, cancelling a cement bond evaluation log, and substituting heavy drilling mud with seawater before setting a final mechanical surface plug. Contractual and operational fragmentation between BP, Transocean, and Halliburton led to diffuse accountability, ambiguous decision-making roles, and uncritical acceptance of flawed pressure tests. Regulators at the Minerals Management Service lacked technical competence, resources, and independence to evaluate deepwater operations, functioning largely as an administrative rubber stamp.",
+  "bow": {
+   "threats": [
+    "Ineffective bottom-hole cement barrier",
+    "Premature displacement of heavy drilling mud",
+    "Unrecognized influx during negative testing"
+   ],
+   "prev": [
+    [
+     "High-integrity nitrogen-foamed cement seal",
+     "failed"
+    ],
+    [
+     "Rigorous negative-pressure test verification",
+     "failed"
+    ],
+    [
+     "Real-time mud pit volume and trip tank monitoring",
+     "failed"
+    ]
+   ],
+   "top": "Uncontrolled reservoir fluid influx and explosive gas blow-out up the marine riser",
+   "rec": [
+    [
+     "Subsea BOP blind shear rams emergency shearing",
+     "failed"
+    ],
+    [
+     "Mud-gas separator overboard diverter routing",
+     "failed"
+    ],
+    [
+     "Main engine automated air intake shutdown trips",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "11 worker fatalities",
+    "17 hospitalised injuries",
+    "Sinking of Deepwater Horizon",
+    "Largest marine environmental oil spill in history"
+   ],
+   "hazard": "High-pressure deepwater hydrocarbon reservoir penetrated by exploratory subsea wellbore"
+  },
+  "finds": [
+   [
+    "The primary technical failure was the failure of the cement barrier to isolate hydrocarbons at the base of the well",
+    "National Commission Report"
+   ],
+   [
+    "The negative-pressure test was severely misinterpreted by both BP and Transocean personnel",
+    "National Commission Report"
+   ],
+   [
+    "The BOP blind shear rams failed to cut the pipe because the drill pipe buckled off-center under pressure-induced compressive loads",
+    "CSB Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "The US Department of the Interior abolished the Minerals Management Service and established the independent Bureau of Safety and Environmental Enforcement (BSEE)",
+    ""
+   ],
+   [
+    "Enactment of 30 CFR Part 250 Subpart S mandating Safety and Environmental Management Systems (SEMS) across all US outer continental shelf offshore operators",
+    ""
+   ],
+   [
+    "API Standard 53 (2012) and the BSEE Well Control Rule (2016) tightened blowout preventer requirements",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-sms",
+    "Would have enforced formal Management of Change reviews whenever abandoning planned engineering procedures like cement bond logging.",
+    "Operations"
+   ],
+   [
+    "term-fmea",
+    "Would have analysed off-center buckling of drill pipe under wellbore flow and revealed that standard blind shear rams could not sever non-concentric tubulars.",
+    "Detailed Design"
+   ],
+   [
+    "term-task-analysis",
+    "Would have provided unambiguous pass/fail criteria for negative-pressure tests and eliminated discretionary informal interpretation.",
+    "Operations"
+   ]
+  ],
+  "defl": "Safety verification tests must never be explained away when results contradict physical reality; unexpected test anomalies require immediate stoppage, not inventive justification.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "When an operation is tens of millions of dollars over budget, how do you prevent the team from rationalizing an ambiguous safety test result?",
+  "contested": [
+   "The division of primary operational fault between BP (well design decisions), Transocean (rig maintenance and kick detection), and Halliburton (cement formulation).",
+   "The exact ignition source on the rig floor, contested between main engine overspeed flashover versus electrical spark discharge in the mud room."
+  ],
+  "essay": {
+   "q": "Using the CSB and National Commission reports, examine how the misinterpretation of the negative-pressure test and BOP failure caused the Macondo blowout.",
+   "guide": [
+    "Explain the physical setup and purpose of a negative-pressure well integrity test",
+    "Detail the cognitive rationalization that allowed personnel to ignore 1,400 psi of pressure on the drill pipe",
+    "Analyse the mechanical mechanism discovered by the CSB regarding drill pipe elastic buckling inside the BOP"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What physical barrier failed at the bottom of the well, initiating the Macondo disaster?",
+   [
+    "The nitrogen-foamed cement shoe track barrier failed to isolate reservoir hydrocarbons",
+    "The solid steel production casing split along a longitudinal seam weld under pressure",
+    "An underground salt dome dissolved and crushed the lower mechanical expansion packer",
+    "The subsea wellhead connector unlatched from the seabed conductor casing"
+   ],
+   "Unstable nitrogen cement slurry failed to set properly at the base of the well, creating channels that allowed oil and gas to bypass the shoe.",
+   [
+    "case-deepwater-horizon"
+   ]
+  ],
+  [
+   "Cases",
+   "What anomalous condition during the negative-pressure test was rationalized away by rig personnel?",
+   [
+    "A 1,400 psi pressure reading remained on the drill pipe while the kill line showed zero flow",
+    "Drilling fluid turned bright acidic green when emerging from the mud returns",
+    "Seismic acoustic sensors indicated continuous subterranean fracturing",
+    "The subsea riser slipped out of its hydraulic tensioner gimbal mount"
+   ],
+   "High pressure persisted on the drill pipe, which personnel dismissed as a phantom bladder effect rather than acknowledging barrier failure.",
+   [
+    "case-deepwater-horizon"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the subsea Blowout Preventer (BOP) blind shear rams fail to completely shear the drill pipe?",
+   [
+    "Compressive forces caused the drill pipe to buckle and shift off-center outside the cutting blade path",
+    "The hydraulic closing fluid had leaked into the surrounding deep ocean",
+    "The tungsten cutting ram blades had been removed during onshore maintenance",
+    "Emergency control batteries were operating at inverse reversed electrical polarity"
+   ],
+   "CSB forensic research proved the drill pipe elastically buckled across the wellbore, placing it partially outside the cutting sweep of the blind shear rams.",
+   [
+    "case-deepwater-horizon"
+   ]
+  ],
+  [
+   "Cases",
+   "What regulatory body was created by the US Department of the Interior to oversee offshore drilling safety?",
+   [
+    "The Bureau of Safety and Environmental Enforcement (BSEE)",
+    "The Federal Energy Regulatory Commission (FERC)",
+    "The Minerals and Petroleum Exploration Agency (MPEA)",
+    "The Offshore Chemical Safety Board (OCSB)"
+   ],
+   "Interior reorganized the Minerals Management Service, creating BSEE to establish rigorous, independent safety and environmental enforcement.",
+   [
+    "case-deepwater-horizon"
+   ]
+  ],
+  [
+   "Cases",
+   "What federal safety management rule was mandated across outer continental shelf operations post-disaster?",
+   [
+    "30 CFR Part 250 Subpart S (SEMS)",
+    "40 CFR Part 60 (Clean Air Act New Source Standards)",
+    "29 CFR 1910.1200 (Hazard Communication)",
+    "46 CFR Part 108 (Mobile Offshore Units Construction Rules)"
+   ],
+   "The SEMS rule incorporated API RP 75, making formal safety and environmental management systems mandatory for offshore drillers.",
+   [
+    "case-deepwater-horizon"
+   ]
+  ]
+ ]
 }

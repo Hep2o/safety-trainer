@@ -15,46 +15,62 @@
   [
    "Before 1966",
    "Spoil is tipped on the hillside, including over natural springs.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Earlier years",
    "Smaller slips occur and local concerns are raised.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "21 October 1966",
    "After heavy rain, tip number 7 slides onto the school and houses.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1967",
    "The tribunal places responsibility on the National Coal Board.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1969",
    "The Mines and Quarries (Tips) Act regulates tip safety.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
-   "theory-normalisation",
-   "Earlier slips were not treated as warnings of a catastrophic one."
-  ],
-  [
-   "theory-drift",
-   "Tipping practice continued for years without anyone owning the geotechnical risk."
-  ],
-  [
    "theory-turner",
-   "The tip had slipped before and the danger had been raised locally, but the warnings were never drawn together. The slide ended a long incubation period."
+   "The disaster is the foundational case study of Turner's incubation period, where warnings were ignored and cultural beliefs blinded management to latent hazards."
+  ],
+  [
+   "theory-normalisation",
+   "Prior minor tip movements and water runoffs were viewed as normal valley inconveniences rather than warning signs of collapse."
+  ],
+  [
+   "theory-stamp",
+   "There was a total absence of a safety regulatory control structure for tips at the governmental level, leaving no external feedback loop."
+  ],
+  [
+   "theory-safety-ii",
+   "Safety-II advocates informal adaptability, but Aberfan shows that relying on informal operational habits without formal geotechnical boundaries creates fatal blind spots."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-pha"
+  "term-pha",
+  "term-zha",
+  "term-hazard-log"
  ],
  "terms": [
   "term-hazard",
@@ -67,5 +83,244 @@
   "Who should have owned the geotechnical risk of the tip?",
   "What would a hazard identification of the tip site have found?"
  ],
- "d": "1966-10-21"
+ "d": "1966-10-21",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report of the Tribunal appointed to inquire into the Disaster at Aberfan on October 21st, 1966, Lord Justice Edmund Davies, HL 316 / HC 553, HMSO, 1967 (",
+    "1967",
+    "https://www.gov.uk/government/publications/report-of-the-tribunal-appointed-to-inquire-into-the-disaster-at-aberfan-on-october-21st-1966",
+    "A"
+   ],
+   [
+    "House of Commons Hansard Debate on the Aberfan Tribunal Report, 26 October 1967 (",
+    "1967",
+    "https://api.parliament.uk/historic-hansard/",
+    "B"
+   ],
+   [
+    "Turner, B. A., and Pidgeon, N. F., Man-Made Disasters, 2nd edition, Butterworth-Heinemann, 1997",
+    "1997",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "21 October 1966, slide initiated at approximately 09:15 local time",
+    "Davies Tribunal Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Tip 7, Merthyr Vale Colliery, above Aberfan, Merthyr Tydfil, Wales, UK",
+    "Davies Tribunal Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "National Coal Board (NCB)",
+    "Davies Tribunal Report",
+    "A"
+   ],
+   [
+    "Material Involved",
+    "Colliery spoil tip composed of mine tailings, shale, and fine slurry over natural underground springs",
+    "Davies Tribunal Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "144 killed, including 116 children and 28 adults; destruction of Pantglas Junior School and surrounding houses",
+    "Davies Tribunal Report",
+    "A"
+   ]
+  ],
+  "tech": "Colliery waste Tip 7 had been sited on a steep mountainside directly above the village of Aberfan over known geological springs and permeable sandstone. Continuous tipping of fine tailings and boiler ash over saturated ground raised pore water pressures within the base of the spoil heap. Heavy autumn rainfall overwhelmed natural drainage pathways, inducing rotational slip and sudden liquefaction of roughly 110,000 cubic metres of saturated spoil. The liquefied slurry flowed downhill at high velocity, tearing into the village, obliterating Pantglas Junior School and adjacent terraced homes, and engulfing occupants in dense black sludge.",
+  "why": "The National Coal Board suffered from institutional neglect, ignorance of soil mechanics, and bureaucratic inertia. Tipping was treated as a disposal routine requiring no geotechnical input or civil engineering oversight. Local residents, the borough council, and the headteacher had warned the NCB about previous tip slips and water flow for years, but complaints were ignored or dismissed as nuisance exaggerations. No statutory safety legislation governing colliery waste tips existed in Great Britain prior to the disaster.",
+  "bow": {
+   "threats": [
+    "Tipping on active geological springs",
+    "Heavy seasonal rainfall",
+    "Saturation of loose coal tailings"
+   ],
+   "prev": [
+    [
+     "Geotechnical site survey and slope stability assessment",
+     "missing"
+    ],
+    [
+     "Sub-surface spring diversion and drainage culverts",
+     "missing"
+    ],
+    [
+     "Ceasing tipping when ground movement was noticed",
+     "failed"
+    ]
+   ],
+   "top": "Rotational slip and catastrophic liquefaction flow of Tip 7",
+   "rec": [
+    [
+     "Valley catch-dams and deflection bunds",
+     "missing"
+    ],
+    [
+     "Community early warning siren",
+     "missing"
+    ],
+    [
+     "Immediate survivor rescue operations",
+     "overwhelmed"
+    ]
+   ],
+   "cons": [
+    "144 fatalities",
+    "Demolition of Pantglas School",
+    "Severe lifelong community trauma"
+   ],
+   "hazard": "110,000 cubic metres of loose colliery spoil perched on a steep slope above an inhabited valley"
+  },
+  "finds": [
+   [
+    "The National Coal Board was wholly responsible for the disaster through systemic blundering and ineptitude",
+    "Davies Tribunal Report"
+   ],
+   [
+    "Tip 7 was tipped directly onto mountain streams and watercourses that were clearly marked on geological survey maps",
+    "Davies Tribunal Report"
+   ],
+   [
+    "Repeated warnings from local authorities and residents about tip stability were met with indifference by colliery officials",
+    "Davies Tribunal Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Passage of the Mines and Quarries (Tips) Act 1969 establishing statutory safety rules and inspection duties for mine waste heaps",
+    ""
+   ],
+   [
+    "Implementation of the Mines and Quarries (Tips) Regulations 1971 mandating professional civil and geotechnical engineering supervision of tips",
+    ""
+   ],
+   [
+    "Introduction of formal tip inspection registers and geological surveying across all UK mining operations",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-pha",
+    "Would have analysed topography and identified that tipping loose material on an inclined spring line posed catastrophic landslide risks.",
+    "Concept"
+   ],
+   [
+    "term-zha",
+    "Would have highlighted the vulnerability of locating a primary school in the direct downslope runout zone of industrial waste heaps.",
+    "Detailed Design"
+   ],
+   [
+    "term-hazard-log",
+    "Would have recorded repeated local council complaints and documented previous tip slips to prompt mandatory engineering reviews.",
+    "Operations"
+   ]
+  ],
+  "defl": "Industrial waste management requires rigorous civil and geotechnical engineering governance; disposal practices cannot be treated as passive operational side effects.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you break through organizational arrogance when local community warnings of danger are dismissed as non-expert interference?",
+  "contested": [
+   "Lord Robens, Chairman of the NCB, initially claimed the disaster was due to unknown subterranean springs that could not have been predicted, a claim fully refuted by the tribunal.",
+   "The controversial extraction of 150,000 pounds from the Aberfan Disaster Memorial Fund to contribute to remaining tip removal costs, eventually repaid in 1997."
+  ],
+  "essay": {
+   "q": "Apply Barry Turner's theory of Man-Made Disasters to explain the incubation period leading to the Aberfan disaster.",
+   "guide": [
+    "Outline Turner's stages of disaster incubation and rigid organizational beliefs",
+    "Detail the specific warnings and historical precursor slips at Aberfan that were discounted",
+    "Discuss the statutory transformation achieved by the Mines and Quarries (Tips) Act 1969"
+   ]
+  },
+  "cx": [
+   "theory-safety-ii"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What geological feature beneath Tip 7 was the critical physical trigger for its liquefaction?",
+   [
+    "Active natural watercourses and subterranean springs",
+    "An abandoned unmapped iron ore mine drift",
+    "A seismic fault line slipping from tectonic vibrations",
+    "A pocket of compressed methane venting from deeper coal seams"
+   ],
+   "Spoil was tipped directly over known hillside springs marked on maps, saturating the base and inducing liquefaction.",
+   [
+    "case-aberfan"
+   ]
+  ],
+  [
+   "Cases",
+   "What public building suffered the primary loss of life when the slurry engulfed Aberfan?",
+   [
+    "Pantglas Junior School",
+    "The village community hospital",
+    "The Merthyr Vale Colliery surface lamp room",
+    "The municipal passenger railway terminal"
+   ],
+   "The slide struck Pantglas Junior School shortly after morning registration, killing 116 schoolchildren and 5 teachers.",
+   [
+    "case-aberfan"
+   ]
+  ],
+  [
+   "Cases",
+   "What primary statute was enacted to govern the safety and stability of spoil heaps post-Aberfan?",
+   [
+    "The Mines and Quarries (Tips) Act 1969",
+    "The Control of Pollution Act 1974",
+    "The Health and Safety at Work etc. Act 1974",
+    "The Reservoirs (Safety Provisions) Act 1970"
+   ],
+   "Parliament enacted the Mines and Quarries (Tips) Act 1969 to place spoil tips under statutory engineering regulation.",
+   [
+    "case-aberfan"
+   ]
+  ],
+  [
+   "Cases",
+   "How did the National Coal Board initially attempt to defend against allegations of negligence?",
+   [
+    "By asserting that the springs were completely unknown and could not have been foreseen",
+    "By claiming that illegal scrap gatherers had undermined the toe of the spoil heap",
+    "By arguing that an earthquake in the Bristol Channel caused the slope failure",
+    "By asserting that village water pipes had burst under the school playground"
+   ],
+   "NCB Chairman Lord Robens claimed the springs were an unforeseen geological quirk, but the tribunal proved they were clearly mapped.",
+   [
+    "case-aberfan"
+   ]
+  ],
+  [
+   "Cases",
+   "What classic safety theory uses Aberfan as a primary exemplar of the disaster incubation period?",
+   [
+    "Turner's Man-Made Disasters",
+    "Perrow's Normal Accidents",
+    "Heinrich's Domino Model",
+    "Hollnagel's Safety-II"
+   ],
+   "Barry Turner's model demonstrated how false assumptions and disregarded warnings accumulated over an incubation period before the slide.",
+   [
+    "case-aberfan"
+   ]
+  ]
+ ]
 }

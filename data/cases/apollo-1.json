@@ -16,37 +16,55 @@
   [
    "1966",
    "Development problems and wiring concerns are reported on the spacecraft.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "27 January 1967",
    "During a ground test, a fire starts, probably from an electrical arc.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Seconds later",
    "The fire spreads in the pure oxygen and the crew cannot open the hatch.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1967",
    "The review board leads to a redesigned spacecraft.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
-   "theory-normalisation",
-   "A ground test was not treated as hazardous."
+   "theory-normal-accidents",
+   "The tight thermodynamic coupling between pure oxygen, concentrated electrical wiring, and combustible furnishings left zero tolerance for ignition."
+  ],
+  [
+   "theory-rasmussen",
+   "The Cold War schedule imperative to land an astronaut on the Moon before 1970 pushed management to accept an unverified Block I spacecraft configuration for manned testing."
   ],
   [
    "theory-swiss-cheese",
-   "Atmosphere, materials, wiring and hatch design combined."
+   "Non-hazardous test designation, pure oxygen environment, vulnerable wiring, flammable Velcro, and an inward-opening hatch aligned."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich attributes accidents to frontline worker carelessness, but Apollo 1 was caused by systemic engineering assumptions regarding cabin atmosphere chemistry and hatch design rather than operator error."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-fmea"
+  "term-fmea",
+  "term-hfi",
+  "term-zha"
  ],
  "terms": [
   "term-hazard",
@@ -57,5 +75,244 @@
  "q": [
   "Why should a ground test be hazard assessed as seriously as a flight?",
   "How did the hatch design turn an incident into an accident?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report of Apollo 204 Review Board, Floyd L. Thompson, NASA, 1967 (",
+    "1967",
+    "https://history.nasa.gov/Apollo204/",
+    "A"
+   ],
+   [
+    "US Senate Committee on Aeronautical and Space Sciences, Apollo 204 Accident: Hearings, 90th Congress, 1967 (",
+    "1967",
+    "https://history.nasa.gov/",
+    "B"
+   ],
+   [
+    "Ertel, I. D., and Morse, M. L., The Apollo Spacecraft: A Chronology, Vol. IV, NASA SP-4009, 1978",
+    "1978",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "27 January 1967, flash fire at 18:31 EST during plugs-out simulated countdown test",
+    "Apollo 204 Board Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Launch Complex 34, Cape Kennedy, Florida, USA",
+    "Apollo 204 Board Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "NASA Manned Spacecraft Center / North American Aviation",
+    "Apollo 204 Board Report",
+    "A"
+   ],
+   [
+    "Spacecraft Involved",
+    "Apollo Command Module 012 (Block I spacecraft design)",
+    "Apollo 204 Board Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "3 astronauts killed (Virgil I. Grissom, Edward H. White II, Roger B. Chaffee); Command Module cabin interior completely incinerated",
+    "Apollo 204 Board Report",
+    "A"
+   ]
+  ],
+  "tech": "During a simulated countdown test on the launch pad, Command Module 012 was pressurised with 100 percent pure oxygen at approximately 16.7 pounds per square inch absolute (psia). An electrical arc, most likely from a chafed instrument wire near the environmental control unit lower equipment bay, ignited flammable materials. In the pure, high-pressure oxygen environment, materials normally considered flame-resistant, including Velcro pads, nylon netting, and polyurethane foam, burned with explosive speed. Cabin pressure soared past 29 psia, bursting the inner pressure vessel hull at 18:31:19 EST. Escaping toxic smoke filled the white room gantry. The inward-opening, three-piece hatch structure could not be opened against the internal overpressure, preventing ground crews from rescuing the astronauts, who died of asphyxiation from carbon monoxide inhalation.",
+  "why": "The test was classified by NASA as non-hazardous because the Saturn IB rocket was unfuelled, meaning emergency pad rescue teams and medical personnel were not stationed for immediate extraction. Engineering governance failed to recognize the extreme combustion hazard of a high-pressure 100 percent pure oxygen cabin environment on the ground. Extensive amounts of combustible non-metallic materials were installed in close proximity to vulnerable electrical wiring harnesses. The spacecraft hatch design was optimized for spaceflight pressure holding rather than rapid emergency egress on the launch pad, requiring manual unbolting that took over 90 seconds under ideal conditions.",
+  "bow": {
+   "threats": [
+    "Electrical arcing from vulnerable wiring bundles",
+    "Abundance of combustible nylon, foam, and Velcro",
+    "Mechanical chafing of wire insulation under door panels"
+   ],
+   "prev": [
+    [
+     "High-pressure mixed-gas cabin atmosphere on pad",
+     "missing"
+    ],
+    [
+     "Segregation and screening of combustible materials",
+     "failed"
+    ],
+    [
+     "Protective wiring conduit and chafing guards",
+     "failed"
+    ]
+   ],
+   "top": "Electrical ignition and violent flash fire spreading through pure oxygen cabin",
+   "rec": [
+    [
+     "Quick-release outward-opening emergency hatch",
+     "missing"
+    ],
+    [
+     "Launch pad emergency fire rescue standby",
+     "missing"
+    ],
+    [
+     "Space suit breathing loop isolation from toxic cabin atmosphere",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "3 astronaut fatalities",
+    "Total destruction of Command Module 012",
+    "Complete grounding and redesign of the Apollo program"
+   ],
+   "hazard": "100 percent pure oxygen atmosphere pressurised to 16.7 psia within a sealed spacecraft cabin"
+  },
+  "finds": [
+   [
+    "The primary ignition source was an electrical arc from compromised spacecraft wiring",
+    "Apollo 204 Board Report"
+   ],
+   [
+    "The pure oxygen atmosphere at 16.7 psia created an intolerable fire hazard that allowed minor ignition to become an uncontrollable conflagration",
+    "Apollo 204 Board Report"
+   ],
+   [
+    "The inward-opening hatch prevented emergency egress because internal pressure locked the hatch against its frame",
+    "Apollo 204 Board Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Complete redesign of the Apollo Command Module hatch into a unified, outward-opening quick-release hatch operable in under five seconds",
+    ""
+   ],
+   [
+    "Pad atmosphere changed to 60 percent oxygen and 40 percent nitrogen for the Block II command module (named rule still to confirm)",
+    ""
+   ],
+   [
+    "Replacement of all combustible interior materials with non-flammable substitutes, including non-combustible Beta cloth and teflon wiring insulation",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Would have flagged that operating 100 percent pure oxygen at sea-level pressures made ordinary materials violently combustible.",
+    "Concept"
+   ],
+   [
+    "term-hfi",
+    "Would have shown that an inward-opening hatch requiring manual unbolting was impossible to operate by astronauts during an internal overpressure emergency.",
+    "Detailed Design"
+   ],
+   [
+    "term-zha",
+    "Would have revealed the dangerous spatial co-location of high-current power cables and loose combustible nylon trash nets in the cabin.",
+    "Detailed Design"
+   ]
+  ],
+  "defl": "Ground testing of high-energy systems can present greater hazards than operational flight and must never be exempted from rigorous safety assurance and emergency rescue planning.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "Why is classifying a ground test as non-hazardous simply because the primary propulsion systems are unfuelled a fatal systems engineering mistake?",
+  "contested": [
+   "The precise wire that initiated the spark, which could not be conclusively determined due to the total incineration of the lower equipment bay wiring harness.",
+   "The division of quality control responsibility between NASA and lead contractor North American Aviation regarding hundreds of outstanding engineering change orders."
+  ],
+  "essay": {
+   "q": "Using the Apollo 204 Review Board findings, evaluate how the physical chemistry of the cabin environment and hatch mechanical design combined to produce a fatal system trap.",
+   "guide": [
+    "Explain the combustion kinetics of materials in 100 percent pure oxygen at 16.7 psia",
+    "Analyse the mechanical limitations of the Block I inward-opening hatch",
+    "Detail the redesign program that created the Block II Command Module safety baseline"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What atmosphere was inside Command Module 012 at the time of the fire?",
+   [
+    "100 percent pure oxygen at 16.7 psia",
+    "21 percent oxygen and 79 percent nitrogen at standard atmospheric pressure",
+    "50 percent oxygen and 50 percent helium at 5.0 psia",
+    "80 percent nitrogen and 20 percent carbon dioxide at low pressure"
+   ],
+   "The test procedure required a pure oxygen environment pressurised to slightly above atmospheric pressure (16.7 psia) to detect cabin leaks.",
+   [
+    "case-apollo-1"
+   ]
+  ],
+  [
+   "Cases",
+   "Why were the astronauts and ground crew unable to open the hatch to escape?",
+   [
+    "The hatch opened inward and internal fire overpressure sealed it shut",
+    "The external explosive egress bolts fired prematurely and jammed the latch",
+    "An electrical short circuit welded the outer titanium door frame solid",
+    "Ground rescue teams were lacking the specific pneumatic tools required"
+   ],
+   "The Block I hatch opened inward into the cabin, meaning internal pressure generated by the fire held the hatch firmly against its structural seal.",
+   [
+    "case-apollo-1"
+   ]
+  ],
+  [
+   "Cases",
+   "What non-flammable fabric was adopted to replace combustible nylon in spacesuits and cabin furnishings?",
+   [
+    "Beta cloth woven from teflon-coated silica glass fibers",
+    "Heavy treated canvas soaked in mineral flame retardants",
+    "Dense ballistic Kevlar stitched with continuous steel wire",
+    "Direct aluminised asbestos weave layered over wool padding"
+   ],
+   "NASA mandated the use of Beta cloth, an inorganic material made of coated glass fibers that will not burn even in pure oxygen.",
+   [
+    "case-apollo-1"
+   ]
+  ],
+  [
+   "Cases",
+   "Why was the plugs-out test classified as non-hazardous prior to the accident?",
+   [
+    "The launch vehicle contained no fuel and pyrotechnics were not armed",
+    "The spacecraft had already completed full pressure certification flights",
+    "Only inert simulated electronic modules were powered during the run",
+    "The test was conducted inside a high-vacuum environmental test chamber"
+   ],
+   "NASA rules considered tests hazardous only if rocket propellants or high-explosive ordnance were active, ignoring the extreme hazard of pure oxygen.",
+   [
+    "case-apollo-1"
+   ]
+  ],
+  [
+   "Cases",
+   "What operational gas mixture was introduced on the launch pad for subsequent Apollo flights?",
+   [
+    "60 percent oxygen and 40 percent nitrogen",
+    "100 percent pure helium at sea-level pressure",
+    "80 percent argon and 20 percent oxygen",
+    "Standard compressed atmospheric ambient air"
+   ],
+   "NASA adopted a 60/40 oxygen-nitrogen mixture for launch operations, which was gradually bled down to 100 percent oxygen at 5 psia in orbit.",
+   [
+    "case-apollo-1"
+   ]
+  ]
  ]
 }

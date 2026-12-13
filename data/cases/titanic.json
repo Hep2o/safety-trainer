@@ -15,42 +15,62 @@
   [
    "Before 1912",
    "Lifeboat rules are based on tonnage bands set years earlier, long before ships of Titanic's size.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "14 April 1912",
    "Several ice warnings are received. The ship continues at high speed.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Night of 14 to 15 April",
    "Titanic strikes an iceberg. Water floods more watertight compartments than the design could survive.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "15 April 1912",
    "The ship sinks. Many lifeboats leave partly full.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1914",
    "The first International Convention for the Safety of Life at Sea (SOLAS) is agreed.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normalisation",
-   "High speed in ice areas was normal practice and had not caused disaster before."
+   "Steaming at full speed through reported ice zones on clear nights had become standard, accepted practice among North Atlantic captains."
   ],
   [
    "theory-swiss-cheese",
-   "Outdated rules, speed, missed warnings, radio practice and lifeboat drill all had holes."
+   "Ice warnings, calm sea without surf, missing binoculars, speed, high rivet slag content, short bulkheads, and empty lifeboats aligned."
+  ],
+  [
+   "theory-rasmussen",
+   "Commercial competition between White Star and Cunard to maintain transatlantic transit timetables pushed navigation past safe physical limits."
+  ],
+  [
+   "theory-hro",
+   "HRO principles emphasize preoccupation with failure, but the belief that the ship was practically unsinkable bred complacency and neglect of evacuation drills."
   ]
  ],
  "methods": [
   "term-eta",
-  "term-hazid"
+  "term-hazid",
+  "term-zha",
+  "term-task-analysis"
  ],
  "terms": [
   "term-residual-risk",
@@ -64,5 +84,250 @@
   "Which mitigations were missing, and which would have reduced the severity of the outcome?",
   "How do lagging regulations still create risk in fast moving technologies today?"
  ],
- "d": "1912-04-15"
+ "d": "1912-04-15",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Formal Investigation into the Loss of the S.S. Titanic, Lord Mersey, British Wreck Commissioner's Court, Cd. 6352, HMSO, 1912 (",
+    "1912",
+    "https://www.titanicinquiry.org/",
+    "A"
+   ],
+   [
+    "US Senate Commerce Committee Inquiry Report into the Titanic Disaster, William Alden Smith, Senate Report No. 806, 1912 (",
+    "1912",
+    "https://www.titanicinquiry.org/",
+    "A"
+   ],
+   [
+    "UK Board of Trade Merchant Shipping (Life-Saving Appliances) Rules, 1914 (",
+    "1914",
+    "https://www.nationalarchives.gov.uk/",
+    "B"
+   ],
+   [
+    "Foecke, T., and McCarty, J., What Really Sank the Titanic: New Forensic Discoveries, Citadel Press, 2008",
+    "2008",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "14-15 April 1912, collision at 23:40 ship time, foundering at 02:20",
+    "Mersey Inquiry Report",
+    "A"
+   ],
+   [
+    "Location",
+    "North Atlantic Ocean, approximately 41 46 N, 50 14 W",
+    "Mersey Inquiry Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Oceanic Steam Navigation Company (White Star Line) / Harland and Wolff",
+    "Mersey Inquiry Report",
+    "A"
+   ],
+   [
+    "Ship Involved",
+    "RMS Titanic, 46,328 gross register tons passenger liner",
+    "Mersey Inquiry Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "Approximately 1,496 to 1,517 killed (British Board of Trade report gives 1,490 to 1,503; US Senate inquiry gives 1,517); 705 to 712 survivors rescued by RMS Carpathia; total loss of the liner",
+    "Mersey Report / Senate Report",
+    "A"
+   ]
+  ],
+  "tech": "While navigating through a known sea ice field on a moonless, calm night at an excessive speed of 22 knots, RMS Titanic struck an iceberg on its starboard side. The collision did not create a continuous gash; rather, the dynamic impact buckled hull plates and popped rows of wrought iron rivets, opening discontinuous breaches along six forward watertight compartments: Forepeak, Holds 1, 2, and 3, and Boiler Rooms 6 and 5. The vessel was designed to remain afloat with any two compartments flooded, or all four of its forward compartments flooded, but not five or six. Bulkheads extended only up to E Deck and D Deck, without watertight tops. As water flooded the forward hull, the ship trimmed by the head, submerging bulkhead tops in succession like an ice cube tray, progressively dragging the liner down until it split in two and sank.",
+  "why": "The ship was navigated at near maximum speed into a reported concentration of sea ice in darkness, following the contemporary maritime practice of relying solely on visual lookouts to spot ice in time to turn. Wireless telegraph operators were commercial employees of the Marconi Company who prioritized lucrative passenger messages over forwarding urgent navigation warnings to the bridge. Outdated Board of Trade safety regulations based lifeboat requirements on gross tonnage rather than passenger capacity, mandating lifeboat space for only 962 people on a ship carrying over 2,200 (Titanic carried lifeboats for 1,178). Crew members had never conducted a full passenger boat drill, leading to lifeboats being launched half-empty in the dark.",
+  "bow": {
+   "threats": [
+    "Glancing iceberg collision in darkness",
+    "Hull plate buckling and rivet shear failure",
+    "Overtopping of transverse watertight bulkheads"
+   ],
+   "prev": [
+    [
+     "Speed reduction when approaching reported ice fields",
+     "failed"
+    ],
+    [
+     "Wireless telegraph ice warning coordination",
+     "failed"
+    ],
+    [
+     "Thermal and visual lookout detection",
+     "failed"
+    ]
+   ],
+   "top": "Multiple compartment hull breach exceeding four-compartment floodable limit",
+   "rec": [
+    [
+     "Full-height watertight bulkheads capped by watertight decks",
+     "missing"
+    ],
+    [
+     "Lifeboat capacity matching total people on board",
+     "missing"
+    ],
+    [
+     "Timely nearby rescue by SS Californian",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "1,500+ fatalities",
+    "Loss of the largest passenger ship afloat",
+    "Global crisis in maritime safety governance"
+   ],
+   "hazard": "High-speed passenger navigation through dense transatlantic sea ice fields"
+  },
+  "finds": [
+   [
+    "The primary cause was excessive speed in an area known to contain ice, combined with poor lookout conditions",
+    "Mersey Inquiry Report"
+   ],
+   [
+    "Lifeboat provision was grossly inadequate, complying with outdated tonnage regulations rather than actual passenger capacity",
+    "Mersey Inquiry Report"
+   ],
+   [
+    "Nearby vessel SS Californian could have pushed through the ice and saved many lives had it maintained a radio watch and responded to distress rockets",
+    "Mersey Inquiry Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Adoption of the International Convention for the Safety of Life at Sea (SOLAS) in 1914, establishing worldwide maritime safety standards",
+    ""
+   ],
+   [
+    "Establishment of the International Ice Patrol operated by the US Coast Guard to monitor North Atlantic icebergs",
+    ""
+   ],
+   [
+    "Lifeboat places for everyone on board and a 24 hour radio watch were required by SOLAS 1914 and the US Radio Act 1912",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-zha",
+    "Would have shown that an open-topped transverse bulkhead design allowed progressive progressive flooding along the entire keel once trim exceeded critical angles.",
+    "Detailed Design"
+   ],
+   [
+    "term-hazid",
+    "Would have recognized that maintaining 22 knots through an ice field without radar or searchlights was an unacceptable navigational risk.",
+    "Operations"
+   ],
+   [
+    "term-task-analysis",
+    "Would have revealed that boat crew muster drills had never been rehearsed, leading to lifeboats being lowered at 30 percent capacity.",
+    "Operations"
+   ]
+  ],
+  "defl": "Regulatory standards must scale with technical innovation; relying on obsolete safety rules while scaling system size leads to catastrophic mitigation voids.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you ensure that safety rules and emergency equipment mandates keep pace with technological scaling rather than lagging behind industry expansion?",
+  "contested": [
+   "The actions of Captain Stanley Lord of SS Californian and whether his ship could have reached Titanic in time to save passengers.",
+   "Metallurgical disputes regarding high slag concentrations in wrought iron bow rivets causing premature brittle shear failure."
+  ],
+  "essay": {
+   "q": "Using the British and American inquiries into the Titanic foundering, analyse why the disaster became the foundation of modern maritime safety regulation.",
+   "guide": [
+    "Detail the hydrodynamic and structural mechanisms of the progressive flooding across the forward bulkheads",
+    "Explain the regulatory failure of Board of Trade lifeboat scaling formulas based on gross tonnage",
+    "Outline the historic treaties and operational institutions created in response, specifically SOLAS 1914 and the International Ice Patrol"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "Why did the flooding of five forward compartments guarantee the sinking of RMS Titanic?",
+   [
+    "Bulkheads lacked watertight tops and water spilled sequentially into adjacent spaces",
+    "The structural double bottom tore away from the keel across its entire length",
+    "The central steam boilers exploded upon initial contact with freezing seawater",
+    "The ship electric bilge pumps pumped incoming water backwards into the stern"
+   ],
+   "The ship could float with four compartments flooded; with five breached, the bow dipped low enough for water to spill over bulkhead tops progressively.",
+   [
+    "case-titanic"
+   ]
+  ],
+  [
+   "Cases",
+   "What obsolete regulatory metric was used by the Board of Trade to determine lifeboat capacity?",
+   [
+    "Ship gross registered tonnage rather than total passenger headcount",
+    "The horsepower rating of the reciprocating steam engine shafts",
+    "The physical length of the promenade passenger decks",
+    "The maximum displacement draft measured in freshwater basins"
+   ],
+   "1894 regulations capped lifeboat rules at 10,000 tons, requiring space for under 1,000 people on a 46,000-ton vessel.",
+   [
+    "case-titanic"
+   ]
+  ],
+  [
+   "Cases",
+   "What international convention was adopted in 1914 as a direct response to the disaster?",
+   [
+    "International Convention for the Safety of Life at Sea (SOLAS)",
+    "International Regulations for Preventing Collisions at Sea (COLREGs)",
+    "International Convention on Load Lines",
+    "The Maritime Labour Convention (MLC)"
+   ],
+   "SOLAS 1914 established universal safety standards, mandating lifeboat seats for all aboard and 24-hour radio watches.",
+   [
+    "case-titanic"
+   ]
+  ],
+  [
+   "Cases",
+   "What monitoring body was established in 1914 to track sea ice in commercial shipping corridors?",
+   [
+    "The International Ice Patrol",
+    "The Arctic Environmental Observation Service",
+    "The World Meteorological Maritime Bureau",
+    "The Atlantic Satellite Navigation Agency"
+   ],
+   "SOLAS created the International Ice Patrol, operated by the US Coast Guard, to track and broadcast North Atlantic iceberg positions.",
+   [
+    "case-titanic"
+   ]
+  ],
+  [
+   "Cases",
+   "Why were many of Titanic's lifeboats launched with substantial numbers of empty seats?",
+   [
+    "Crew members lacked drill training and feared davits would buckle under full loads",
+    "Passengers refused to leave the warmth of the interior staterooms",
+    "Third-class passengers were permanently locked behind welded iron barriers",
+    "Ground rescue ships had already signaled that they were within visual range"
+   ],
+   "The crew had never rehearsed boat loading drills and mistakenly believed the davits could not support full complement lowers.",
+   [
+    "case-titanic"
+   ]
+  ]
+ ]
 }

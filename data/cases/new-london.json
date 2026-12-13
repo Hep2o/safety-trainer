@@ -16,32 +16,47 @@
   [
    "Early 1937",
    "The school switches to free residue gas from a local line.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "18 March 1937",
    "Gas builds up under the building and is ignited by electrical equipment.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Weeks after",
    "Texas requires a warning odour to be added to natural gas.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
-   "theory-rasmussen",
-   "Saving money on gas pushed the school across the safety boundary."
+   "theory-normalisation",
+   "Tapping residue casinghead gas lines was a common, everyday cost-saving practice across the East Texas oilfield, normalized as free fuel."
   ],
   [
    "theory-swiss-cheese",
-   "Untreated gas, poor ventilation and an ignition source combined."
+   "Free gas temptation, unqualified pipefitting, absent odorant, enclosed basement, and an electric sander spark aligned."
+  ],
+  [
+   "theory-stamp",
+   "The safety control structure was completely missing; there were no state regulatory feedback loops governing educational infrastructure or pipeline tapping."
+  ],
+  [
+   "theory-hro",
+   "HRO principles require sensitivity to operations and expertise, but the school board acted with fiscal hubris and zero technical consultation."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-pha"
+  "term-pha",
+  "term-sms"
  ],
  "terms": [
   "term-mitigation",
@@ -52,5 +67,250 @@
  "q": [
   "Why is a gas with no smell such a dangerous hazard?",
   "Why is adding an odorant such an effective, low cost barrier?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report on the New London, Texas, School Explosion, D. J. Parker et al., US Bureau of Mines Report of Investigations 3365, 1937 (",
+    "1937",
+    "https://www.cdc.gov/niosh/mining/",
+    "A"
+   ],
+   [
+    "Texas Military Court of Inquiry Investigation into the New London School Disaster, Texas National Guard, 1937 (",
+    "1937",
+    "https://www.tshaonline.org/",
+    "A"
+   ],
+   [
+    "Texas Legislature House Bill 1017 (Gas Odorization Act of 1937) and Senate Journal records, 45th Legislature, 1937 (",
+    "1937",
+    "https://capitol.texas.gov/",
+    "B"
+   ],
+   [
+    "Rozek, E., The Day the Earth Wept: The New London School Disaster, Texas Tech University Press, 2012",
+    "2012",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "18 March 1937, explosion at 15:17 local time",
+    "USBM RI 3365",
+    "A"
+   ],
+   [
+    "Location",
+    "London Consolidated School, New London, Rusk County, Texas, USA",
+    "USBM RI 3365",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "London Independent School District Board of Trustees",
+    "Military Court of Inquiry",
+    "A"
+   ],
+   [
+    "Gas Source",
+    "Untreated, unodorised wet casinghead natural gas tapped from an adjacent oilfield residue line",
+    "USBM RI 3365",
+    "A"
+   ],
+   [
+    "Consequences",
+    "Approximately 295 to 300 killed (USBM report identifies 294 at time of publication; later casualty records establish 295 to 300); over 300 injured; total collapse of steel and concrete school building",
+    "USBM RI 3365 / Military Court",
+    "A"
+   ]
+  ],
+  "tech": "To eliminate commercial utility heating costs of approximately $300 per month, the school board authorized maintenance staff to disconnect commercial gas lines and tap into an adjacent oil company residue pipeline carrying untreated casinghead gas. The waste natural gas was untreated, containing raw hydrocarbons without chemical odorants. Pipe connections in the dead crawlspace beneath the 253-foot-long building leaked raw gas over weeks. The crawlspace had closed foundational vents and no mechanical ventilation, allowing an unventilated volume of approximately 46,000 cubic feet to fill with an explosive gas-air mixture. At 15:17, an instructor in the manual training shop turned on an electric power sander. An electrical spark from the sander switch or motor brush ignited the escaping gas. The resulting explosion lifted the concrete floor slabs, collapsed structural exterior masonry walls, and dropped the concrete roof slab onto hundreds of students and teachers.",
+  "why": "School board officials, operating in the wealthy East Texas oilfield, engaged in dangerous fiscal cutting by tapping unodorised casinghead gas without engineering design, valve regulation, or building permits. Pipefitting was executed by unqualified school janitorial personnel using improper fittings. The architectural design enclosed a massive dead crawlspace without ventilation openings. Crucially, natural gas was legally distributed without any chemical odorant, making large gas accumulations completely imperceptible to human occupants. Texas lacked professional engineering registration laws, allowing lay school trustees to construct and modify complex utility piping without registered engineering review.",
+  "bow": {
+   "threats": [
+    "Tapping unodorised wet gas",
+    "Sub-floor pipe joint leakage",
+    "Enclosed crawlspace gas accumulation"
+   ],
+   "prev": [
+    [
+     "Chemical gas odorization (mercaptans)",
+     "missing"
+    ],
+    [
+     "Continuous crawlspace ventilation openings",
+     "missing"
+    ],
+    [
+     "Professional engineering design and pressure regulation",
+     "failed"
+    ]
+   ],
+   "top": "Ignition of gas-air cloud inside school basement crawlspace",
+   "rec": [
+    [
+     "Structural blast venting panels",
+     "missing"
+    ],
+    [
+     "Automatic combustible gas sensors and alarms",
+     "missing"
+    ],
+    [
+     "Emergency building evacuation",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "~300 fatalities",
+    "Complete destruction of school",
+    "Worldwide legal mandates for gas odorization"
+   ],
+   "hazard": "Flammable untreated natural gas flowing through building distribution piping"
+  },
+  "finds": [
+   [
+    "The explosion was caused by the ignition of unodorised natural gas that leaked into an unventilated crawlspace",
+    "USBM RI 3365"
+   ],
+   [
+    "Tapping the residue line was executed without proper engineering oversight or safety controls",
+    "Military Court of Inquiry"
+   ],
+   [
+    "The lack of an odorant prevented occupants from detecting the lethal accumulation",
+    "USBM RI 3365"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "In 1937 the Texas Legislature required a malodorant to be added to natural gas (bill number still to confirm)",
+    ""
+   ],
+   [
+    "Passage of the Texas Engineering Practice Act of 1937 establishing the mandatory licensing of professional engineers (PE) and requiring engineering seals on public buildings",
+    ""
+   ],
+   [
+    "Crawlspace ventilation rules (named rule still to confirm)",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Would have highlighted that routing unodorised, high-pressure gas into an unventilated public crawlspace posed an existential explosion hazard.",
+    "Modification"
+   ],
+   [
+    "term-pha",
+    "Would have shown that an unventilated crawlspace under concrete slabs created a closed bomb geometry if piping failed.",
+    "Detailed Design"
+   ],
+   [
+    "term-sms",
+    "Would have prohibited unqualified maintenance staff from performing major utility infrastructure alterations without certified design drawings.",
+    "Operations"
+   ]
+  ],
+  "defl": "Hazardous gases distributed to human-occupied facilities must contain an unambiguous sensory warning mechanism, and utility modifications must never bypass certified engineering standards for fiscal savings.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "Why are chemical sensory warnings like artificial malodorants the most critical defense barrier when handling invisible hazardous substances?",
+  "contested": [
+   "The exact death count, contested between 294 and 311 due to injured students dying months later in regional hospitals.",
+   "The legal liability of the school trustees, whom the Military Court of Inquiry found acted with extreme error of judgment but did not indict for criminal manslaughter."
+  ],
+  "essay": {
+   "q": "Using USBM RI 3365, explain why the New London School explosion became the catalyst for statutory gas odorization and professional engineering licensing.",
+   "guide": [
+    "Detail the fiscal motivations and physical execution of tapping the oilfield residue line",
+    "Explain the accumulation of gas in the unventilated crawlspace and its electrical ignition",
+    "Evaluate the legislative reforms of the Texas Gas Odorization Act and the Texas Engineering Practice Act of 1937"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What fuel source was tapped by the school board to eliminate utility heating bills?",
+   [
+    "Untreated, unodorised casinghead gas tapped from an adjacent oilfield line",
+    "Raw kerosene drained from heavy railway maintenance tankers",
+    "Compressed acetylene generated from discarded carbide waste drums",
+    "Residual propane pumped from decommissioned petroleum storage tanks"
+   ],
+   "The school board tapped an oil company residue line carrying unodorised natural gas to save approximately $300 a month in heating costs.",
+   [
+    "case-new-london"
+   ]
+  ],
+  [
+   "Cases",
+   "Why were teachers and students completely unaware of the gas leak?",
+   [
+    "Natural gas in its raw state is odorless and possessed no added chemical scent",
+    "Strong formaldehyde fumes from the biology lab masked all external smells",
+    "The leak entered only through high roof ventilation intake vents",
+    "The gas had been passed through charcoal scrubbers that eliminated vapor odor"
+   ],
+   "Raw natural gas is invisible and odorless; without artificial odorants, massive volumes accumulated without detection.",
+   [
+    "case-new-london"
+   ]
+  ],
+  [
+   "Cases",
+   "What equipment switch was operated in the shop, igniting the explosion?",
+   [
+    "An electric portable wood sander in the manual training shop",
+    "An oxy-acetylene metal cutting torch in the automotive garage",
+    "A coal furnace mechanical stoker in the central heating room",
+    "An electric bell timer in the main administration office"
+   ],
+   "An instructor plugged in and turned on an electric sander; an electrical spark from the switch or motor ignited the gas in the crawlspace.",
+   [
+    "case-new-london"
+   ]
+  ],
+  [
+   "Cases",
+   "What chemical odorant mandate resulted from the disaster?",
+   [
+    "The Texas Gas Odorization Act of 1937 requiring mercaptans in fuel gas",
+    "The Clean Fuel Standards Act of 1938 mandating natural gas desulfurization",
+    "The Interstate Commerce Commission Odor Protocol of 1940",
+    "The Federal Pipeline Safety Standards for Flammable Mixtures 1939"
+   ],
+   "Within weeks, the Texas Legislature passed HB 1017 mandating that all commercial natural gas contain distinct malodorants to alert the public to leaks.",
+   [
+    "case-new-london"
+   ]
+  ],
+  [
+   "Cases",
+   "What professional licensure reform was enacted in Texas as a direct consequence?",
+   [
+    "The Texas Engineering Practice Act of 1937 requiring professional engineer registration",
+    "The Educational Building Contractors Certification Act of 1938",
+    "The Public School Trustees Governance and Inspection Charter 1939",
+    "The Municipal Pipefitters Trade Licensing Standard of 1937"
+   ],
+   "The disaster demonstrated that public building systems required professional engineering oversight, leading directly to the Texas Engineering Practice Act of 1937.",
+   [
+    "case-new-london"
+   ]
+  ]
  ]
 }

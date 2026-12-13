@@ -15,37 +15,55 @@
   [
    "27 March 1977",
    "Flights divert to Los Rodeos, which becomes congested.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Afternoon",
    "Fog reduces visibility as both 747s backtrack along the runway.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Moments before",
    "Ambiguous radio exchanges about take-off clearance, and one transmission blocks another.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Seconds later",
    "The KLM aircraft begins its take-off roll and collides with the Pan Am aircraft.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-swiss-cheese",
-   "Diversion, fog, congestion, phraseology and flight deck dynamics lined up."
+   "Terrorist diversion, crowded taxiways, fog, duty hour deadlines, ambiguous phraseology, steep cockpit hierarchy, and simultaneous radio transmission aligned."
   ],
   [
-   "theory-hro",
-   "Deference to expertise failed when the flight engineer's doubt was not acted on."
+   "theory-rasmussen",
+   "The commercial and regulatory pressure of strict Dutch duty time limits pushed the captain to accelerate departure, eroding safety margins."
+  ],
+  [
+   "theory-normal-accidents",
+   "Tight coupling between radio communications, runway physical access, and extreme aircraft momentum allowed no room for error recovery."
+  ],
+  [
+   "theory-safety-ii",
+   "While crews improvised adaptations to deal with an unmanageable diversion bottleneck, informal linguistic adaptations bypassed rigid safety barriers and proved fatal."
   ]
  ],
  "methods": [
   "term-stpa",
-  "term-hazid"
+  "term-hazid",
+  "term-task-analysis",
+  "term-hfi"
  ],
  "terms": [
   "term-mitigation",
@@ -58,5 +76,245 @@
   "How does crew resource management address the authority gradient seen here?",
   "Which of these lessons apply to defence flight decks and control rooms?"
  ],
- "d": "1977-03-27"
+ "d": "1977-03-27",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Joint Official Report: Collision between KLM Boeing 747 and Pan Am Boeing 747 at Los Rodeos Airport, Spain, Subsecretaria de Aviacion Civil, Netherlands Aviation Safety Board, and US NTSB, 1978 (",
+    "1978",
+    "https://www.ntsb.gov/",
+    "A"
+   ],
+   [
+    "ICAO Circular 153-AN/56, Aircraft Accident Digest No. 24, 1980 (",
+    "1980",
+    "https://www.icao.int/",
+    "B"
+   ],
+   [
+    "Weick, K. E., The Vulnerable System: An Analysis of the Tenerife Air Disaster, Journal of Management, 1990",
+    "1990",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "27 March 1977, collision at 17:06:56 local time",
+    "Joint Official Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Runway 12/30, Los Rodeos Airport (now Tenerife North), Canary Islands, Spain",
+    "Joint Official Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "KLM Royal Dutch Airlines / Pan American World Airways / Spanish Air Traffic Control",
+    "Joint Official Report",
+    "A"
+   ],
+   [
+    "Aircraft Involved",
+    "KLM Flight 4805 (Boeing 747-206B, PH-BUF) and Pan Am Flight 1736 (Boeing 747-121, N736PA)",
+    "Joint Official Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "583 killed (all 248 aboard KLM 4805 and 335 of 396 aboard Pan Am 1736); 61 survivors on Pan Am 1736; both aircraft destroyed by impact and fire",
+    "Joint Official Report",
+    "A"
+   ]
+  ],
+  "tech": "Following a terrorist bombing at Las Palmas Airport, multiple commercial passenger flights were diverted to the regional single-runway airport at Los Rodeos, causing heavy aircraft congestion on the taxiways. In dense, rapidly shifting mountain fog with visibility under 300 meters, KLM Flight 4805 taxied down the active runway, performed a 180-degree turn at the threshold of Runway 30, and lined up for take-off. Pan Am Flight 1736 was back-taxiing down the same runway behind the KLM aircraft, having been instructed to clear the runway at Taxiway C-3. The KLM captain initiated take-off roll without an air traffic control take-off clearance. When the air traffic controller broadcasted a hold instruction, and the Pan Am crew simultaneously reported they were still taxiing on the runway, their VHF radio transmissions overlapped, creating a high-pitched acoustic heterodyne screech that blocked both critical messages in the KLM cockpit. The KLM 747 emerged from the fog at high speed; despite pitching up sharply, its lower fuselage and engines struck the upper fuselage of the Pan Am aircraft, shearing off the cabin and erupting into an inescapable fireball.",
+  "why": "The KLM captain, who was the airline chief flight instructor, faced acute crew duty time limits that would have forced a costly overnight stranding if departure was delayed. High authority gradients in the cockpit discouraged the first officer and flight engineer from forcefully challenging the captain decision to take off without clearance. Air traffic controllers and flight crews utilized non-standard, ambiguous radio phraseology, conflating an ATC route departure clearance with an actual take-off clearance. The airport lacked ground movement radar, and center-line lighting was inoperative, leaving controllers completely blind to aircraft positions in dense fog. The half-duplex nature of VHF radio communications permitted mutual message cancellation when two stations transmitted at the same instant.",
+  "bow": {
+   "threats": [
+    "Runway incursion by back-taxiing aircraft",
+    "Premature take-off initiation without clearance",
+    "Radio transmission heterodyne interference"
+   ],
+   "prev": [
+    [
+     "Standardized ICAO radio phraseology",
+     "failed"
+    ],
+    [
+     "Ground movement surface radar tracking",
+     "missing"
+    ],
+    [
+     "First officer challenge and inter-cockpit hierarchy assertion",
+     "failed"
+    ]
+   ],
+   "top": "Unauthorised take-off roll resulting in runway collision between two Boeing 747 aircraft",
+   "rec": [
+    [
+     "Visual collision avoidance maneuver by flight crews",
+     "failed"
+    ],
+    [
+     "Aircraft cabin fire suppression systems",
+     "overwhelmed"
+    ],
+    [
+     "Emergency runway crash rescue and evacuation",
+     "weak"
+    ]
+   ],
+   "cons": [
+    "583 fatalities",
+    "61 injured survivors",
+    "Complete destruction of two wide-body airliners",
+    "Deadliest aviation disaster in history"
+   ],
+   "hazard": "High-capacity commercial passenger aircraft operations on a congested single runway in dense fog"
+  },
+  "finds": [
+   [
+    "The KLM captain initiated take-off without receiving an air traffic control take-off clearance",
+    "Joint Official Report"
+   ],
+   [
+    "Critical radio transmissions from the tower and Pan Am were garbled and blocked by an acoustic heterodyne",
+    "Joint Official Report"
+   ],
+   [
+    "Non-standard phraseology and language ambiguities regarding the term take-off contributed directly to misunderstandings",
+    "Joint Official Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "ICAO standardized air traffic control phraseology strictly prohibiting the word take-off in clearances except when an aircraft is cleared to take off",
+    ""
+   ],
+   [
+    "Global adoption of Crew Resource Management (CRM) training across international airlines to break steep cockpit authority gradients",
+    ""
+   ],
+   [
+    "Ground movement radar was recommended at busy airports; no worldwide mandate (named rule still to confirm)",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-task-analysis",
+    "Would have analysed the radio communications dialogue between pilots and controllers and removed ambiguous terminology.",
+    "Operations"
+   ],
+   [
+    "term-hfi",
+    "Would have highlighted the psychological barriers preventing junior crew members from contradicting an esteemed chief pilot.",
+    "Operations"
+   ],
+   [
+    "term-hazid",
+    "Would have recognized that back-taxiing wide-body airliners on active runways in zero visibility without radar was an intolerable hazard.",
+    "Operations"
+   ]
+  ],
+  "defl": "Effective communications require standardized phraseology and flat authority structures that empower any team member to halt operations when ambiguity exists.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you train junior engineers to intervene forcefully and halt an operation when the senior technical authority is making an unsafe error?",
+  "contested": [
+   "Disagreement between Spanish and Dutch inquiry teams regarding the assignment of primary culpability, with Dutch investigators highlighting controller language ambiguities.",
+   "Whether the Pan Am crew missed their designated exit at Taxiway C-3 due to poor visibility and signage or because the 135-degree turn was impossible for a 747."
+  ],
+  "essay": {
+   "q": "Using the Tenerife disaster, evaluate how the steep cockpit authority gradient and half-duplex communication failures gave rise to Crew Resource Management.",
+   "guide": [
+    "Analyse the psychological and status dynamics between the KLM captain, first officer, and flight engineer",
+    "Explain the technical phenomenon of radio heterodyning and how it destroyed critical situational awareness",
+    "Detail the core principles of CRM and standard ICAO phraseology reforms that transformed commercial aviation safety"
+   ]
+  },
+  "cx": [
+   "theory-safety-ii"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What technical audio phenomenon blocked critical radio warnings in the KLM cockpit?",
+   [
+    "An acoustic heterodyne caused by two simultaneous transmissions on the same frequency",
+    "An electrical power blackout in the airport control tower transmitter",
+    "Acoustic feedback between passenger cabin speakers and pilot headsets",
+    "Atmospheric tropospheric ducting distorting high-frequency radio waves"
+   ],
+   "When the tower and Pan Am transmitted at the exact same instant, their signals canceled out into a high-pitched squeal in the KLM cockpit.",
+   [
+    "case-tenerife"
+   ]
+  ],
+  [
+   "Cases",
+   "What operational training philosophy was developed across commercial aviation following Tenerife?",
+   [
+    "Crew Resource Management (CRM)",
+    "Behaviour-Based Maintenance Assurance",
+    "Solo Pilot Single-Command Certification",
+    "Automated Precision Approach Monitoring"
+   ],
+   "CRM was created to flatten cockpit authority gradients, improve communication, and ensure junior crew members actively challenge errors.",
+   [
+    "case-tenerife"
+   ]
+  ],
+  [
+   "Cases",
+   "How did international air traffic control phraseology change as a direct result of the disaster?",
+   [
+    "The term take-off is strictly prohibited until the actual take-off clearance is issued",
+    "Pilots must speak exclusively in their national native language over local airspace",
+    "Air traffic controllers are prohibited from using radio links for runway crossings",
+    "Every radio message must be confirmed by typing an alphanumeric transponder code"
+   ],
+   "ICAO rules mandate that the word departure is used for route instructions, reserving the word take-off exclusively for actual take-off clearances.",
+   [
+    "case-tenerife"
+   ]
+  ],
+  [
+   "Cases",
+   "What organizational pressure influenced the KLM captain decision to expedite departure?",
+   [
+    "Strict legal limits on crew duty hours that risked flight cancellation and hotel costs",
+    "Severe fuel leaks inside the outer wing tanks threatening pad contamination",
+    "Impending closure of Amsterdam Airport due to winter blizzards",
+    "A corporate bonus program rewarded captains for early block arrival times"
+   ],
+   "The captain was under acute time pressure due to strict new Dutch duty time limits that carried criminal penalties if exceeded.",
+   [
+    "case-tenerife"
+   ]
+  ],
+  [
+   "Cases",
+   "Why were air traffic controllers unable to warn the aircraft of the impending collision?",
+   [
+    "Dense fog covered the airfield and the airport possessed no ground movement radar",
+    "The control tower had been completely evacuated due to a bomb scare",
+    "Ground radio batteries died simultaneously across all consoles",
+    "Controllers had transferred operational control to military radar stations"
+   ],
+   "Without ground radar, controllers relied solely on pilot radio position reports, which were ambiguous and blocked by radio interference.",
+   [
+    "case-tenerife"
+   ]
+  ]
+ ]
 }

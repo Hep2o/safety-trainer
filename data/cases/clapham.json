@@ -15,37 +15,56 @@
   [
    "Weeks before",
    "Resignalling work proceeds with staff working very long hours.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Late November 1988",
    "An old wire is left connected, creating a wrong side signal failure.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "12 December 1988",
    "A signal shows proceed when it should show danger, and trains collide.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1989",
    "The Hidden report criticises working hours, testing and supervision.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
+   "theory-normalisation",
+   "Tucking disconnected, uninsulated wires out of the way instead of cutting them back had become standard informal practice across depots."
+  ],
+  [
    "theory-swiss-cheese",
-   "Fatigue, absent independent testing and weak supervision lined up behind one wiring error."
+   "Installer fatigue, bad wiring technique, absent supervision, and lack of independent testing aligned to cause the false green."
   ],
   [
    "theory-just-culture",
-   "The technician's error was the product of the system he worked in."
+   "Hidden made clear that while the installer made the error, British Rail senior management bore full responsibility for creating an unsafe working system that made error inevitable."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich focuses on unsafe worker acts, but Clapham proved that an individual slip in a cabinet was enabled by deep organizational failures in fatigue management and quality control."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-fta"
+  "term-fta",
+  "term-sms",
+  "term-task-analysis",
+  "term-isa"
  ],
  "terms": [
   "term-safety-integrity",
@@ -58,5 +77,244 @@
   "What would independent testing have provided as safety evidence?",
   "How should fatigue be managed as a safety risk?"
  ],
- "d": "1988-12-12"
+ "d": "1988-12-12",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Investigation into the Clapham Junction Railway Accident, Anthony Hidden QC, Department of Transport, Cm 820, HMSO, 1989 (",
+    "1989",
+    "https://www.railwaysarchive.co.uk/docsummary.php?docID=36",
+    "A"
+   ],
+   [
+    "British Railways Board response and implementation report on the Hidden Inquiry, HMSO, 1990 (",
+    "1990",
+    "https://api.parliament.uk/historic-hansard/",
+    "B"
+   ],
+   [
+    "Vaughan, A., Obstruction Danger: Significant British Railway Accidents 1890-1986, Patrick Stephens Ltd, 1989",
+    "1989",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "12 December 1988, collision at 08:10 local time",
+    "Hidden Report",
+    "A"
+   ],
+   [
+    "Location",
+    "South of Clapham Junction station, Battersea, London, UK",
+    "Hidden Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "British Railways Board / British Rail Southern Region",
+    "Hidden Report",
+    "A"
+   ],
+   [
+    "Trains Involved",
+    "07:18 Basingstoke to Waterloo, 06:14 Poole to Waterloo, and empty coaching stock train",
+    "Hidden Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "35 killed; 484 injured; severe destruction of passenger coaching stock",
+    "Hidden Report",
+    "A"
+   ]
+  ],
+  "tech": "During resignalling work associated with the Waterloo Area Resignalling Scheme, an old wire connected to relay WF27 in a lineside location case was disconnected at one end but not cut back, insulated, or removed at the other. When newly installed wiring was pushed into the cabinet, the bare end of the loose wire came into contact with a live terminal, falsely energizing the relay. This caused signal WF138 to display a false green aspect when the track circuit ahead was occupied by the stationary 07:18 Basingstoke train. The following 06:14 Poole express approached at speed on a clear green signal and collided with the rear of the Basingstoke train, which was then struck by an oncoming empty coaching stock train.",
+  "why": "An experienced signal installer worked excessive overtime without adequate rest, having worked seven days a week for thirteen weeks prior to the crash. Bad working habits, including failing to cut back and insulate redundant wires, had become routine and were never challenged by supervisors. British Rail Southern Region lacked an independent, systematic testing regime for resignalling schemes; testing was left to the same personnel who installed the wires. Management treated safety as an assumed byproduct of professional competence rather than a structured discipline requiring formal assurance.",
+  "bow": {
+   "threats": [
+    "False clear signal display",
+    "Inadvertent relay energization by stray electrical wiring",
+    "Technician fatigue and working errors"
+   ],
+   "prev": [
+    [
+     "Wiring disconnection and cut-back standards",
+     "failed"
+    ],
+    [
+     "Independent technician wire-count verification",
+     "missing"
+    ],
+    [
+     "Independent functional principles testing",
+     "failed"
+    ]
+   ],
+   "top": "Signal WF138 displaying a false green aspect to the Poole train",
+   "rec": [
+    [
+     "Driver sighting and visual emergency braking",
+     "overwhelmed"
+    ],
+    [
+     "Cab crashworthiness and passenger survival space",
+     "failed"
+    ],
+    [
+     "Post-collision emergency response and medical rescue",
+     "held"
+    ]
+   ],
+   "cons": [
+    "35 fatalities",
+    "484 injuries",
+    "Complete disruption of South Western railway network"
+   ],
+   "hazard": "Heavy passenger train operations at high speed in dense commuter corridors"
+  },
+  "finds": [
+   [
+    "An uninsulated wire was left connected to a relay terminal and contacted another live terminal",
+    "Hidden Report"
+   ],
+   [
+    "The technician was suffering from acute and chronic fatigue from excessive, uncontrolled overtime",
+    "Hidden Report"
+   ],
+   [
+    "Independent testing of new signalling works was non-existent, violating basic engineering principles",
+    "Hidden Report"
+   ]
+  ],
+  "nrec": "The Hidden Report (1989) made 93 recommendations.",
+  "changed": [
+   [
+    "Adoption of the 93 recommendations of the Hidden Report, establishing independent signalling testing regimes across British Rail",
+    ""
+   ],
+   [
+    "Implementation of strict railway working-time regulations (Hidden Limits) restricting safety-critical staff hours and mandating rest days",
+    ""
+   ],
+   [
+    "Passage of the Railways (Safety Case) Regulations 1994 requiring operators to prove their safety management systems",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-sms",
+    "Would have monitored working hours, enforced fatigue limits, and audited compliance with signalling installation standards.",
+    "Operations"
+   ],
+   [
+    "term-task-analysis",
+    "Would have broken down wire-stripping steps and mandated independent second-party wire-count sign-offs.",
+    "Commissioning"
+   ],
+   [
+    "term-isa",
+    "An independent safety assessor would have prohibited bringing new signalling assets into service without independent principles testing.",
+    "Commissioning"
+   ]
+  ],
+  "defl": "No safety-critical modification can be certified without independent verification; those who perform installation work must never be the sole authority that tests it.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you structure your engineering organization to ensure complete testing independence from installation teams under tight commissioning deadlines?",
+  "contested": [
+   "Management attempts to characterize the installer error as an isolated, rogue departure from standard instructions, which Hidden firmly dismissed.",
+   "Delays and costs associated with retrofitting Automatic Train Protection (ATP) versus later adoption of the Train Protection and Warning System (TPWS)."
+  ],
+  "essay": {
+   "q": "Using the Hidden Report into the Clapham Junction accident, evaluate the relationship between technician fatigue, supervision, and independent testing.",
+   "guide": [
+    "Describe the physical wiring error in lineside location cabinet WF27",
+    "Analyse the excessive hours worked and the breakdown of supervisory oversight",
+    "Detail the recommendations of Anthony Hidden QC that restructured railway safety cases and working-hour limitations"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What physical error caused signal WF138 to show a false clear aspect?",
+   [
+    "An uncut and uninsulated redundant wire contacted a live relay terminal",
+    "A mechanical linkage lever rusted and stuck in the clear position",
+    "Moisture condensed inside the lens cover, altering the displayed light color",
+    "An electrical surge from third-rail traction burnt out the track circuit relay"
+   ],
+   "An old wire was disconnected at one end but not removed or taped back; it brushed against a live terminal and energized the relay.",
+   [
+    "case-clapham"
+   ]
+  ],
+  [
+   "Cases",
+   "What human factor was identified by Anthony Hidden QC as severely degrading the installer performance?",
+   [
+    "Extreme fatigue from working continuous seven-day weeks for thirteen weeks",
+    "Lack of any technical trade qualifications or electrical wiring training",
+    "Operating under the influence of prescription sedative medications",
+    "Active industrial union conflict intentionally slowing installation work"
+   ],
+   "The installer had worked excessive overtime without rest days, severely impairing his vigilance and technical performance.",
+   [
+    "case-clapham"
+   ]
+  ],
+  [
+   "Cases",
+   "What engineering verification protocol was absent during the resignalling project?",
+   [
+    "Independent testing by an engineer who had not performed the wiring",
+    "Continuous voltage data recording across the line relays",
+    "Visual color coding of all flexible plastic wire insulation sleeves",
+    "Daily physical inspection of trackside equipment by regional drivers"
+   ],
+   "British Rail failed to provide independent testing; installers were permitted to test and certify their own wiring work.",
+   [
+    "case-clapham"
+   ]
+  ],
+  [
+   "Cases",
+   "What regulatory mechanism introduced in 1994 required rail operators to demonstrate safety systems?",
+   [
+    "The Railways (Safety Case) Regulations 1994",
+    "The Workplace (Health, Safety and Welfare) Regulations 1992",
+    "The Provision and Use of Work Equipment Regulations 1998",
+    "The Transport and Works Act 1992"
+   ],
+   "The Hidden Report recommendations directly influenced the introduction of the formal Railway Safety Case regime in 1994.",
+   [
+    "case-clapham"
+   ]
+  ],
+  [
+   "Cases",
+   "How does Vaughan's concept of Normalisation of Deviance apply to Clapham?",
+   [
+    "Bad practices like tucking away live wires instead of cutting them became standard",
+    "Drivers routinely ignored yellow caution signals during commuter peak hours",
+    "Signal operators regularly overrode automatic interlocks to clear jams",
+    "Station dispatchers allowed trains to run with defective braking cylinders"
+   ],
+   "Disconnecting redundant wires without cutting back or insulating had become widespread depot custom without management challenge.",
+   [
+    "case-clapham"
+   ]
+  ]
+ ]
 }

@@ -15,38 +15,57 @@
   [
    "28 March 1979, early hours",
    "A feedwater problem trips the plant and a relief valve opens, then fails to close.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Minutes later",
    "The panel shows the valve commanded closed. Operators believe the system is full and throttle emergency cooling.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Following hours",
    "Coolant is lost and the core partially melts.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "October 1979",
    "The Kemeny Commission reports on equipment, operators, training and regulation.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normal-accidents",
-   "Perrow's book drew directly on TMI as a case of complex, tightly coupled interaction."
+   "The quintessential example of interactive complexity and tight coupling, where multiple unexpected interactions between valve positions, pressurizer levels, and operator mental models escalated uncontrollably."
   ],
   [
-   "theory-stamp",
-   "Operators acted on a process model that did not match the real plant state."
+   "theory-swiss-cheese",
+   "Closed emergency feed valves, stuck PORV, misleading indicator lamp, flawed training syllabus, and suppressed precursor warnings aligned."
+  ],
+  [
+   "theory-normalisation",
+   "Leaking relief valves and anomalous tailpipe temperature readings had been accepted as normal background noise for months prior to the incident."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich's focus on individual worker slips fails to capture how misleading control displays and defective mental models induced operators into actively throttling safety systems."
   ]
  ],
  "methods": [
   "term-fta",
   "term-stpa",
-  "term-fmea"
+  "term-fmea",
+  "term-hfi",
+  "term-fracas",
+  "term-hazop"
  ],
  "terms": [
   "term-safety-integrity",
@@ -59,5 +78,251 @@
   "How did operators' training lead them to make things worse?",
   "Which lessons from TMI apply to cockpit and control system displays?"
  ],
- "d": "1979-03-28"
+ "d": "1979-03-28",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report of the President's Commission on the Accident at Three Mile Island, John G. Kemeny, US Government Printing Office, 1979 (",
+    "1979",
+    "https://www.nrc.gov/reading-rm/doc-collections/tmi/",
+    "A"
+   ],
+   [
+    "Three Mile Island: A Report to the Commissioners and to the Public, Mitchell Rogovin, Nuclear Regulatory Commission Special Inquiry Group, NUREG/CR-1250, 1980 (",
+    "1980",
+    "https://www.nrc.gov/",
+    "A"
+   ],
+   [
+    "Clarification of TMI Action Plan Requirements, US Nuclear Regulatory Commission, NUREG-0737, 1980 (",
+    "1980",
+    "https://www.nrc.gov/",
+    "B"
+   ],
+   [
+    "Perrow, C., Normal Accidents: Living with High-Risk Technologies, Basic Books, 1984",
+    "1984",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "28 March 1979, initial trip at 04:00:37 EST",
+    "Kemeny Commission Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Three Mile Island Nuclear Generating Station, Unit 2, near Middletown, Pennsylvania, USA",
+    "Kemeny Commission Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Metropolitan Edison Company / General Public Utilities (GPU) / Babcock & Wilcox",
+    "Kemeny Commission Report",
+    "A"
+   ],
+   [
+    "Reactor System",
+    "Babcock & Wilcox pressurized water reactor (PWR) rated at 906 MWe",
+    "Rogovin Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "0 direct acute fatalities; minimal off-site radiation release; partial core meltdown with roughly 50 percent core destruction; complete loss of Unit 2 reactor asset",
+    "Kemeny Commission Report",
+    "A"
+   ]
+  ],
+  "tech": "A minor maintenance stoppage in the condensate polisher system caused a trip of the main feedwater pumps, automatically tripping the turbine and reactor. Emergency feedwater pumps started automatically, but closed auxiliary block valves prevented water from reaching steam generators. Secondary heat removal failed, causing primary system temperature and pressure to spike. The pilot-operated relief valve (PORV) atop the pressurizer opened to relieve pressure as designed. When pressure dropped, the PORV solenoid de-energized, but the valve disc mechanically stuck open. In the control room, an indicator light showed only that electrical power to the solenoid was off, not the physical mechanical position of the valve stem. Coolant escaped continuously for over two hours in an unrecognised small-break loss-of-coolant accident (SBLOCA). Operators, observing high liquid levels in the pressurizer and fearing the system would go solid water, manually throttled high-pressure safety injection pumps. The reactor core became uncovered, resulting in severe cladding oxidation, fuel melting, and hydrogen generation.",
+  "why": "The control room instrumentation displayed poor human factors integration, providing ambiguous and indirect measurements of safety-critical parameters. Operators were trained under outdated procedures emphasizing prevention of water-solid conditions rather than maintaining core cooling coverage. Precursor incidents at the Davis-Besse plant in 1977 and warning memoranda within Babcock & Wilcox had highlighted that an open PORV would produce misleading high pressurizer levels, but findings were never disseminated to utility operators. The safety regulatory oversight by the NRC was fragmented, focusing on compliance with formal design basis accidents rather than operational human performance and real-world system transients.",
+  "bow": {
+   "threats": [
+    "Loss of main feedwater",
+    "Auxiliary feedwater block valves left closed",
+    "PORV failing to reseat"
+   ],
+   "prev": [
+    [
+     "Auxiliary feedwater alignment and valve status indication",
+     "failed"
+    ],
+    [
+     "Automatic PORV closure and positive acoustic position telemetry",
+     "failed"
+    ],
+    [
+     "Operator recognition of small-break LOCA",
+     "failed"
+    ]
+   ],
+   "top": "Uncontrolled loss of primary reactor coolant and sustained core uncovery",
+   "rec": [
+    [
+     "Emergency Core Cooling System (ECCS) continuous high-pressure injection",
+     "failed"
+    ],
+    [
+     "Reactor containment isolation and radioactive gas retention",
+     "held"
+    ],
+    [
+     "Hydrogen recombiners and waste gas scrubbing",
+     "held"
+    ]
+   ],
+   "cons": [
+    "Partial core meltdown",
+    "Contamination of containment interior",
+    "Severe psychological panic and public evacuation",
+    "Long-term halt to US nuclear construction"
+   ],
+   "hazard": "High-pressure primary reactor coolant carrying intense radioactive decay heat"
+  },
+  "finds": [
+   [
+    "The fundamental cause was operator error induced by deficiencies in control room design, training, and operating procedures",
+    "Kemeny Commission Report"
+   ],
+   [
+    "The PORV indicator light misled operators by reflecting electrical command rather than actual mechanical position",
+    "Kemeny Commission Report"
+   ],
+   [
+    "Lessons from a nearly identical precursor incident at the Davis-Besse reactor in 1977 were ignored by the industry and regulator",
+    "Rogovin Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "The US nuclear industry established the Institute of Nuclear Power Operations (INPO) in 1979 to set operational standards and evaluate reactor performance",
+    ""
+   ],
+   [
+    "Publication and enforcement of NRC NUREG-0737 (TMI Action Plan) mandating direct valve position indication, subcooling margin monitors, and human-factors control room overhauls",
+    ""
+   ],
+   [
+    "Creation of the independent Nuclear Safety Analysis Center (NSAC) and restructuring of the NRC to unify emergency response authority under the Chairman",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hfi",
+    "Would have recognized that displaying demand voltage instead of actual physical valve stem position was an unacceptable human-machine interface flaw.",
+    "Detailed Design"
+   ],
+   [
+    "term-fracas",
+    "Would have captured the 1977 Davis-Besse event and internal Kelly-Walters memos, enforcing fleet-wide corrective action on PORV diagnostic procedures.",
+    "Operations"
+   ],
+   [
+    "term-hazop",
+    "Would have evaluated the deviation As Well As on pressurizer level, identifying that steam voids in the vessel could displace liquid water into the pressurizer during a leak.",
+    "Detailed Design"
+   ]
+  ],
+  "defl": "Control room instrumentation must measure and display the actual physical state of critical hardware, not the intended command state transmitted by controllers.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you ensure that instrument displays convey the true physical reality of a process rather than confirming an operator's erroneous mental model?",
+  "contested": [
+   "The extent of off-site radioactive iodine releases and resulting long-term epidemiological health effects across the Susquehanna Valley.",
+   "The controversial hydrogen bubble scare in containment and whether there was an imminent risk of a containment-breaching chemical detonation."
+  ],
+  "essay": {
+   "q": "Using the Kemeny Commission report, evaluate how human-machine interface design and operator training transformed a minor equipment glitch into a partial core meltdown.",
+   "guide": [
+    "Detail the mechanical operation of the PORV and the ambiguity of its control room indicator light",
+    "Explain the thermodynamic paradox of high pressurizer level during unrecovered loss-of-coolant conditions",
+    "Outline the systemic industry reforms instituted under NUREG-0737 and the creation of INPO"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What misleading indication did the PORV control room light display to operators?",
+   [
+    "It showed the solenoid had been commanded shut, not that the valve was mechanically closed",
+    "It signaled that high-pressure cooling water had refilled the reactor downcomer",
+    "It indicated that auxiliary feedwater lines had burst inside the turbine building",
+    "It flashed red to denote an unrecoverable electrical failure in the main scram bus"
+   ],
+   "The indicator light merely confirmed that electrical current to the solenoid actuator was cut off; it did not register that the valve stem was stuck open.",
+   [
+    "case-tmi"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did operators throttle the Emergency Core Cooling System high-pressure injection pumps?",
+   [
+    "High water level readings in the pressurizer made them fear the system would go solid water",
+    "Pump electrical motors were overheating and threatened a switchgear fire",
+    "Water supplies in the primary borated water storage tank were completely exhausted",
+    "Reactor operating manuals prohibited running safety injection during turbine trips"
+   ],
+   "Operators were trained to prevent the reactor from filling completely with water (going solid) and throttled cooling because pressurizer levels were high.",
+   [
+    "case-tmi"
+   ]
+  ],
+  [
+   "Cases",
+   "What organizational entity was established by the US nuclear industry following the accident?",
+   [
+    "The Institute of Nuclear Power Operations (INPO)",
+    "The Federal Energy Regulatory Commission (FERC)",
+    "The Atomic Safety and Licensing Review Board",
+    "The Nuclear Energy Liability Insurance Association"
+   ],
+   "Commercial utilities created INPO to establish peer-reviewed operational standards, share precursor incident data, and improve training.",
+   [
+    "case-tmi"
+   ]
+  ],
+  [
+   "Cases",
+   "What sister nuclear power plant experienced a near-identical precursor incident in September 1977?",
+   [
+    "The Davis-Besse Nuclear Power Station",
+    "The Rancho Seco Nuclear Generating Station",
+    "The Browns Ferry Nuclear Plant",
+    "The Indian Point Energy Center"
+   ],
+   "Davis-Besse suffered an open PORV and misleading high pressurizer levels in 1977, but operating warnings were never communicated across the fleet.",
+   [
+    "case-tmi"
+   ]
+  ],
+  [
+   "Cases",
+   "What regulatory reform document was issued by the NRC to enforce physical control room overhauls?",
+   [
+    "NUREG-0737 (TMI Action Plan)",
+    "Generic Environmental Impact Statement NUREG-0654",
+    "Reactor Safety Study WASH-1400",
+    "Code of Federal Regulations 10 CFR Part 50 Appendix B"
+   ],
+   "NUREG-0737 codified mandatory requirements for direct relief valve position displays, subcooling margin monitors, and human-factors engineering.",
+   [
+    "case-tmi"
+   ]
+  ]
+ ]
 }

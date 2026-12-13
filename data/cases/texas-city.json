@@ -15,41 +15,55 @@
   [
    "Before 2005",
    "Cost pressure and maintenance backlogs at the refinery.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "23 March 2005, morning",
    "Start-up of the isomerisation unit begins, and the tower is overfilled.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "About 13:20",
    "Hydrocarbons spill from the blowdown stack and ignite.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "2007",
    "The Chemical Safety Board and the Baker Panel report on process safety culture.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-rasmussen",
-   "Cost and production pressure moved operations towards the safety boundary."
-  ],
-  [
-   "theory-drift",
-   "Good lost time injury figures hid the erosion of process safety."
+   "Corporate cost-reduction targets of 25 percent pushed operating management to defer maintenance, run malfunctioning instruments, and cut training."
   ],
   [
    "theory-normalisation",
-   "Running towers above their alarm levels during start-up had become normal."
+   "Starting the splitter with defective level gauges, uncalibrated alarms, and overflowing drums had become accepted routine practice."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Miscalibrated transmitter, deaf alarm, fatigued crew, poor handover, atmospheric blowdown stack, and trailer placement aligned."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich's theory focused on frontline worker slips, but the Baker Panel proved that executive corporate failure to fund process safety caused the disaster."
   ]
  ],
  "methods": [
   "term-hazop",
-  "term-bow-tie"
+  "term-bow-tie",
+  "term-zha",
+  "term-sms"
  ],
  "terms": [
   "term-sms",
@@ -63,5 +77,251 @@
   "What process safety indicators would have warned of this?",
   "Why were the trailers' locations a safety decision, not just an office decision?"
  ],
- "d": "2005-03-23"
+ "d": "2005-03-23",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Investigation Report: Refinery Explosion and Fire, US Chemical Safety and Hazard Investigation Board, Report No. 2005-04-I-TX, 2007 (",
+    "2007",
+    "https://www.csb.gov/bp-america-texas-city-refinery-explosion/",
+    "A"
+   ],
+   [
+    "The Report of the BP U.S. Refineries Independent Safety Review Panel, James A. Baker III, 2007 (",
+    "2007",
+    "https://www.csb.gov/",
+    "A"
+   ],
+   [
+    "Occupational Safety and Health Administration (OSHA) Settlement Agreement and Citations: BP Products North America Inc., 2005-2009 (",
+    "2009",
+    "https://www.osha.gov/",
+    "B"
+   ],
+   [
+    "Hopkins, A., Failure to Learn: The BP Texas City Refinery Disaster, CCH Australia, 2008",
+    "2008",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "23 March 2005, explosion at 13:20 local time",
+    "CSB Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Isomerization (ISOM) Unit, BP Texas City Refinery, Texas City, Texas, USA",
+    "CSB Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "BP Products North America Inc",
+    "CSB Report",
+    "A"
+   ],
+   [
+    "Equipment Involved",
+    "Raffinate splitter tower (170-foot distillation column) and atmospheric blowdown drum with open vent stack",
+    "CSB Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "15 contractor workers killed; 180 injured; severe blast damage across refinery units; destruction of temporary contractor trailers parked 121 feet from stack",
+    "CSB Report",
+    "A"
+   ]
+  ],
+  "tech": "During start-up of the isomerization unit raffinate splitter tower, operators continuously pumped liquid hydrocarbons into the column while the bottoms level control valve remained closed. Level instrumentation failed: a displacer transmitter miscalibrated high misread liquid level, and a secondary high-level alarm failed to sound. Over three hours, liquid filled the 170-foot tower up into the overhead vapour line, creating immense hydrostatic head. Heavy heating was applied to the reboiler, causing rapid thermal expansion and boiling. At 13:14, three pressure relief valves opened, discharging approximately 52,000 gallons of hot, flammable liquid hydrocarbons into an obsolete 1950s atmospheric blowdown drum. The drum overfilled and geysered a 20-foot geyser of liquid out of its top stack. The liquid vaporised upon falling to the ground, forming a massive ground-hugging hydrocarbon cloud that reached an idling diesel pickup truck 25 feet away, igniting a devastating unconfined vapour cloud explosion.",
+  "why": "Severe corporate cost-cutting following the BP-Amoco merger degraded physical plant maintenance, staffing levels, and training. Operators worked 12-hour shifts for 30 consecutive days under chronic fatigue. Unit shift handovers were chaotic, with critical operational notes scribbled on scraps of paper or omitted. Management permitted occupied temporary contractor trailers to be placed 121 feet from an active atmospheric blowdown drum, violating basic facility siting safety principles. BP corporate executive leadership focused on personal occupational safety metrics (slips and trips) while ignoring chronic process safety warnings, failing safety critical instrumentation, and a history of repeated blowdown drum overflows.",
+  "bow": {
+   "threats": [
+    "Splitter column overfilling during start-up",
+    "Defective level transmitter and sight glass",
+    "Unopened bottoms discharge valve"
+   ],
+   "prev": [
+    [
+     "Redundant electronic high-level alarms",
+     "failed"
+    ],
+    [
+     "Operator shift handover communication and board oversight",
+     "failed"
+    ],
+    [
+     "Automated start-up feed interlock cutoff",
+     "missing"
+    ]
+   ],
+   "top": "Hydraulic overfilling of splitter tower and discharge through relief valves into blowdown drum",
+   "rec": [
+    [
+     "Closed flare system for relief valve discharge",
+     "missing"
+    ],
+    [
+     "Safe setback separation distance for occupied trailers",
+     "failed"
+    ],
+    [
+     "Ignition source exclusion and vehicle perimeter control",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "15 fatalities",
+    "180 injuries",
+    "Annihilation of temporary trailers",
+    "Record civil and criminal safety penalties"
+   ],
+   "hazard": "High-inventory volatile liquid hydrocarbons under high temperature and pressure"
+  },
+  "finds": [
+   [
+    "The raffinate splitter was pumped full of liquid over three hours due to level instrument failure and lack of monitoring",
+    "CSB Report"
+   ],
+   [
+    "The atmospheric blowdown drum was an obsolete, unsafe design that should have been replaced with a closed flare header",
+    "CSB Report"
+   ],
+   [
+    "Contractor trailers were sited dangerously close to hazardous process units in violation of facility siting standards",
+    "Baker Panel Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "American Petroleum Institute published API RP 752 (permanent buildings) and API RP 753 (temporary portable trailers), strictly regulating blast-zone facility siting",
+    ""
+   ],
+   [
+    "Publication of API RP 754 establishing mandatory leading and lagging process safety performance indicators for refining and petrochemical industries",
+    ""
+   ],
+   [
+    "BP replaced its blowdown drums with flare systems; OSHA launched its Refinery National Emphasis Program (2007) but there was no general ban",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-zha",
+    "Would have shown that siting unarmoured portable office trailers within 121 feet of an atmospheric blowdown stack placed workers inside fatal overpressure contours.",
+    "Operations"
+   ],
+   [
+    "term-hazop",
+    "Would have examined the guide word More on level and identified the need for an automatic high-level feed cut-off interlock.",
+    "Detailed Design"
+   ],
+   [
+    "term-sms",
+    "Would have tracked critical instrument work orders, enforced shift handover standards, and monitored operator overtime limits.",
+    "Operations"
+   ]
+  ],
+  "defl": "Personal occupational safety performance does not predict process safety; an organization can have zero lost-time injuries while on the verge of a catastrophic chemical explosion.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "Why is celebrating a low personal injury rate dangerous when managing high-hazard process facilities?",
+  "contested": [
+   "The legal dispute between corporate leadership and site managers regarding whether capital expenditure budgets had been intentionally restricted below minimum safety baselines.",
+   "The technical debate on whether the idling diesel truck was the sole ignition source or if electrical conduit arcing contributed."
+  ],
+  "essay": {
+   "q": "Using the Baker Panel and CSB reports, evaluate how the confusion between occupational safety and process safety contributed to the Texas City refinery disaster.",
+   "guide": [
+    "Distinguish personal safety indicators (slips, trips) from process safety indicators (loss of containment, alarms)",
+    "Explain the mechanical overfilling of the splitter tower and the venting failure of the blowdown drum",
+    "Detail the industry transformations enacted under API RP 753 and API RP 754"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What obsolete equipment allowed flammable liquid to geyser directly into the air at Texas City?",
+   [
+    "An atmospheric blowdown drum with an open vertical discharge stack",
+    "An unsealed underground stormwater drainage retention pond",
+    "An open-top asphalt blending tank equipped with mechanical paddles",
+    "A perforated chemical neutralization pit operating under low suction"
+   ],
+   "Relief valves discharged into an atmospheric blowdown drum that filled and geysered liquid hydrocarbons directly into the open air instead of routing to a flare.",
+   [
+    "case-texas-city"
+   ]
+  ],
+  [
+   "Cases",
+   "Why were all 15 fatalities concentrated among contractor personnel in trailers?",
+   [
+    "Temporary office trailers were sited just 121 feet from the blowdown drum",
+    "Contractor personnel lacked fireproof overalls and emergency breathing gear",
+    "The refinery emergency siren was audible only within the main control room",
+    "Contractors were performing open flame welding inside the isomerization unit"
+   ],
+   "Trailers were placed inside the hazardous blast contours directly opposite the blowdown stack and were completely obliterated by the vapour cloud explosion.",
+   [
+    "case-texas-city"
+   ]
+  ],
+  [
+   "Cases",
+   "What recommended practice was published by API to govern the placement of portable trailers?",
+   [
+    "API RP 753",
+    "API RP 500",
+    "API RP 570",
+    "API Standard 653"
+   ],
+   "API RP 753 was developed post-disaster to establish safe setback distances and structural criteria for temporary trailers in process plants.",
+   [
+    "case-texas-city"
+   ]
+  ],
+  [
+   "Cases",
+   "What fundamental distinction did the Baker Panel report emphasize regarding safety metrics?",
+   [
+    "Personal occupational safety metrics do not reflect process safety risks",
+    "Environmental reporting should be prioritized above mechanical engineering audits",
+    "Lost-time injury rates are the only statistically reliable indicator of risk",
+    "Safety management should be exclusively delegated to local shift supervisors"
+   ],
+   "The Baker Panel highlighted that BP tracked personal injury rates while remaining blind to catastrophic process safety vulnerabilities.",
+   [
+    "case-texas-city"
+   ]
+  ],
+  [
+   "Cases",
+   "What common vehicle was identified as the probable ignition source for the vapour cloud?",
+   [
+    "An idling diesel pickup truck whose engine began running away on hydrocarbon vapour",
+    "An electric golf cart whose lead-acid battery terminals threw a continuous spark",
+    "A heavy mobile crane whose exhaust manifold was missing its spark arrestor",
+    "A trackside diesel locomotive shunting tank cars across the boundary crossing"
+   ],
+   "A pickup truck parked near the blowdown drum with its engine idling ingested vapour, revved uncontrollably, and ignited the cloud through backfire or electricals.",
+   [
+    "case-texas-city"
+   ]
+  ]
+ ]
 }

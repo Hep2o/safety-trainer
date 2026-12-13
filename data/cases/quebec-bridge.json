@@ -16,42 +16,62 @@
   [
    "Design stage",
    "The main span is lengthened. The bridge's own weight is underestimated.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "August 1907",
    "Workers report growing bends in lower chord members.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "29 August 1907",
    "The south arm collapses at the end of a working day.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1908",
    "A Royal Commission blames errors of judgement by the engineers.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1916",
    "During the rebuild, the centre span falls while being lifted, killing 13 more.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normalisation",
-   "Reported deformation was discussed but not treated as a stop work warning."
+   "When lower chord members bowed out of alignment, engineers rationalized the curvature as pre-existing shop fabrication damage rather than active failure under load."
   ],
   [
    "theory-swiss-cheese",
-   "Design checking, oversight from a distance and site authority all had gaps."
+   "Dead load miscalculation, weak lacing design, absentee consulting engineer, weak site authority, and disregarded deflection warnings aligned."
+  ],
+  [
+   "theory-rasmussen",
+   "The drive to achieve the world longest cantilever span on a constrained commercial budget eroded structural safety margins."
+  ],
+  [
+   "theory-hro",
+   "HRO principles mandate absolute deference to frontline operational anomalies, but Cooper disregarded the measurements taken by on-site inspectors."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-hazid"
+  "term-hazid",
+  "term-isa",
+  "term-fracas"
  ],
  "terms": [
   "term-safety-evidence",
@@ -63,5 +83,245 @@
   "Why must changes to a design trigger a recheck of its assumptions?",
   "What should have happened when the chord members were seen to bend?",
   "Why was managing the project from a distance a risk?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Royal Commission Quebec Bridge Inquiry Report, Henry Holgate, J. G. G. Kerry, and John Galbraith, Sessional Paper No. 154, S. E. Dawson, 1908 (",
+    "1908",
+    "https://www.bac-lac.gc.ca/",
+    "A"
+   ],
+   [
+    "House of Commons of Canada Debates on the Quebec Bridge Disaster, 10th Parliament, 4th Session, 1908 (",
+    "1908",
+    "https://parl.canadiana.ca/",
+    "B"
+   ],
+   [
+    "Petroski, H., Engineers of Dreams: Great Bridge Builders and the Spanning of America, Alfred A. Knopf, 1995",
+    "1995",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "29 August 1907, collapse at 17:37 local time",
+    "Holgate Royal Commission Report",
+    "A"
+   ],
+   [
+    "Location",
+    "St. Lawrence River near Quebec City, Quebec, Canada",
+    "Holgate Royal Commission Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Quebec Bridge and Railway Company / Phoenix Bridge Company / Theodore Cooper (consulting engineer)",
+    "Holgate Royal Commission Report",
+    "A"
+   ],
+   [
+    "Structure Involved",
+    "Cantilever steel railway bridge with record 1,800-foot central span",
+    "Holgate Royal Commission Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "75 workers killed (including 33 Mohawk ironworkers from Kahnawake); 11 injured; total structural collapse of the south anchor and cantilever arm",
+    "Holgate Royal Commission Report",
+    "A"
+   ]
+  ],
+  "tech": "While erecting the south cantilever arm of the bridge, lower chord built-up compression members A9L and A9R on the south anchor arm buckled under compressive service dead loads. Consulting engineer Theodore Cooper had lengthened the main cantilever span from 1,600 to 1,800 feet to ease pier construction in deep water. However, the engineering team never recalculated the dead weight of the expanded structure, underestimating actual structural dead loads by 17 to 24 percent. The massive compression members, fabricated from four parallel vertical web plates, used thin, flexible lattice lacing bars that lacked sufficient shear capacity to hold the web plates in structural alignment. As bridge erection progressed, chord members began bending and deflecting out of true alignment. On the afternoon of 29 August 1907, chord A9L suffered sudden elastic buckling failure, dropping the entire 20,000-ton south cantilever structure into the St. Lawrence River within fifteen seconds.",
+  "why": "The disaster resulted from gross professional hubris, organizational fragmentation, and inadequate structural design theory. Consulting engineer Theodore Cooper, in failing health, directed engineering from his private office in New York City and refused to visit the construction site. Cooper held absolute technical authority, sidelining local site engineers who lacked status to halt work. When site engineers discovered significant bending and lateral deflection in lower chord members days before the collapse, they debated whether the bends were shop defects or active structural distress. Cooper dismissed early warning telegrams, and erection continued while a site engineer traveled to New York by train to confer in person. Contemporary empirical formulas for large-scale built-up structural steel compression members had never been validated by empirical full-scale laboratory load testing.",
+  "bow": {
+   "threats": [
+    "Underestimation of dead load by 20 percent",
+    "Inadequate lattice lacing on compression chords",
+    "High compressive stresses during cantilever progression"
+   ],
+   "prev": [
+    [
+     "Rigorous dead weight recalculation upon span extension",
+     "failed"
+    ],
+    [
+     "Full-scale compressive testing of large built-up chords",
+     "missing"
+    ],
+    [
+     "Independent design verification check",
+     "missing"
+    ]
+   ],
+   "top": "Elastic buckling failure of lower chord compression member A9L",
+   "rec": [
+    [
+     "Work stoppage upon discovering chord deflection anomalies",
+     "failed"
+    ],
+    [
+     "Emergency site evacuation of bridge ironworkers",
+     "failed"
+    ],
+    [
+     "Fast rescue boat recovery from river currents",
+     "weak"
+    ]
+   ],
+   "cons": [
+    "75 fatalities",
+    "Annihilation of Kahnawake Mohawk workforce community",
+    "Complete collapse of south cantilever span",
+    "National engineering crisis"
+   ],
+   "hazard": "Massive 20,000-ton cantilever steel bridge structure undergoing erection over a deep tidal river"
+  },
+  "finds": [
+   [
+    "The collapse was caused by failure of lower chord compression members from defective design and weak lacing",
+    "Holgate Royal Commission Report"
+   ],
+   [
+    "The dead load of the bridge was severely underestimated because calculations were not revised when the span was lengthened",
+    "Holgate Royal Commission Report"
+   ],
+   [
+    "Theodore Cooper and Phoenix Bridge Company management failed to halt work when progressive member bending was reported",
+    "Holgate Royal Commission Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Compression member design rules were revised (named rule still to confirm)",
+    ""
+   ],
+   [
+    "The Ritual of the Calling of an Engineer and the Iron Ring (1925); the link to Quebec Bridge steel is popular legend",
+    ""
+   ],
+   [
+    "Stronger site engineering authority (named rule still to confirm)",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-fmea",
+    "Would have highlighted that lacing bar failure in compression members was a single-point failure mode triggering total structural collapse.",
+    "Detailed Design"
+   ],
+   [
+    "term-isa",
+    "An independent safety auditor would have re-checked baseline dead load assumptions and caught the 20 percent weight disparity.",
+    "Detailed Design"
+   ],
+   [
+    "term-fracas",
+    "Would have treated the progressive bowing of chord A9L as an urgent structural safety defect requiring an immediate halt to erection.",
+    "Operations"
+   ]
+  ],
+  "defl": "Major structural engineering scale increases require re-verifying fundamental calculations from first principles; empirical rules from smaller structures cannot be extrapolated without verification.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "What authority structure must be established on site to ensure that physical warning signs of structural failure can halt work immediately without waiting for off-site approval?",
+  "contested": [
+   "The legal and personal culpability division between Theodore Cooper and Peter Szlapka (chief designing engineer of the Phoenix Bridge Company).",
+   "Whether lower chord A9L bent due to impact during shipping or yielded under excessive compressive dead loads on site."
+  ],
+  "essay": {
+   "q": "Using the Holgate Royal Commission report, examine how professional hubris and absentee management caused the 1907 Quebec Bridge collapse.",
+   "guide": [
+    "Explain the mechanical failure mode of compression members A9L and A9R under buckling loads",
+    "Analyse how span lengthening without dead-weight recalculation created an unmitigated structural hazard",
+    "Detail the ethical and professional legacy in Canada, including the Iron Ring and professional engineering self-regulation"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What fundamental design calculation error was made when the bridge span was lengthened to 1,800 feet?",
+   [
+    "The engineering team failed to recalculate the actual dead load of the structure",
+    "The live load was calculated assuming horse-drawn wagons instead of steam trains",
+    "The aerodynamic wind pressure allowance was entirely omitted from all stress plans",
+    "The thermal expansion coefficient of steel was calculated with the wrong sign"
+   ],
+   "Dead loads were estimated early on and never recalculated when the span was expanded, underestimating the actual bridge dead weight by up to 24 percent.",
+   [
+    "case-quebec-bridge"
+   ]
+  ],
+  [
+   "Cases",
+   "What structural sub-component failed, allowing the lower compression chord members to buckle?",
+   [
+    "Weak and flexible lattice lacing bars holding the chord web plates together",
+    "The solid forged steel eyebars connecting the upper tension trusses",
+    "The cast-iron shoe rollers resting atop the south river masonry pier",
+    "The counterweight anchor bolts embedded in the south concrete abutment"
+   ],
+   "The lacing bars connecting the four vertical web plates were too light, failing to provide the transverse shear resistance needed to prevent buckling.",
+   [
+    "case-quebec-bridge"
+   ]
+  ],
+  [
+   "Cases",
+   "Where was consulting engineer Theodore Cooper located during bridge construction?",
+   [
+    "In his private office in New York City, rarely visiting the bridge site",
+    "On site in Quebec living in the worker camp at the south bridge abutment",
+    "At the steel fabrication rolling mills in Phoenixville, Pennsylvania",
+    "In Ottawa testifying before the Canadian parliamentary transport committee"
+   ],
+   "In poor health, Cooper attempted to direct the world largest bridge project remotely from New York, creating severe communication lags during critical moments.",
+   [
+    "case-quebec-bridge"
+   ]
+  ],
+  [
+   "Cases",
+   "What Canadian engineering tradition was established in 1925 partly inspired by the Quebec disaster?",
+   [
+    "The Ritual of the Calling of an Engineer and the wearing of the Iron Ring",
+    "The National Gold Medal for Infrastructure Safety Assurance",
+    "Mandatory military service for all civil engineering university graduates",
+    "The annual public reading of the Railway Bridges Safety Charter"
+   ],
+   "The Ritual was created in 1925 as a reminder of engineers' duties. The story that early rings were made from the bridge's steel is a legend.",
+   [
+    "case-quebec-bridge"
+   ]
+  ],
+  [
+   "Cases",
+   "What Indigenous community suffered a devastating loss of ironworkers in the collapse?",
+   [
+    "The Mohawk community of Kahnawake",
+    "The Cree Nation of James Bay",
+    "The Haida Nation of British Columbia",
+    "The Mi'kmaq community of Nova Scotia"
+   ],
+   "Thirty-three skilled Mohawk ironworkers from Kahnawake near Montreal died when the bridge fell, devastating the small community.",
+   [
+    "case-quebec-bridge"
+   ]
+  ]
  ]
 }

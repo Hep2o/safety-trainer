@@ -16,37 +16,54 @@
   [
    "1941 to 1943",
    "Early LNG storage tanks are built in Cleveland.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "20 October 1944",
    "A tank fails and liquid gas spills into the area.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Minutes later",
    "Vapour ignites in sewers and streets, destroying homes.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "After",
    "Development of LNG storage in the US slows for many years.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normal-accidents",
-   "A new technology behaved in ways designers had not foreseen."
+   "Tight coupling between the cryogenic storage tank, municipal sewer infrastructure, and dense residential housing turned a material fracture into an uncontainable urban disaster."
+  ],
+  [
+   "theory-rasmussen",
+   "Wartime resource conservation pressured engineers to substitute scarce high-nickel alloys with cheaper, unproven 3.5 percent nickel steel."
   ],
   [
    "theory-swiss-cheese",
-   "Material choice, siting near homes and lack of containment combined."
+   "Brittle alloy selection, absence of secondary dikes, municipal proximity, interconnected sewer network, and unsealed residential basements aligned."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich focuses on unsafe worker behavior, but Cleveland was a pure structural materials and facility siting failure where no individual worker action caused the tank to fracture."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-hazid"
+  "term-hazid",
+  "term-zha"
  ],
  "terms": [
   "term-safety-requirement",
@@ -57,5 +74,245 @@
  "q": [
   "Why is a new technology risky when its material behaviour is not fully understood?",
   "How would containment have changed the severity?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report on the Investigation of the Fire at the Liquefaction, Storage, and Regasification Plant of the East Ohio Gas Co., Cleveland, Ohio, October 20, 1944, M. A. Elliott et al., US Bureau of Mines Report of Investigations 3867, 1946 (",
+    "1946",
+    "https://www.cdc.gov/niosh/mining/",
+    "A"
+   ],
+   [
+    "National Fire Protection Association (NFPA) Quarterly Report on the Cleveland Gas Storage Disaster, Vol. 38, No. 3, 1945 (",
+    "1945",
+    "https://www.nfpa.org/",
+    "B"
+   ],
+   [
+    "Davis, C. R., When Cleveland Burned: The 1944 East Ohio Gas Disaster, Cleveland State University Press, 2005",
+    "2005",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "20 October 1944, first tank rupture at 14:40 local time",
+    "USBM RI 3867",
+    "A"
+   ],
+   [
+    "Location",
+    "East Ohio Gas Company plant, East 61st Street, Cleveland, Ohio, USA",
+    "USBM RI 3867",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "East Ohio Gas Company / Consolidated Natural Gas",
+    "USBM RI 3867",
+    "A"
+   ],
+   [
+    "Hazardous Material",
+    "Liquid Natural Gas (LNG) stored at -160 C (-260 F) in bulk insulated cryogenic tanks",
+    "USBM RI 3867",
+    "A"
+   ],
+   [
+    "Consequences",
+    "130 to 131 killed (USBM report gives 130; city coroner records give 131); 225 injured; 79 homes destroyed; total devastation of 30 residential blocks",
+    "USBM RI 3867",
+    "A"
+   ]
+  ],
+  "tech": "The East Ohio Gas facility stored liquefied natural gas at cryogenic temperatures (-160 C) in three spherical tanks and one newly erected cylindrical tank (Tank 4). Tank 4 was constructed with an inner shell made of 3.5 percent nickel low-alloy carbon steel, insulated by granulated cork. Under cryogenic service, 3.5 percent nickel steel loses its toughness and undergoes severe low-temperature embrittlement. Tank 4 suffered a catastrophic brittle fracture across its lower plates, releasing over one million gallons of cryogenic LNG. The facility lacked secondary containment dikes or bunds capable of holding the volume. Cryogenic liquid flowed into public storm sewers, gutters, and residential basements across the adjacent working-class neighborhood. Rapidly vaporising into flammable natural gas, the mixture ignited within the sewer lines, erupting through manholes in violent fireballs and incinerating residential blocks for miles.",
+  "why": "Wartime metal shortages (World War II) prompted the use of a 3.5 percent nickel low-alloy steel that had never been qualified for service at cryogenic temperatures. Storage tanks were located in dense urban municipal surroundings without secondary retention dikes or impoundment basins. Building and fire safety codes had not anticipated large-scale municipal storage of liquefied natural gas, leaving the facility exempt from hazard containment standards. Vapour monitoring systems and automatic safety shut-off systems were non-existent, allowing escaping liquid to enter public sewer mains unimpeded.",
+  "bow": {
+   "threats": [
+    "Cryogenic low-temperature embrittlement of 3.5 percent nickel steel",
+    "Thermal cyclic fatigue across tank foundation",
+    "Lack of secondary impoundment"
+   ],
+   "prev": [
+    [
+     "High-nickel (9 percent) steel or austenitic stainless steel material selection",
+     "missing"
+    ],
+    [
+     "Pre-commissioning Charpy V-notch cryogenic impact testing",
+     "missing"
+    ],
+    [
+     "Tank foundation continuous thermal monitoring",
+     "failed"
+    ]
+   ],
+   "top": "Brittle fracture of Tank 4 inner shell and mass loss of primary containment",
+   "rec": [
+    [
+     "Full-capacity secondary impoundment bund around cryogenic tanks",
+     "missing"
+    ],
+    [
+     "Sewer trap barriers preventing liquid hydrocarbon ingress",
+     "missing"
+    ],
+    [
+     "Municipal fire department cryogenic foam application",
+     "missing"
+    ]
+   ],
+   "cons": [
+    "130+ fatalities",
+    "225 injuries",
+    "Destruction of 79 homes and 30 city blocks",
+    "Severe setback for commercial LNG industry"
+   ],
+   "hazard": "1.2 million gallons of liquefied natural gas stored at -160 C in a dense urban industrial area"
+  },
+  "finds": [
+   [
+    "Tank 4 failed by low-temperature brittle fracture because 3.5 percent nickel steel had inadequate notch toughness at -160 C",
+    "USBM RI 3867"
+   ],
+   [
+    "The plant lacked adequate secondary containment dikes to impound escaping cryogenic liquid",
+    "USBM RI 3867"
+   ],
+   [
+    "Ingress of cryogenic liquid into city storm and sanitary sewers distributed the flammable hazard throughout the community",
+    "USBM RI 3867"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "NFPA 59A on liquefied natural gas was published much later (first edition 1967), so it is not a direct response to Cleveland",
+    ""
+   ],
+   [
+    "Elimination of low-nickel steels for cryogenic LNG service, mandating 9 percent nickel steel, austenitic stainless steel, or aluminium alloys under ASME Boiler and Pressure Vessel Code Section VIII",
+    ""
+   ],
+   [
+    "Secondary containment and separation distances became standard in later LNG codes such as NFPA 59A",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Would have recognized that storing millions of gallons of cryogenic fuel immediately adjacent to residential streets without dikes created an intolerable community hazard.",
+    "Concept"
+   ],
+   [
+    "term-fmea",
+    "Would have identified low-temperature brittle fracture of 3.5 percent nickel steel under cryogenic service as a catastrophic single-point failure mode.",
+    "Detailed Design"
+   ],
+   [
+    "term-zha",
+    "Would have shown that surface drainage pathways led directly into municipal storm sewers, creating an underground distribution highway for explosive gas.",
+    "Detailed Design"
+   ]
+  ],
+  "defl": "Materials of construction must be qualified for the full range of extreme operating temperatures, and secondary containment must always be provided for bulk volatile chemical storage.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you ensure that material substitution decisions made under resource or wartime pressures do not compromise fundamental physical safety margins?",
+  "contested": [
+   "Whether the initial tank failure initiated in the cylindrical outer shell or at a defective structural support leg connection on Tank 4.",
+   "The dispute over the exact number of fatalities, ranging between 130 and 131 depending on coroner registries."
+  ],
+  "essay": {
+   "q": "Using the US Bureau of Mines Report of Investigations 3867, analyse how cryogenic materials failure and urban facility siting combined in the 1944 Cleveland gas explosion.",
+   "guide": [
+    "Detail the metallurgical mechanism of brittle fracture in 3.5 percent nickel steel at -160 C",
+    "Explain the role of missing secondary containment dikes in facilitating sewer network gas distribution",
+    "Outline the safety standards developed post-disaster, specifically NFPA 59A and cryogenic materials codes"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What metallurgical vulnerability caused Tank 4 to fracture catastrophically in Cleveland?",
+   [
+    "Low-temperature brittle fracture of 3.5 percent nickel steel at -160 C",
+    "High-temperature thermal expansion splitting the exterior aluminium rain cover",
+    "Galvanic corrosion between copper cooling tubes and zinc-plated tank rivets",
+    "Stress corrosion cracking induced by high concentrations of hydrogen sulfide"
+   ],
+   "The 3.5 percent nickel alloy steel lacked adequate impact toughness at cryogenic temperatures, leading to sudden brittle fracture under hydrostatic head.",
+   [
+    "case-cleveland-gas"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the escaping liquefied natural gas spread rapidly throughout the surrounding neighborhood?",
+   [
+    "The facility lacked secondary containment dikes, allowing liquid to pour into city sewers",
+    "An industrial storm surge carried floating fuel across coastal roadways",
+    "High-velocity winds pushed dense unburned gas plumes along street valleys",
+    "An elevated elevated flume line ruptured and sprayed liquid across rooftops"
+   ],
+   "Without retention bunds, cryogenic liquid poured into street gutters and storm sewers, where it vaporized and ignited underground.",
+   [
+    "case-cleveland-gas"
+   ]
+  ],
+  [
+   "Cases",
+   "Why was no large LNG storage built in the US for many years after 1944?",
+   [
+    "The disaster cast doubt on large scale LNG storage near cities",
+    "Natural gas was banned for domestic use",
+    "The steel needed was reserved for nuclear plants",
+    "The plant owner held a patent that blocked rivals"
+   ],
+   "Cleveland was the first commercial LNG plant. Confidence in large LNG storage collapsed, and the industry only revived with later codes such as NFPA 59A (first edition 1967).",
+   [
+    "case-cleveland-gas"
+   ]
+  ],
+  [
+   "Cases",
+   "What steel alloy specification became standard for cryogenic LNG service post-investigation?",
+   [
+    "9 percent nickel steel or austenitic stainless steel",
+    "Standard low-carbon structural mild steel",
+    "High-tensile silicon-manganese spring steel",
+    "Cast iron alloyed with 1 percent chromium"
+   ],
+   "9 percent nickel steel and austenitic stainless steels retain ductile toughness down to cryogenic temperatures without brittle transition.",
+   [
+    "case-cleveland-gas"
+   ]
+  ],
+  [
+   "Cases",
+   "Why was 3.5 percent nickel steel selected for Tank 4 during its construction in 1942?",
+   [
+    "Wartime rationing during World War II made high-nickel alloys and stainless steel unavailable",
+    "Municipal building inspectors explicitly mandated low-alloy steel to prevent galvanic corrosion",
+    "The tank fabricator believed that cryogenic temperatures would strengthen carbon steels",
+    "Liquid natural gas was mistakenly believed to be stored at ambient room temperatures"
+   ],
+   "Wartime production boards restricted stainless steel and high-nickel alloys for military armaments, forcing the company to use low-nickel steel.",
+   [
+    "case-cleveland-gas"
+   ]
+  ]
  ]
 }

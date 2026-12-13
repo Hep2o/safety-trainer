@@ -14,37 +14,55 @@
   [
    "Before 1996",
    "Inertial reference system software from Ariane 4 is reused, including an alignment function not needed after lift-off.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "4 June 1996, about 37 s",
    "A 64 bit floating point value for horizontal velocity overflows when converted to a 16 bit integer, and the software shuts down.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Same moment",
    "The backup inertial unit, running identical software, has already failed the same way.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Seconds later",
    "Diagnostic data is read as flight data, the nozzles swing to full deflection and the launcher self destructs.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
-   "theory-normal-accidents",
-   "A tightly coupled system where one software exception cascaded to total loss in seconds."
+   "theory-stamp",
+   "Software does not fail like physical hardware; it behaves exactly as designed within a flawed system specification that failed to enforce constraints between subsystems."
   ],
   [
-   "theory-stamp",
-   "The controller's process model held assumptions from Ariane 4 that no longer matched reality."
+   "theory-normal-accidents",
+   "The tight coupling between guidance software, high-speed telemetry buses, and hydraulic nozzle actuators made recovery from an erroneous command impossible."
+  ],
+  [
+   "theory-drift",
+   "Successful Ariane 4 flights created an unquestioned belief that flight-proven software components carried zero risk in a new launcher."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich's linear worker-focused model fails completely for software-driven disasters, where every component operated to specification while the integrated architecture suffered systemic invalidity."
   ]
  ],
  "methods": [
   "term-fta",
-  "term-fmea"
+  "term-fmea",
+  "term-stpa",
+  "term-isa"
  ],
  "terms": [
   "term-ccf",
@@ -58,5 +76,244 @@
   "How would a requirements based test with real Ariane 5 trajectory data have changed the outcome?"
  ],
  "sector": "Space",
- "d": "1996-06-04"
+ "d": "1996-06-04",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Ariane 5 Flight 501 Failure: Report by the Inquiry Board, Jacques-Louis Lions, European Space Agency / CNES, 1996 (",
+    "1996",
+    "https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report",
+    "A"
+   ],
+   [
+    "European Space Agency Ministerial Council briefing papers on Ariane 5 recovery, ESA/C(96)R, 1996 (",
+    "1996",
+    "https://www.esa.int/",
+    "B"
+   ],
+   [
+    "Jezequel, J. M., and Meyer, B., Design by Contract: The Lessons of Ariane, IEEE Computer, 1997",
+    "1997",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "4 June 1996, launch at 09:33:59 local time, vehicle breakup at 37 seconds post-lift-off",
+    "Lions Inquiry Board Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Centre Spatial Guyanais (CSG), Kourou, French Guiana",
+    "Lions Inquiry Board Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "European Space Agency (ESA) / Centre National d'Etudes Spatiales (CNES) / Arianespace",
+    "Lions Inquiry Board Report",
+    "A"
+   ],
+   [
+    "Hardware/Software",
+    "Inertial Reference System (SRI - Systeme de Reference Inertielle) flight software running Ada routines",
+    "Lions Inquiry Board Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "0 fatalities; complete destruction of Ariane 5 launcher and four scientific Cluster satellite payloads valued at over $370 million",
+    "Lions Inquiry Board Report",
+    "A"
+   ]
+  ],
+  "tech": "Approximately 36.7 seconds after lift-off, an operand error occurred in the active Inertial Reference System (SRI 2) software during a data conversion. A 64-bit floating point value representing horizontal bias velocity (BH) exceeded the capacity of a 16-bit signed integer, triggering a hardware processor overflow. The software routine containing this conversion was an alignment function reused verbatim from Ariane 4, which had no operational requirement to remain active after lift-off on Ariane 5. The unhandled exception caused the primary SRI processor to shut down and transmit diagnostic bit patterns over the databus. The On-Board Computer (OBC) misinterpreted these diagnostic data strings as flight attitude angles, commanding full hydraulic gimbal deflection of the main Vulcain engine and solid rocket booster nozzles. The launcher veered sharply off trajectory, causing extreme aerodynamic side-slip loads that ripped the boosters and main core apart, prompting automatic pyrotechnic flight termination at 37 seconds.",
+  "why": "Software from the Ariane 4 launcher was reused on Ariane 5 without reassessing underlying trajectory and kinematic assumptions. Ariane 5 had a significantly steeper flight trajectory and higher horizontal velocity profiles, causing parameters to exceed the mathematical bounds permitted by the Ariane 4 code. Seven critical variables were evaluated during software development: four were protected against overflow by software exception handlers, but horizontal bias was left unprotected because designers believed its value could never physically exceed limits. Software testing protocols omitted end-to-end hardware-in-the-loop simulation with realistic Ariane 5 trajectory data. The backup SRI unit ran identical software, ensuring identical common-cause failure within milliseconds.",
+  "bow": {
+   "threats": [
+    "Arithmetic conversion overflow in guidance software",
+    "Software reuse without trajectory parameter verification",
+    "Unhandled runtime processor exception"
+   ],
+   "prev": [
+    [
+     "Software exception handling on all data conversion routines",
+     "missing"
+    ],
+    [
+     "System-level trajectory verification for reused software components",
+     "failed"
+    ],
+    [
+     "Shutting down alignment software after launch commitment",
+     "missing"
+    ]
+   ],
+   "top": "Dual shutdown of inertial reference units and transmission of diagnostic fault codes to guidance bus",
+   "rec": [
+    [
+     "On-board computer plausibility check on anomalous attitude commands",
+     "missing"
+    ],
+    [
+     "Dissimilar software logic in backup inertial unit",
+     "missing"
+    ],
+    [
+     "Autonomous range flight safety destruction command",
+     "held"
+    ]
+   ],
+   "cons": [
+    "Complete loss of launcher and four scientific satellites",
+    "Multi-year programmatic delay",
+    "Severe reputational damage to ESA"
+   ],
+   "hazard": "High-velocity atmospheric ascent of rocket vehicle controlled by autonomous software guidance loops"
+  },
+  "finds": [
+   [
+    "The failure was caused by an operand error during conversion of a 64-bit float to a 16-bit signed integer in the SRI alignment routine",
+    "Lions Inquiry Board Report"
+   ],
+   [
+    "The software function was designed for Ariane 4 and had no operational purpose after lift-off on Ariane 5",
+    "Lions Inquiry Board Report"
+   ],
+   [
+    "Both the primary and backup SRI units shut down because they ran identical software that encountered the identical arithmetic fault",
+    "Lions Inquiry Board Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "The Inquiry Board (Lions report) recommended testing the whole system with real equipment and reviewing all flight software (named rule still to confirm)",
+    ""
+   ],
+   [
+    "Reused software to be checked against the new vehicle flight profile (Inquiry Board recommendation)",
+    ""
+   ],
+   [
+    "Software exceptions not to shut down critical equipment without need (Inquiry Board recommendation)",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-fmea",
+    "Software FMEA would have evaluated the effects of data overflow on horizontal bias conversion and required an exception handler.",
+    "Detailed Design"
+   ],
+   [
+    "term-stpa",
+    "Would have identified unsafe control actions where the on-board computer interprets raw diagnostic error codes as valid guidance commands.",
+    "Detailed Design"
+   ],
+   [
+    "term-isa",
+    "An independent safety auditor would have required proof of closed-loop integrated test results under simulated maximum aerodynamic flight trajectories.",
+    "Commissioning"
+   ]
+  ],
+  "defl": "Flight software must never be reused without re-verifying every environmental, mathematical, and kinematic assumption in the context of the new physical vehicle.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you convince software teams that flight-proven legacy code can become a catastrophic failure mode when transferred into a new engineering context?",
+  "contested": [
+   "Whether the decision to leave the alignment function running for 40 seconds post-lift-off was intended to aid rapid countdown recycling or was an unnecessary legacy holdover.",
+   "The degree to which processor performance limitations in the original 1980s computer hardware constrained the addition of universal software exception handlers."
+  ],
+  "essay": {
+   "q": "Using the Lions Inquiry Board report, examine why software redundancy failed to prevent the destruction of Ariane 5 Flight 501.",
+   "guide": [
+    "Detail the mathematical mechanism of the 64-bit to 16-bit operand conversion error",
+    "Explain why hardware redundancy (SRI 1 and SRI 2) failed to provide fault tolerance against software design errors",
+    "Analyse the recommendations of the Inquiry Board regarding software qualification and system simulation"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What specific mathematical software error caused the inertial guidance computers to fail?",
+   [
+    "An operand overflow converting a 64-bit float to a 16-bit signed integer",
+    "A division-by-zero error during real-time aerodynamic mach calculation",
+    "An infinite recursion loop exhausting the central flight controller stack",
+    "A roundoff precision loss in the guidance trigonometric matrix routines"
+   ],
+   "High horizontal velocity generated a 64-bit floating point value that exceeded the maximum value of a 16-bit signed integer, triggering an unhandled exception.",
+   [
+    "case-ariane-5"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the backup Inertial Reference System (SRI 2) fail to save the vehicle?",
+   [
+    "It ran identical software that experienced the identical arithmetic exception",
+    "Its electrical power inverter was severed by stage separation shockwaves",
+    "Ground controllers transmitted a manual override command that froze the unit",
+    "Mechanical vibration dislodged its optical laser gyro mounting assemblies"
+   ],
+   "Both units ran the same software on identical hardware, so common-cause failure caused both units to crash almost simultaneously.",
+   [
+    "case-ariane-5"
+   ]
+  ],
+  [
+   "Cases",
+   "What was the purpose of the software routine that failed during flight?",
+   [
+    "An alignment function from Ariane 4 with no operational need after lift-off",
+    "An active flight termination system monitoring trajectory deviation bounds",
+    "An automated fuel consumption calculation optimizing payload insertion",
+    "A real-time radio telemetry compression algorithm for ground stations"
+   ],
+   "The code was an alignment routine designed to run before launch, left running for 40 seconds post-lift-off solely for operational convenience on Ariane 4.",
+   [
+    "case-ariane-5"
+   ]
+  ],
+  [
+   "Cases",
+   "How did the main On-Board Computer respond to the inertial reference unit shutdown?",
+   [
+    "It interpreted diagnostic bit strings as attitude angles and deflected engine nozzles fully",
+    "It commanded an immediate controlled shutdown of the main Vulcain rocket motor",
+    "It switched autonomously to aerodynamic dead-reckoning trajectory control",
+    "It locked all control surfaces in neutral and transmitted an emergency alarm"
+   ],
+   "The OBC misread error diagnostic codes as flight telemetry, commanding hard-over nozzle gimbal deflections that broke the launcher apart.",
+   [
+    "case-ariane-5"
+   ]
+  ],
+  [
+   "Cases",
+   "What major simulation reform was mandated across European space projects post-accident?",
+   [
+    "Complete end-to-end hardware-in-the-loop testing with actual flight software",
+    "Prohibition of all high-level programming languages in flight control units",
+    "Total replacement of automated guidance with manual ground control links",
+    "Banning the reuse of any structural or mechanical components across rockets"
+   ],
+   "The Lions Board recommended rigorous closed-loop hardware-in-the-loop testing injecting complete mission trajectory dynamics into actual flight electronics.",
+   [
+    "case-ariane-5"
+   ]
+  ]
+ ]
 }

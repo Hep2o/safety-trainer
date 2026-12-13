@@ -16,32 +16,48 @@
   [
    "6 December 1917, morning",
    "Mont-Blanc and Imo collide in the Narrows of Halifax harbour.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "About 20 minutes later",
    "The burning ship drifts towards the shore as onlookers gather.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "09:04",
    "The cargo explodes, devastating the north end of the city.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
-   "theory-swiss-cheese",
-   "Traffic control, signalling of dangerous cargo and public warning all failed."
+   "theory-normal-accidents",
+   "The tight coupling between munitions shipping, tight geography, and waterfront communities made complex navigation interactions fatal."
   ],
   [
    "theory-rasmussen",
-   "Wartime pressure moved explosive cargo through a crowded port."
+   "Wartime logistics pressure to clear transatlantic supply convoys eroded safe navigation speeds and channel separation margins."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Anti-submarine secrecy, lack of red hazard flags, narrow channel passage, deck fuel stowage, and misread whistle signals aligned."
+  ],
+  [
+   "theory-turner",
+   "The disaster exhibited a classic incubation period where administrative secrecy rules suppressed hazard awareness, meaning the public treated a fatal explosion threat as an entertaining visual spectacle."
   ]
  ],
  "methods": [
   "term-eta",
-  "term-hazid"
+  "term-hazid",
+  "term-zha",
+  "term-sms"
  ],
  "terms": [
   "term-hazard",
@@ -52,5 +68,245 @@
  "q": [
   "Why did the lack of warning to the public raise the death toll?",
   "How should dangerous cargo be separated from busy traffic?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Wreck Commissioner Court Inquiry into the Collision between SS Mont-Blanc and SS Imo, Dominion of Canada, 1918 (archived at Library and Archives Canada:",
+    "1918",
+    "https://www.bac-lac.gc.ca/",
+    "A"
+   ],
+   [
+    "Maritime Museum of the Atlantic / Government of Nova Scotia official historical records on the 1917 Halifax Explosion (",
+    "1917",
+    "https://maritimemuseum.novascotia.ca/what-see-do/halifax-explosion",
+    "B"
+   ],
+   [
+    "Mac Donald, L., Curse of the Narrows: The Halifax Explosion 1917, Walker and Company, 2005",
+    "2005",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "6 December 1917, collision at 08:45, detonation at 09:04:35 local time",
+    "Wreck Commissioner Report",
+    "A"
+   ],
+   [
+    "Location",
+    "The Narrows, Halifax Harbour, Nova Scotia, Canada",
+    "Wreck Commissioner Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Compagnie Generale Transatlantique (SS Mont-Blanc); Southern Pacific Whaling Company (SS Imo); Canadian Department of Marine and Fisheries / Royal Canadian Navy",
+    "Wreck Commissioner Report",
+    "A"
+   ],
+   [
+    "Cargo Involved",
+    "Approximately 2,925 metric tonnes of explosives and flammables: picric acid, TNT, guncotton, and deck-stowed drums of benzol",
+    "Maritime Museum records",
+    "B"
+   ],
+   [
+    "Consequences",
+    "About 1,782 killed is the long standing figure; later research puts it near 1,950 to 2,000; around 9,000 injured, many by flying window glass; the Richmond district destroyed",
+    "Maritime Museum records",
+    "B"
+   ]
+  ],
+  "tech": "In the constricted Narrows channel of Halifax Harbour, the outbound Norwegian relief ship SS Imo collided with the inbound French munitions ship SS Mont-Blanc at low speed. The collision crushed cargo drums of highly volatile liquid benzol stowed on Mont-Blanc's weather deck. As Imo backed away, metal-on-metal grinding generated frictional sparks that ignited the escaping benzol. The crew abandoned ship immediately. Mont-Blanc drifted towards Pier 6 while the deck fire burned intensely for 19 minutes, heating bulk holds filled with dry and wet picric acid, TNT, and guncotton. The fire transitioned into a massive high-order detonation that obliterated the ship, produced an atmospheric shockwave traveling at over 1,000 meters per second, generated an 18-meter tsunami, and flattened 1.6 square kilometers of urban Halifax.",
+  "why": "Heavy wartime naval congestion in Halifax Harbour operated without unified vessel traffic management. Navigational misunderstandings and conflicting whistle signals in the narrow channel led both ships into conflicting trajectories. Wartime secrecy protocols prohibited Mont-Blanc from flying the standard red explosives flag, blinding other harbor vessels to the danger. Highly volatile flammable benzol was stowed on open decks directly above bulk high explosives. Civil defense authorities had no mechanism to alert citizens, leaving crowds of civilians watching the burning vessel from waterfront windows when it detonated.",
+  "bow": {
+   "threats": [
+    "Ship collision in restricted channel",
+    "Deck cargo friction and spark ignition",
+    "Fire spreading to main explosive holds"
+   ],
+   "prev": [
+    [
+     "Standard port navigation collision regulations",
+     "failed"
+    ],
+    [
+     "Danger flag and explosive hazard communication",
+     "missing"
+    ],
+    [
+     "Segregation of flammable liquid deck cargo from bulk explosives",
+     "failed"
+    ]
+   ],
+   "top": "Uncontrolled fire on munitions ship and mass detonation in harbor",
+   "rec": [
+    [
+     "Harbor firefighting tug deluge cooling",
+     "overwhelmed"
+    ],
+    [
+     "Ship scuttling or hold flooding valves",
+     "failed"
+    ],
+    [
+     "Citywide evacuation warning and blast shelter alert",
+     "missing"
+    ]
+   ],
+   "cons": [
+    "1,780+ fatalities",
+    "9,000 injuries",
+    "Widespread blindness",
+    "Total destruction of North End Halifax"
+   ],
+   "hazard": "2,925 tonnes of military high explosives and flammable fuels in an urban commercial waterway"
+  },
+  "finds": [
+   [
+    "SS Imo was navigating on the wrong side of the channel at an unsafe speed",
+    "Wreck Commissioner Report"
+   ],
+   [
+    "Stowing drums of flammable benzol on the weather deck directly exposed explosive holds to fire",
+    "Wreck Commissioner Report"
+   ],
+   [
+    "Halifax Harbour lacked coordinated traffic control and danger signaling for munitions ships",
+    "Wreck Commissioner Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Harbour traffic control for ships carrying explosives was tightened (named rule still to confirm)",
+    ""
+   ],
+   [
+    "Rules on stowing flammable liquids with explosive cargo were tightened (named rule still to confirm)",
+    ""
+   ],
+   [
+    "The disaster prompted the foundation of the Canadian National Institute for the Blind (CNIB) in 1918 to support hundreds blinded by flying glass",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Would have highlighted that carrying volatile benzol drums on top of high explosive cargo holds created an intolerable fire path.",
+    "Operations"
+   ],
+   [
+    "term-zha",
+    "Would have shown that bringing thousands of tonnes of explosives through a 400-meter-wide channel adjacent to downtown residential zones placed the entire city within blast overpressure contours.",
+    "Operations"
+   ],
+   [
+    "term-sms",
+    "Would have integrated port authorities, naval commanders, and civilian pilotage into a single unified traffic control body.",
+    "Operations"
+   ]
+  ],
+  "defl": "Suppressing public hazard warnings for security purposes can turn an industrial fire into a catastrophic mass-casualty event by preventing evacuation.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you balance operational secrecy requirements against the critical safety requirement to warn the public of catastrophic risks?",
+  "contested": [
+   "Legal liability for navigation fault: The Wreck Commissioner placed sole blame on Mont-Blanc's crew, but the Supreme Court of Canada and the Judicial Committee of the Privy Council later found both vessels equally at fault.",
+   "Total fatalities: Official memorial records count approximately 1,782 identified individuals, while comprehensive historical estimates reach between 1,900 and 1,963."
+  ],
+  "essay": {
+   "q": "Analyse how the Halifax explosion illustrates the collision between military wartime operational pressures and civil port safety.",
+   "guide": [
+    "Identify the types and quantities of munitions loaded on SS Mont-Blanc",
+    "Explain the navigational breakdown and failure of port governance in The Narrows",
+    "Evaluate how Turner's incubation period applies to the public response to the burning ship"
+   ]
+  },
+  "cx": [
+   "theory-turner"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What fuel stored on the deck of SS Mont-Blanc caught fire immediately following the collision?",
+   [
+    "Drums of liquid benzol",
+    "Casks of unrefined whale oil",
+    "Tanks of compressed acetylene gas",
+    "Crates of raw phosphorus canisters"
+   ],
+   "Hundreds of drums of volatile liquid benzol were lashed to the deck, and crushed drums ignited from friction sparks.",
+   [
+    "case-halifax"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did SS Mont-Blanc refrain from flying the standard red gunpowder flag upon entering harbor?",
+   [
+    "To avoid signaling its identity to lurking enemy submarines outside the harbor",
+    "Because port customs regulations applied only to commercial coal freighters",
+    "The crew had misplaced all warning banners during the transatlantic crossing",
+    "The vessel was operating under neutral Norwegian maritime registry rules"
+   ],
+   "Admiralty wartime instructions discouraged munitions carriers from displaying danger flags to avoid submarine targeting.",
+   [
+    "case-halifax"
+   ]
+  ],
+  [
+   "Cases",
+   "What was the ultimate legal ruling by the Privy Council regarding navigation blame for the collision?",
+   [
+    "Both SS Mont-Blanc and SS Imo were held equally at fault",
+    "The pilot of SS Mont-Blanc was found exclusively liable for all damages",
+    "Full legal and financial responsibility was assigned entirely to the Canadian government",
+    "The master of SS Imo was completely exonerated of all navigation errors"
+   ],
+   "On appeal, the Judicial Committee of the Privy Council overturned the initial inquiry and ruled that both ships shared equal fault.",
+   [
+    "case-halifax"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the explosion cause an unusually high number of permanent eye injuries?",
+   [
+    "Hundreds of civilians were watching the burning ship through glass windows when the blast struck",
+    "Leaking picric acid smoke clouds formed corrosive sulfuric acid mists",
+    "Responders did not wear tinted safety goggles during the post-disaster blizzard",
+    "Ultraviolet radiation from the initial fireball flashed across the waterfront"
+   ],
+   "Unaware of the detonation risk, residents gathered at windows to watch the fire, resulting in massive eye injuries from imploding glass.",
+   [
+    "case-halifax"
+   ]
+  ],
+  [
+   "Cases",
+   "What prominent health organization was founded in Canada as a direct consequence of the disaster?",
+   [
+    "The Canadian National Institute for the Blind",
+    "The Canadian Red Cross Disaster Relief Corps",
+    "The Royal Canadian Emergency Trauma Association",
+    "The Dominion Occupational Safety Council"
+   ],
+   "The Canadian National Institute for the Blind (CNIB) was established in 1918 to support the large population blinded by the explosion.",
+   [
+    "case-halifax"
+   ]
+  ]
  ]
 }

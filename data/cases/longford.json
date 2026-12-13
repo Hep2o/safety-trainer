@@ -16,41 +16,55 @@
   [
    "Before 1998",
    "Engineers are relocated to head office. Process upsets become common.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "25 September 1998",
    "A pump trip makes a heat exchanger very cold.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Hours later",
    "Warm oil is reintroduced, the vessel fractures and gas ignites.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "2000",
    "Andrew Hopkins publishes Lessons from Longford.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normalisation",
-   "Frequent alarms and upsets had become normal for operators."
+   "Ice formation on the exterior of heat exchangers during process trips had become a common sight, normalized as a harmless curiosity rather than a critical brittle fracture warning."
   ],
   [
-   "theory-hro",
-   "Removing engineers from site cut off deference to expertise."
+   "theory-swiss-cheese",
+   "Physical isolation of engineers, absent operating manuals, missing low-temperature alarms, and flawed maintenance handovers aligned."
   ],
   [
-   "theory-rasmussen",
-   "Cost cutting moved the organisation towards the boundary."
+   "theory-normal-accidents",
+   "Tight interactive coupling between Gas Plant 1, Gas Plant 2, and the crude oil stabilization trains transformed an ordinary pump trip into a multi-plant disaster."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich's theory blamed the last operator who opened the lean oil valve, but the Royal Commission proved that management failure to train staff and provide operating procedures caused the error."
   ]
  ],
  "methods": [
   "term-hazop",
-  "term-fmea"
+  "term-fmea",
+  "term-sms",
+  "term-task-analysis"
  ],
  "terms": [
   "term-sms",
@@ -61,5 +75,245 @@
  "q": [
   "Why did moving engineers off site matter?",
   "Why might strong injury statistics hide a major hazard?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report of the Longford Royal Commission: The Esso Longford Gas Plant Accident, Sir Daryl Dawson, Parliament of Victoria, 1999 (",
+    "1999",
+    "https://www.parliament.vic.gov.au/",
+    "A"
+   ],
+   [
+    "Victorian WorkCover Authority / WorkSafe Victoria prosecution summary of Esso Australia Ltd under the Occupational Health and Safety Act 1985, 2001 (",
+    "2001",
+    "https://www.worksafe.vic.gov.au/",
+    "B"
+   ],
+   [
+    "Hopkins, A., Lessons from Longford: The Esso Gas Plant Explosion, CCH Australia, 2000",
+    "2000",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "25 September 1998, fracture at 12:26 local time",
+    "Dawson Royal Commission Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Gas Plant 1, Esso Longford facility, Gippsland, Victoria, Australia",
+    "Dawson Royal Commission Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Esso Australia Ltd / BHP Petroleum joint venture",
+    "Dawson Royal Commission Report",
+    "A"
+   ],
+   [
+    "Equipment Involved",
+    "Heat exchanger GP905 (lean oil reboiler) and absorber column in Gas Plant 1",
+    "Dawson Royal Commission Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "2 workers killed (Peter Wilson and John Lowery); 8 workers injured; total cutoff of natural gas supplies to the State of Victoria for two weeks, affecting 1.4 million households and industry",
+    "Dawson Royal Commission Report",
+    "A"
+   ]
+  ],
+  "tech": "An operational upset in the crude stabilization unit caused high liquid levels in absorber columns, tripping lean oil circulation pumps in Gas Plant 1. Lean oil was the warm absorption medium that supplied heat to shell-and-tube heat exchanger GP905. When the warm flow ceased, continuous evaporation of cold hydrocarbon liquids (condensates) continued within GP905, dropping temperatures to approximately -48 C, far below the steel design limit of zero degrees Celsius. The carbon steel shell became glass-brittle, operating well below its ductile-to-brittle transition temperature. Operators, unaware of the low-temperature embrittlement phenomenon, attempted to restore the plant by reintroducing warm lean oil at 60 C. The sudden thermal shock induced catastrophic brittle fracture across the shell of GP905. Approximately 10 tonnes of pressurized hydrocarbon gas escaped instantly, igniting seconds later in a massive vapour cloud explosion and fire that burned for two days.",
+  "why": "Esso management had restructured engineering staffing several years prior to the accident, relocating professional plant engineers from the operating site at Longford to corporate headquarters in Melbourne. This isolated plant operators from day-to-day chemical engineering expertise. Formal training programs for operators had lapsed, and written operating procedures contained no guidance on the hazards of low-temperature brittle fracture or cold-temperature excursion limits. Operating personnel had come to rely on informal customs and oral instructions during upsets. Safety management audits focused on occupational safety metrics (lost-time injuries) while ignoring systemic process safety risks, equipment integrity, and operating envelope limits.",
+  "bow": {
+   "threats": [
+    "Interruption of warm lean oil circulation",
+    "Uncontrolled autorefrigeration of stagnant condensate",
+    "Reintroduction of hot liquid into chilled equipment"
+   ],
+   "prev": [
+    [
+     "Automated low-temperature pump trip and shut-off interlocks",
+     "missing"
+    ],
+    [
+     "Control room low-temperature alarming on GP905",
+     "missing"
+    ],
+    [
+     "Documented operating procedure for cold metal recovery",
+     "missing"
+    ]
+   ],
+   "top": "Catastrophic brittle fracture of heat exchanger GP905 shell",
+   "rec": [
+    [
+     "Emergency shutdown isolation valves (ESD)",
+     "failed"
+    ],
+    [
+     "Plant fire deluge water cooling systems",
+     "overwhelmed"
+    ],
+    [
+     "On-site operator emergency escape and muster",
+     "held"
+    ]
+   ],
+   "cons": [
+    "2 fatalities",
+    "8 injuries",
+    "Total destruction of Gas Plant 1",
+    "State-wide shutdown of Victoria domestic and commercial gas supply"
+   ],
+   "hazard": "High-inventory volatile liquid and gaseous hydrocarbons under high pressure"
+  },
+  "finds": [
+   [
+    "Heat exchanger GP905 fractured because steel was chilled to -48 C and suffered thermal shock when warm oil was introduced",
+    "Dawson Royal Commission Report"
+   ],
+   [
+    "Operating personnel were completely untrained regarding the ductile-to-brittle transition temperature of plant equipment",
+    "Dawson Royal Commission Report"
+   ],
+   [
+    "Relocating engineers to Melbourne severed technical support and blinded management to operating deviations",
+    "Dawson Royal Commission Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Enactment of the Victorian Occupational Health and Safety (Major Hazard Facilities) Regulations 2000, mandating formal safety cases for major hazard sites",
+    ""
+   ],
+   [
+    "AS 2885 is a pipeline standard and is not a direct result of Longford (named rule still to confirm)",
+    ""
+   ],
+   [
+    "Legal prosecution of Esso Australia Ltd, resulting in a record criminal fine of $2 million under the Occupational Health and Safety Act 1985",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazop",
+    "Would have analysed the deviation Less Temperature on heat exchangers and identified the autorefrigeration potential during pump trips.",
+    "Detailed Design"
+   ],
+   [
+    "term-sms",
+    "Would have audited the process safety implications of moving engineering staff off-site to Melbourne before approving the organizational restructuring.",
+    "Operations"
+   ],
+   [
+    "term-task-analysis",
+    "Would have established step-by-step procedures for safely reheating cold vessels without imposing thermal shock loads.",
+    "Operations"
+   ]
+  ],
+  "defl": "Engineering technical expertise must remain directly connected to daily operating plants; organizational changes that separate engineers from operators create fatal knowledge blind spots.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you ensure that corporate restructuring does not inadvertently strip critical process safety knowledge from the operating plant floor?",
+  "contested": [
+   "Esso attempts during the Royal Commission to place sole legal blame on the individual console operator for opening the valve, which the Commissioner firmly rejected.",
+   "The extent to which corporate parent Exxon cost-cutting initiatives directly drove the reduction of maintenance and training budgets at Longford."
+  ],
+  "essay": {
+   "q": "Using the Dawson Royal Commission report, analyse how the physical phenomenon of brittle fracture and the organizational relocation of engineers caused the Longford gas plant explosion.",
+   "guide": [
+    "Explain the thermodynamics of autorefrigeration and the ductile-to-brittle transition temperature in carbon steel",
+    "Analyse the organizational consequences of moving engineering support from Longford to Melbourne",
+    "Detail the major hazard facility safety case regime enacted in Victoria post-disaster"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What physical metallurgical failure mechanism ruptured heat exchanger GP905?",
+   [
+    "Brittle fracture of the carbon steel shell chilled below its transition temperature",
+    "High-temperature creep rupture along an uninsulated longitudinal seam",
+    "Stress corrosion cracking caused by wet hydrogen sulfide sour gas",
+    "Mechanical fatigue induced by resonant acoustic vibrations from compressors"
+   ],
+   "Unheated hydrocarbons chilled the vessel to -48 C, making the carbon steel brittle; when warm oil was pumped in, thermal stress caused instantaneous brittle fracture.",
+   [
+    "case-longford"
+   ]
+  ],
+  [
+   "Cases",
+   "What organizational change implemented by Esso contributed heavily to operator knowledge gaps?",
+   [
+    "Relocating plant engineering personnel from Longford to Melbourne headquarters",
+    "Replacing all control room computer screens with manual pneumatic dials",
+    "Outsourcing primary plant maintenance to overseas maritime contractors",
+    "Mandating eight-hour shifts be replaced with continuous twenty-four-hour rotations"
+   ],
+   "Relocating engineers to Melbourne isolated operators from technical engineering advice, leaving them without guidance during complex upsets.",
+   [
+    "case-longford"
+   ]
+  ],
+  [
+   "Cases",
+   "What visible physical sign on heat exchanger GP905 was normalized by workers prior to the explosion?",
+   [
+    "Heavy ice and frost condensing across the external steel vessel shell",
+    "Deep black oil leaking through the upper tube-sheet packing glands",
+    "Violent mechanical rocking of the concrete foundational plinths",
+    "Glowing red metal surfaces radiating from internal runaway reactions"
+   ],
+   "Workers saw heavy ice forming on the exchanger shell but regarded it as normal during upsets rather than a danger sign of severe autorefrigeration.",
+   [
+    "case-longford"
+   ]
+  ],
+  [
+   "Cases",
+   "What regulatory framework was introduced in Victoria as a direct outcome of the Royal Commission?",
+   [
+    "Occupational Health and Safety (Major Hazard Facilities) Regulations 2000",
+    "Environmental Protection and Biodiversity Conservation Act 1999",
+    "Dangerous Substances Storage and Handling Standard 2001",
+    "Public Utilities Emergency Gas Supply Mandate 1998"
+   ],
+   "Victoria introduced the Major Hazard Facilities safety case regime in 2000, requiring operators of high-hazard plants to prove their safety management systems.",
+   [
+    "case-longford"
+   ]
+  ],
+  [
+   "Cases",
+   "Why were safety management audits at Longford unable to detect the impending disaster?",
+   [
+    "Audits focused on occupational personal injuries rather than major process safety risks",
+    "External inspectors were denied physical entry to the plant by company security",
+    "The audits were completed entirely in foreign languages without translation",
+    "The facility had been officially declassified as a hazardous chemical installation"
+   ],
+   "Hopkins demonstrated that Esso safety audits concentrated on slips, trips, and lost-time injuries, giving management a false sense of safety while process risks grew.",
+   [
+    "case-longford"
+   ]
+  ]
  ]
 }

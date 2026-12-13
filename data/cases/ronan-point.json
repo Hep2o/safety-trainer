@@ -16,37 +16,55 @@
   [
    "1968",
    "Ronan Point opens, built using a large panel system.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "16 May 1968",
    "A gas explosion removes a wall panel on the 18th floor.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Seconds later",
    "The floors above and below collapse down one corner.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "After",
    "Building regulations require resistance to disproportionate collapse.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normal-accidents",
-   "Tightly coupled panels let one local failure spread through the structure."
+   "Tight physical and structural coupling between precast wall panels and floor slabs meant the localized loss of one panel cascaded inevitably through the entire structural system."
   ],
   [
-   "theory-drift",
-   "Fast construction methods outpaced understanding of their weaknesses."
+   "theory-rasmussen",
+   "Post-war political pressure to construct high-volume municipal housing rapidly pushed construction technologies past verified structural boundaries."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Defective brass gas nut, lack of joint tie-steels, absent building codes for progressive collapse, and scaling low-rise systems to 22 storeys aligned."
+  ],
+  [
+   "theory-heinrich",
+   "Blaming the tenant for lighting a match misrepresents the disaster; lighting a match is an ordinary domestic action that should never bring down a 22-storey tower."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-fta"
+  "term-fta",
+  "term-pha",
+  "term-zha"
  ],
  "terms": [
   "term-spf",
@@ -57,5 +75,245 @@
  "q": [
   "What is disproportionate collapse, and why is it a design requirement?",
   "Why does a structure need an alternative load path?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report of the Inquiry into the Collapse of Flats at Ronan Point, Canning Town, Hugh Griffiths QC, Ministry of Housing and Local Government, HMSO, 1968 (",
+    "1968",
+    "https://www.gov.uk/",
+    "A"
+   ],
+   [
+    "Ministry of Housing and Local Government Circular 62/68: Flats constructed in large panel systems, 1968 (",
+    "1968",
+    "https://www.nationalarchives.gov.uk/",
+    "B"
+   ],
+   [
+    "Wearne, P., Collapse: When Buildings Fall Down, Channel 4 Books, 1999",
+    "1999",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "16 May 1968, explosion at 05:45 local time",
+    "Griffiths Inquiry Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Ronan Point, Clever Road, Canning Town, London Borough of Newham, UK",
+    "Griffiths Inquiry Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "London Borough of Newham / Taylor Woodrow-Anglian Ltd",
+    "Griffiths Inquiry Report",
+    "A"
+   ],
+   [
+    "Construction System",
+    "22-storey industrialized prefabricated large-panel system (Larsen-Nielsen system)",
+    "Griffiths Inquiry Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "4 killed; 17 injured; progressive structural collapse of entire southeast corner of the tower block across all 22 floors",
+    "Griffiths Inquiry Report",
+    "A"
+   ]
+  ],
+  "tech": "In Flat 90 on the 18th floor, a tenant lit a match to boil water for tea. A substandard, substandard brass nut on the flexible connection to a gas cooker had failed, leaking town gas that filled the kitchen. The modest domestic gas-air explosion developed an internal overpressure of only 3 to 12 pounds per square inch (psi). Because the Larsen-Nielsen large-panel system utilized unreinforced dry-pack mortar joints without mechanical tie-rods or continuity steel, the low-pressure blast blew out the precast reinforced concrete external flank wall panel. Stripped of vertical load-bearing support, the floors and walls of floors 19 to 22 above collapsed downward. The dynamic impact load of the falling upper floor slabs overloaded the lower floors in succession, triggering an unarrested, progressive disproportionate collapse of the entire southeast corner down to ground level like a house of cards.",
+  "why": "Industrialized large-panel construction systems developed in Scandinavia for low-rise blocks were scaled up to high-rise 22-storey towers in the UK without evaluating progressive collapse risks. British building codes lacked standards for structural robustness, alternative load paths, or explosive overpressures in residential buildings. Construction quality was deficient: joints between panels were filled with dry mortar, cardboard trash, and newspaper rather than solid structural grout. The architectural design possessed zero structural redundancy, meaning the loss of a single perimeter wall panel guaranteed total progressive failure of the overlying and underlying building bays.",
+  "bow": {
+   "threats": [
+    "Domestic town-gas leak in high-rise flat",
+    "Overpressure blast blowing out load-bearing wall panel",
+    "Inadequate joint reinforcement"
+   ],
+   "prev": [
+    [
+     "Gas appliance connection standards and leak tightness",
+     "failed"
+    ],
+    [
+     "Mechanical interlocked ventilation in gas kitchens",
+     "missing"
+    ],
+    [
+     "Ban on piped gas supplies in non-robust tower blocks",
+     "missing"
+    ]
+   ],
+   "top": "Blowout of 18th-floor load-bearing flank wall panel",
+   "rec": [
+    [
+     "Structural continuity ties providing alternative cantilever load paths",
+     "missing"
+    ],
+    [
+     "Impact-absorbing floor slab joint design",
+     "missing"
+    ],
+    [
+     "Emergency occupant evacuation",
+     "weak"
+    ]
+   ],
+   "cons": [
+    "4 fatalities",
+    "17 injuries",
+    "Complete progressive collapse of entire building corner",
+    "National crisis in public high-rise housing"
+   ],
+   "hazard": "22-storey residential tower constructed of precast concrete panels under continuous gravity loading"
+  },
+  "finds": [
+   [
+    "The primary explosion produced modest pressure (3 to 12 psi) that blew out an external load-bearing flank panel",
+    "Griffiths Inquiry Report"
+   ],
+   [
+    "The building lacked structural redundancy, structural ties, and alternative load paths",
+    "Griffiths Inquiry Report"
+   ],
+   [
+    "Quality of assembly at joints was poor, with mortar joints substituted by site debris",
+    "Griffiths Inquiry Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Enactment of the Building (Fifth Amendment) Regulations 1970, introducing mandatory structural robustness and progressive collapse prevention rules for buildings five storeys or higher",
+    ""
+   ],
+   [
+    "Key structural elements to resist a pressure of 34 kN/m2 (5 lbf/in2), with ties and alternative load paths, later carried into BS 8110 and Approved Document A",
+    ""
+   ],
+   [
+    "Complete disconnection of piped domestic gas supplies from hundreds of unstrengthened large-panel system tower blocks across the United Kingdom",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-fmea",
+    "Would have identified that removing a single load-bearing wall panel had the failure effect of catastrophic progressive tower collapse.",
+    "Detailed Design"
+   ],
+   [
+    "term-pha",
+    "Would have highlighted that scaling low-rise system-built housing to 22 storeys in an urban environment with piped gas posed intolerable disproportionate risks.",
+    "Concept"
+   ],
+   [
+    "term-zha",
+    "Would have revealed that precast panels lacked structural continuity ties across floor junctions, creating common-mode structural collapse zones.",
+    "Detailed Design"
+   ]
+  ],
+  "defl": "Structural systems must possess inherent redundancy and alternative load paths so that the localized loss of a single structural element cannot trigger progressive disproportionate collapse.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you design high-rise structures to ensure that a localized abnormal load cannot trigger progressive, disproportionate system-wide collapse?",
+  "contested": [
+   "The degree to which wind loading alone would have compromised the structural stability of Ronan Point over its design life in the absence of a gas explosion.",
+   "Disputes between local authorities and system builders regarding whether poor site construction workmanship or systemic architectural design defects were primarily culpable."
+  ],
+  "essay": {
+   "q": "Using the Griffiths Inquiry report, analyse how the lack of structural continuity ties caused progressive collapse at Ronan Point and reshaped building regulations.",
+   "guide": [
+    "Detail the mechanical joint details of the Larsen-Nielsen large-panel precast concrete system",
+    "Explain the progressive collapse sequence triggered by the blowout of the 18th-floor flank panel",
+    "Outline the statutory structural reforms enacted under the Building (Fifth Amendment) Regulations 1970"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What prefabricated construction methodology was utilized to build Ronan Point?",
+   [
+    "The Larsen-Nielsen large-panel precast concrete system",
+    "Monolithic reinforced concrete slip-form core casting",
+    "Riveted structural steel moment-frame skeleton construction",
+    "Load-bearing modular brick masonry with timber floor cassettes"
+   ],
+   "Ronan Point was constructed using the Danish Larsen-Nielsen system, which assembled factory-cast concrete wall and floor panels with slot-together joints.",
+   [
+    "case-ronan-point"
+   ]
+  ],
+  [
+   "Cases",
+   "What domestic trigger initiated the panel blowout in Flat 90?",
+   [
+    "A resident striking a match to light a gas cooker after gas leaked from a broken nut",
+    "Rupture of a high-pressure commercial steam heating main in the vertical chase",
+    "An electrical short circuit in an elevator motor throwing sparks into fuel oil",
+    "Deflagration of unauthorized industrial fireworks stored in the living room"
+   ],
+   "A tenant struck a match to light her stove; escaping town gas from a defective brass connection nut ignited, producing a minor room blast.",
+   [
+    "case-ronan-point"
+   ]
+  ],
+  [
+   "Cases",
+   "What structural deficiency permitted the failure of one panel to destroy an entire corner?",
+   [
+    "Complete absence of structural continuity ties providing alternative load paths",
+    "Massive thermal expansion joints that had corroded solid under acid rain",
+    "The use of hollow ceramic tiles as foundation bearing caissons",
+    "Installing passenger elevators on the exterior facade without bracing"
+   ],
+   "The precast panels relied on friction and dry-pack mortar without steel tie-bars, meaning the structure could not bridge across a missing wall panel.",
+   [
+    "case-ronan-point"
+   ]
+  ],
+  [
+   "Cases",
+   "What UK regulatory reform was introduced to prevent progressive structural collapse?",
+   [
+    "The Building (Fifth Amendment) Regulations 1970",
+    "The Housing Reconstruction and Slum Clearance Act 1972",
+    "The Municipal Tenement Safety (Precast Concrete) Standard 1969",
+    "The Civil Defence Infrastructure Hardening Directive 1971"
+   ],
+   "The Fifth Amendment introduced mandatory robustness requirements, requiring buildings of five storeys or more to resist progressive disproportionate collapse.",
+   [
+    "case-ronan-point"
+   ]
+  ],
+  [
+   "Cases",
+   "What operational policy change was enforced on unstrengthened large-panel towers post-collapse?",
+   [
+    "Disconnection and removal of all piped domestic gas supplies from the buildings",
+    "Mandatory demolition of all precast residential towers across London",
+    "Installing exterior parachutes in every residential living room",
+    "Reducing occupancy to a maximum of two residents per floor level"
+   ],
+   "Because large-panel blocks could not resist even small gas overpressures without reinforcement, local councils removed piped gas supplies nationwide.",
+   [
+    "case-ronan-point"
+   ]
+  ]
  ]
 }

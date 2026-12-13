@@ -16,37 +16,56 @@
   [
    "1924 to 1926",
    "The dam is built and its height raised during construction.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "12 March 1928, morning",
    "New leaks are inspected and the dam is declared safe.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Just before midnight",
    "The dam collapses and the reservoir floods the valley.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1929",
    "California creates a state dam safety programme.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normalisation",
-   "Leaks had become familiar and were read as normal for the dam."
+   "Ongoing cracks in the dam face and muddy leaks were rationalized by Mulholland as ordinary settling cracks common to all new concrete structures."
   ],
   [
-   "theory-just-culture",
-   "Mulholland publicly accepted responsibility, rare for the time."
+   "theory-swiss-cheese",
+   "Municipal regulatory exemption, autocratic leadership, geological ignorance, base under-design, height increases, and unaddressed leaks aligned."
+  ],
+  [
+   "theory-stamp",
+   "The safety control structure was missing entirely at the governmental level because municipal dams were explicitly exempted from external state regulatory control."
+  ],
+  [
+   "theory-hro",
+   "HRO principles demand a continuous preoccupation with failure and deference to operational anomalies, but Mulholland dismissed visual evidence of muddy leakage hours before failure."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-hazid"
+  "term-hazid",
+  "term-pha",
+  "term-isa",
+  "term-zha"
  ],
  "terms": [
   "term-safety-evidence",
@@ -57,5 +76,245 @@
  "q": [
   "Why is a single expert's judgement on the day a weak barrier?",
   "What independent checks should a major dam have before and after filling?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report of the Commission Appointed by Governor C. C. Young to Investigate the Causes Leading to the Failure of the St. Francis Dam near Saugus, California, A. J. Wiley et al., State of California, 1928 (",
+    "1928",
+    "https://water.ca.gov/",
+    "A"
+   ],
+   [
+    "Los Angeles County Coroner Inquest into the St. Francis Dam Disaster, Frank A. Nance, 1928 (",
+    "1928",
+    "https://www.scvhistory.com/",
+    "B"
+   ],
+   [
+    "Rogers, J. D., A Man, A Dam and A Disaster: Mulholland and the St. Francis Dam, Southern California Quarterly, 1995",
+    "1995",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "12 March 1928, collapse at 23:57:30 local time",
+    "Governor's Commission Report",
+    "A"
+   ],
+   [
+    "Location",
+    "San Francisquito Canyon, Los Angeles County, California, USA",
+    "Governor's Commission Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "City of Los Angeles Bureau of Water Works and Supply / William Mulholland (chief engineer)",
+    "Governor's Commission Report",
+    "A"
+   ],
+   [
+    "Dam Type",
+    "Curved concrete gravity dam, 195 feet high, retaining 38,000 acre-feet of water",
+    "Governor's Commission Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "At least 431 killed by recent research (earlier counts were lower, around 385 to 411); the flood ran about 54 miles to the Pacific; heavy damage in Piru, Fillmore and Santa Paula",
+    "Governor's Commission / Coroner Inquest",
+    "A"
+   ]
+  ],
+  "tech": "The St. Francis Dam was a curved concrete gravity dam constructed without independent engineering review or adequate geological investigation. The dam height was raised twice during construction (by a total of 20 feet) to expand reservoir storage, but the base width of the cross-section was not proportionately widened, drastically reducing structural safety factors against overturning and sliding. Crucially, the western abutment was founded on unstable, water-sensitive Pelona mica schist along an ancient paleolandslide, while the eastern abutment rested against the inactive San Francisquito fault contact zone composed of Sespe red conglomerate. The conglomerate was bound by gypsum and clay that softened and dissolved upon saturation with water under high reservoir pressure. On the night of 12 March, as the reservoir reached full capacity for the first time, internal hydraulic uplift pressures and foundational percolation liquidated the red conglomerate under the eastern abutment, triggering a catastrophic breach. The eastern section gave way, followed immediately by sliding of the western abutment, releasing a 120-foot wall of water down San Francisquito Canyon.",
+  "why": "Chief engineer William Mulholland held unquestioned authority as the builder of the Los Angeles Aqueduct, creating an autocratic organizational culture where subordinates did not challenge his decisions. Mulholland possessed no formal engineering or geological credentials, operating under an obsolete assumption that concrete gravity dams required no geological foundation analysis. When leaks of muddy water were reported twelve hours before the failure, Mulholland visited the site, declared the leak harmless, and returned to Los Angeles. The dam incorporated zero uplift relief drainage galleries or grout curtains to relieve hydraulic head under the foundation. The State of California had enacted dam safety laws that explicitly exempted municipal utilities like the City of Los Angeles from state engineering oversight.",
+  "bow": {
+   "threats": [
+    "Abutment dissolution in slaking conglomerate rock",
+    "Foundation sliding on mica schist paleolandslide",
+    "Severe hydraulic uplift pressure under un-drained dam base"
+   ],
+   "prev": [
+    [
+     "Professional geological abutment site investigation",
+     "missing"
+    ],
+    [
+     "Base width expansion matching height increases",
+     "failed"
+    ],
+    [
+     "Internal uplift relief drainage galleries and foundation grouting",
+     "missing"
+    ]
+   ],
+   "top": "Structural foundation failure and catastrophic collapse of concrete gravity dam",
+   "rec": [
+    [
+     "Valley flood warning sirens and downstream telegraph alarms",
+     "missing"
+    ],
+    [
+     "Emergency reservoir release gates",
+     "weak"
+    ],
+    [
+     "Emergency evacuation of downstream sleeping communities",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "411 to 431+ fatalities",
+    "Annihilation of downstream towns across Santa Clara Valley",
+    "Complete destruction of William Mulholland career",
+    "Modernization of California civil engineering law"
+   ],
+   "hazard": "38,000 acre-feet of water stored at high hydraulic head above an inhabited river valley"
+  },
+  "finds": [
+   [
+    "The dam failed because it was built on unstable geological foundations that softened under water saturation",
+    "Governor's Commission Report"
+   ],
+   [
+    "The dam cross-section lacked sufficient thickness to resist overturning and hydraulic uplift forces",
+    "Governor's Commission Report"
+   ],
+   [
+    "Municipal exemption from state dam safety oversight allowed unsafe design to proceed without independent checking",
+    "Governor's Commission Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "California's 1929 dam safety law put non-federal dams, including city dams, under state supervision",
+    ""
+   ],
+   [
+    "Passage of the California Civil Engineers Registration Act of 1929 creating the state professional engineering licensing board",
+    ""
+   ],
+   [
+    "Mandatory incorporation of geological engineering investigations and foundation uplift pressure assessments for all future dam designs",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-pha",
+    "Comprehensive preliminary hazard analysis would have identified that siting a major dam across a fault contact zone between schist and conglomerate rock was unacceptable.",
+    "Concept"
+   ],
+   [
+    "term-isa",
+    "An independent safety assessor would have audited the 20-foot height extension and required the base width to be redesigned to preserve the factor of safety.",
+    "Detailed Design"
+   ],
+   [
+    "term-zha",
+    "Would have revealed the lack of foundation uplift relief drainage galleries, identifying an intolerable uplift pressure zone under the dam heel.",
+    "Detailed Design"
+   ]
+  ],
+  "defl": "Civil infrastructure is only as sound as its geological foundation; engineering design must integrate professional geological science and remain subject to independent regulatory oversight.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you prevent an organization from creating a culture of unquestioned deference to a revered founding chief engineer?",
+  "contested": [
+   "The initial failure point: whether the eastern conglomerate abutment liquidated first or the western paleolandslide schist slipped, settled by modern geotechnical forensic re-evaluations.",
+   "Disputed total fatalities, ranging from 385 to over 431 due to hundreds of unrecorded migrant agricultural workers camping in the downstream riverbed."
+  ],
+  "essay": {
+   "q": "Using the Governor's Commission report, evaluate how geological ignorance and the absence of independent regulatory review led to the St. Francis Dam failure.",
+   "guide": [
+    "Describe the geology of the dam site (Sespe conglomerate, fault zone, and Pelona mica schist)",
+    "Explain the hydraulic consequences of raising the dam height without widening the base cross-section",
+    "Detail the legislative reforms achieved under the California Dam Safety Act and Civil Engineers Registration Act of 1929"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What rock formed the western abutment of the St Francis Dam and weakened when wet?",
+   [
+    "Sespe red conglomerate rock bound by clay and gypsum that slaked and dissolved in water",
+    "Active volcanic basalt fissures venting pressurized volcanic steam into the base",
+    "Massive cavernous limestone formations collapsing in sudden sinkhole events",
+    "Loose riverbed gravels that were never excavated prior to concrete placement"
+   ],
+   "The western abutment sat on Sespe red conglomerate, which softens and slakes in water. The eastern abutment was Pelona schist, which was prone to sliding.",
+   [
+    "case-st-francis-dam"
+   ]
+  ],
+  [
+   "Cases",
+   "What design modification was made to the dam during construction without widening its base?",
+   [
+    "The crest height was raised by 20 feet to increase water storage capacity",
+    "The concrete mix was diluted by substituting volcanic ash for portland cement",
+    "The central spillway was sealed off with solid timber timbers",
+    "The downstream face was steepened into a pure vertical cliff"
+   ],
+   "Mulholland raised the dam crest twice by a total of 20 feet to hold more water, but never expanded the base width, degrading safety margins against sliding.",
+   [
+    "case-st-francis-dam"
+   ]
+  ],
+  [
+   "Cases",
+   "What regulatory exemption allowed the City of Los Angeles to construct the dam without state oversight?",
+   [
+    "California state dam safety laws explicitly exempted municipal utility boards",
+    "Federal military charters declared the water supply an immune national defense asset",
+    "The dam was legally classified as an agricultural irrigation ditch weir",
+    "Interstate commerce treaties granted sole jurisdiction to the federal water bureau"
+   ],
+   "Pre-1929 state legislation applied only to private dams, exempting municipal utilities from submitting plans to state regulators.",
+   [
+    "case-st-francis-dam"
+   ]
+  ],
+  [
+   "Cases",
+   "What state licensing statute was enacted in California directly following the disaster?",
+   [
+    "The California Civil Engineers Registration Act of 1929",
+    "The Municipal Architecture Licensing Standard of 1930",
+    "The Public Works Contracting Board Act of 1928",
+    "The Water Utility Governance Charter 1931"
+   ],
+   "The disaster demonstrated the fatal danger of unregulated engineering practice, leading directly to the 1929 Act mandating professional engineer registration.",
+   [
+    "case-st-francis-dam"
+   ]
+  ],
+  [
+   "Cases",
+   "What visual warning did William Mulholland observe hours before the collapse and dismiss as normal?",
+   [
+    "A muddy leak discharging from the western abutment foundation",
+    "An electrical short circuit in the crest floodlight generator",
+    "A seismic rockfall that partially buried the downstream powerhouse",
+    "Severe cavitation erosion pitting the outlet discharge tunnel"
+   ],
+   "Mulholland inspected a muddy leak on the morning of the collapse, decided the sediment came from road construction, and pronounced the dam safe.",
+   [
+    "case-st-francis-dam"
+   ]
+  ]
  ]
 }

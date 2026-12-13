@@ -16,32 +16,48 @@
   [
    "25 March 1911",
    "Fire breaks out near closing time and spreads quickly through fabric waste.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Minutes later",
    "Workers find exits locked. The fire escape collapses and many fall or jump.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1911 to 1914",
    "The Factory Investigating Commission leads to new state labour and fire laws.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
-   "theory-swiss-cheese",
-   "Locked exits, combustible waste, weak fire escapes and no drills combined."
+   "theory-rasmussen",
+   "Intense commercial piecework garment competition drove factory owners to pack floor space with sewing benches, lock doors to curb theft, and ignore fire hazards."
   ],
   [
-   "theory-rasmussen",
-   "Production and theft control priorities pushed safety aside."
+   "theory-swiss-cheese",
+   "Scrap accumulation, cigarette spark, locked exit door, collapsed fire escape, short ladders, and absent sprinklers aligned."
+  ],
+  [
+   "theory-stamp",
+   "The industrial safety control structure was non-existent; building departments, fire marshals, and labor bureaus held fragmented, conflicting, and unenforced authorities."
+  ],
+  [
+   "theory-hro",
+   "Sweatshop owners operated with total disregard for workforce life safety, treating female immigrant labor as expendable consumables rather than maintaining preoccupation with failure."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-bow-tie"
+  "term-bow-tie",
+  "term-task-analysis",
+  "term-sms"
  ],
  "terms": [
   "term-mitigation",
@@ -52,5 +68,251 @@
  "q": [
   "Why is a locked exit a safety decision even if it is made for security?",
   "Which barriers in a bow-tie of this fire were missing?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Preliminary Report of the Factory Investigating Commission, Robert F. Wagner and Alfred E. Smith, State of New York, 1912 (",
+    "1912",
+    "https://archive.org/",
+    "A"
+   ],
+   [
+    "New York City Coroner's Inquest into the Triangle Waist Company Fire, 1911 (archived at New York State Archives:",
+    "1911",
+    "https://www.archives.nysed.gov/",
+    "A"
+   ],
+   [
+    "Sullivan-Hoey Fire Prevention Law and New York State Labor Law Amendment Records, 1911-1913 (",
+    "1913",
+    "https://www.nysenate.gov/",
+    "B"
+   ],
+   [
+    "Von Drehle, D., Triangle: The Fire That Changed America, Atlantic Monthly Press, 2003",
+    "2003",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "25 March 1911, fire started at 16:40 local time",
+    "Factory Commission Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Asch Building (now Brown Building), 8th, 9th, and 10th floors, Washington Place and Greene Street, Manhattan, New York City, USA",
+    "Factory Commission Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Triangle Waist Company / Max Blanck and Isaac Harris",
+    "Coroner Inquest",
+    "A"
+   ],
+   [
+    "Building/Occupancy",
+    "10-storey loft building classified as fireproof, housing approximately 500 garment workers on the upper floors",
+    "Factory Commission Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "146 workers killed (123 women and girls, 23 men, mostly Jewish and Italian immigrants); 71 injured; deaths caused by flame burns, smoke inhalation, and falling from windows",
+    "Factory Commission Report",
+    "A"
+   ]
+  ],
+  "tech": "A fire started in a scrap fabric cutting bin on the 8th floor of the Asch Building, ignited by a discarded cigarette or match. High concentrations of flammable cotton cuttings, hanging garment patterns, and tissue paper spread the fire with explosive speed across the open floor plan. While 8th-floor workers escaped and the 10th-floor executive offices were alerted by telephone, the 9th-floor sewing machine room was never notified. When workers discovered the fire, their escape routes were blocked: the Greene Street stairway filled with smoke and flame, passenger elevators ceased operating after a few trips, and the exterior rear iron fire escape collapsed under the weight of fleeing workers, plunging them 80 feet into an interior courtyard. The critical Washington Place exit door was locked shut by company management to prevent fabric theft. Fire department ladder trucks extended only to the 6th floor, leaving over 50 workers to jump to their deaths from 9th-floor windows.",
+  "why": "The disaster was enabled by a complete absence of factory life-safety regulations, exploitative industrial sweatshop working conditions, and anti-union employer practices. Factory owners routinely locked exit stairways to search workers bags at shift ends. Municipal building codes classified the Asch Building as fireproof based entirely on its exterior masonry and terracotta tile floor construction, exempting it from requiring automatic sprinklers, wide internal fireproof stairs, or fire alarm systems. Flammable textile waste was never cleared, accumulating in open bins beneath closely packed wooden worktables. The city fire department lacked statutory authority to mandate life-safety features or enforce fire prevention measures in private industrial workplaces.",
+  "bow": {
+   "threats": [
+    "Discarded smoking materials in fabric cutting bins",
+    "Open gas illumination flames",
+    "Electrical sewing motor sparks"
+   ],
+   "prev": [
+    [
+     "Smoking prohibition enforcement on factory floor",
+     "failed"
+    ],
+    [
+     "Daily removal of scrap fabric trimmings",
+     "failed"
+    ],
+    [
+     "Storage of textile remnants in metal bins",
+     "missing"
+    ]
+   ],
+   "top": "Rapid flash fire consuming 8th and 9th floor workrooms",
+   "rec": [
+    [
+     "Unlocked outward-opening emergency exit stairway doors",
+     "failed"
+    ],
+    [
+     "Automatic ceiling sprinkler deluge system",
+     "missing"
+    ],
+    [
+     "Structural exterior fire escapes rated for full evacuation load",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "146 fatalities",
+    "71 injuries",
+    "Massive public outrage",
+    "Foundational transformation of US labor and fire safety laws"
+   ],
+   "hazard": "500 workers engaged in high-density garment manufacturing on elevated floors containing tons of combustible textiles"
+  },
+  "finds": [
+   [
+    "The Washington Place exit door on the 9th floor was locked, trapping workers inside the burning room",
+    "Factory Commission Report"
+   ],
+   [
+    "The exterior fire escape was structurally flimsy and collapsed under load",
+    "Factory Commission Report"
+   ],
+   [
+    "Fire department equipment was incapable of reaching fires above the 6th floor",
+    "Factory Commission Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Enactment of the Sullivan-Hoey Fire Prevention Law of October 1911 creating the New York City Bureau of Fire Prevention with full inspection and enforcement powers",
+    ""
+   ],
+   [
+    "New York State enacted 36 sweeping labor laws (1912-1914) mandating automatic sprinklers in high-rise factories, outward-opening unlocked doors, enclosed fireproof stairwells, and mandatory fire drills",
+    ""
+   ],
+   [
+    "The United Association of Casualty Inspectors, now the American Society of Safety Professionals (ASSP), was founded on 14 October 1911",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Would have flagged that locking exit doors while handling tons of combustible cotton cuttings on elevated floors created an inescapable death trap.",
+    "Operations"
+   ],
+   [
+    "term-task-analysis",
+    "Would have evaluated emergency egress flows and shown that hundreds of workers could not evacuate through narrow, inward-opening doors and a flimsy fire escape.",
+    "Operations"
+   ],
+   [
+    "term-sms",
+    "Would have enforced regular waste collection, prohibited locked exits, and conducted regular unannounced evacuation fire drills.",
+    "Operations"
+   ]
+  ],
+  "defl": "Emergency exit doors must remain unlocked from the inside at all times, open outward in the direction of egress, and discharge into protected, fireproof vertical exit enclosures.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you ensure that commercial asset-protection measures never compromise primary life-safety emergency egress?",
+  "contested": [
+   "The criminal trial of factory owners Blanck and Harris, who were acquitted of manslaughter because the jury doubted whether they personally knew the door was locked at that moment.",
+   "The initial ignition source, debated between a discarded match dropped by a cutter versus an electrical spark from an unshielded sewing machine drive belt."
+  ],
+  "essay": {
+   "q": "Using the Factory Investigating Commission findings, analyse how the Triangle Shirtwaist Factory fire transformed occupational safety and fire codes in New York State.",
+   "guide": [
+    "Detail the physical egress impediments on the 9th floor, including the locked door and collapsed fire escape",
+    "Explain the legislative creation of the Sullivan-Hoey Fire Prevention Law and the Factory Investigating Commission",
+    "Evaluate the transformation of New York State Labor Law regarding automatic sprinklers, stair enclosures, and fire drills"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What physical security practice by factory management trapped workers on the 9th floor?",
+   [
+    "The exit door leading to the Washington Place stairs was locked to prevent theft",
+    "Elevator shafts were secured with padlocked iron grates during operating hours",
+    "Windows were fitted with heavy iron burglar bars cemented into outer stone",
+    "Staircases had been demolished to make room for additional sewing machines"
+   ],
+   "Factory owners routinely locked exit doors to force workers to pass through an inspection checkpoint, preventing egress when the fire broke out.",
+   [
+    "case-triangle"
+   ]
+  ],
+  [
+   "Cases",
+   "What mechanical failure occurred when dozens of workers fled onto the rear exterior fire escape?",
+   [
+    "The flimsy iron structure buckled and collapsed under load, plunging workers 80 feet",
+    "Flames from the 5th floor melted the lead balance weights and trapped the ladder",
+    "The ladder terminated inside an active commercial boiler flue and incinerated victims",
+    "The entire fire escape detached from the wall and crashed onto passing streetcars"
+   ],
+   "The narrow, weakly anchored exterior fire escape pulled away from masonry under the weight of fleeing workers, dropping dozens into an internal courtyard.",
+   [
+    "case-triangle"
+   ]
+  ],
+  [
+   "Cases",
+   "How high could fire department aerial ladders reach at the time of the fire?",
+   [
+    "Only up to the 6th floor, leaving the 8th, 9th, and 10th floors out of reach",
+    "Fully to the 10th floor roof parapet line",
+    "Only to the 2nd floor mezzanine balcony",
+    "Ladders could reach the 9th floor but collapsed from excessive water hose weight"
+   ],
+   "Contemporary FDNY horse-drawn aerial ladders extended only to the 6th floor (roughly 50 feet), leaving 9th-floor workers stranded thirty feet higher.",
+   [
+    "case-triangle"
+   ]
+  ],
+  [
+   "Cases",
+   "What major municipal enforcement body was established in New York City post-fire?",
+   [
+    "The New York City Bureau of Fire Prevention under the Sullivan-Hoey Law",
+    "The Metropolitan Tenement and Sweatshop Inspection Commission",
+    "The Industrial Workers Emergency Housing Directorate",
+    "The Municipal Public Safety and Labor Arbitration Council"
+   ],
+   "The Sullivan-Hoey Law created the Bureau of Fire Prevention in October 1911, empowering the fire department to mandate sprinklers and enforce exits.",
+   [
+    "case-triangle"
+   ]
+  ],
+  [
+   "Cases",
+   "What professional safety engineering society was founded in October 1911 following the disaster?",
+   [
+    "The United Association of Casualty Inspectors, now the American Society of Safety Professionals",
+    "The National Safety Council",
+    "The National Fire Protection Association",
+    "The American Society of Mechanical Engineers"
+   ],
+   "ASSP was founded in New York on 14 October 1911 as the United Association of Casualty Inspectors.",
+   [
+    "case-triangle"
+   ]
+  ]
  ]
 }

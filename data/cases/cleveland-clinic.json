@@ -16,32 +16,47 @@
   [
    "Before 1929",
    "Nitrocellulose film is stored in bulk in the basement.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "15 May 1929",
    "Heat sets off decomposition of the film and toxic gas fills the building.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "After",
    "Codes for film storage tighten and safer acetate film is adopted.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
+   "theory-normal-accidents",
+   "The tight physical coupling between basement storage, central air distribution, and deadly decomposition chemistry gave victims zero time to escape."
+  ],
+  [
    "theory-swiss-cheese",
-   "Storage design, heat sources and ventilation combined."
+   "Nitrocellulose hazard ignorance, uninsulated steam lines, propped-open vault doors, open pipe chases, and absent sprinklers aligned."
   ],
   [
    "theory-normalisation",
-   "Film storage was an everyday practice that no one saw as a major hazard."
+   "Stockpiling tons of highly flammable film in ordinary basement closets had become accepted standard practice across hospitals nationwide."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich focuses on unsafe individual acts, but the clinic disaster was driven by foundational chemical material selection and building system design flaws rather than operator error."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-zha"
+  "term-zha",
+  "term-pha"
  ],
  "terms": [
   "term-hazard",
@@ -52,5 +67,251 @@
  "q": [
   "Why can an everyday material become a major hazard in bulk storage?",
   "How did the building's ventilation change the severity of the outcome?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report of the Chemical Warfare Service on the Cleveland Clinic Disaster, US Army Chemical Warfare Service, US Government Printing Office, 1929 (",
+    "1929",
+    "https://www.nfpa.org/",
+    "A"
+   ],
+   [
+    "National Board of Fire Underwriters Report on the Cleveland Clinic Fire, Cleveland, Ohio, NBFU, 1929 (",
+    "1929",
+    "https://www.nfpa.org/",
+    "A"
+   ],
+   [
+    "Ohio State Fire Marshal Annual Report and Official Investigation of the Cleveland Clinic Disaster, 1929-1930 (",
+    "1930",
+    "https://www.com.ohio.gov/fire/",
+    "B"
+   ],
+   [
+    "Bellamy, J., The Cleveland Clinic Fire, Kent State University Press, 2009",
+    "2009",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "15 May 1929, first smoke detected at 09:15, explosions at 11:30 local time",
+    "NBFU Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Cleveland Clinic Foundation main building, Euclid Avenue and East 93rd Street, Cleveland, Ohio, USA",
+    "NBFU Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Cleveland Clinic Foundation / Dr. George Crile",
+    "NBFU Report",
+    "A"
+   ],
+   [
+    "Material Involved",
+    "Approximately 70,000 sheets (3 to 5 tons) of flammable nitrocellulose X-ray film stored in a basement archive",
+    "US Army CWS Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "123 killed (including clinic co-founder Dr. John Phillips); over 90 injured; victims died predominantly from inhaling brown nitrogen dioxide and carbon monoxide gas",
+    "US Army CWS Report",
+    "A"
+   ]
+  ],
+  "tech": "A massive stockpile of approximately 70,000 sheets of cellulose nitrate (nitrocellulose) X-ray film was stored in paper jackets inside open steel shelving in a basement archive room. An uninsulated high-pressure steam pipe running adjacent to film shelves, or an unguarded 100-watt electric light bulb, heated the nitrocellulose past its decomposition threshold (approximately 120 C to 150 C). Nitrocellulose is chemically identical to guncotton and contains its own chemical oxygen supply. Once initiated, the film underwent rapid, self-sustaining exothermic smouldering decomposition without requiring external atmospheric oxygen. Decomposition generated massive volumes of toxic gases, predominantly nitrogen dioxide (NO2), nitric oxide (NO), carbon monoxide, and hydrogen cyanide. The basement room lacked automatic fire sprinklers, firewalls, and self-closing fire doors. Toxic fumes entered vertical pipe chases and the building ventilation ducts, blowing lethal clouds into upper clinic floors and poisoning doctors, nurses, and patients within minutes.",
+  "why": "Medical institutions throughout the 1920s failed to recognize that cellulose nitrate photographic film was a high-hazard explosive propellant rather than ordinary paper stationery. Thousands of pounds of film were concentrated in a single basement room directly beneath occupied hospital wards. National building codes lacked requirements for fireproof storage vaults, external explosion relief vents, or automatic water sprinkler protection for clinical records. Fire doors to the basement vault had been propped open, and the building central ventilation system was kept running after smoke was discovered, actively circulating lethal nitrogen dioxide fumes throughout upper patient examination rooms.",
+  "bow": {
+   "threats": [
+    "Heat from uninsulated steam pipe",
+    "Exposure to incandescent electric bulb",
+    "Self-heating chemical decomposition"
+   ],
+   "prev": [
+    [
+     "Use of non-flammable cellulose acetate safety film",
+     "missing"
+    ],
+    [
+     "Thermal insulation around steam distribution lines",
+     "failed"
+    ],
+    [
+     "Heavy-gauge protective light bulb guards",
+     "failed"
+    ]
+   ],
+   "top": "Self-sustaining thermal decomposition of nitrocellulose film stockpile in basement archive",
+   "rec": [
+    [
+     "Automatic fire sprinkler deluge in archive vault",
+     "missing"
+    ],
+    [
+     "Self-closing fire doors on basement vault openings",
+     "failed"
+    ],
+    [
+     "Vertical pipe chase fire stops and duct dampers",
+     "missing"
+    ]
+   ],
+   "cons": [
+    "123 fatalities",
+    "Over 90 injuries",
+    "Mass toxic gas casualties",
+    "Worldwide regulatory elimination of nitrocellulose medical film"
+   ],
+   "hazard": "Bulk storage of nitrocellulose chemical film containing organic nitrate oxygen donors"
+  },
+  "finds": [
+   [
+    "Nitrocellulose film decomposed from exposure to steam pipes or light bulbs, generating deadly nitrogen dioxide gas",
+    "US Army CWS Report"
+   ],
+   [
+    "The film archive lacked automatic sprinklers, fire doors, and exterior explosion relief vents",
+    "NBFU Report"
+   ],
+   [
+    "Building ventilation shafts and open pipe chases acted as flues, pumping toxic gases directly into patient wards",
+    "NBFU Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "NFPA standards on cellulose nitrate film storage followed (NFPA 40, date to confirm)",
+    ""
+   ],
+   [
+    "A gradual move from nitrate to acetate safety film over the following decades",
+    ""
+   ],
+   [
+    "Building code revisions mandating automatic fire dampers in central ventilation ductwork and fire-stopping around vertical plumbing penetrations",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Would have flagged that storing tons of nitrocellulose beneath an active hospital created an intolerable toxic gas generation hazard.",
+    "Concept"
+   ],
+   [
+    "term-zha",
+    "Would have shown that vertical pipe chases and central ventilation ducts directly linked hazardous basement storage to upper clinical wards.",
+    "Detailed Design"
+   ],
+   [
+    "term-pha",
+    "Would have identified that running uninsulated high-temperature steam lines adjacent to organic nitrate films presented a catastrophic decomposition threat.",
+    "Detailed Design"
+   ]
+  ],
+  "defl": "Inherently safer materials must be chosen over hazardous compounds in civilian infrastructure, and building utilities must never serve as distribution pathways for toxic products of combustion.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you ensure that passive building infrastructure like ventilation ducts and pipe penetrations do not become secondary hazard distribution highways during an emergency?",
+  "contested": [
+   "The initial ignition source: whether an electric light bulb made direct contact with film envelopes or an uninsulated steam pipe raised room ambient temperatures past the threshold.",
+   "Whether poisonous gases were amplified by fire department water reacting with decomposing nitrocellulose or if nitrogen dioxide generation was purely thermal."
+  ],
+  "essay": {
+   "q": "Using the Chemical Warfare Service report, analyse why the decomposition of nitrocellulose film generated lethal gas casualties at the Cleveland Clinic.",
+   "guide": [
+    "Explain the chemistry of nitrocellulose thermal decomposition and the generation of nitrogen dioxide and carbon monoxide",
+    "Describe how building ventilation systems and pipe chases spread the gas to upper floors",
+    "Detail the regulatory transition to cellulose acetate safety film and NFPA 40 storage vault standards"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What chemical material was stored in the basement that caused the disaster?",
+   [
+    "Nitrocellulose (cellulose nitrate) medical X-ray film",
+    "Liquid ether and chloroform surgical anaesthetic cylinders",
+    "Compressed ethylene gas tanks used for sterilization autoclaves",
+    "Highly concentrated picric acid laboratory staining crystals"
+   ],
+   "The basement archive held thousands of pounds of nitrocellulose X-ray film, which decomposes exothermically and releases lethal gases.",
+   [
+    "case-cleveland-clinic"
+   ]
+  ],
+  [
+   "Cases",
+   "What toxic gas produced during film decomposition was primarily responsible for deaths?",
+   [
+    "Brown nitrogen dioxide gas along with carbon monoxide",
+    "Dense phosgene gas formed from burning carbon tetrachloride extinguishers",
+    "Anhydrous ammonia released from punctured commercial cold room coils",
+    "Pure sulfur dioxide formed from smouldering rubber insulation"
+   ],
+   "Decomposing nitrocellulose releases heavy reddish-brown nitrogen dioxide (NO2), which converts to nitric acid in lungs, causing fatal pulmonary oedema.",
+   [
+    "case-cleveland-clinic"
+   ]
+  ],
+  [
+   "Cases",
+   "How did toxic fumes travel rapidly from the basement to upper floors?",
+   [
+    "Via vertical unsealed pipe chases and the building central ventilation system",
+    "Through an external freight lift shaft that lacked fire curtains",
+    "By permeating through thin plasterboard interior wall partitions",
+    "Floating up the external fire escape into open patient ward windows"
+   ],
+   "Fumes entered pipe chases and ductwork; the running ventilation fan pumped the gas directly into examination rooms and patient waiting areas.",
+   [
+    "case-cleveland-clinic"
+   ]
+  ],
+  [
+   "Cases",
+   "What safe replacement material was adopted across medical imaging post-disaster?",
+   [
+    "Cellulose acetate safety film",
+    "Coated lead emulsion metal plates",
+    "Pure gelatin glass photographic slides",
+    "Vulcanized natural rubber membranes"
+   ],
+   "The disaster accelerated the complete industry conversion to non-flammable cellulose acetate safety film, eliminating nitrocellulose in healthcare.",
+   [
+    "case-cleveland-clinic"
+   ]
+  ],
+  [
+   "Cases",
+   "What NFPA standard was created to enforce strict controls on cellulose nitrate storage?",
+   [
+    "NFPA 40",
+    "NFPA 13",
+    "NFPA 99",
+    "NFPA 10"
+   ],
+   "NFPA 40 Standard for the Storage and Handling of Cellulose Nitrate Film was established, mandating vented, fireproof, sprinkler-protected storage vaults.",
+   [
+    "case-cleveland-clinic"
+   ]
+  ]
  ]
 }

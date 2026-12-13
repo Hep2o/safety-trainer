@@ -16,37 +16,55 @@
   [
    "1952",
    "The Comet enters service as the first jet airliner.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "10 January 1954",
    "A Comet breaks up off Elba.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "8 April 1954",
    "A second Comet breaks up off Naples. The fleet is grounded.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1954",
    "The Royal Aircraft Establishment tests a whole fuselage in a water tank and finds fatigue cracks.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normal-accidents",
-   "A new technology produced a failure mode its designers did not anticipate."
+   "The extreme interactive complexity of high-altitude jet flight, combined with tight physical coupling between fuselage skin and cabin pressure, allowed zero margin for crack propagation."
   ],
   [
-   "theory-safety-ii",
-   "The tank testing became a model of learning by testing the real thing."
+   "theory-rasmussen",
+   "The competitive commercial drive to capture the transatlantic passenger jet market pushed aeronautical design into untested pressurisation regimes."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Sharp window corners, punch riveting, unrepresentative proof testing, and hasty flight resumption after the first crash aligned."
+  ],
+  [
+   "theory-heinrich",
+   "Heinrich focuses on unsafe acts by operators, but the Comet disaster was a pure engineering paradigm failure where aircraft were operated flawlessly within their published operating manual."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-fta"
+  "term-fta",
+  "term-hazid",
+  "term-isa"
  ],
  "terms": [
   "term-safety-evidence",
@@ -57,5 +75,245 @@
  "q": [
   "Why did testing a full fuselage reveal what component tests had missed?",
   "How does fatigue differ from a one off overload failure?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Civil Aircraft Accident: Report of the Court of Inquiry into the Accidents to Comet G-ALYP on 10th January 1954 and Comet G-ALYY on 8th April 1954, Lord Cohen, Ministry of Transport and Civil Aviation, CAP 127, HMSO, 1955 (",
+    "1955",
+    "https://www.gov.uk/",
+    "A"
+   ],
+   [
+    "House of Commons Hansard Statement by the Minister of Transport and Civil Aviation on the de Havilland Comet Inquiries, 1954-1955 (",
+    "1955",
+    "https://api.parliament.uk/historic-hansard/",
+    "B"
+   ],
+   [
+    "Petroski, H., To Engineer Is Human: The Role of Failure in Successful Design, St. Martin's Press, 1985",
+    "1985",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "10 January 1954 (BOAC Flight 781, G-ALYP) and 8 April 1954 (South African Airways Flight 201, G-ALYY)",
+    "Cohen Inquiry Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Mediterranean Sea off the island of Elba (G-ALYP) and off the coast of Naples/Stromboli (G-ALYY), Italy",
+    "Cohen Inquiry Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "British Overseas Airways Corporation (BOAC) / South African Airways / de Havilland Aircraft Company",
+    "Cohen Inquiry Report",
+    "A"
+   ],
+   [
+    "Aircraft Involved",
+    "de Havilland DH-106 Comet 1 jet airliners",
+    "Cohen Inquiry Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "56 killed across both accidents (35 on G-ALYP and 21 on G-ALYY); complete in-flight structural disintegration of both aircraft at high altitude",
+    "Cohen Inquiry Report",
+    "A"
+   ]
+  ],
+  "tech": "The de Havilland Comet was the world first commercial jet airliner, pioneering passenger flight in a cabin pressurised to 8.25 psi at cruising altitudes up to 40,000 feet. In early 1954, two Comets suffered explosive in-flight cabin disintegrations while climbing through 26,000 to 35,000 feet over the Mediterranean. Groundbreaking forensic testing at the Royal Aircraft Establishment (RAE) Farnborough, led by Sir Arnold Hall, placed a complete retired airframe (G-ALYU) inside a custom water test tank, cycling cabin pressurisation while hydraulic jacks flexed the wings. The investigation proved that cyclic pressurisation induced severe metal fatigue. Peak stress concentrations around the sharp, squarish corners of fuselage cutouts, specifically the Automatic Direction Finder (ADF) navigation windows in the roof, were three times higher than nominal stress. Punch-riveting manufacturing techniques had also introduced microscopic edge micro-cracks. A fatigue crack initiated at an ADF window corner and propagated rapidly, causing explosive cabin decompression that tore the fuselage apart.",
+  "why": "Contemporary aeronautical science lacked knowledge regarding metal fatigue kinetics in large thin-gauge aluminium pressure vessels under repeated cyclic pressurisation. Static proof-pressure testing conducted during certification applied high pressures (11 psi) that artificially work-hardened the aluminium around window corners, generating compressive residual stresses that falsely delayed fatigue initiation during subsequent laboratory tests. Designers calculated average fuselage membrane stresses rather than peak localized geometric stress concentrations around square cutouts. Flight operations resumed prematurely after the first Elba crash because investigators initially suspected turbine disc failure or sabotage, leaving the underlying fuselage fatigue defect intact.",
+  "bow": {
+   "threats": [
+    "Repeated cabin pressurisation fatigue cycling",
+    "Stress concentrations around sharp window corners",
+    "Punch-rivet manufacturing micro-fractures"
+   ],
+   "prev": [
+    [
+     "Aerodynamic and structural proof-testing simulating full service life",
+     "failed"
+    ],
+    [
+     "Rounded cutout geometry to eliminate stress concentrations",
+     "missing"
+    ],
+    [
+     "Non-destructive crack inspection protocols",
+     "failed"
+    ]
+   ],
+   "top": "Explosive structural fatigue failure and decompression of the pressurised fuselage",
+   "rec": [
+    [
+     "Tear-strap structural crack arrestors",
+     "missing"
+    ],
+    [
+     "Cabin decompression survivor oxygen masks",
+     "overwhelmed"
+    ],
+    [
+     "High-altitude emergency gliding descent",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "56 fatalities",
+    "Total destruction of two commercial airliners",
+    "Revocation of Comet airworthiness certificate",
+    "Loss of British global lead in jet air transport"
+   ],
+   "hazard": "High differential pressure of 8.25 psi stored within a thin-gauge aluminium fuselage at 35,000 feet"
+  },
+  "finds": [
+   [
+    "The accidents were caused by structural metal fatigue of the cabin fuselage skin",
+    "Cohen Inquiry Report"
+   ],
+   [
+    "Fatigue cracks initiated at stress concentrations around fuselage cutouts, specifically the ADF antenna windows",
+    "Cohen Inquiry Report"
+   ],
+   [
+    "Previous static proof tests had artificially work-hardened test fuselages, masking fatigue vulnerability during certification",
+    "Cohen Inquiry Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Rounded corners on cut-outs became standard design practice (named rule still to confirm)",
+    ""
+   ],
+   [
+    "Full scale fatigue testing of pressurised fuselages became normal certification practice after the RAE water tank tests (named rule still to confirm)",
+    ""
+   ],
+   [
+    "Adoption of fail-safe and damage-tolerant structural design concepts incorporating bonded crack-arrestor tear straps",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-fmea",
+    "Would have analysed localized stress concentrations and identified square cutouts as single-point catastrophic failure modes under pressure cycling.",
+    "Detailed Design"
+   ],
+   [
+    "term-hazid",
+    "Would have highlighted that cycling thin aluminium fuselages up to 8.25 psi created unprecedented metal fatigue hazards requiring empirical lifecycle verification.",
+    "Concept"
+   ],
+   [
+    "term-isa",
+    "An independent safety assessor would have prohibited resuming passenger flights following the Elba crash until structural recovery was completed.",
+    "Commissioning"
+   ]
+  ],
+  "defl": "Operating in novel physical regimes requires testing structures to destruction under realistic service conditions; proof testing can mask fatigue vulnerabilities by introducing misleading residual stresses.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you ensure that certification testing procedures do not alter the physical properties of a test article and mask the very failure mode you are investigating?",
+  "contested": [
+   "The early contention between structural failure versus uncontained engine turbine disintegration or hostile in-flight explosive sabotage.",
+   "The precise fatigue origin point between the ADF roof windows versus passenger cabin emergency hatch corners."
+  ],
+  "essay": {
+   "q": "Using the Cohen Court of Inquiry findings, analyse how the RAE Farnborough water-tank tests revolutionized the understanding of cyclic pressurisation and metal fatigue.",
+   "guide": [
+    "Detail the pioneering engineering methodology of the full-scale water-tank fatigue test on G-ALYU",
+    "Explain how static proof-testing induced residual compressive stresses that masked fatigue during initial certification",
+    "Discuss the global architectural redesigns adopted in commercial airliners, including fail-safe tear straps and rounded cutouts"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What experimental apparatus was developed by RAE Farnborough to uncover the cause of the Comet crashes?",
+   [
+    "A full-scale water submersion tank cycling fuselage pressurisation",
+    "A supersonic rocket sled testing emergency pilot ejection seats",
+    "An atmospheric wind tunnel injecting volatile fuel mists into engines",
+    "A drop-tower testing the shock impact of landing gear struts"
+   ],
+   "Arnold Hall constructed a huge water tank to safely cycle pressure without explosive pneumatic bursting, revealing fatigue cracks in weeks.",
+   [
+    "case-comet"
+   ]
+  ],
+  [
+   "Cases",
+   "Where did the fatal fatigue cracks originate on the Comet fuselage?",
+   [
+    "Stress concentrations at the sharp corners of ADF navigation roof windows",
+    "Thermal stress cracks along the trailing edge of the wing root engines",
+    "Fastener corrosion along the horizontal tail stabilizer attachment spar",
+    "Punctures in the nose radome caused by aerodynamic hailstone impact"
+   ],
+   "Stress concentrations around the sharp corners of the square ADF cutouts multiplied nominal stresses, initiating rapid fatigue cracking.",
+   [
+    "case-comet"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did initial certification proof tests fail to reveal the fatigue defect?",
+   [
+    "High static proof overpressures artificially work-hardened the metal and delayed fatigue",
+    "The test fuselage was constructed of thick steel rather than light aluminium",
+    "Pressure sensors were uncalibrated and registered only half the actual loads",
+    "Inspectors applied heavy protective rubber coats that held the skin together"
+   ],
+   "Overpressurising the prototype to 11 psi induced compressive residual stresses around cutouts, extending fatigue life and giving a false sense of safety.",
+   [
+    "case-comet"
+   ]
+  ],
+  [
+   "Cases",
+   "What immediate design change became universal across commercial airliner windows post-Comet?",
+   [
+    "Adoption of circular or oval window cutouts with rounded corner radii",
+    "Total elimination of passenger windows in favor of interior movie screens",
+    "Installing double-thick cast iron frames around passenger apertures",
+    "Mandating exterior steel sliding shutters for all high-altitude flights"
+   ],
+   "Round and curved window designs eliminate sharp geometric stress corners, distributing cabin pressurisation forces evenly.",
+   [
+    "case-comet"
+   ]
+  ],
+  [
+   "Cases",
+   "What structural design philosophy emerged from the investigation to arrest running cracks?",
+   [
+    "Fail-safe design incorporating bonded structural tear straps",
+    "Rigid monolithic solid casting requiring zero mechanical fasteners",
+    "Pure elastomeric inflatable bladders lining the passenger cabin",
+    "Unpressurised cabins restricted to cruising below 10,000 feet"
+   ],
+   "Modern airliners employ fail-safe damage-tolerant structures with titanium or aluminium tear straps that halt cracks before explosive decompression occurs.",
+   [
+    "case-comet"
+   ]
+  ]
  ]
 }

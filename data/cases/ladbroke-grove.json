@@ -16,37 +16,56 @@
   [
    "1990s",
    "Signal SN109 is passed at danger on several occasions.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "5 October 1999",
    "A Thames Trains service passes SN109 and collides with a First Great Western express.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "2000 to 2001",
    "Lord Cullen's inquiry reports on safety management on the railway.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "After",
    "Train protection is fitted more widely and safety bodies are restructured.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normalisation",
-   "Repeated passings of the same signal were not treated as a warning."
+   "SPADs at Signal SN109 had become so common that management treated red signal overruns as routine driver slips rather than an urgent engineering defect."
   ],
   [
    "theory-swiss-cheese",
-   "Signal sighting, driver training and train protection all had gaps."
+   "Poor sighting, morning glare, newly qualified driver, lack of ATP, delayed signaller radio alert, and lack of flank protection aligned."
+  ],
+  [
+   "theory-stamp",
+   "Privatization fractured the safety control structure across Railtrack, train operating companies, contractors, and regulators, severing systemic safety feedback."
+  ],
+  [
+   "theory-hro",
+   "HRO principles require rapid collective learning and swift response to near-misses, but Railtrack and the operators buried previous SPAD inquiries and delayed safety investments."
   ]
  ],
  "methods": [
   "term-fta",
-  "term-hazid"
+  "term-hazid",
+  "term-hfi",
+  "term-fracas",
+  "term-task-analysis"
  ],
  "terms": [
   "term-near-miss",
@@ -57,5 +76,252 @@
  "q": [
   "Why should repeated passings of the same signal have triggered action?",
   "What is the role of near miss data in rail safety?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "The Ladbroke Grove Rail Inquiry Part 1 Report, Lord Cullen, HSE Books, 2001 (",
+    "2001",
+    "https://www.railwaysarchive.co.uk/docsummary.php?docID=38",
+    "A"
+   ],
+   [
+    "The Ladbroke Grove Rail Inquiry Part 2 Report, Lord Cullen, HSE Books, 2001 (",
+    "2001",
+    "https://www.railwaysarchive.co.uk/docsummary.php?docID=39",
+    "A"
+   ],
+   [
+    "Health and Safety Executive Crown Censure and enforcement notices on Railtrack plc and Thames Trains, 2002-2004 (",
+    "2004",
+    "https://www.hse.gov.uk/",
+    "B"
+   ],
+   [
+    "Wolmar, C., Broken Rails: How Privatisation Wrecked Britain's Railways, Aurum Press, 2001",
+    "2001",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "5 October 1999, collision at 08:08:44 local time",
+    "Cullen Inquiry Part 1 Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Ladbroke Grove, approximately two miles west of Paddington station, London, UK",
+    "Cullen Inquiry Part 1 Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Railtrack (infrastructure), Thames Trains (commuter train), First Great Western (express train)",
+    "Cullen Inquiry Part 1 Report",
+    "A"
+   ],
+   [
+    "Trains Involved",
+    "08:06 Thames Trains Class 165 Turbo commuter train and 06:03 First Great Western High Speed Train (HST)",
+    "Cullen Inquiry Part 1 Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "31 killed, including both train drivers; 417 injured; fuel fire rupturing from ruptured HST diesel tanks; severe damage to rolling stock and track infrastructure",
+    "Cullen Inquiry Part 1 Report",
+    "A"
+   ]
+  ],
+  "tech": "Outbound Thames Trains Class 165 commuter train passed Signal SN109 at red (danger) on Gantry 8 while leaving Paddington. SN109 had poor sighting visibility due to overhead electrification equipment, bridge curves, bright morning low-angle sunlight, and complex track geometry. The train traversed through points set for crossover, entering the path of an inbound First Great Western High Speed Train traveling at roughly 85 mph. The two trains collided head-on with a combined closing speed of approximately 130 mph. The collision breached the forward diesel fuel tanks of the HST power car, igniting a massive fireball that destroyed the leading passenger coach.",
+  "why": "Signal SN109 had a known history of repeated Signals Passed at Danger (SPADs), having been passed at danger eight times prior to the crash, but Railtrack had failed to correct signal sighting deficiencies. Driver training at Thames Trains was superficial, lacking practical route simulator instruction on complex signal sighting and SPAD risks outside Paddington. Signalling staff at Slough Integrated Electronic Control Centre (IECC) were not trained in immediate emergency stop procedures and delayed transmitting radio stop alerts. British railways lacked a universal automatic train protection system capable of automatically stopping a train that passed a red signal.",
+  "bow": {
+   "threats": [
+    "Signal Passed at Danger (SPAD)",
+    "Obscured signal sighting",
+    "Driver misreading of aspects",
+    "Inadequate route knowledge"
+   ],
+   "prev": [
+    [
+     "High-visibility signal alignment and gantry design",
+     "failed"
+    ],
+    [
+     "Rigorous driver route risk training",
+     "failed"
+    ],
+    [
+     "Automatic Train Protection (ATP) active intervention",
+     "missing"
+    ]
+   ],
+   "top": "Thames Trains Class 165 passing Signal SN109 at red and entering conflicting crossover",
+   "rec": [
+    [
+     "Signaller emergency Cab Secure Radio (CSR) stop transmission",
+     "failed"
+    ],
+    [
+     "Flank protection trap points on conflicting junction",
+     "missing"
+    ],
+    [
+     "Crashworthiness and diesel fuel tank impact containment",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "31 fatalities",
+    "417 injuries",
+    "High-speed collision and fuel explosion",
+    "Complete crisis in UK railway management"
+   ],
+   "hazard": "High-speed passenger train operations in multi-track shared commuter bottlenecks"
+  },
+  "finds": [
+   [
+    "Signal SN109 had poor sighting characteristics and had experienced eight previous SPAD incidents",
+    "Cullen Inquiry Part 1 Report"
+   ],
+   [
+    "Thames Trains driver training program was inadequate, particularly regarding route hazard familiarity",
+    "Cullen Inquiry Part 1 Report"
+   ],
+   [
+    "Railtrack management exhibited widespread institutional inertia and failed to implement recommendations from previous SPAD inquiries",
+    "Cullen Inquiry Part 1 Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "The Railway Safety Regulations 1999, already made after Southall (1997), required TPWS fitment by the end of 2003; Ladbroke Grove added pressure for faster train protection",
+    ""
+   ],
+   [
+    "Passage of the Railways and Transport Safety Act 2003, establishing the independent Rail Accident Investigation Branch (RAIB)",
+    ""
+   ],
+   [
+    "Establishment of the Rail Safety and Standards Board (RSSB) in 2003 to provide industry-wide safety standards and research",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hfi",
+    "Would have analysed signal sightlines through overhead gantries and recognized that bright sunlight obscured red aspects.",
+    "Detailed Design"
+   ],
+   [
+    "term-fracas",
+    "Would have flagged the eight previous SPAD events at Signal SN109 as an unresolved systemic failure requiring mandatory physical intervention.",
+    "Operations"
+   ],
+   [
+    "term-task-analysis",
+    "Would have evaluated signaller response procedures upon seeing an unauthorized track circuit occupation and instituted an immediate automatic stop protocol.",
+    "Operations"
+   ]
+  ],
+  "defl": "Repeated precursor incidents at a specific operational location are proof of an engineering defect; ignoring precursor data will eventually result in a catastrophe.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "When an organization experiences multiple near-misses at the same physical point, how do you overcome institutional inertia to force immediate redesign?",
+  "contested": [
+   "The technical debate between mandating full Automatic Train Protection (ATP) versus the cheaper, faster-to-install Train Protection and Warning System (TPWS).",
+   "The extent to which railway privatization and fragmentation directly caused systemic organizational disarray in safety management."
+  ],
+  "essay": {
+   "q": "Using the Cullen Inquiry reports, analyse how fragmented post-privatization railway governance contributed to the Ladbroke Grove crash.",
+   "guide": [
+    "Detail the signal sighting deficiencies of SN109 and its history of precursor SPADs",
+    "Explain the organizational disconnect between Railtrack, Thames Trains, and the signalling center",
+    "Evaluate the institutional changes resulting from the crash, including the creation of RAIB and RSSB"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "Which specific signal was passed at danger, precipitating the Ladbroke Grove collision?",
+   [
+    "Signal SN109 on Gantry 8",
+    "Signal WF27 in the Waterloo approach",
+    "Signal L12 outside King's Cross",
+    "Signal E14 on the Clapham relief line"
+   ],
+   "Outbound Thames Trains Class 165 passed Signal SN109 at red, leading it onto conflicting lines.",
+   [
+    "case-ladbroke-grove"
+   ]
+  ],
+  [
+   "Cases",
+   "How many times had Signal SN109 been passed at danger prior to the 1999 disaster?",
+   [
+    "Eight times",
+    "Zero times",
+    "Exactly once",
+    "Over fifty times"
+   ],
+   "SN109 had been passed at danger on eight previous occasions, demonstrating a chronic, unaddressed sighting hazard.",
+   [
+    "case-ladbroke-grove"
+   ]
+  ],
+  [
+   "Cases",
+   "What automated train-stop technology was mandated across the UK rail network post-Ladbroke Grove?",
+   [
+    "Train Protection and Warning System (TPWS)",
+    "European Train Control System Level 3 (ETCS L3)",
+    "Positive Train Control (PTC)",
+    "Mechanical trip-cock track arm levers"
+   ],
+   "The Railway Safety Regulations 1999 mandated TPWS to apply emergency brakes automatically if a train passes a red signal or approaches it too fast.",
+   [
+    "case-ladbroke-grove"
+   ]
+  ],
+  [
+   "Cases",
+   "What independent statutory investigation body was created by the Railways and Transport Safety Act 2003?",
+   [
+    "The Rail Accident Investigation Branch (RAIB)",
+    "The National Transportation Safety Board (NTSB)",
+    "The Health and Safety Executive Rail Division",
+    "The Railway Inspectorate Judicial Directorate"
+   ],
+   "Lord Cullen recommended an independent rail investigator modeled on the AAIB, leading to the establishment of the RAIB.",
+   [
+    "case-ladbroke-grove"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the collision produce an intense fireball that devastated the leading carriage?",
+   [
+    "The impact ruptured the diesel fuel tanks of the High Speed Train power car",
+    "Liquefied petroleum gas heating cylinders exploded inside the buffet carriage",
+    "Overhead 25 kV electric power cables snapped and ignited transformer oil",
+    "Chemical weedkiller drums stowed in the luggage van ruptured and caught fire"
+   ],
+   "The leading HST diesel power car fuel tanks were ripped open in the impact, spraying fuel that immediately ignited into a massive fire.",
+   [
+    "case-ladbroke-grove"
+   ]
+  ]
  ]
 }

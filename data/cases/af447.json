@@ -15,42 +15,63 @@
   [
    "Before 2009",
    "Several cases of pitot probe icing on the type are reported.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1 June 2009",
    "At cruise the probes ice, airspeed readings become inconsistent and the autopilot disconnects.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Minutes later",
    "The aircraft climbs, stalls and descends to the sea.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "2011",
    "The flight recorders are recovered from the ocean floor.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "2012",
    "The BEA publishes its final report.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
-   "theory-stamp",
-   "The crew's process model of the aircraft broke down when automation handed back control."
+   "theory-normal-accidents",
+   "Tight electronic coupling between airspeed sensors, flight control laws, and flight director displays made sensor anomalies rapidly fatal."
   ],
   [
-   "theory-normalisation",
-   "Earlier pitot icing events had not led to decisive action."
+   "theory-drift",
+   "Reliance on highly automated flight envelopes drifted into an operational condition where basic manual instrument flying skills deteriorated across airline fleets."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Pitot probe susceptibility, thunderstorm routing, captain absence, non-coupled side-sticks, confusing stall alarm logic, and lack of high-altitude stall training aligned."
+  ],
+  [
+   "theory-just-culture",
+   "Focusing solely on pilot error obscures the ergonomic design flaws in side-stick feedback and contradictory stall warning acoustics that disoriented the crew."
   ]
  ],
  "methods": [
   "term-stpa",
-  "term-fta"
+  "term-fta",
+  "term-hfi",
+  "term-fmea",
+  "term-sms"
  ],
  "terms": [
   "term-ccf",
@@ -63,5 +84,244 @@
   "What does AF447 teach about handing control from automation to people?",
   "How should earlier icing events have been treated?"
  ],
- "d": "2009-06-01"
+ "d": "2009-06-01",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Final Report on the accident on 1st June 2009 to the Airbus A330-203 registered F-GZCP operated by Air France flight AF 447, Bureau d'Enquetes et d'Analyses pour la securite de l'aviation civile (BEA), 2012 (",
+    "2012",
+    "https://bea.aero/docspa/2009/f-cp090601.en/pdf/f-cp090601.en.pdf",
+    "A"
+   ],
+   [
+    "European Aviation Safety Agency (EASA) Safety Information Bulletin SIB 2010-33 and Airworthiness Directives on Pitot Probes, 2009-2012 (",
+    "2012",
+    "https://www.easa.europa.eu/",
+    "B"
+   ],
+   [
+    "Oliver, N., Calvard, T., and Potocnik, K., Cognition, Technology, and Organizational Limits: Lessons from Air France 447, Organization Science, 2017",
+    "2017",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "1 June 2009, impact at 02:14:28 UTC",
+    "BEA Final Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Equatorial Atlantic Ocean, oceanic airspace between Brazil and Senegal",
+    "BEA Final Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Air France / Airbus",
+    "BEA Final Report",
+    "A"
+   ],
+   [
+    "Aircraft Involved",
+    "Airbus A330-203, registration F-GZCP, powered by two General Electric CF6-80E1 engines",
+    "BEA Final Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "228 killed, 216 passengers and 12 crew members; total destruction of the aircraft upon ocean impact",
+    "BEA Final Report",
+    "A"
+   ]
+  ],
+  "tech": "While cruising at Flight Level 350 through the Intertropical Convergence Zone, the aircraft encountered high-altitude supercooled convective clouds containing high concentrations of ice crystals. The ice crystals clogged all three Thales Avionics pitot probes, causing an immediate, temporary loss of airspeed consistency. The flight control computers identified the anomaly, disconnected the autopilot and autothrottle, and reverted the flight control law from Normal Law to Alternate Law, which removes automated flight envelope angle-of-attack protections. In response to turbulence and disconnected automation, the pilot flying applied abrupt and sustained nose-up side-stick inputs, climbing the aircraft rapidly to FL 380 where it entered a full aerodynamic stall. The crew failed to recognize the stall warnings, maintained nose-up stick commands, and kept the aircraft in a deeply stalled state with an angle of attack exceeding 40 degrees until it impacted the ocean surface three and a half minutes later.",
+  "why": "The flight crew had not received practical simulator training on manual flight handling at high altitudes, recognizing unreliable airspeed indications in cruise, or executing high-altitude stall recovery techniques. Air France and safety regulators had identified that Thales pitot probes were vulnerable to high-altitude ice crystal blockage, but replacement programs had not been completed across the fleet prior to the flight. Cockpit task sharing broke down when the captain was on rest; the two co-pilots failed to communicate their flight control inputs, exacerbated by the non-coupled side-sticks which provided no visual or physical feedback of the other pilot control demands. The stall warning logic ceased sounding when measured airspeed fell below 60 knots, creating a perverse situation where pushing the nose down temporarily reactivated the stall alarm, confusing the pilots.",
+  "bow": {
+   "threats": [
+    "Pitot tube blockage by dense high-altitude ice crystals",
+    "Sudden loss of calibrated airspeed",
+    "Autopilot disconnection in turbulence"
+   ],
+   "prev": [
+    [
+     "Heated pitot probes resisting ice crystal clogging",
+     "failed"
+    ],
+    [
+     "Automated airspeed plausibility cross-checking",
+     "failed"
+    ],
+    [
+     "Reversion to stable pitch-and-power cruise flight memory drill",
+     "failed"
+    ]
+   ],
+   "top": "Aircraft entering sustained high-altitude aerodynamic stall in Alternate Law",
+   "rec": [
+    [
+     "Continuous acoustic stall warning horn",
+     "failed"
+    ],
+    [
+     "Pilot recognition and nose-down pitch input execution",
+     "failed"
+    ],
+    [
+     "Terrain / oceanic impact recovery",
+     "overwhelmed"
+    ]
+   ],
+   "cons": [
+    "228 fatalities",
+    "Total loss of aircraft",
+    "Complete disruption of international oceanic air routes"
+   ],
+   "hazard": "High-altitude commercial jet passenger flight through tropical convective weather systems"
+  },
+  "finds": [
+   [
+    "Temporary inconsistency in airspeed indications resulted from pitot probes becoming obstructed by ice crystals",
+    "BEA Final Report"
+   ],
+   [
+    "The pilot flying made inappropriate nose-up control inputs that rapidly destabilized the flight path and induced a stall",
+    "BEA Final Report"
+   ],
+   [
+    "The crew failed to identify the aerodynamic stall and maintained nose-up inputs until sea impact",
+    "BEA Final Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "EASA and FAA issued mandatory Airworthiness Directives requiring immediate replacement of Thales AA pitot probes with Goodrich or modified Thales BA probes",
+    ""
+   ],
+   [
+    "International Civil Aviation Organization (ICAO) updated Annex 6 mandating practical Upset Prevention and Recovery Training (UPRT) for all airline transport pilots",
+    ""
+   ],
+   [
+    "Stall warning logic was reviewed by the BEA final report (named rule still to confirm)",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hfi",
+    "Would have revealed that non-interconnected side-sticks prevented the pilot monitoring from perceiving continuous back-stick input by the pilot flying.",
+    "Detailed Design"
+   ],
+   [
+    "term-fmea",
+    "Would have highlighted that silencing stall warnings below 60 knots created misleading feedback when recovering from deep stalls.",
+    "Detailed Design"
+   ],
+   [
+    "term-sms",
+    "Would have tracked repeated airline industry precursor incidents of pitot icing and accelerated hardware fleet retrofits.",
+    "Operations"
+   ]
+  ],
+  "defl": "Automation must be designed to support human understanding during sensor failures, and pilots must maintain basic manual airmanship skills to control the aircraft when automation disengages.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you maintain frontline human manual skills in systems where computers perform flawless routine operations 99 percent of the time?",
+  "contested": [
+   "Legal liability division between Airbus (aircraft design and stall warning logic) and Air France (pilot training and fleet maintenance response), culminating in corporate manslaughter trials ending in acquittals in 2023.",
+   "The technical dispute over whether side-sticks should incorporate active tactile force-feedback and physical mechanical coupling."
+  ],
+  "essay": {
+   "q": "Using the BEA final report on AF 447, analyse how automation dependency and human-machine interface design contributed to the loss of situational awareness.",
+   "guide": [
+    "Explain the physical mechanism of pitot icing and the transition from Normal Law to Alternate Law",
+    "Detail the ergonomic feedback limitations of non-coupled side-sticks and contradictory stall warning thresholds",
+    "Outline the global training reforms introduced under Upset Prevention and Recovery Training (UPRT)"
+   ]
+  },
+  "cx": [
+   "theory-just-culture"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What physical environmental event triggered the autopilot disconnection on Air France 447?",
+   [
+    "Pitot tubes becoming temporarily obstructed by high-altitude ice crystals",
+    "Severe mountain wave turbulence fracturing the composite vertical stabilizer",
+    "Direct lightning strike destroying all primary electrical generator buses",
+    "Complete volcanic ash erosion causing flameout of both jet engines"
+   ],
+   "Ice crystals clogged all three pitot tubes, resulting in inconsistent airspeed data that caused flight computers to drop out of Normal Law.",
+   [
+    "case-af447"
+   ]
+  ],
+  [
+   "Cases",
+   "What flight control law reversion occurred when airspeed data was lost?",
+   [
+    "Reversion to Alternate Law, which removes angle-of-attack protections",
+    "Reversion to Direct Law, locking all control surfaces in neutral trim",
+    "Reversion to Mechanical Backup, requiring manual rudder trim cable inputs",
+    "Reversion to Secondary Law, automatically pitching the nose down sharply"
+   ],
+   "In Alternate Law, flight envelope protections against high angle-of-attack stalls are inactive, allowing the aircraft to enter a full aerodynamic stall.",
+   [
+    "case-af447"
+   ]
+  ],
+  [
+   "Cases",
+   "What human factors feature of the Airbus cockpit design hindered cross-monitoring between the pilots?",
+   [
+    "The side-sticks were independent and moved without mechanical coupling or feedback",
+    "Primary flight displays were blacked out whenever pitot heat tripped",
+    "The engine throttle levers automatically locked in high-cruise power",
+    "Cockpit audio warnings were silenced by active noise-cancelling headgear"
+   ],
+   "Airbus side-sticks do not move in unison, meaning the pilot monitoring was unaware that the pilot flying was pulling full back-stick.",
+   [
+    "case-af447"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the stall warning horn stop sounding during the middle of the descent?",
+   [
+    "Measured forward airspeed fell below 60 knots, causing computers to reject values as invalid",
+    "The aircraft had descended below the minimum radar altitude floor",
+    "The pilots manually pressed the master warning silence button on the glare shield",
+    "Flight control computers restored Normal Law automatic recovery loops"
+   ],
+   "The stall warning system was programmed to disregard angle-of-attack data below 60 knots airspeed, silencing the horn when the stall was deepest.",
+   [
+    "case-af447"
+   ]
+  ],
+  [
+   "Cases",
+   "What global training requirement was mandated by ICAO post-AF 447?",
+   [
+    "Upset Prevention and Recovery Training (UPRT) in simulators",
+    "Mandatory qualification on glider aircraft for all transport pilots",
+    "Complete prohibition of overnight long-haul oceanic flights",
+    "Requiring three fully qualified airline captains on all intercontinental routes"
+   ],
+   "ICAO and national authorities made Upset Prevention and Recovery Training mandatory to teach pilots how to handle high-altitude stalls and aerodynamic upsets.",
+   [
+    "case-af447"
+   ]
+  ]
+ ]
 }

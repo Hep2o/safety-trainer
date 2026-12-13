@@ -15,42 +15,62 @@
   [
    "Before 1987",
    "Many small escalator fires occur and are seen as a normal part of operations.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "18 November 1987, evening",
    "A fire starts beneath a Piccadilly line escalator, probably from a discarded match.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "About 20 minutes later",
    "A flashover sends fire into the ticket hall.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "1988",
    "The Fennell investigation reports on culture, maintenance and fire safety.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "After",
    "Research identifies the trench effect, a previously unknown fire behaviour.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normalisation",
-   "Calling fires smoulderings normalised a deadly hazard."
+   "Decades of small, extinguished escalator fires normalized smouldering as an ordinary operating nuisance rather than a fatal precursor."
   ],
   [
    "theory-swiss-cheese",
-   "Maintenance, materials, staff training and emergency response all had holes."
+   "Match ignition, greasy tracks, unpainted wooden steps, uncalled fire brigade, unactuated water fog, and lack of staff training aligned directly."
+  ],
+  [
+   "theory-stamp",
+   "Safety control feedback loops between the Railway Inspectorate, London Fire Brigade, and London Underground executive leadership were fragmented and passive."
+  ],
+  [
+   "theory-hro",
+   "HRO principles emphasize sensitivity to operational anomalies, but London Underground exhibited entrenched organizational complacency and cultural disregard for early warnings."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-eta"
+  "term-eta",
+  "term-sms",
+  "term-task-analysis"
  ],
  "terms": [
   "term-near-miss",
@@ -63,5 +83,245 @@
   "How should repeated small fires have been treated?",
   "Why can an unknown physical phenomenon defeat a safety case?"
  ],
- "d": "1987-11-18"
+ "d": "1987-11-18",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Investigation into the King's Cross Underground Fire, Desmond Fennell OBE QC, Department of Transport, Cm 499, HMSO, 1988 (",
+    "1988",
+    "https://www.railwaysarchive.co.uk/docsummary.php?docID=75",
+    "A"
+   ],
+   [
+    "London Regional Transport (Penalty Fares) Act 1992 / Formal safety review papers presented to Parliament, 1989 (",
+    "1989",
+    "https://api.parliament.uk/historic-hansard/",
+    "B"
+   ],
+   [
+    "Crossland, B., The King's Cross Fire: A Case Study in Engineering Safety, Proceedings of the Institution of Mechanical Engineers, 1992",
+    "1992",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "18 November 1987, fire detected at 19:30, flashover at 19:45 local time",
+    "Fennell Report",
+    "A"
+   ],
+   [
+    "Location",
+    "King's Cross St. Pancras tube station, London, UK",
+    "Fennell Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "London Underground Ltd / London Regional Transport",
+    "Fennell Report",
+    "A"
+   ],
+   [
+    "Origin of Fire",
+    "Wooden Piccadilly Line Escalator 4, ignited by a discarded match falling through running track gaps",
+    "Fennell Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "31 killed, including Station Officer Colin Townsley of the London Fire Brigade; approximately 100 injured; severe destruction of the sub-surface ticket hall",
+    "Fennell Report",
+    "A"
+   ]
+  ],
+  "tech": "A lit match discarded by a passenger ignited accumulated grease, lubricating oil, and fluff on the running tracks beneath wooden Piccadilly Line Escalator 4. The fire spread upward through the wooden treads and skirting boards. As the fire grew within the 30-degree inclined escalator shaft, a fluid dynamics phenomenon unknown to investigators at the time, the trench effect, occurred. Heated combustion gases were drawn downward into the trench of the escalator treads rather than rising vertically, creating intense rapid preheating of wood steps ahead of the flame front. At 19:45, the fire erupted into a violent jet of flame that shot up the shaft into the sub-surface booking hall at high velocity, causing immediate flashover and suffocating passengers and firefighters.",
+  "why": "London Underground operated with an insular management culture that regarded small escalator fires as inevitable, normal operating events to be dealt with informally by station staff. Cleaning standards beneath escalators were poor, allowing decades of combustible grease and fluff to collect. The smoking ban introduced after the 1984 Oxford Circus fire was not strictly enforced. Water fog deluge systems installed on escalators had to be actuated manually, and staff had never been trained to operate them. Safety responsibilities between operations, engineering, and the London Fire Brigade were fragmented, with no single director accountable for overall passenger safety.",
+  "bow": {
+   "threats": [
+    "Discarded smoking materials",
+    "Accumulation of flammable lint and grease on escalator machinery",
+    "Highly combustible wooden escalator components"
+   ],
+   "prev": [
+    [
+     "Station smoking prohibition enforcement",
+     "failed"
+    ],
+    [
+     "Deep mechanical track cleaning and grease removal",
+     "failed"
+    ],
+    [
+     "Replacement of wooden treads with non-combustible metal",
+     "missing"
+    ]
+   ],
+   "top": "Ignition of Escalator 4 tracks and trench effect flashover into the ticket hall",
+   "rec": [
+    [
+     "Manual water fog deluge suppression system",
+     "failed"
+    ],
+    [
+     "Staff emergency evacuation communication and passenger route diversion",
+     "failed"
+    ],
+    [
+     "London Fire Brigade rapid sub-surface extraction",
+     "overwhelmed"
+    ]
+   ],
+   "cons": [
+    "31 fatalities",
+    "Around 100 hospitalised injuries",
+    "Total destruction of station booking hall",
+    "Long-term disruption of Underground transit"
+   ],
+   "hazard": "Sub-surface rapid transit station handling high-density passenger flows in enclosed shafts"
+  },
+  "finds": [
+   [
+    "The fire was ignited by a match falling through the escalator cleat gap into grease and debris",
+    "Fennell Report"
+   ],
+   [
+    "The rapid upward eruption was driven by the trench effect, discovered via computational fluid dynamics by UKAEA Harwell",
+    "Fennell Report"
+   ],
+   [
+    "London Underground management was blind to fire hazards, considering fires to be inevitable smoulderings",
+    "Fennell Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Enactment of the Fire Precautions (Sub-surface Railway Stations) Regulations 1989 mandating automatic sprinklers, smoke extractors, and fire barriers",
+    ""
+   ],
+   [
+    "Complete removal and replacement of all wooden escalators across the London Underground network with all-metal equipment",
+    ""
+   ],
+   [
+    "Reorganization of London Underground management to establish a dedicated, independent Safety Directorate and formal Safety Management System",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Would have flagged that wooden construction and grease accumulations in an inclined public egress shaft created a fatal fire hazard.",
+    "Operations"
+   ],
+   [
+    "term-sms",
+    "Would have instituted mandatory staff fire drills, managed maintenance cleaning logs, and enforced strict smoking prohibitions.",
+    "Operations"
+   ],
+   [
+    "term-task-analysis",
+    "Would have identified that station staff lacked procedural clarity on when and how to activate manual water fog deluge valves.",
+    "Operations"
+   ]
+  ],
+  "defl": "Minor recurring hazardous events must never be treated as acceptable operational normalities; left unaddressed, mundane hazards can undergo sudden physical escalation.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you prevent frontline operational teams from treating small, recurring safety incidents as normal background business?",
+  "contested": [
+   "Initial disputes during the inquiry between arson theories versus discarded smoker match ignition, settled by physical evidence and computer modeling.",
+   "Disagreement regarding the physical nature of the rapid flashover, resolved by discovering the trench effect through scale model testing and CFD analysis."
+  ],
+  "essay": {
+   "q": "Examine how the discovery of the trench effect and organizational complacency at London Underground restructured sub-surface transit safety.",
+   "guide": [
+    "Describe the fluid dynamics of the trench effect within inclined escalator shafts",
+    "Analyse the organizational failures regarding fire response training and escalator maintenance identified in the Fennell Report",
+    "Detail the legislative reforms enacted under the Fire Precautions (Sub-surface Railway Stations) Regulations 1989"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What physical fluid dynamics phenomenon caused the rapid upward flashover of the fire?",
+   [
+    "The trench effect",
+    "The Venturi nozzle effect",
+    "The Rayleigh-Taylor instability",
+    "The Coanda aerodynamic lift"
+   ],
+   "Hot gases remained trapped within the escalator tread trench, rapidly preheating unburnt wood ahead of the fire until erupting into the hall.",
+   [
+    "case-kings-cross"
+   ]
+  ],
+  [
+   "Cases",
+   "What material on Escalator 4 provided the primary combustible fuel load during early fire growth?",
+   [
+    "Accumulated grease, lubricating oil, and lint beneath wooden steps",
+    "Pressurized hydraulic lines operating the passenger emergency stopping brakes",
+    "Polyurethane acoustic insulation foam lining the ceiling of the lower tunnel",
+    "Highly volatile solvent adhesives used to attach synthetic rubber handrail bands"
+   ],
+   "Match flame ignited heavy layers of oily fluff and grease on the running tracks, which then set the wooden treads ablaze.",
+   [
+    "case-kings-cross"
+   ]
+  ],
+  [
+   "Cases",
+   "What statutory safety regulations were enacted as a direct result of the Fennell Inquiry?",
+   [
+    "The Fire Precautions (Sub-surface Railway Stations) Regulations 1989",
+    "The Health and Safety at Work (Passenger Transport) Regulations 1990",
+    "The Dangerous Substances (Flammable Atmospheres) Regulations 1988",
+    "The Railway Safety (Escalators and Moving Walks) Regulations 1991"
+   ],
+   "Parliament passed the Fire Precautions (Sub-surface Railway Stations) Regulations 1989 to mandate automatic sprinklers, smoke extractors, and fire barriers.",
+   [
+    "case-kings-cross"
+   ]
+  ],
+  [
+   "Cases",
+   "Why was the installed water fog deluge system not activated to extinguish the escalator fire?",
+   [
+    "Station staff were untrained in its operation and never turned the manual control valves",
+    "Municipal water supply mains had been severed by external roadway works",
+    "The pipes had frozen solid due to sub-zero winter atmospheric temperatures",
+    "Electrical control panels had been intentionally removed for scheduled servicing"
+   ],
+   "The system required manual opening of valves, but staff had received no training or instruction on how or when to activate it.",
+   [
+    "case-kings-cross"
+   ]
+  ],
+  [
+   "Cases",
+   "How did London Underground management demonstrate normalisation of deviance prior to the disaster?",
+   [
+    "Treating small escalator smoulderings as routine nuisances rather than major hazards",
+    "Allowing drivers to disable train braking systems to speed up turnaround cycles",
+    "Permitting open fires on trackside platforms to provide worker heating in winter",
+    "Operating passenger carriages with permanently jammed open doorway leaves"
+   ],
+   "Decades of smouldering escalator fires had normalized the condition, so staff treated smoke as ordinary rather than a potential catastrophe.",
+   [
+    "case-kings-cross"
+   ]
+  ]
+ ]
 }

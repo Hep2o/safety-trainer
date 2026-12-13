@@ -9,7 +9,7 @@
  "sector": "Defence",
  "track": "defence",
  "dom": "Land",
- "v": "checked",
+ "v": "to_verify",
  "source": "DSA Service Inquiry report (2018); coroner's inquest (2018)",
  "url": "https://www.gov.uk/government/publications/service-inquiry-report-into-the-challenger-2-incident-at-castlemartin-ranges-pembrokeshire-on-14-june-2017",
  "summary": "During live firing at Castlemartin ranges in Pembrokeshire, an explosion and fire inside a Challenger 2 tank fatally injured two soldiers and seriously injured two others.",
@@ -18,38 +18,56 @@
   [
    "Before June 2017",
    "Crews develop a practice of storing charges wrongly in the turret.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "14 June 2017",
    "A gun breech blast and fire occur during a live firing exercise.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "June 2017",
    "The DSA convenes a Service Inquiry.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "July 2018",
    "The coroner concludes the main cause was the tank being able to fire without the component present, a design flaw that went undetected.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-swiss-cheese",
-   "A design that allowed firing without a safety component, unsafe stowage and gaps in supervision combined."
+   "Maintenance gaps, absence of mechanical interlocks, crew swap disruption, and loose propellant stowage aligned to create the tragedy."
+  ],
+  [
+   "theory-stamp",
+   "The safety control structure lacked an interlocked mechanical feedback loop between gun state and firing actuator, placing total safety reliance on human memory."
   ],
   [
    "theory-normalisation",
-   "Incorrect stowage of charges had become routine."
+   "Stowing bagged propellant charges outside sealed bins to speed up firing drills had become accepted range practice."
+  ],
+  [
+   "theory-just-culture",
+   "The inquiry recognized that blaming the crew for a missed visual check was invalid when the engineering system permitted a catastrophic mode that should have been physically impossible."
   ]
  ],
  "methods": [
   "term-fmea",
   "term-fta",
-  "term-hazop"
+  "term-hazop",
+  "term-hfi",
+  "term-task-analysis"
  ],
  "terms": [
   "term-spf",
@@ -62,5 +80,244 @@
   "Why is a design that can operate with a safety component missing a single point failure?",
   "How did unsafe stowage turn one failure into a worse outcome?",
   "What could a FMECA of the breech have revealed?"
- ]
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Defence Safety Authority, Service Inquiry report into the Challenger 2 incident at Castlemartin Ranges, Pembrokeshire on 14 June 2017",
+    "2018",
+    "https://www.gov.uk/government/publications/service-inquiry-report-into-the-challenger-2-incident-at-castlemartin-ranges-pembrokeshire-on-14-june-2017",
+    "A"
+   ],
+   [
+    "Service Inquiry into the death of two soldiers from the Royal Tank Regiment following an incident on a Challenger 2 Main Battle Tank at Castlemartin Ranges on 14 June 2017, Defence Safety Authority (DSA), Ministry of Defence, 2019 (",
+    "2019",
+    "https://www.gov.uk/government/publications/service-inquiry-into-the-death-of-two-soldiers-from-the-royal-tank-regiment-following-an-incident-on-a-challenger-2-main-battle-tank-at-castlemartin-ranges-on-14-june-2017",
+    "A"
+   ],
+   [
+    "Health and Safety Executive Crown Censure of the Ministry of Defence following the Castlemartin Challenger 2 training fatalities, 2021 (",
+    "2021",
+    "https://www.hse.gov.uk/",
+    "B"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "14 June 2017, during live-firing gunnery training",
+    "Service Inquiry Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Range 5, Castlemartin Ranges, Pembrokeshire, Wales, UK",
+    "Service Inquiry Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Royal Tank Regiment, British Army / Ministry of Defence (Defence Safety Authority Service Inquiry)",
+    "HSE Crown Censure",
+    "B"
+   ],
+   [
+    "Equipment Involved",
+    "Challenger 2 L30A1 120 mm gun: fired without the bolt vent axial (BVA), the part that seals hot gases out of the turret",
+    "Service Inquiry Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "2 soldiers killed (Corporal Darren Neilson, 31, tank commander, and Corporal Matthew Hatfield, 27, loader), both Royal Tank Regiment; 2 other soldiers injured, one with life changing injuries",
+    "Service Inquiry Report",
+    "A"
+   ]
+  ],
+  "tech": "During an annual live-firing exercise at Castlemartin Ranges, a Challenger 2 tank crew fired the 120mm L30A1 main gun without the breech vent axial (BVA) obturator assembly fitted. The Challenger 2 uses a split-ammunition system where the projectile is loaded separately from bagged chemical propellant charges. The obturator assembly is critical to create a high-pressure seal during firing. Without the obturator, burning propellant gas escaped rearward at high velocity through the open vent axial channel into the turret fighting compartment. The escaping hot gases ignited exposed bagged propellant charges stowed within the turret, initiating an intense internal deflagration.",
+  "why": "The mechanical design of the L30A1 breech permitted the gun to be fully closed, locked, and fired even when the vital breech vent axial obturator was missing. A changeover of crews, coupled with maintenance handovers on the firing point, led to omission of physical drill checks. Safety management failed to provide mechanical interlocks or sensors to prevent firing without the seal. Training governance and live-firing assurance drills did not ensure positive physical verification of the breech assembly prior to loading live propellant.",
+  "bow": {
+   "threats": [
+    "Firing main gun with missing breech vent axial obturator",
+    "Bagged charges unshielded during firing"
+   ],
+   "prev": [
+    [
+     "Mechanical interlock preventing breech closure without obturator",
+     "missing"
+    ],
+    [
+     "Crew pre-firing drill checks and component verification",
+     "failed"
+    ],
+    [
+     "Range safety officer inspection",
+     "failed"
+    ]
+   ],
+   "top": "High-pressure rearward gas blowback through open breech vent axial into fighting compartment",
+   "rec": [
+    [
+     "Propellant charge bin secondary fire seals",
+     "failed"
+    ],
+    [
+     "Turret fire suppression halon system",
+     "overwhelmed"
+    ],
+    [
+     "Rapid crew escape through commander and loader hatches",
+     "held"
+    ]
+   ],
+   "cons": [
+    "2 crew members killed",
+    "2 crew members injured",
+    "Total destruction of internal fighting systems"
+   ],
+   "hazard": "High-pressure propellant combustion in 120mm tank gun breech adjacent to crew compartment"
+  },
+  "finds": [
+   [
+    "The gun was fired with the breech vent axial obturator assembly absent from the breech ring",
+    "Service Inquiry Report"
+   ],
+   [
+    "The mechanical design allowed the gun to fire without the critical obturator seal installed",
+    "Service Inquiry Report"
+   ],
+   [
+    "Loose propellant charges outside armored bins ignited upon exposure to blowback gas",
+    "Service Inquiry Report"
+   ]
+  ],
+  "nrec": "See the DSA Service Inquiry report (2018). The number of recommendations is still to confirm.",
+  "changed": [
+   [
+    "The coroner found the main cause was that the gun could fire without the BVA fitted; an engineering change to stop firing without the BVA followed (named rule still to confirm)",
+    ""
+   ],
+   [
+    "Range and gunnery drills were revised to check the BVA is fitted (named rule still to confirm)",
+    ""
+   ],
+   [
+    "In July 2026 HSE authorised a Crown Censure of the MOD and the prosecution of Rheinmetall BAE Systems Land Ltd under the Health and Safety at Work etc. Act 1974. Neither is a finding of guilt.",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-fmea",
+    "Would have identified the failure mode of firing with missing components and required an interlocking safety catch.",
+    "Detailed Design"
+   ],
+   [
+    "term-hfi",
+    "Would have highlighted the severe ergonomic risk of relying entirely on human vigilance to detect missing sub-assemblies under high workload.",
+    "Detailed Design"
+   ],
+   [
+    "term-task-analysis",
+    "Would have exposed vulnerability during crew changeover handovers on live-firing ranges.",
+    "Operations"
+   ]
+  ],
+  "defl": "Never rely on procedural human checks to ensure physical system integrity when an engineered mechanical interlock can make operation with missing parts impossible.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "If a critical safety component can be accidentally left out during maintenance, why did the design permit the machine to operate without it?",
+  "contested": [
+   "The division of responsibility between equipment manufacturer design authority and Army user training governance.",
+   "Casualty count clarity across reporting: 2 soldiers killed in the incident, with inquiries focusing on immediate blast and burns versus hospital treatment outcomes."
+  ],
+  "essay": {
+   "q": "Using the Castlemartin Challenger 2 incident, examine the hierarchy of hazard control regarding mechanical interlocks versus procedural safety drills.",
+   "guide": [
+    "Describe the technical function of the breech vent axial obturator in the 120mm L30A1 gun",
+    "Analyse why procedural checks broke down during the live-firing training session",
+    "Evaluate how human factors integration (HFI) and poka-yoke mechanical interlocks prevent catastrophic system failures"
+   ]
+  },
+  "cx": [
+   "theory-just-culture"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What missing component allowed high-pressure combustion gas to vent into the tank turret?",
+   [
+    "The bolt vent axial (BVA)",
+    "The tube vent electric (TVE)",
+    "The muzzle reference system",
+    "The gun barrel thermal sleeve"
+   ],
+   "The BVA forms an airtight seal stopping hot gases escaping into the turret. It had been removed and not refitted, and the coroner found the main cause was that the gun could fire without it.",
+   [
+    "case-castlemartin"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the escaping gas cause a catastrophic fire inside the turret?",
+   [
+    "It ignited unshielded bagged propellant charges stowed in the fighting compartment",
+    "It ruptured the auxiliary diesel power generator pressurized fuel feed lines",
+    "It ignited volatile hydraulic fluids used in the gun elevation control gearbox",
+    "It detonated electrical lithium battery banks powering the gunner primary sights"
+   ],
+   "Challenger 2 uses separate bagged propellant charges, and exposed charges in the turret ignited when contacted by the escaping hot gases.",
+   [
+    "case-castlemartin"
+   ]
+  ],
+  [
+   "Cases",
+   "What is a Crown Censure, which HSE authorised against the MOD in July 2026?",
+   [
+    "The maximum sanction HSE can apply to a Crown body, which cannot be prosecuted in the normal way",
+    "A criminal conviction with an unlimited fine",
+    "A ban on the MOD using live-firing ranges",
+    "A civil compensation order paid to the families"
+   ],
+   "The MOD cannot be prosecuted like a company. A Crown Censure is the maximum sanction against a Crown body and is not a finding of guilt.",
+   [
+    "case-castlemartin"
+   ]
+  ],
+  [
+   "Cases",
+   "What did the coroner find was the main cause of the Castlemartin explosion?",
+   [
+    "The gun could be fired without the bolt vent axial fitted",
+    "A faulty round of ammunition detonated in the barrel",
+    "The crew loaded the wrong type of propellant",
+    "The turret fire suppression system failed to work"
+   ],
+   "The senior coroner said the main cause was the tank being able to fire without the BVA present, a design flaw that had gone undetected.",
+   [
+    "case-castlemartin"
+   ]
+  ],
+  [
+   "Cases",
+   "Why is this incident an example of poor Human Factors Integration (HFI)?",
+   [
+    "The equipment allowed dangerous operation without providing clear visual or physical feedback",
+    "The tank internal communication headsets produced excessive acoustic interference",
+    "The gunner display panels used confusing color schemes for thermal imaging",
+    "The driver steering levers required excessive physical muscle force to operate"
+   ],
+   "Good HFI ensures systems cannot be operated in an unsafe configuration without immediate, unambiguous physical or visual feedback.",
+   [
+    "case-castlemartin"
+   ]
+  ]
+ ],
+ "live": "HSE authorised a Crown Censure of the MOD and the prosecution of Rheinmetall BAE Systems Land Ltd in July 2026. Hearings pending."
 }

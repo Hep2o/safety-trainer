@@ -9,7 +9,7 @@
  "sector": "Defence",
  "track": "defence",
  "dom": "Maritime",
- "v": "checked",
+ "v": "to_verify",
  "source": "MOD Board of Inquiry report, published 12 June 2008",
  "url": "",
  "summary": "During an exercise under the Arctic ice, a self-contained oxygen generator exploded in the forward section of the submarine HMS Tireless. Two crew members were killed and a third was injured.",
@@ -18,42 +18,61 @@
   [
    "March 2007",
    "HMS Tireless takes part in a joint ice exercise with the US Navy under the Arctic ice cap.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "21 March 2007",
    "A self-contained oxygen generator explodes moments after being lit during a drill.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Shortly after",
    "The submarine surfaces through the ice to vent smoke. The reactor is unaffected.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "June 2008",
    "The Board of Inquiry is published. It finds a faulty generator caused the explosion, with oil contamination a possible factor.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "Later",
    "A coroner criticises systemic failures, and the Armed Forces Minister accepts avoidable failings.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
-   "theory-normalisation",
-   "A device with a good record was treated as low risk, so its condition and storage got less scrutiny."
+   "theory-normal-accidents",
+   "The tight coupling between life-support chemical systems and sealed submarine hull architecture left zero margin for chemical instability."
+  ],
+  [
+   "theory-drift",
+   "Routine handling of oxygen candles as durable hardware over decades normalized minor handling dents and dirty depot storage conditions."
   ],
   [
    "theory-swiss-cheese",
-   "Storage, contamination control, inspection and confined space escape all had holes."
+   "Inadequate depot packaging, lack of oil-detection checks, ambiguous pre-use drill, and candle physical defects aligned."
+  ],
+  [
+   "theory-hro",
+   "While safety barriers failed in logistics and inspection, the crew demonstrated high reliability in disaster recovery, isolating the compartment and punching through polar pack ice to save the vessel."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-hazid"
+  "term-hazid",
+  "term-sms"
  ],
  "terms": [
   "term-latent-failure",
@@ -66,5 +85,238 @@
   "Why can a good safety record make people less careful about an item's condition?",
   "What hazard does an oxidising device create in a confined space?",
   "How should backup equipment that is rarely used be checked?"
+ ],
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Royal Navy Board of Inquiry Report into the Fatal Accident on board HMS Tireless on 21 March 2007, Ministry of Defence, 2008 (",
+    "2008",
+    "https://www.gov.uk/government/publications/board-of-inquiry-report-into-the-fatal-accident-on-board-hms-tireless-on-21-march-2007",
+    "A"
+   ],
+   [
+    "House of Commons Hansard Written Ministerial Statement on HMS Tireless Board of Inquiry, 22 July 2008 (",
+    "2008",
+    "https://hansard.parliament.uk/commons/2008-07-22/debates/08072245000018/HMSTireless",
+    "B"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "21 March 2007, during Exercise ICEX 2007",
+    "Board of Inquiry Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Under the Arctic ice north of Alaska, during the joint US Navy and Royal Navy Ice Exercise (ICEX) 2007",
+    "Board of Inquiry Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "Royal Navy / Ministry of Defence",
+    "Hansard statement",
+    "B"
+   ],
+   [
+    "Equipment Involved",
+    "Self-Contained Oxygen Generator (SCOG) Mark V sodium chlorate candle in forward escape compartment",
+    "Board of Inquiry Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "2 Royal Navy submariners killed (Leading Operator Mechanic Paul McCann and Operator Mechanic Anthony Huntrod); 1 seriously injured; submarine surfaced safely through the ice",
+    "Board of Inquiry Report",
+    "A"
+   ]
+  ],
+  "tech": "During an Arctic exercise beneath the polar ice cap, crew members activated a Self-Contained Oxygen Generator (SCOG) Mark V canister in the forward escape compartment of Trafalgar-class submarine HMS Tireless. SCOGs produce breathable oxygen by the sustained, controlled thermal decomposition of a sodium chlorate block. The Board of Inquiry determined that the candle had become contaminated with hydrocarbon oil or organic matter during storage or handling, and its outer metal casing had suffered mechanical deformation. Upon initiation, the contaminated sodium chlorate block underwent a violent chemical reaction rather than steady smouldering decomposition, rupturing the canister in an overpressure explosion that breached the compartment atmosphere.",
+  "why": "Long-term handling, logistics, and stowage practices for oxygen-generating candles across Royal Navy shore depots and submarine stowage compartments were deficient. Inspection criteria failed to detect damaged or oil-contaminated canisters before issue. Personnel were not adequately trained regarding the extreme chemical sensitivity of sodium chlorate when exposed to liquid hydrocarbons or mechanical damage. Organisational oversight between naval logistics agencies, technical authorities, and operational crews was fragmented, allowing defective canisters to remain in service.",
+  "bow": {
+   "threats": [
+    "Ingress of liquid hydrocarbons or oil into candle body",
+    "Mechanical damage to canister casing during transit or stowage",
+    "Defective batch manufacturing"
+   ],
+   "prev": [
+    [
+     "Sealed moisture-proof and oil-tight packaging",
+     "failed"
+    ],
+    [
+     "Rigorous pre-activation inspection and rejection criteria",
+     "failed"
+    ],
+    [
+     "Segregation of oxygen candles from oils and solvents",
+     "failed"
+    ]
+   ],
+   "top": "Violent deflagration and explosive rupture of SCOG candle during initiation",
+   "rec": [
+    [
+     "Forward compartment fire suppression and isolation doors",
+     "held"
+    ],
+    [
+     "Submarine emergency atmosphere scrubbers and breathing systems",
+     "held"
+    ],
+    [
+     "Emergency ice-pack surfacing procedure",
+     "held"
+    ]
+   ],
+   "cons": [
+    "2 personnel killed",
+    "1 personnel seriously injured",
+    "Toxic atmospheric contamination of forward escape compartment"
+   ],
+   "hazard": "High-temperature sodium chlorate chemical oxygen candle in a sealed submarine atmosphere"
+  },
+  "finds": [
+   [
+    "The primary physical cause was hydrocarbon oil contamination inside the sodium chlorate candle",
+    "Board of Inquiry Report"
+   ],
+   [
+    "Handling and stowage standards in naval depots allowed canisters to be exposed to oil contamination and mechanical impact",
+    "Board of Inquiry Report"
+   ],
+   [
+    "Submarine crew inspection procedures lacked clear guidance to identify compromised candles",
+    "Board of Inquiry Report"
+   ]
+  ],
+  "nrec": "The Board of Inquiry (published 12 June 2008) made a number of recommendations, all accepted by the MOD. The exact number is still to confirm.",
+  "changed": [
+   [
+    "Royal Navy quarantined and withdrew suspect Mark V SCOG batches across the submarine flotilla under Naval Authority instructions",
+    ""
+   ],
+   [
+    "Revised submarine atmosphere control rules and SCOG storage and handling standards (named rule still to confirm)",
+    ""
+   ],
+   [
+    "The Board of Inquiry recommendations were all accepted by the MOD (June 2008); the Defence Safety Authority only came later, in 2015, so is not a direct result",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazid",
+    "Would have identified the catastrophic potential of chemical oxidiser contamination by hydrocarbons in an enclosed atmosphere.",
+    "Concept"
+   ],
+   [
+    "term-fmea",
+    "Would have evaluated candle casing structural integrity failure modes following external impact or drop incidents.",
+    "Detailed Design"
+   ],
+   [
+    "term-sms",
+    "Would have enforced cross-boundary quality assurance between shore-side naval armament depots and operating submarine crews.",
+    "Operations"
+   ]
+  ],
+  "defl": "Chemical life-support devices are active chemical reactors and must be handled and audited with the same rigorous containment standards as primary ordnance.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you maintain rigorous safety assurance over life-support items that are classified as consumables rather than weapons systems?",
+  "contested": [
+   "The precise point of origin where hydraulic oil entered the sealed candle container (depot handling vs submarine bilge exposure).",
+   "Whether routine visual inspection by shipboard personnel was capable of detecting internal block contamination without non-destructive testing."
+  ],
+  "essay": {
+   "q": "Using the HMS Tireless explosion, explain why safety-critical life-support consumables require identical quality assurance to primary explosives.",
+   "guide": [
+    "Detail the chemical operating principle of sodium chlorate oxygen generators",
+    "Explain the role of hydrocarbon contamination in transforming steady decomposition into rapid deflagration",
+    "Analyse the breakdown of supply-chain and depot-level quality assurance across the defence logistics network"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What chemical reaction produces oxygen inside a submarine Self-Contained Oxygen Generator (SCOG)?",
+   [
+    "Controlled thermal decomposition of a solid sodium chlorate core",
+    "Electrolytic splitting of distilled seawater across platinum mesh electrodes",
+    "Cryogenic vaporization of liquid oxygen through porous ceramic plates",
+    "Catalytic scrubbing of carbon dioxide using liquid monoethanolamine"
+   ],
+   "An SCOG generates oxygen via the high-temperature thermal decomposition of a sodium chlorate and iron powder candle.",
+   [
+    "case-tireless"
+   ]
+  ],
+  [
+   "Cases",
+   "What foreign contaminant was identified as the primary catalyst for the explosion on HMS Tireless?",
+   [
+    "Hydrocarbon oil or grease that had entered the candle assembly",
+    "Saline seawater that leaked through the forward escape hatch seal",
+    "Freon refrigerant gas released from adjacent food cold rooms",
+    "Finely divided copper swarf from electrical busbar maintenance"
+   ],
+   "The Board of Inquiry did not determine the cause precisely. Its most likely cause was significant internal contamination of the SCOG canister with oil, possibly made worse by cracking within the canister.",
+   [
+    "case-tireless"
+   ]
+  ],
+  [
+   "Cases",
+   "What physical operating environment complicated the emergency response following the blast?",
+   [
+    "Operating submerged beneath continuous solid Arctic pack ice",
+    "Sailing in shallow international shipping straits with restricted clearance",
+    "Conducting high-speed tactical evasion maneuvers during combat drills",
+    "Traversing through deep uncharted volcanic seabed trenches"
+   ],
+   "The submarine was conducting Arctic exercises under polar pack ice and had to locate an ice lead to surface and ventilate.",
+   [
+    "case-tireless"
+   ]
+  ],
+  [
+   "Cases",
+   "What did the Board of Inquiry (published June 2008) say about the cause of the SCOG explosion?",
+   [
+    "It could not determine the cause precisely; oil contamination of the canister was the most likely cause",
+    "It proved the crew had lit the candle incorrectly",
+    "It found the submarine reactor had overheated the compartment",
+    "It found a torpedo propellant leak had ignited"
+   ],
+   "The MOD said the Board had not determined precisely what caused the explosion. Its most likely cause was internal oil contamination, possibly with cracking of the canister.",
+   [
+    "case-tireless"
+   ]
+  ],
+  [
+   "Cases",
+   "How does the concept of Drift into Failure apply to the Tireless incident?",
+   [
+    "Decades of handling SCOGs without incident normalized minor canister dents and dirty storage",
+    "Reactor operators gradually bypassed automatic thermal control circuits to boost shaft power",
+    "Submarine navigation teams steadily reduced radar watch routines during polar transit",
+    "Factory quality inspectors systematically relaxed metal casting tolerances on turbine casings"
+   ],
+   "Canisters were treated as inert, robust hardware across supply chains, blinding the organisation to accumulated chemical risks.",
+   [
+    "case-tireless"
+   ]
+  ]
  ]
 }

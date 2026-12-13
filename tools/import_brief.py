@@ -65,7 +65,7 @@ def build(title, p, cid, todo):
         text = re.sub(r"https?://\S+", "", b)
         text = re.sub(r",?\s*Tier [ABC]\.?", "", text).strip(" .,")
         yr = re.findall(r"\b(1[89]\d\d|20\d\d)\b", text)
-        src.append([text, yr[0] if yr else "", url, tier(b)])
+        src.append([text, yr[-1] if yr else "", url, tier(b)])
     kf = []
     for b in bullets(p.get("KEY FACTS", "")):
         if ":" not in b: continue
@@ -77,10 +77,14 @@ def build(title, p, cid, todo):
             why = re.search(r"\((.*)\)", t)
             return [["No recovery barrier" + (": " + why.group(1).rstrip(".") if why else ""), "missing"]]
         out = []
-        for m in re.finditer(r"([^.()\[\]]+?)\s*[\(\[]([^)\]]*)[\)\]]\.?", t):
-            st = m.group(2).lower(); k = next((s for s in ("failed", "missing", "overwhelmed", "weak", "held") if s in st), None)
+        items = [x for x in re.split(r";\s*", t) if x.strip()] if ";" in t else \
+                [m.group(0) for m in re.finditer(r"[^.\[\]]+?\s*[\(\[][^)\]]*[\)\]]\.?", t)]
+        for it in items:                     # status is the last bracket, so names like "(IHLS)" survive
+            m = re.search(r"^(.*?)\s*[\(\[]([^()\[\]]*)[\)\]]\s*\.?\s*$", it.strip())
+            st = m.group(2).lower() if m else ""
+            k = next((s for s in ("failed", "missing", "overwhelmed", "weak", "held") if s in st), None)
             if k: out.append([m.group(1).strip(" .;,"), k])
-            else: todo.append(f"{w}: barrier status not understood: {m.group(0)}")
+            else: todo.append(f"{w}: barrier status not understood: {it.strip()}")
         return out
     for b in bullets(p.get("BOW TIE", "")):
         k, _, t = b.partition(":"); k = k.lower(); t = t.strip()

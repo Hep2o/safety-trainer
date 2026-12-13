@@ -14,37 +14,55 @@
   [
    "Early 1980s",
    "O-ring erosion and blow-by are seen on earlier flights and gradually accepted as within experience.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "27 January 1986",
    "Thiokol engineers argue against launch because of the cold. Management overrules them in a teleconference with NASA.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "28 January 1986",
    "Challenger launches in freezing conditions and breaks apart 73 seconds into flight.",
-   1
+   1,
+   "",
+   "?"
   ],
   [
    "June 1986",
    "The Rogers Commission reports technical and decision making failures. Richard Feynman demonstrates O-ring stiffness in iced water.",
-   1
+   1,
+   "",
+   "?"
   ]
  ],
  "lenses": [
   [
    "theory-normalisation",
-   "Vaughan's study of this launch decision is where the idea comes from."
+   "Each flight with partial O-ring erosion was interpreted as technical evidence that the safety margin was adequate, turning unacceptable anomalies into standard operations."
+  ],
+  [
+   "theory-rasmussen",
+   "Economic promises of routine, low-cost access to space pushed NASA operations steadily across safe thermal and structural engineering boundaries."
+  ],
+  [
+   "theory-stamp",
+   "The hierarchical safety control structure broke down because safety officers had no independent authority over launch approval and engineering dissent was filtered out."
   ],
   [
    "theory-hro",
-   "Deference to expertise failed when engineering judgement was overruled by managers under schedule pressure."
+   "HRO principles require a deep preoccupation with failure and deference to frontline technical expertise, whereas NASA leadership exhibited hubris and overruled engineering warnings."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-fta"
+  "term-fta",
+  "term-fracas",
+  "term-isa"
  ],
  "terms": [
   "term-residual-risk",
@@ -58,5 +76,244 @@
   "How would you design a decision process so a no go from engineers cannot quietly become a go?"
  ],
  "sector": "Space",
- "d": "1986-01-28"
+ "d": "1986-01-28",
+ "t2": {
+  "status": "Draft, last verified 13 Dec 2026",
+  "tnote": "Draft, last verified 13 Dec 2026.",
+  "src": [
+   [
+    "Report of the Presidential Commission on the Space Shuttle Challenger Accident, William P. Rogers, NASA, 1986 (",
+    "1986",
+    "https://history.nasa.gov/rogersrep/genindex.htm",
+    "A"
+   ],
+   [
+    "US House Committee on Science and Technology, Investigation of the Challenger Accident, House Report 99-1016, 1986 (",
+    "1986",
+    "https://history.nasa.gov/",
+    "B"
+   ],
+   [
+    "Vaughan, D., The Challenger Launch Decision: Risky Technology, Culture, and Deviance at NASA, University of Chicago Press, 1996",
+    "1996",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "28 January 1986, launch at 11:38 EST, structural break-up at 73 seconds mission elapsed time",
+    "Rogers Commission Report",
+    "A"
+   ],
+   [
+    "Location",
+    "Kennedy Space Center Launch Complex 39B, Cape Canaveral, Florida, USA",
+    "Rogers Commission Report",
+    "A"
+   ],
+   [
+    "Operators/Duty Holders",
+    "National Aeronautics and Space Administration (NASA) / Morton Thiokol Inc",
+    "Rogers Commission Report",
+    "A"
+   ],
+   [
+    "Hardware Involved",
+    "Solid Rocket Booster (SRB) aft field joint dual Viton fluoroelastomer O-ring seals",
+    "Rogers Commission Report",
+    "A"
+   ],
+   [
+    "Consequences",
+    "7 crew members killed (Francis R. Scobee, Michael J. Smith, Judith A. Resnik, Ellison S. Onizuka, Ronald E. McNair, Gregory B. Jarvis, S. Christa McAuliffe); total loss of Space Shuttle Orbiter OV-099",
+    "Rogers Commission Report",
+    "A"
+   ]
+  ],
+  "tech": "Mission STS-51-L launched under ambient temperatures of approximately 36 F (2 C), far below the operating temperature experience base of the Space Shuttle system. Sub-freezing temperatures hardened the primary and secondary Viton rubber O-rings in the right solid rocket booster aft field joint, drastically reducing their resilience and capability to track joint rotation during chamber pressurisation at ignition. Combustion gases bypassed the cold, unseated primary O-ring, eroding the rubber and compromising the secondary seal. A continuous plume of hot gas burned through the joint clevis wall, impinging directly onto the external fuel tank lower attachment strut and hydrogen tank. At 73 seconds, the lower strut detached, the hydrogen tank ruptured, and extreme aerodynamic drag loads disintegrated the orbiter vehicle.",
+  "why": "NASA and contractor management operated under intense launch schedule pressure driven by commercial satellite deployment promises, military payloads, and political visibility. Over dozens of prior missions, recurring observations of O-ring gas blow-by and soot erosion were treated as acceptable design margins rather than evidence of critical joint failure. During the teleconference on the eve of the launch, NASA officials challenged Morton Thiokol engineering concerns, shifting the burden of proof onto engineers to prove that launch was unsafe rather than requiring management to prove that flight safety margins were intact. Safety assurance feedback channels were isolated, preventing top agency decision-makers from reviewing the engineering objections.",
+  "bow": {
+   "threats": [
+    "Low ambient launch temperature reducing elastomer resiliency",
+    "Combustion gas blow-by past unseated primary seal",
+    "Structural deflection under ignition pressurisation"
+   ],
+   "prev": [
+    [
+     "Launch Commit Criteria minimum joint temperature thresholds",
+     "failed"
+    ],
+    [
+     "Dual O-ring seal elasticity and compression recovery",
+     "failed"
+    ],
+    [
+     "Contractor engineering launch-readiness veto",
+     "failed"
+    ]
+   ],
+   "top": "Uncontained hot gas blow-by and structural burn-through of SRB aft field joint",
+   "rec": [
+    [
+     "External tank thermal barrier insulation",
+     "overwhelmed"
+    ],
+    [
+     "Abort to launch site aerodynamic emergency separation",
+     "missing"
+    ],
+    [
+     "Crew compartment impact survival escape capsule",
+     "missing"
+    ]
+   ],
+   "cons": [
+    "7 fatalities",
+    "Total destruction of Orbiter Challenger",
+    "Indefinite grounding of the US Space Shuttle fleet"
+   ],
+   "hazard": "High-pressure solid rocket propellant combustion within sectional metal casings"
+  },
+  "finds": [
+   [
+    "The physical cause was the failure of the pressure seals in the aft field joint of the right Solid Rocket Booster",
+    "Rogers Commission Report"
+   ],
+   [
+    "Cold weather severely degraded the resiliency of the Viton rubber O-rings, preventing them from sealing the expanding gap",
+    "Rogers Commission Report"
+   ],
+   [
+    "NASA management disregarded contractor engineering recommendations and violated official flight safety criteria",
+    "Rogers Commission Report"
+   ]
+  ],
+  "nrec": "The number of recommendations is still to confirm. See the main report listed in Sources.",
+  "changed": [
+   [
+    "Redesign of the Solid Rocket Motor joint to incorporate a capture feature, built-in joint heaters, and a third continuous O-ring seal under NASA redesign mandates",
+    ""
+   ],
+   [
+    "Revision of the Space Shuttle Launch Commit Criteria establishing strict environmental temperature limits and joint certification thresholds",
+    ""
+   ],
+   [
+    "Establishment of the independent NASA Office of Safety, Reliability, Maintainability and Quality Assurance reporting directly to the NASA Administrator",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-fmea",
+    "Had Criticality 1 retention rules been maintained, single-point seal failure modes would have prohibited flight without redundant fail-safe verification.",
+    "Detailed Design"
+   ],
+   [
+    "term-fracas",
+    "Would have flagged recurring post-flight O-ring soot blow-by as an unresolved critical defect requiring grounded corrective action.",
+    "Operations"
+   ],
+   [
+    "term-isa",
+    "An independent safety authority outside the launch operational chain would have vetoed launching outside the qualified environmental temperature envelope.",
+    "Commissioning"
+   ]
+  ],
+  "defl": "Past success operating outside verified technical parameters does not demonstrate safety; it merely proves that conditions were not yet severe enough to produce catastrophe.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How do you manage the burden of proof when operational leadership demands that engineers prove a system is unsafe before delaying a commercial deadline?",
+  "contested": [
+   "The extent of White House political influence on the launch schedule in relation to the State of the Union address, which the Rogers Commission investigated and found unproven.",
+   "The exact timing of crew loss of consciousness, debated between immediate cabin decompression versus impact with the ocean surface."
+  ],
+  "essay": {
+   "q": "Using Diane Vaughan's concept of the Normalisation of Deviance, analyse how recurring O-ring anomalies were institutionalized as acceptable risk prior to STS-51-L.",
+   "guide": [
+    "Detail the mechanical function of the SRB field joint and the physical effects of low ambient temperature on Viton O-rings",
+    "Explain the procedural evolution whereby thermal erosion was reclassified as an acceptable operating risk",
+    "Contrast the engineering teleconference dynamics with principles of High Reliability Organisations"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What environmental condition at launch directly degraded the sealing capacity of the SRB field joint O-rings?",
+   [
+    "Low ambient launch temperature of 36 F hardening the Viton rubber",
+    "Tropical humidity causing excessive condensation inside the nozzle igniter",
+    "Salt spray corrosion from the Atlantic Ocean pitting the steel clevis pin holes",
+    "Excessive tailwinds imposing extreme aerodynamic bending moments on the pad"
+   ],
+   "Sub-freezing temperatures hardened the Viton elastomer O-rings, preventing them from expanding rapidly enough to seal the joint gap at ignition.",
+   [
+    "case-challenger"
+   ]
+  ],
+  [
+   "Cases",
+   "How did Diane Vaughan characterize the organizational culture that led to the launch decision?",
+   [
+    "Normalisation of deviance regarding recurring O-ring erosion",
+    "Uncontrolled industrial sabotage by disaffected engineering subcontractors",
+    "Intentional criminal negligence by project procurement managers",
+    "Complete absence of formal engineering communication protocols"
+   ],
+   "Vaughan showed that NASA progressively redefined unexpected technical deviations as acceptable operating parameters over multiple successful flights.",
+   [
+    "case-challenger"
+   ]
+  ],
+  [
+   "Cases",
+   "What physical modification was added to the Solid Rocket Booster joints during redesign?",
+   [
+    "A capture feature with an interference fit, joint heaters, and a third O-ring",
+    "Complete replacement of steel casings with monolithic carbon composite cylinders",
+    "Elimination of all elastomeric seals in favour of direct continuous seam welds",
+    "Installing active liquid nitrogen injection ports to cool the joint casings"
+   ],
+   "The redesigned solid rocket motor incorporated an interlocking capture feature, electric joint heaters, and three O-rings to prevent blow-by.",
+   [
+    "case-challenger"
+   ]
+  ],
+  [
+   "Cases",
+   "What fundamental shift occurred in the burden of proof during the pre-launch teleconference?",
+   [
+    "Engineers were asked to prove it was unsafe rather than managers proving it was safe",
+    "The military customer was required to certify the weather conditions independently",
+    "Flight controllers demanded an uncalibrated wind tunnel simulation in real time",
+    "The flight crew was granted sole executive authority to veto the countdown"
+   ],
+   "Instead of demanding verification that safety margins were intact, management pressured engineers to prove definitively that the booster would fail.",
+   [
+    "case-challenger"
+   ]
+  ],
+  [
+   "Cases",
+   "What independent safety office was created at NASA following the Rogers Commission?",
+   [
+    "Office of Safety, Reliability, Maintainability and Quality Assurance",
+    "Department of Aerospace Systemic Risk Verification",
+    "Commercial Launch Safety and Regulatory Directorate",
+    "National Space Transportation Safety Advisory Council"
+   ],
+   "NASA established the Office of Safety, Reliability, Maintainability and Quality Assurance reporting directly to the Administrator to guarantee independence.",
+   [
+    "case-challenger"
+   ]
+  ]
+ ]
 }
