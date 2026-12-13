@@ -1,45 +1,232 @@
 [
-{"id":"term-hswa","term":"Health and Safety at Work etc. Act 1974","acronym":"HSWA","module":"law","src":"Health and Safety at Work etc. Act 1974; legislation.gov.uk","v":"checked",
-"e":{"plain":"The main UK health and safety law. It says employers and others must keep people safe so far as is reasonably practicable, and it created the Health and Safety Executive.","uni":"An enabling, goal setting Act following the 1972 Robens Report. It places general duties on employers to employees (section 2) and to others affected (section 3), on designers, manufacturers and suppliers (section 6) and on employees (section 7), all qualified by SFAIRP. Detailed regulations are made under it.","def":"HSWA applies to the MOD. The Crown cannot be prosecuted, so HSE uses Crown censure instead, and Defence policy commits to meeting the Act's standards. Where defence is exempt, JSP 815 requires outcomes at least as good."},
-"civil":"This is the civil framework itself. Most UK safety regulations, from COSHH to CDM, are made under it.",
-"cc":{"with":"term-mhswr","sum":"HSWA sets the general duties. The Management Regulations spell out how, including the duty to carry out risk assessment.","wrong":"The 1974 Act itself sets out the detailed rules for risk assessment.","right":"Risk assessment duties sit in the Management Regulations, made under the 1974 Act."},
-"rel":["term-sfairp","term-mhswr","term-crown-censure","term-jsp-815"]},
-{"id":"term-mhswr","term":"Management of Health and Safety at Work Regulations 1999","acronym":"MHSWR","module":"law","src":"SI 1999/3242; HSE guidance","v":"checked",
-"e":{"plain":"The rules that make employers do a proper risk assessment and put sensible safety arrangements in place.","uni":"Regulations requiring a suitable and sufficient risk assessment (regulation 3), arrangements for planning, control, monitoring and review, competent health and safety assistance, and application of the general principles of prevention. They implement the EU Framework Directive.","def":"Every defence workplace and activity needs a risk assessment under these Regulations, in addition to any equipment safety case."},
-"civil":"Applies across all UK workplaces.",
-"cc":{"with":"term-safety-case","sum":"A workplace risk assessment covers an activity or place of work. A safety case argues that a system is safe for a stated use.","wrong":"Our equipment safety case means we do not need workplace risk assessments.","right":"We need both. The safety case covers the equipment, and risk assessments cover how people work with it."},
-"rel":["term-hswa","term-risk","term-hazard"]},
-{"id":"term-comah","term":"Control of Major Accident Hazards Regulations 2015","acronym":"COMAH","module":"law","src":"SI 2015/483; HSE guidance","v":"checked",
-"e":{"plain":"The rules for sites that store large amounts of dangerous substances, such as fuel depots and chemical plants, to prevent major accidents.","uni":"Regulations implementing the Seveso III Directive. Operators must take all measures necessary to prevent major accidents and limit their consequences. Upper tier sites must submit a safety report and prepare emergency plans. HSE and the environment agencies act together as the competent authority.","def":"COMAH shows the civil equivalent of a major hazard safety case. Its all measures necessary test is a useful comparison with ALARP."},
-"civil":"Descended from CIMAH 1984 and the first Seveso Directive.",
-"rel":["case-seveso","case-buncefield","case-flixborough","term-safety-case"]},
-{"id":"term-cdm","term":"Construction (Design and Management) Regulations 2015","acronym":"CDM","module":"law","src":"SI 2015/51; HSE guidance","v":"checked",
-"e":{"plain":"The rules that make clients, designers and contractors plan safety into construction work, including at the design stage.","uni":"Regulations placing duties on clients, designers, principal designers, principal contractors and contractors. Designers must eliminate, reduce or control foreseeable risks so far as reasonably practicable through their designs.","def":"CDM applies to defence estate and infrastructure work. Its idea that designers own risk is the same principle as safety by design in equipment programmes."},
-"civil":"First made in 1994 and revised in 2007 and 2015.",
-"rel":["term-hswa","term-mitigation","case-ronan-point"]},
-{"id":"term-riddor","term":"Reporting of Injuries, Diseases and Dangerous Occurrences Regulations 2013","acronym":"RIDDOR","module":"law","src":"SI 2013/1471; HSE guidance","v":"checked",
-"e":{"plain":"The rules that say which accidents, injuries, diseases and dangerous events at work must be reported to the regulator.","uni":"Regulations requiring the responsible person to report deaths, specified injuries, injuries causing more than seven days' incapacity, certain occupational diseases and listed dangerous occurrences.","def":"Defence has its own occurrence reporting systems as well as RIDDOR. Dangerous occurrences are the legal cousin of near miss reporting."},
-"civil":"Replaced the 1995 Regulations.",
-"rel":["term-near-miss","term-incident","term-hswa"]},
-{"id":"term-coshh","term":"Control of Substances Hazardous to Health Regulations 2002","acronym":"COSHH","module":"law","src":"SI 2002/2677; HSE guidance","v":"checked",
-"e":{"plain":"The rules for keeping people safe from harmful substances at work, such as chemicals, fumes and dusts.","uni":"Regulations requiring employers to assess the risks from hazardous substances, prevent or adequately control exposure, maintain controls, monitor exposure and provide health surveillance where needed.","def":"COSHH applies to fuels, solvents, composites and other substances used in defence maintenance and production."},
-"civil":"First made in 1988.",
-"rel":["term-hswa","term-mitigation","term-hazard"]},
-{"id":"term-cmcha","term":"Corporate Manslaughter and Corporate Homicide Act 2007","acronym":"CMCHA","module":"law","src":"Corporate Manslaughter and Corporate Homicide Act 2007","v":"checked",
-"e":{"plain":"A law that lets an organisation be convicted of a crime when the way it is run causes a death through a gross failure of care.","uni":"An organisation is guilty if the way its activities are managed or organised causes a death and amounts to a gross breach of a relevant duty of care, with senior management's role a substantial element. It applies to companies and many Crown bodies.","def":"The Act applies to the MOD, with exemptions for military operations and related activities. It removed the need to identify a single directing mind, the barrier that defeated earlier prosecutions such as after the Herald of Free Enterprise."},
-"civil":"Followed long debate after disasters including the Herald of Free Enterprise.",
-"rel":["case-herald","term-hswa","term-sms"]},
-{"id":"term-crown-censure","term":"Crown Censure","acronym":null,"module":"law","src":"HSE enforcement policy","v":"checked",
-"e":{"plain":"A formal finding by the regulator that a government body broke health and safety law, used because the Crown cannot be prosecuted.","uni":"An administrative procedure in which HSE records that, but for Crown immunity, there would have been enough evidence for a realistic prospect of conviction. The Crown body is invited to accept the censure.","def":"Crown censure is how HSE holds the MOD to account. It carries no fine, but it is public and is taken seriously by Duty Holders and senior leaders."},
-"civil":"Private companies face prosecution instead.",
-"rel":["term-hswa","term-duty-holder","term-dsa"]},
-{"id":"term-fire-safety-order","term":"Regulatory Reform (Fire Safety) Order 2005","acronym":null,"module":"law","src":"SI 2005/1541","v":"checked",
-"e":{"plain":"The main fire safety law for most non domestic premises in England and Wales. A named responsible person must assess fire risks and take precautions.","uni":"A risk based fire safety regime replacing fire certificates. The responsible person must carry out a fire risk assessment and put in place general fire precautions.","def":"The Order applies to defence buildings, with Crown premises inspected by the Crown fire inspectorate."},
-"civil":"Strengthened by the Fire Safety Act 2021 after Grenfell.",
-"rel":["case-grenfell","case-kings-cross","term-bsa"]},
-{"id":"term-bsa","term":"Building Safety Act 2022","acronym":"BSA","module":"law","src":"Building Safety Act 2022","v":"to_verify",
-"e":{"plain":"A law passed after Grenfell to make tall residential buildings safer, with a new regulator and named people accountable for each building.","uni":"The Act created the Building Safety Regulator within HSE and a regime for higher risk buildings, broadly those of at least 18 metres or 7 storeys with at least two homes. Accountable persons must assess building safety risks and hold a safety case report.","def":"The Act brought the safety case and named accountability, ideas familiar from defence, into housing."},
-"civil":"A direct response to the Hackitt review and the Grenfell Tower Inquiry.",
-"cc":{"with":"term-duty-holder","sum":"Both name an accountable person. The Duty Holder owns Risk to Life in military activity. The accountable person owns building safety risk in a higher risk building.","wrong":"The Building Safety Act copied the Duty Holder chain of Senior, Operating and Delivery.","right":"The Act uses accountable persons and safety case reports, ideas that parallel defence practice."},
-"rel":["case-grenfell","term-safety-case-report","term-fire-safety-order"]}
+{
+"id": "term-hswa",
+"term": "Health and Safety at Work etc. Act 1974",
+"acronym": "HSWA",
+"module": "law",
+"src": "Health and Safety at Work etc. Act 1974; legislation.gov.uk",
+"v": "checked",
+"e": {
+"plain": "The main UK health and safety law. It says employers and others must keep people safe so far as is reasonably practicable, and it created the Health and Safety Executive.",
+"uni": "An enabling, goal setting Act following the 1972 Robens Report. It places general duties on employers to employees (section 2) and to others affected (section 3), on designers, manufacturers and suppliers (section 6) and on employees (section 7), all qualified by SFAIRP. Detailed regulations are made under it.",
+"def": "HSWA applies to the MOD. The Crown cannot be prosecuted, so HSE uses Crown censure instead, and Defence policy commits to meeting the Act's standards. Where defence is exempt, JSP 815 requires outcomes at least as good."
+},
+"civil": "This is the civil framework itself. Most UK safety regulations, from COSHH to CDM, are made under it.",
+"cc": {
+"with": "term-mhswr",
+"sum": "HSWA sets the general duties. The Management Regulations spell out how, including the duty to carry out risk assessment.",
+"wrong": "The 1974 Act itself sets out the detailed rules for risk assessment.",
+"right": "Risk assessment duties sit in the Management Regulations, made under the 1974 Act."
+},
+"rel": [
+"term-sfairp",
+"term-mhswr",
+"term-crown-censure",
+"term-jsp-815"
+],
+"chk": "law",
+"lc": "2026-12-13"
+},
+{
+"id": "term-mhswr",
+"term": "Management of Health and Safety at Work Regulations 1999",
+"acronym": "MHSWR",
+"module": "law",
+"src": "SI 1999/3242; HSE guidance",
+"v": "checked",
+"e": {
+"plain": "The rules that make employers do a proper risk assessment and put sensible safety arrangements in place.",
+"uni": "Regulations requiring a suitable and sufficient risk assessment (regulation 3), arrangements for planning, control, monitoring and review, competent health and safety assistance, and application of the general principles of prevention. They implement the EU Framework Directive.",
+"def": "Every defence workplace and activity needs a risk assessment under these Regulations, in addition to any equipment safety case."
+},
+"civil": "Applies across all UK workplaces.",
+"cc": {
+"with": "term-safety-case",
+"sum": "A workplace risk assessment covers an activity or place of work. A safety case argues that a system is safe for a stated use.",
+"wrong": "Our equipment safety case means we do not need workplace risk assessments.",
+"right": "We need both. The safety case covers the equipment, and risk assessments cover how people work with it."
+},
+"rel": [
+"term-hswa",
+"term-risk",
+"term-hazard"
+],
+"chk": "law",
+"lc": "2026-12-13"
+},
+{
+"id": "term-comah",
+"term": "Control of Major Accident Hazards Regulations 2015",
+"acronym": "COMAH",
+"module": "law",
+"src": "SI 2015/483; HSE guidance",
+"v": "checked",
+"e": {
+"plain": "The rules for sites that store large amounts of dangerous substances, such as fuel depots and chemical plants, to prevent major accidents.",
+"uni": "Regulations implementing the Seveso III Directive. Operators must take all measures necessary to prevent major accidents and limit their consequences. Upper tier sites must submit a safety report and prepare emergency plans. HSE and the environment agencies act together as the competent authority.",
+"def": "COMAH shows the civil equivalent of a major hazard safety case. Its all measures necessary test is a useful comparison with ALARP."
+},
+"civil": "Descended from CIMAH 1984 and the first Seveso Directive.",
+"rel": [
+"case-seveso",
+"case-buncefield",
+"case-flixborough",
+"term-safety-case"
+],
+"chk": "law",
+"lc": "2026-12-13"
+},
+{
+"id": "term-cdm",
+"term": "Construction (Design and Management) Regulations 2015",
+"acronym": "CDM",
+"module": "law",
+"src": "SI 2015/51; HSE guidance",
+"v": "checked",
+"e": {
+"plain": "The rules that make clients, designers and contractors plan safety into construction work, including at the design stage.",
+"uni": "Regulations placing duties on clients, designers, principal designers, principal contractors and contractors. Designers must eliminate, reduce or control foreseeable risks so far as reasonably practicable through their designs.",
+"def": "CDM applies to defence estate and infrastructure work. Its idea that designers own risk is the same principle as safety by design in equipment programmes."
+},
+"civil": "First made in 1994 and revised in 2007 and 2015.",
+"rel": [
+"term-hswa",
+"term-mitigation",
+"case-ronan-point"
+],
+"chk": "law",
+"lc": "2026-12-13"
+},
+{
+"id": "term-riddor",
+"term": "Reporting of Injuries, Diseases and Dangerous Occurrences Regulations 2013",
+"acronym": "RIDDOR",
+"module": "law",
+"src": "SI 2013/1471; HSE guidance",
+"v": "checked",
+"e": {
+"plain": "The rules that say which accidents, injuries, diseases and dangerous events at work must be reported to the regulator.",
+"uni": "Regulations requiring the responsible person to report deaths, specified injuries, injuries causing more than seven days' incapacity, certain occupational diseases and listed dangerous occurrences.",
+"def": "Defence has its own occurrence reporting systems as well as RIDDOR. Dangerous occurrences are the legal cousin of near miss reporting."
+},
+"civil": "Replaced the 1995 Regulations.",
+"rel": [
+"term-near-miss",
+"term-incident",
+"term-hswa"
+],
+"chk": "law",
+"lc": "2026-12-13"
+},
+{
+"id": "term-coshh",
+"term": "Control of Substances Hazardous to Health Regulations 2002",
+"acronym": "COSHH",
+"module": "law",
+"src": "SI 2002/2677; HSE guidance",
+"v": "checked",
+"e": {
+"plain": "The rules for keeping people safe from harmful substances at work, such as chemicals, fumes and dusts.",
+"uni": "Regulations requiring employers to assess the risks from hazardous substances, prevent or adequately control exposure, maintain controls, monitor exposure and provide health surveillance where needed.",
+"def": "COSHH applies to fuels, solvents, composites and other substances used in defence maintenance and production."
+},
+"civil": "First made in 1988.",
+"rel": [
+"term-hswa",
+"term-mitigation",
+"term-hazard"
+],
+"chk": "law",
+"lc": "2026-12-13"
+},
+{
+"id": "term-cmcha",
+"term": "Corporate Manslaughter and Corporate Homicide Act 2007",
+"acronym": "CMCHA",
+"module": "law",
+"src": "Corporate Manslaughter and Corporate Homicide Act 2007",
+"v": "checked",
+"e": {
+"plain": "A law that lets an organisation be convicted of a crime when the way it is run causes a death through a gross failure of care.",
+"uni": "An organisation is guilty if the way its activities are managed or organised causes a death and amounts to a gross breach of a relevant duty of care, with senior management's role a substantial element. It applies to companies and many Crown bodies.",
+"def": "The Act applies to the MOD, with exemptions for military operations and related activities. It removed the need to identify a single directing mind, the barrier that defeated earlier prosecutions such as after the Herald of Free Enterprise."
+},
+"civil": "Followed long debate after disasters including the Herald of Free Enterprise.",
+"rel": [
+"case-herald",
+"term-hswa",
+"term-sms"
+],
+"chk": "law",
+"lc": "2026-12-13"
+},
+{
+"id": "term-crown-censure",
+"term": "Crown Censure",
+"acronym": null,
+"module": "law",
+"src": "HSE enforcement policy",
+"v": "checked",
+"e": {
+"plain": "A formal finding by the regulator that a government body broke health and safety law, used because the Crown cannot be prosecuted.",
+"uni": "An administrative procedure in which HSE records that, but for Crown immunity, there would have been enough evidence for a realistic prospect of conviction. The Crown body is invited to accept the censure.",
+"def": "Crown censure is how HSE holds the MOD to account. It carries no fine, but it is public and is taken seriously by Duty Holders and senior leaders."
+},
+"civil": "Private companies face prosecution instead.",
+"rel": [
+"term-hswa",
+"term-duty-holder",
+"term-dsa"
+],
+"chk": "law",
+"lc": "2026-12-13"
+},
+{
+"id": "term-fire-safety-order",
+"term": "Regulatory Reform (Fire Safety) Order 2005",
+"acronym": null,
+"module": "law",
+"src": "SI 2005/1541",
+"v": "checked",
+"e": {
+"plain": "The main fire safety law for most non domestic premises in England and Wales. A named responsible person must assess fire risks and take precautions.",
+"uni": "A risk based fire safety regime replacing fire certificates. The responsible person must carry out a fire risk assessment and put in place general fire precautions.",
+"def": "The Order applies to defence buildings, with Crown premises inspected by the Crown fire inspectorate."
+},
+"civil": "Strengthened by the Fire Safety Act 2021 after Grenfell.",
+"rel": [
+"case-grenfell",
+"case-kings-cross",
+"term-bsa"
+],
+"chk": "law",
+"lc": "2026-12-13"
+},
+{
+"id": "term-bsa",
+"term": "Building Safety Act 2022",
+"acronym": "BSA",
+"module": "law",
+"src": "Building Safety Act 2022 (c. 30), section 65 and Part 4, legislation.gov.uk",
+"v": "checked",
+"e": {
+"plain": "A law passed after Grenfell to make tall residential buildings safer, with a new regulator and named people accountable for each building.",
+"uni": "The Act created the Building Safety Regulator within HSE and a regime for higher risk buildings, broadly those of at least 18 metres or 7 storeys with at least two homes. Accountable persons must assess building safety risks and hold a safety case report.",
+"def": "The Act brought the safety case and named accountability, ideas familiar from defence, into housing."
+},
+"civil": "A direct response to the Hackitt review and the Grenfell Tower Inquiry.",
+"cc": {
+"with": "term-duty-holder",
+"sum": "Both name an accountable person. The Duty Holder owns Risk to Life in military activity. The accountable person owns building safety risk in a higher risk building.",
+"wrong": "The Building Safety Act copied the Duty Holder chain of Senior, Operating and Delivery.",
+"right": "The Act uses accountable persons and safety case reports, ideas that parallel defence practice."
+},
+"rel": [
+"case-grenfell",
+"term-safety-case-report",
+"term-fire-safety-order"
+],
+"chk": "law",
+"lc": "2026-12-13"
+}
 ]

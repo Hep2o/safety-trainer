@@ -1,1127 +1,1225 @@
 [
- {
-  "id": "term-hazard",
-  "term": "Hazard",
-  "acronym": null,
-  "module": "foundations",
-  "src": "Def Stan 00-056 Issue 8; JSP 815",
-  "v": "to_verify",
-  "e": {
-   "plain": "A situation or condition that could lead to someone being hurt or something being damaged. It exists before anything goes wrong.",
-   "uni": "A physical situation or state of a system, often triggered by an initiating event, that may lead to an accident. Leveson gives a stricter systems version, a system state that together with worst case environmental conditions will lead to a loss.",
-   "def": "In a defence hazard log a hazard is recorded at the system boundary as an unsafe state of the equipment, such as fuel vapour present in a zone with an ignition source. It is not the component failure that causes it, and it is not the accident that may follow."
-  },
-  "civil": "HSE guidance describes a hazard broadly as anything that may cause harm, such as chemicals, electricity or working at height. System safety practice separates the cause, the hazard and the consequence.",
-  "cc": {
-   "with": "term-risk",
-   "sum": "A hazard is a potential source of harm. Risk combines how likely the harm is and how severe it would be.",
-   "wrong": "The frayed hydraulic hose is a high risk.",
-   "right": "Loss of hydraulic pressure is the hazard. Its risk depends on how often it could happen, what backups exist and how severe the outcome would be."
-  },
-  "rel": [
-   "term-risk",
-   "term-harm",
-   "term-accident",
-   "term-hazard-log"
-  ]
- },
- {
-  "id": "term-risk",
-  "term": "Risk",
-  "acronym": null,
-  "module": "foundations",
-  "src": "Def Stan 00-056 Issue 8; HSE R2P2",
-  "v": "to_verify",
-  "e": {
-   "plain": "How likely it is that something bad happens, combined with how bad it would be.",
-   "uni": "The combination of the likelihood of harm and the severity of that harm, usually assessed per hazard and expressed as a risk class or as a frequency of a given consequence.",
-   "def": "Each hazard in the hazard log gets a risk classification using the matrix and criteria set by the relevant regulator and Duty Holder. Risk is assessed before and after controls, giving a residual risk that must be shown to be ALARP and tolerable."
-  },
-  "civil": "HSE uses the same idea and frames decisions with the tolerability of risk triangle.",
-  "cc": {
-   "with": "term-hazard",
-   "sum": "Risk is a measure attached to a hazard. You can lower the risk while the hazard still exists.",
-   "wrong": "We have removed the risk by fitting a fire detector.",
-   "right": "The fire detector reduces the risk by allowing earlier action. The fuel vapour hazard is still present."
-  },
-  "rel": [
-   "term-hazard",
-   "term-residual-risk",
-   "term-tolerability",
-   "term-alarp"
-  ]
- },
- {
-  "id": "term-harm",
-  "term": "Harm",
-  "acronym": null,
-  "module": "foundations",
-  "src": "Def Stan 00-056 Issue 8; IEC 61508",
-  "v": "to_verify",
-  "e": {
-   "plain": "The actual damage done, such as injury, death, illness or damage to property or the environment.",
-   "uni": "Physical injury or damage to the health of people, or damage to property or the environment. Harm is the outcome that risk measures the likelihood and severity of.",
-   "def": "Defence safety management centres on Risk to Life, so harm to people drives risk acceptance. Environmental harm is managed alongside it through the safety and environmental management system."
-  },
-  "civil": "IEC 61508 defines harm in much the same way, as injury, damage to health, or damage to property or the environment.",
-  "cc": {
-   "with": "term-hazard",
-   "sum": "Harm is the damage done. A hazard is the condition that could lead to it.",
-   "wrong": "The fire was the hazard that injured the crew.",
-   "right": "Fuel near hot ducting was the hazard. The fire was the accident, and the crew's injuries were the harm."
-  },
-  "rel": [
-   "term-hazard",
-   "term-accident",
-   "term-risk"
-  ]
- },
- {
-  "id": "term-accident",
-  "term": "Accident",
-  "acronym": null,
-  "module": "foundations",
-  "src": "Def Stan 00-056 Issue 8",
-  "v": "to_verify",
-  "e": {
-   "plain": "An unplanned event that actually causes harm.",
-   "uni": "An unintended event or sequence of events that results in harm. In system safety terms it is the transition from a hazardous state to a loss.",
-   "def": "Defence accidents are investigated by service inquiries and the Defence Accident Investigation Branch, and their findings feed back into hazard logs and safety cases across similar equipment."
-  },
-  "civil": "Civil safety bodies use similar definitions, and many now prefer to talk about losses or harmful events.",
-  "cc": {
-   "with": "term-incident",
-   "sum": "An accident causes harm. An incident is an unplanned event that did not, or could have.",
-   "wrong": "The near collision was a serious accident.",
-   "right": "The near collision was an incident. Had the aircraft touched, it would have been an accident."
-  },
-  "rel": [
-   "term-incident",
-   "term-near-miss",
-   "term-harm",
-   "term-hazard"
-  ]
- },
- {
-  "id": "term-incident",
-  "term": "Incident",
-  "acronym": null,
-  "module": "foundations",
-  "src": "JSP 815",
-  "v": "to_verify",
-  "e": {
-   "plain": "Something unplanned that went wrong, whether or not anyone got hurt.",
-   "uni": "An unplanned event that resulted in, or had the potential to result in, harm. Accidents are a subset of incidents.",
-   "def": "Defence reporting systems ask for incidents to be reported even when no one was hurt, because the same causes could produce an accident next time."
-  },
-  "civil": "Civil occurrence reporting schemes work the same way, for example mandatory occurrence reporting in aviation.",
-  "cc": {
-   "with": "term-accident",
-   "sum": "Every accident is an incident, but most incidents are not accidents.",
-   "wrong": "No one was hurt, so there is nothing to report.",
-   "right": "No one was hurt, but it was an incident and the causes still need reporting and analysis."
-  },
-  "rel": [
-   "term-accident",
-   "term-near-miss"
-  ]
- },
- {
-  "id": "term-near-miss",
-  "term": "Near Miss",
-  "acronym": null,
-  "module": "foundations",
-  "src": "JSP 815; HSE guidance",
-  "v": "to_verify",
-  "e": {
-   "plain": "A close call, where something nearly caused harm but did not.",
-   "uni": "An incident in which harm was avoided only by chance or by late intervention, with no injury or damage resulting.",
-   "def": "Near misses are free lessons. A reporting culture that captures them is one of the strongest early warnings that a safety barrier is weakening."
-  },
-  "civil": "HSE and industry encourage near miss reporting for the same reason, and Heinrich's ratio was an early attempt to link them to serious accidents.",
-  "rel": [
-   "term-incident",
-   "term-accident",
-   "theory-heinrich",
-   "theory-just-culture"
-  ]
- },
- {
-  "id": "term-rtl",
-  "term": "Risk to Life",
-  "acronym": "RtL",
-  "module": "foundations",
-  "src": "JSP 815; MAA Regulatory Articles",
-  "v": "to_verify",
-  "e": {
-   "plain": "The chance that an activity or a piece of equipment kills or seriously injures someone.",
-   "uni": "The subset of safety risk concerned with death or serious injury, kept separate from project, financial or capability risk.",
-   "def": "Duty Holders are personally accountable for Risk to Life arising from activities in their area. Keeping RtL separate from project risk stops safety issues being traded off quietly against cost or schedule."
-  },
-  "civil": "Civil safety management covers the same ground under general health and safety duties, usually without a separate named category.",
-  "cc": {
-   "with": "term-risk",
-   "sum": "Risk to Life is safety risk to people. Project risk is about cost, time and performance.",
-   "wrong": "The late delivery is our biggest Risk to Life item.",
-   "right": "Late delivery is a project risk. The unguarded hot duct is a Risk to Life item."
-  },
-  "rel": [
-   "term-risk",
-   "term-duty-holder",
-   "term-hazard-log"
-  ]
- },
- {
-  "id": "term-residual-risk",
-  "term": "Residual Risk",
-  "acronym": null,
-  "module": "foundations",
-  "src": "Def Stan 00-056 Issue 8",
-  "v": "to_verify",
-  "e": {
-   "plain": "The risk that is still left after all the safety measures are in place.",
-   "uni": "The risk remaining after risk reduction measures have been applied. It must be shown to be ALARP and tolerable before it is accepted.",
-   "def": "Residual risk is what a Duty Holder actually accepts. The hazard log records it alongside the controls it depends on, so if a control is lost the residual risk must be reassessed."
-  },
-  "civil": "The same idea appears in IEC 61508 and HSE guidance.",
-  "cc": {
-   "with": "term-risk",
-   "sum": "Residual risk is risk after controls. Initial risk is before them.",
-   "wrong": "The hazard was classed as intolerable, so we cannot use the system.",
-   "right": "The initial risk was intolerable. With the added controls the residual risk is tolerable and ALARP."
-  },
-  "rel": [
-   "term-risk",
-   "term-mitigation",
-   "term-alarp",
-   "term-duty-holder"
-  ]
- },
- {
-  "id": "term-mitigation",
-  "term": "Mitigation",
-  "acronym": null,
-  "module": "foundations",
-  "src": "Def Stan 00-056 Issue 8",
-  "v": "to_verify",
-  "e": {
-   "plain": "Something you do to make a hazard less likely to cause harm, or to make the harm less bad.",
-   "uni": "A risk reduction measure acting on likelihood, severity or both. Preferred order runs from eliminating the hazard, through engineering controls, to procedures, training and protective equipment.",
-   "def": "Defence safety cases must show the mitigations claimed actually exist and are maintained, and that safety does not rest on procedures alone where a design change is reasonably practicable."
-  },
-  "civil": "HSE's hierarchy of control sets the same order of preference.",
-  "cc": {
-   "with": "term-residual-risk",
-   "sum": "A mitigation is the measure. Residual risk is what is left after it.",
-   "wrong": "The residual risk is the fire extinguisher.",
-   "right": "The fire extinguisher is a mitigation. The residual risk is the fire risk that remains with it in place."
-  },
-  "rel": [
-   "term-residual-risk",
-   "term-risk",
-   "term-bow-tie"
-  ]
- },
- {
-  "id": "term-tolerability",
-  "term": "Tolerability",
-  "acronym": null,
-  "module": "foundations",
-  "src": "HSE Reducing Risks, Protecting People (R2P2)",
-  "v": "to_verify",
-  "e": {
-   "plain": "Whether a risk is one society will put up with in return for the benefits, provided it keeps being managed down.",
-   "uni": "HSE's tolerability of risk framework splits risk into three regions. Unacceptable, tolerable only if ALARP, and broadly acceptable. R2P2 suggests an individual risk of death of 1 in 1,000 per year as the upper limit for workers, 1 in 10,000 for members of the public, and about 1 in 1,000,000 as broadly acceptable.",
-   "def": "Defence regulators set their own tolerability criteria and risk classes, which feed the risk matrices used in hazard logs. Tolerable never means acceptable without an ALARP argument."
-  },
-  "civil": "The framework comes from HSE's R2P2 (2001) and is used across UK industry.",
-  "cc": {
-   "with": "term-alarp",
-   "sum": "Tolerability asks whether a risk level can be lived with. ALARP asks whether you have done all that is reasonably practicable to reduce it.",
-   "wrong": "The risk is tolerable, so we do not need to reduce it further.",
-   "right": "The risk is in the tolerable region, so we must still show it is ALARP."
-  },
-  "rel": [
-   "term-alarp",
-   "term-risk",
-   "term-residual-risk"
-  ]
- },
- {
-  "id": "term-alarp",
-  "term": "As Low As Reasonably Practicable",
-  "acronym": "ALARP",
-  "module": "foundations",
-  "src": "JSP 815; HSE R2P2",
-  "v": "to_verify",
-  "e": {
-   "plain": "A risk is ALARP when making it any safer would cost far more in money, time or effort than the safety it would buy.",
-   "uni": "A principle from UK case law, notably Edwards v National Coal Board (1949). Risk must be reduced unless the sacrifice of further reduction is grossly disproportionate to the benefit.",
-   "def": "The delivery team builds the ALARP argument and evidence in the safety case. The residual risk is then accepted at a Duty Holder level set by its size, under the rules of the relevant domain regulator."
-  },
-  "civil": "Same legal root as in civil industry, set out in HSE R2P2. Defence arguments can also weigh the effect on operational capability.",
-  "cc": {
-   "with": "term-sfairp",
-   "sum": "SFAIRP is the wording in the Health and Safety at Work etc. Act 1974. ALARP is the wording usually used in safety cases. HSE treats them as the same test.",
-   "wrong": "ALARP and SFAIRP are two different numerical thresholds.",
-   "right": "Showing a risk is ALARP is how a safety case demonstrates the legal SFAIRP duty has been met."
-  },
-  "rel": [
-   "term-sfairp",
-   "term-tolerability",
-   "term-duty-holder",
-   "term-safety-case"
-  ]
- },
- {
-  "id": "term-sfairp",
-  "term": "So Far As Is Reasonably Practicable",
-  "acronym": "SFAIRP",
-  "module": "foundations",
-  "src": "Health and Safety at Work etc. Act 1974; JSP 815",
-  "v": "to_verify",
-  "e": {
-   "plain": "The legal wording for doing everything sensible to keep people safe, short of steps whose cost would be wildly out of proportion to the benefit.",
-   "uni": "The qualifying phrase on the general duties in the Health and Safety at Work etc. Act 1974. It sets the same gross disproportion test as ALARP.",
-   "def": "Defence policy in JSP 815 commits to meeting statutory duties and, where defence activities are exempt, to outcomes at least as good so far as reasonably practicable."
-  },
-  "civil": "This is the civil statutory wording itself.",
-  "cc": {
-   "with": "term-alarp",
-   "sum": "Same test, different settings. SFAIRP is in the law, ALARP is how safety cases usually express it.",
-   "wrong": "Our system is ALARP, so the SFAIRP duty does not apply.",
-   "right": "Our ALARP argument is the evidence that we meet the SFAIRP duty."
-  },
-  "rel": [
-   "term-alarp",
-   "term-duty-holder",
-   "term-jsp-815"
-  ]
- },
- {
-  "id": "term-safety-case",
-  "term": "Safety Case",
-  "acronym": null,
-  "module": "safety-case",
-  "src": "Def Stan 00-056 Issue 8; ASEMS",
-  "v": "to_verify",
-  "e": {
-   "plain": "The whole living body of evidence and reasoning that shows a system is safe enough to use for a stated job in a stated environment.",
-   "uni": "A structured argument, backed by evidence, that convincingly and validly shows a system is acceptably safe for a given use in a given environment. This closely follows the Def Stan 00-056 definition.",
-   "def": "The safety case is maintained through the whole CADMID or CADMIT lifecycle and includes the hazard log and in-service failure data. The safety case report is a point in time summary of it."
-  },
-  "civil": "UK nuclear licensing used safety cases early on, and the Cullen inquiry into Piper Alpha led to the offshore safety case regime. Civil aviation uses safety assessment processes such as ARP 4761 instead.",
-  "cc": {
-   "with": "term-safety-case-report",
-   "sum": "The safety case is the living argument and evidence. The report is a snapshot of it at a milestone.",
-   "wrong": "We put the safety case in a binder three years ago.",
-   "right": "We update the safety case with in-service failure data and issue a new report before the next major change."
-  },
-  "rel": [
-   "term-safety-case-report",
-   "term-safety-argument",
-   "term-safety-evidence",
-   "term-hazard-log"
-  ]
- },
- {
-  "id": "term-safety-case-report",
-  "term": "Safety Case Report",
-  "acronym": "SCR",
-  "module": "safety-case",
-  "src": "Def Stan 00-056 Issue 8",
-  "v": "to_verify",
-  "e": {
-   "plain": "A document that sums up the safety case at a particular moment, so decision makers can see where things stand.",
-   "uni": "A point in time report presenting the safety argument, the key evidence, the residual risks and any limitations, written to support a specific decision.",
-   "def": "SCRs are issued at lifecycle milestones and before significant changes, such as acceptance into service. An old SCR is a warning sign if the equipment or its use has changed since."
-  },
-  "civil": "Civil regimes also separate the living case from the document submitted to the regulator.",
-  "cc": {
-   "with": "term-safety-case",
-   "sum": "The report is a snapshot. The case is the living whole.",
-   "wrong": "The SCR was signed in 2019, so the safety case is complete.",
-   "right": "The safety case has moved on since 2019. A new SCR is needed for the modification decision."
-  },
-  "rel": [
-   "term-safety-case",
-   "term-hazard-log"
-  ]
- },
- {
-  "id": "term-hazard-log",
-  "term": "Hazard Log",
-  "acronym": null,
-  "module": "safety-case",
-  "src": "Def Stan 00-056 Issue 8",
-  "v": "to_verify",
-  "e": {
-   "plain": "The running list of everything that could hurt someone, what causes it, what controls are in place and how risky it still is.",
-   "uni": "A controlled record of identified hazards with their causes, consequences, controls, risk classes before and after controls, owners and status, kept through the system's life.",
-   "def": "The hazard log is the backbone of the safety case. In-service failure data should feed it, so a recurring fault that touches a hazard updates the risk rather than being closed as routine maintenance."
-  },
-  "civil": "Civil industries keep equivalent hazard registers, often built from HAZOP and bow-tie studies.",
-  "cc": {
-   "with": "term-safety-case",
-   "sum": "The hazard log records the hazards. The safety case argues, using the log as evidence, that they are controlled.",
-   "wrong": "Our hazard log is our safety case.",
-   "right": "Our hazard log is a key part of the evidence in our safety case."
-  },
-  "rel": [
-   "term-hazard",
-   "term-risk",
-   "term-safety-case",
-   "term-fracas"
-  ]
- },
- {
-  "id": "term-safety-requirement",
-  "term": "Safety Requirement",
-  "acronym": null,
-  "module": "safety-case",
-  "src": "Def Stan 00-056 Issue 8; IEC 61508",
-  "v": "to_verify",
-  "e": {
-   "plain": "Something the system must do, or must never do, to stay safe, written down so it can be designed and tested.",
-   "uni": "A requirement derived from hazard analysis that specifies a safety function or a safety integrity target, traceable back to the hazard it controls and forward to the evidence that it is met.",
-   "def": "Safety requirements are set early in the lifecycle and flowed down to contractors. The safety case must show each one is met, with traceability through design, test and in-service data."
-  },
-  "civil": "IEC 61508 splits safety requirements into what a safety function does and how reliably it must do it, the safety integrity requirement.",
-  "rel": [
-   "term-safety-integrity",
-   "term-sil",
-   "term-safety-evidence",
-   "term-pha"
-  ]
- },
- {
-  "id": "term-safety-argument",
-  "term": "Safety Argument",
-  "acronym": null,
-  "module": "safety-case",
-  "src": "Def Stan 00-056 Issue 8; GSN Community Standard",
-  "v": "to_verify",
-  "e": {
-   "plain": "The reasoning that links the evidence to the claim that the system is safe.",
-   "uni": "The structured chain of claims, sub-claims and inferences connecting a top level safety claim to its supporting evidence, often shown in GSN or CAE notation.",
-   "def": "Haddon-Cave warned that a safety case can bury the argument under volumes of paper. A clear, compact argument makes gaps and weak evidence visible to reviewers and Duty Holders."
-  },
-  "civil": "The same argument notations are used in nuclear, rail and automotive safety cases.",
-  "cc": {
-   "with": "term-safety-evidence",
-   "sum": "The argument is the reasoning. The evidence is the facts the reasoning rests on.",
-   "wrong": "Our test reports are the safety argument.",
-   "right": "Our test reports are evidence. The argument explains why they show the hazard is controlled."
-  },
-  "rel": [
-   "term-safety-evidence",
-   "term-gsn",
-   "term-cae",
-   "term-safety-case"
-  ]
- },
- {
-  "id": "term-safety-evidence",
-  "term": "Safety Evidence",
-  "acronym": null,
-  "module": "safety-case",
-  "src": "Def Stan 00-056 Issue 8",
-  "v": "to_verify",
-  "e": {
-   "plain": "The facts that back up a safety claim, such as test results, analyses, inspections and service records.",
-   "uni": "Information whose relevance, trustworthiness and coverage support a claim in the safety argument. Its strength depends on independence, rigour and how directly it bears on the claim.",
-   "def": "In-service reliability and defect data are among the most powerful evidence there is, because they show how the equipment really behaves. Ignoring it, as happened with Nimrod fuel leaks, leaves the case built on assumption."
-  },
-  "civil": "Civil assessors weigh evidence the same way, and look for diverse and independent sources.",
-  "rel": [
-   "term-safety-argument",
-   "term-fracas",
-   "term-safety-case"
-  ]
- },
- {
-  "id": "term-gsn",
-  "term": "Goal Structuring Notation",
-  "acronym": "GSN",
-  "module": "safety-case",
-  "src": "GSN Community Standard",
-  "v": "to_verify",
-  "e": {
-   "plain": "A diagram style for drawing a safety argument, with boxes for claims and evidence joined by arrows.",
-   "uni": "A graphical argument notation developed at the University of York in the 1990s. Its main elements are goals (claims), strategies, solutions (evidence), context, assumptions and justifications.",
-   "def": "GSN is widely used in UK defence and aviation safety cases. Note that the evidence element is called a solution, which often catches people out."
-  },
-  "civil": "Also used in rail, automotive and medical device safety cases.",
-  "cc": {
-   "with": "term-cae",
-   "sum": "Both draw safety arguments. GSN uses goals, strategies and solutions. CAE uses claims, arguments and evidence.",
-   "wrong": "In GSN the evidence nodes are called evidence.",
-   "right": "In GSN evidence is shown as a solution. CAE calls it evidence."
-  },
-  "rel": [
-   "term-cae",
-   "term-safety-argument",
-   "term-safety-evidence"
-  ]
- },
- {
-  "id": "term-cae",
-  "term": "Claims Argument Evidence",
-  "acronym": "CAE",
-  "module": "safety-case",
-  "src": "Adelard CAE guidance",
-  "v": "to_verify",
-  "e": {
-   "plain": "Another way of laying out a safety argument, as claims, the reasoning behind them and the evidence.",
-   "uni": "An argument framework developed by Adelard (Bishop and Bloomfield) in which claims are supported by arguments that rest on evidence, with defined building blocks for common argument patterns.",
-   "def": "CAE appears in defence and especially nuclear safety cases. Being able to read both CAE and GSN is a useful interview point."
-  },
-  "civil": "Common in the UK nuclear sector.",
-  "cc": {
-   "with": "term-gsn",
-   "sum": "Same purpose, different notation.",
-   "wrong": "CAE and GSN cannot both be used to express the same argument.",
-   "right": "The same argument can be drawn in either notation."
-  },
-  "rel": [
-   "term-gsn",
-   "term-safety-argument"
-  ]
- },
- {
-  "id": "term-isa",
-  "term": "Independent Safety Auditor",
-  "acronym": "ISA",
-  "module": "safety-case",
-  "src": "Def Stan 00-056 Issue 8",
-  "v": "to_verify",
-  "e": {
-   "plain": "An independent expert who checks the safety work was done properly and says so.",
-   "uni": "An individual or team, independent of the project, that audits safety management and the safety case for compliance and adequacy and reports their opinion.",
-   "def": "An ISA is often required for higher risk defence projects. On Nimrod the independent advisor role did not stop serious errors, a reminder that independence needs competence, scope and challenge to be worth anything."
-  },
-  "civil": "IEC 61508 calls for functional safety assessment with independence scaled to the SIL.",
-  "rel": [
-   "term-safety-case",
-   "term-duty-holder"
-  ]
- },
- {
-  "id": "term-duty-holder",
-  "term": "Duty Holder",
-  "acronym": "DH",
-  "module": "framework",
-  "src": "JSP 815; MAA Regulatory Articles",
-  "v": "to_verify",
-  "e": {
-   "plain": "A named senior person who is personally accountable for the safety of people affected by the military activities in their area.",
-   "uni": "A personal accountability structure for Risk to Life with three levels, Senior, Operating and Delivery Duty Holder. Risks are owned at a level matched to their size, and can be referred upward.",
-   "def": "Support delivery teams are not Duty Holders. They supply the safety case and evidence the Duty Holder relies on. In the air domain the delivery team leader acts as the Type Airworthiness Authority."
-  },
-  "civil": "Civil law places duties on employers and organisations. The defence construct adds named personal accountability in the chain of command.",
-  "cc": {
-   "with": "term-safety-case",
-   "sum": "The Duty Holder owns and accepts the risk. The safety case is the evidence they rely on.",
-   "wrong": "The contractor's safety case accepted the risk.",
-   "right": "The safety case argued the risk was ALARP and the Operating Duty Holder accepted it."
-  },
-  "rel": [
-   "term-rtl",
-   "term-alarp",
-   "term-taa",
-   "term-maa"
-  ]
- },
- {
-  "id": "term-taa",
-  "term": "Type Airworthiness Authority",
-  "acronym": "TAA",
-  "module": "framework",
-  "src": "MAA Regulatory Articles",
-  "v": "to_verify",
-  "e": {
-   "plain": "The person responsible for making sure an aircraft type stays airworthy, usually the leader of the team that supports it.",
-   "uni": "In the military air domain, the post holder accountable for the type airworthiness of an aircraft type, including its design integrity and safety case, supporting the Duty Holder.",
-   "def": "The TAA owns the type's airworthiness and safety case evidence. The Duty Holder relies on that to accept the Risk to Life of operating it."
-  },
-  "civil": "The civil comparison is the type certificate holder and the design organisation approved by the aviation authority.",
-  "rel": [
-   "term-duty-holder",
-   "term-maa",
-   "term-safety-case"
-  ]
- },
- {
-  "id": "term-dsa",
-  "term": "Defence Safety Authority",
-  "acronym": "DSA",
-  "module": "framework",
-  "src": "GOV.UK Defence Safety Authority pages",
-  "v": "checked",
-  "e": {
-   "plain": "The independent body that regulates safety across UK defence.",
-   "uni": "The MOD's independent safety regulator and investigator, launched on 1 April 2015. Its regulators are the MAA, the Defence Maritime Regulator, the Defence Land Safety Regulator, the Defence Nuclear Safety Regulator, the Defence OME Safety Regulator, the Defence Fire Safety Regulator, the Defence Environmental Protection Regulator and the Defence Medical Services Regulator, with the Defence Accident Investigation Branch.",
-   "def": "The DSA sets and enforces regulation where defence activities are exempt from, or go beyond, civil law. Its regulators audit delivery teams and Duty Holders."
-  },
-  "civil": "The civil comparison is HSE and sector regulators such as the CAA and the Office for Nuclear Regulation.",
-  "rel": [
-   "term-maa",
-   "term-dmr",
-   "term-dlsr",
-   "term-dnsr",
-   "term-dosr",
-   "term-dfsr",
-   "term-daib",
-   "term-jsp-815"
-  ]
- },
- {
-  "id": "term-maa",
-  "term": "Military Aviation Authority",
-  "acronym": "MAA",
-  "module": "framework",
-  "src": "GOV.UK MAA pages; The Nimrod Review",
-  "v": "to_verify",
-  "e": {
-   "plain": "The independent regulator for military flying in the UK.",
-   "uni": "The regulator for defence air operations and airworthiness, set up in response to the Nimrod Review and now part of the Defence Safety Authority. It publishes the MAA Regulatory Publications, including the Regulatory Articles.",
-   "def": "The MAA regulates the air Duty Holder construct, airworthiness and the air safety case. Its Regulatory Articles are the rulebook delivery teams and Duty Holders work to."
-  },
-  "civil": "The civil comparison is the Civil Aviation Authority.",
-  "rel": [
-   "term-dsa",
-   "term-duty-holder",
-   "term-taa",
-   "case-nimrod-xv230"
-  ]
- },
- {
-  "id": "term-jsp-815",
-  "term": "JSP 815",
-  "acronym": null,
-  "module": "framework",
-  "src": "GOV.UK JSP 815",
-  "v": "checked",
-  "e": {
-   "plain": "The MOD rulebook for how defence manages health, safety and environmental protection.",
-   "uni": "The Joint Service Publication that sets out the Defence Safety Management System, including the Secretary of State's policy statement, roles, and the elements every part of defence must apply.",
-   "def": "JSP 815 is the spine. Domain regulations, standards such as Def Stan 00-056, and acquisition policy such as JSP 376 sit alongside it. The current version is V1.3, September 2026."
-  },
-  "civil": "The civil comparison is an organisation's safety management system under the 1974 Act and HSE guidance.",
-  "rel": [
-   "term-sms",
-   "term-dsa",
-   "term-sfairp"
-  ]
- },
- {
-  "id": "term-def-stan-00-056",
-  "term": "Def Stan 00-056",
-  "acronym": null,
-  "module": "framework",
-  "src": "Def Stan 00-056 Part 1 Issue 8 (October 2023), via UK Defence Standardization",
-  "v": "checked",
-  "e": {
-   "plain": "The defence standard that says how safety must be managed on defence equipment projects.",
-   "uni": "Defence Standard 00-056, Safety Management Requirements for Defence Systems. It sets requirements for safety management, hazard analysis, the hazard log and the safety case.",
-   "def": "Contracts often call up Def Stan 00-056, making it the shared language between MOD delivery teams and industry. Part 1 Issue 8 was published in October 2023, with Part 2 as guidance. Always check the live issue on DStan."
-  },
-  "civil": "Civil equivalents include IEC 61508 for functional safety and sector standards such as ARP 4761 for aircraft.",
-  "rel": [
-   "term-safety-case",
-   "term-hazard-log",
-   "term-jsp-815",
-   "term-isa"
-  ]
- },
- {
-  "id": "term-asems",
-  "term": "Acquisition Safety and Environmental Management System",
-  "acronym": "ASEMS",
-  "module": "framework",
-  "src": "Defence acquisition guidance",
-  "v": "to_verify",
-  "e": {
-   "plain": "The guidance defence acquisition teams follow to manage safety and environmental issues on the equipment they buy and support.",
-   "uni": "The MOD acquisition framework of procedures and guidance for safety and environmental management through the equipment lifecycle.",
-   "def": "ASEMS turns JSP 815 and Def Stan 00-056 into practical steps for delivery teams. Check the current version and status, as acquisition guidance is revised often. Defence acquisition safety policy is also set out in JSP 376, so check which applies to your project."
-  },
-  "civil": "The civil comparison is a company's product safety and environmental management procedures.",
-  "rel": [
-   "term-jsp-815",
-   "term-def-stan-00-056",
-   "term-cadmid",
-   "term-jsp-376"
-  ]
- },
- {
-  "id": "term-cadmid",
-  "term": "CADMID",
-  "acronym": "CADMID",
-  "module": "framework",
-  "src": "Defence acquisition guidance",
-  "v": "to_verify",
-  "e": {
-   "plain": "The six life stages of defence equipment, from first idea to getting rid of it.",
-   "uni": "Concept, Assessment, Demonstration, Manufacture, In-service and Disposal. CADMIT replaces Disposal with Termination for services.",
-   "def": "Safety activities map onto every phase. Hazard identification starts at Concept, evidence builds through Demonstration, and In-service is where real failure data keeps the safety case honest."
-  },
-  "civil": "Civil projects use similar lifecycle models, such as the IEC 61508 overall safety lifecycle.",
-  "rel": [
-   "term-pha",
-   "term-safety-case",
-   "term-fracas"
-  ]
- },
- {
-  "id": "term-sms",
-  "term": "Safety Management System",
-  "acronym": "SMS",
-  "module": "framework",
-  "src": "JSP 815",
-  "v": "to_verify",
-  "e": {
-   "plain": "The organised way an organisation runs safety, covering who is responsible, how risks are found and controlled, and how it checks itself.",
-   "uni": "A systematic approach to managing safety, including organisational structures, accountabilities, policies and procedures, risk management, assurance and promotion of a safety culture.",
-   "def": "Every defence organisation operates within the Defence SMS in JSP 815. Haddon-Cave found that Nimrod's real failures were in safety management, not just technical analysis."
-  },
-  "civil": "Aviation, rail and offshore all require an SMS.",
-  "rel": [
-   "term-jsp-815",
-   "term-duty-holder",
-   "theory-hro"
-  ]
- },
- {
-  "id": "term-safety-integrity",
-  "term": "Safety Integrity",
-  "acronym": null,
-  "module": "reliability",
-  "src": "IEC 61508",
-  "v": "to_verify",
-  "e": {
-   "plain": "How reliably a safety feature does its job when it is needed.",
-   "uni": "The probability of a safety related system satisfactorily performing its required safety functions under all stated conditions within a stated period. It covers hardware failures and systematic failures such as design and software faults.",
-   "def": "Defence projects use integrity requirements to set how much rigour design, software and testing need. Higher integrity means more evidence and more independence."
-  },
-  "civil": "Defined in IEC 61508 and its sector standards.",
-  "cc": {
-   "with": "term-sil",
-   "sum": "Safety integrity is the property. SIL is a banded scale for specifying it.",
-   "wrong": "Our system has high safety integrity, so it is SIL 4.",
-   "right": "Our safety function needs SIL 2, a band of safety integrity with defined failure targets."
-  },
-  "rel": [
-   "term-sil",
-   "term-safety-requirement",
-   "term-failure-rate"
-  ]
- },
- {
-  "id": "term-sil",
-  "term": "Safety Integrity Level",
-  "acronym": "SIL",
-  "module": "reliability",
-  "src": "IEC 61508",
-  "v": "to_verify",
-  "e": {
-   "plain": "A rating from 1 to 4 for how reliable a safety function must be. 4 is the most demanding.",
-   "uni": "A discrete level from SIL 1 to SIL 4 specifying target failure measures for a safety function. In low demand mode SIL 1 means an average probability of failure on demand of at least 1 in 100 but less than 1 in 10, and each level is ten times stricter.",
-   "def": "SILs are applied to a safety function, never to a whole system. Defence use varies by domain, so check which integrity scheme the project's standards call up."
-  },
-  "civil": "Core to IEC 61508 and IEC 61511, and applied to overfill protection after Buncefield.",
-  "cc": {
-   "with": "term-safety-integrity",
-   "sum": "SIL is a band of the safety integrity property.",
-   "wrong": "The whole aircraft is SIL 3.",
-   "right": "The fuel shut off function is specified to SIL 3."
-  },
-  "rel": [
-   "term-safety-integrity",
-   "term-failure-rate",
-   "case-buncefield"
-  ]
- },
- {
-  "id": "term-ccf",
-  "term": "Common Cause Failure",
-  "acronym": "CCF",
-  "module": "reliability",
-  "src": "IEC 61508; ARP 4761",
-  "v": "to_verify",
-  "e": {
-   "plain": "When one cause knocks out several things at once, including the backups that were meant to save you.",
-   "uni": "Failure of multiple items, often redundant channels, from a single shared cause such as a design flaw, environment, maintenance error or physical location.",
-   "def": "Redundancy only helps if the channels fail independently. Ariane 5's two identical inertial units failed for the same software reason within milliseconds, the textbook example."
-  },
-  "civil": "ARP 4761 includes common cause analysis with zonal safety analysis and particular risks analysis.",
-  "cc": {
-   "with": "term-spf",
-   "sum": "A single point failure is one item whose failure causes the loss. A common cause failure defeats several items together.",
-   "wrong": "We have two pumps, so a common cause failure is impossible.",
-   "right": "Two identical pumps in the same flooded bay can both fail from one common cause."
-  },
-  "rel": [
-   "term-spf",
-   "term-zha",
-   "case-ariane-5",
-   "term-fta"
-  ]
- },
- {
-  "id": "term-spf",
-  "term": "Single Point Failure",
-  "acronym": "SPF",
-  "module": "reliability",
-  "src": "Def Stan 00-056; MIL-STD-1629A",
-  "v": "to_verify",
-  "e": {
-   "plain": "One part that, if it fails, brings the whole thing down, with no backup.",
-   "uni": "A failure of a single item that by itself leads to the loss of a function or to a hazardous state, with no redundancy or alternative.",
-   "def": "Single point failures with catastrophic effects need strong justification in a safety case. Boeing's MCAS relying on one angle of attack sensor is a widely cited example."
-  },
-  "civil": "FMECA and fault tree analysis are the usual ways to find them.",
-  "cc": {
-   "with": "term-ccf",
-   "sum": "An SPF is one item with no backup. A CCF beats the backups too.",
-   "wrong": "MCAS was a common cause failure.",
-   "right": "MCAS took its input from a single sensor, a single point failure design."
-  },
-  "rel": [
-   "term-ccf",
-   "term-fmea",
-   "case-737-max"
-  ]
- },
- {
-  "id": "term-mtbf",
-  "term": "Mean Time Between Failures",
-  "acronym": "MTBF",
-  "module": "reliability",
-  "src": "Reliability engineering practice",
-  "v": "checked",
-  "e": {
-   "plain": "The average running time between one failure and the next for a repairable item.",
-   "uni": "The expected operating time between failures of a repairable item. For a constant failure rate it is the reciprocal of the failure rate, so a rate of 1 in 10,000 hours gives an MTBF of 10,000 hours.",
-   "def": "MTBF figures from in-service data are reliability evidence. They say nothing about which failures are dangerous, so safety cases need failure mode data, not just averages."
-  },
-  "civil": "Used identically across industry.",
-  "cc": {
-   "with": "term-failure-rate",
-   "sum": "Failure rate is failures per hour. MTBF is hours per failure, its reciprocal when the rate is constant.",
-   "wrong": "An MTBF of 10,000 hours means it will run 10,000 hours before failing.",
-   "right": "An MTBF of 10,000 hours is an average. Some units will fail much sooner."
-  },
-  "rel": [
-   "term-failure-rate",
-   "term-fracas"
-  ]
- },
- {
-  "id": "term-failure-rate",
-  "term": "Failure Rate",
-  "acronym": null,
-  "module": "reliability",
-  "src": "Reliability engineering practice; IEC 61508",
-  "v": "checked",
-  "e": {
-   "plain": "How often something tends to fail, usually given as failures per hour or per million hours.",
-   "uni": "The frequency of failures per unit time, written lambda. Over a product's life it often follows the bathtub curve, with early failures, a flat useful life and wear out.",
-   "def": "Failure rates from FRACAS data feed fault trees and integrity claims. Field data beats handbook estimates, provided it is complete and the failure modes are recorded."
-  },
-  "civil": "Used identically across industry.",
-  "rel": [
-   "term-mtbf",
-   "term-fta",
-   "term-fracas",
-   "term-sil"
-  ]
- },
- {
-  "id": "term-fracas",
-  "term": "Failure Reporting, Analysis and Corrective Action System",
-  "acronym": "FRACAS",
-  "module": "reliability",
-  "src": "Reliability engineering practice",
-  "v": "to_verify",
-  "e": {
-   "plain": "The process for logging failures, finding out why they happened and fixing the cause.",
-   "uni": "A closed loop system that records failures, analyses root causes and tracks corrective actions to closure, producing reliability data for the life of the equipment.",
-   "def": "FRACAS is where reliability meets safety. A failure that touches a hazard must flow into the hazard log as safety evidence. Nimrod's recurring fuel leaks show what happens when it does not."
-  },
-  "civil": "Widely used in aerospace, rail and automotive.",
-  "rel": [
-   "term-hazard-log",
-   "term-safety-evidence",
-   "term-failure-rate",
-   "case-nimrod-xv230"
-  ]
- },
- {
-  "id": "term-hazid",
-  "term": "Hazard Identification",
-  "acronym": "HAZID",
-  "module": "methods",
-  "src": "Def Stan 00-056; industry practice",
-  "v": "to_verify",
-  "e": {
-   "plain": "A structured session where people brainstorm everything that could go wrong and cause harm.",
-   "uni": "A systematic, often workshop based, identification of hazards using checklists, guidewords and past experience, usually early in a project.",
-   "def": "HAZID populates the first hazard log. It is only as good as the mix of people in the room, so users, maintainers and designers all need to be there."
-  },
-  "civil": "Standard in oil and gas, process and construction.",
-  "rel": [
-   "term-pha",
-   "term-hazop",
-   "term-hazard-log"
-  ]
- },
- {
-  "id": "term-pha",
-  "term": "Preliminary Hazard Analysis",
-  "acronym": "PHA",
-  "module": "methods",
-  "src": "Def Stan 00-056; MIL-STD-882",
-  "v": "to_verify",
-  "e": {
-   "plain": "An early first look at the hazards of a new system, before the design is fixed.",
-   "uni": "An early lifecycle analysis that identifies hazards, their causes and effects, gives an initial risk estimate and proposes safety requirements while design changes are still cheap.",
-   "def": "PHA belongs in Concept and Assessment. Its output becomes the first hazard log and the first set of safety requirements."
-  },
-  "civil": "Defined in MIL-STD-882 and widely used.",
-  "rel": [
-   "term-hazid",
-   "term-safety-requirement",
-   "term-cadmid"
-  ]
- },
- {
-  "id": "term-hazop",
-  "term": "Hazard and Operability Study",
-  "acronym": "HAZOP",
-  "module": "methods",
-  "src": "IEC 61882",
-  "v": "checked",
-  "e": {
-   "plain": "A team goes through a system line by line asking what if there was more, less, none or the reverse of what should happen.",
-   "uni": "A structured team study applying guidewords such as no, more, less, as well as, part of, reverse and other than to process parameters, to find deviations, causes, consequences and safeguards. It began in the UK chemical industry in the 1960s.",
-   "def": "HAZOP suits fluid, fuel, power and software interfaces on defence platforms. Applied to fuel and hot air systems in the same bay, it could have flagged the Nimrod hazard."
-  },
-  "civil": "Standard in process industries, described in IEC 61882.",
-  "rel": [
-   "term-hazid",
-   "term-zha",
-   "case-nimrod-xv230"
-  ]
- },
- {
-  "id": "term-fmea",
-  "term": "Failure Modes and Effects Analysis",
-  "acronym": "FMEA",
-  "module": "methods",
-  "src": "IEC 60812; MIL-STD-1629A",
-  "v": "checked",
-  "e": {
-   "plain": "Going through each part and asking how it could fail and what would happen if it did.",
-   "uni": "A bottom up, inductive analysis of component failure modes and their local and system effects. FMECA adds criticality, ranking each mode by severity and likelihood.",
-   "def": "FMECA links reliability and safety. Its catastrophic and critical failure modes should trace into the hazard log, and in-service data should check its assumptions."
-  },
-  "civil": "Described in IEC 60812 and MIL-STD-1629A.",
-  "cc": {
-   "with": "term-fta",
-   "sum": "FMEA works bottom up from failures. FTA works top down from an unwanted event.",
-   "wrong": "We did an FTA by listing each component failure mode.",
-   "right": "We did an FMEA by listing each failure mode, and an FTA starting from the loss of braking."
-  },
-  "rel": [
-   "term-fta",
-   "term-spf",
-   "term-failure-rate"
-  ]
- },
- {
-  "id": "term-fta",
-  "term": "Fault Tree Analysis",
-  "acronym": "FTA",
-  "module": "methods",
-  "src": "IEC 61025",
-  "v": "checked",
-  "e": {
-   "plain": "Start with the disaster at the top and work down through AND and OR gates to find every combination of failures that could cause it.",
-   "uni": "A top down, deductive analysis that models how combinations of basic events lead to a top event using logic gates. It produces minimal cut sets and, with failure rates, a top event probability. It was developed at Bell Labs around 1961 for the Minuteman missile.",
-   "def": "Fault trees quantify safety claims using FRACAS failure rates. Watch for common cause, because AND gates assume independence."
-  },
-  "civil": "Described in IEC 61025.",
-  "cc": {
-   "with": "term-eta",
-   "sum": "FTA works backwards from a top event to causes. ETA works forwards from an initiating event to outcomes.",
-   "wrong": "An event tree starts from the accident and works back.",
-   "right": "An event tree starts from the initiating event and branches on whether each safety function works."
-  },
-  "rel": [
-   "term-eta",
-   "term-fmea",
-   "term-ccf",
-   "term-failure-rate"
-  ]
- },
- {
-  "id": "term-eta",
-  "term": "Event Tree Analysis",
-  "acronym": "ETA",
-  "module": "methods",
-  "src": "Industry practice; WASH-1400",
-  "v": "to_verify",
-  "e": {
-   "plain": "Start from one thing going wrong and branch out on whether each safety measure works, to see all the possible outcomes.",
-   "uni": "A forward, inductive analysis from an initiating event, branching on the success or failure of each safety function to give outcome sequences and their frequencies. It was used heavily in the 1975 WASH-1400 nuclear reactor study.",
-   "def": "Useful for showing how layers of protection reduce the frequency of a severe outcome, such as fire detection, suppression and crew escape."
-  },
-  "civil": "Common in nuclear and process safety.",
-  "rel": [
-   "term-fta",
-   "term-bow-tie"
-  ]
- },
- {
-  "id": "term-bow-tie",
-  "term": "Bow-Tie Analysis",
-  "acronym": null,
-  "module": "methods",
-  "src": "Industry practice",
-  "v": "to_verify",
-  "e": {
-   "plain": "A picture with the hazardous event in the middle, the causes and barriers on the left and the consequences and recovery measures on the right.",
-   "uni": "A barrier based diagram combining a fault tree style left side (threats and preventive barriers) with an event tree style right side (consequences and mitigating barriers) around a top event, plus escalation factors that weaken barriers.",
-   "def": "Bow-ties communicate well to Duty Holders and operators because each barrier can be given an owner and checked."
-  },
-  "civil": "Widely used in oil and gas and aviation.",
-  "rel": [
-   "term-fta",
-   "term-eta",
-   "term-mitigation",
-   "theory-swiss-cheese"
-  ]
- },
- {
-  "id": "term-stpa",
-  "term": "System Theoretic Process Analysis",
-  "acronym": "STPA",
-  "module": "methods",
-  "src": "Leveson and Thomas, STPA Handbook",
-  "v": "checked",
-  "e": {
-   "plain": "A method that looks at how control and feedback in a system can go wrong, rather than just at parts breaking.",
-   "uni": "A hazard analysis based on STAMP. It models the control structure and identifies unsafe control actions of four types. Not provided, provided when unsafe, provided too early, too late or out of order, and stopped too soon or applied too long.",
-   "def": "STPA suits software heavy and highly automated defence systems, where accidents come from interactions rather than component failures."
-  },
-  "civil": "Growing use in automotive, aviation and medical devices.",
-  "rel": [
-   "theory-stamp",
-   "term-fta",
-   "case-737-max",
-   "case-therac-25"
-  ]
- },
- {
-  "id": "term-zha",
-  "term": "Zonal Hazard Analysis",
-  "acronym": null,
-  "module": "methods",
-  "src": "ARP 4761 (zonal safety analysis)",
-  "v": "to_verify",
-  "e": {
-   "plain": "Looking at each physical area of a vehicle to see whether systems sitting next to each other could harm each other.",
-   "uni": "An analysis of each physical zone for installation hazards and interactions between systems, such as fluid leaks onto hot surfaces or chafing of wiring. ARP 4761 calls it zonal safety analysis, part of common cause analysis.",
-   "def": "Nimrod is the defence lesson. Fuel and hot air ducting in the same bay was exactly the interaction a zonal analysis looks for."
-  },
-  "civil": "Required for civil aircraft through ARP 4761.",
-  "rel": [
-   "term-ccf",
-   "term-hazop",
-   "case-nimrod-xv230"
-  ]
- },
- {
-  "id": "term-hfi",
-  "term": "Human Factors Integration",
-  "acronym": "HFI",
-  "module": "framework",
-  "src": "JSP 815; Def Stan 00-251",
-  "v": "to_verify",
-  "e": {
-   "plain": "Designing equipment, controls, procedures and training around how real people think, see and act under stress, rather than expecting them never to make mistakes.",
-   "uni": "A systematic engineering and management process that addresses human capabilities and limitations across the lifecycle, covering areas such as human engineering, training, manpower, personnel, health hazards and system safety.",
-   "def": "HFI is expected across MOD acquisition so equipment is safe and usable by real crews and maintainers under operational workload. Ignoring it produces systems that work as imagined but fail as done."
-  },
-  "civil": "Civil aviation, rail and nuclear all build human factors into safety assessment and control room design.",
-  "cc": {
-   "with": "theory-just-culture",
-   "sum": "Just culture is about how people are treated after an error. HFI is about designing out error traps before the system enters service.",
-   "wrong": "The operator misread the gauge, so we need stricter disciplinary rules.",
-   "right": "The gauge was ambiguous under high workload, so an HFI review should redesign the display."
-  },
-  "rel": [
-   "term-sms",
-   "theory-safety-ii",
-   "case-tmi",
-   "case-tenerife",
-   "case-clapham"
-  ]
- },
- {
-  "id": "term-rbd",
-  "term": "Reliability Block Diagram",
-  "acronym": "RBD",
-  "module": "reliability",
-  "src": "IEC 61078",
-  "v": "checked",
-  "e": {
-   "plain": "A diagram showing which parts must keep working for the system to work. Blocks in a line mean any one failure stops the system. Blocks side by side mean there is a backup.",
-   "uni": "A success oriented model of system reliability in which components are blocks connected in series (all must work) or parallel (at least one must work), used to calculate system reliability and availability from component failure rates.",
-   "def": "RBDs turn FRACAS failure rates into quantitative evidence for availability and redundancy claims, and they sit naturally beside fault trees in a safety case."
-  },
-  "civil": "Described in IEC 61078 and used across aerospace, rail and power.",
-  "cc": {
-   "with": "term-fta",
-   "sum": "An RBD models what must work for success. A fault tree models what combinations of failures cause an unwanted event.",
-   "wrong": "Two parallel blocks in an RBD mean both must work.",
-   "right": "Two parallel blocks mean the system works as long as either one does."
-  },
-  "rel": [
-   "term-fta",
-   "term-failure-rate",
-   "term-mtbf",
-   "term-ccf"
-  ]
- },
- {
-  "id": "term-software-assurance",
-  "term": "Software Safety Assurance",
-  "acronym": null,
-  "module": "reliability",
-  "src": "Def Stan 00-055; DO-178C; IEC 61508-3",
-  "v": "to_verify",
-  "e": {
-   "plain": "Showing that software cannot cause an accident or fail to prevent one, by checking its requirements, its logic, how it handles bad inputs, and whether reused code fits the new system.",
-   "uni": "The lifecycle processes, architectural measures and verification evidence that give confidence software meets its allocated safety integrity requirements without systematic faults.",
-   "def": "Software does not wear out, so hardware style failure rates do not fit it. Assurance rests on design rigour, requirements traceability, independent verification and avoiding common cause faults in redundant channels."
-  },
-  "civil": "Civil aviation uses DO-178C with Design Assurance Levels A to E. Industry uses IEC 61508-3.",
-  "cc": {
-   "with": "term-failure-rate",
-   "sum": "Hardware fails randomly over time. Software fails systematically whenever particular inputs or timing occur.",
-   "wrong": "Our flight software has run 5,000 hours without crashing, so its failure rate is low enough to certify.",
-   "right": "Operating hours alone do not prove software safe. Ariane 5 and Therac-25 failed under conditions that had not been tested."
-  },
-  "rel": [
-   "term-safety-integrity",
-   "term-sil",
-   "term-ccf",
-   "case-ariane-5",
-   "case-therac-25",
-   "case-737-max",
-   "case-chinook-zd576"
-  ]
- }
+{
+"id": "term-hazard",
+"term": "Hazard",
+"acronym": null,
+"module": "foundations",
+"src": "Def Stan 00-056 Issue 8; JSP 815",
+"v": "checked",
+"e": {
+"plain": "A situation or condition that could lead to someone being hurt or something being damaged. It exists before anything goes wrong.",
+"uni": "A physical situation or state of a system, often triggered by an initiating event, that may lead to an accident. Leveson gives a stricter systems version, a system state that together with worst case environmental conditions will lead to a loss.",
+"def": "In a defence hazard log a hazard is recorded at the system boundary as an unsafe state of the equipment, such as fuel vapour present in a zone with an ignition source. It is not the component failure that causes it, and it is not the accident that may follow."
+},
+"civil": "HSE guidance describes a hazard broadly as anything that may cause harm, such as chemicals, electricity or working at height. System safety practice separates the cause, the hazard and the consequence.",
+"cc": {
+"with": "term-risk",
+"sum": "A hazard is a potential source of harm. Risk combines how likely the harm is and how severe it would be.",
+"wrong": "The frayed hydraulic hose is a high risk.",
+"right": "Loss of hydraulic pressure is the hazard. Its risk depends on how often it could happen, what backups exist and how severe the outcome would be."
+},
+"rel": [
+"term-risk",
+"term-harm",
+"term-accident",
+"term-hazard-log"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-risk",
+"term": "Risk",
+"acronym": null,
+"module": "foundations",
+"src": "Def Stan 00-056 Issue 8; HSE R2P2",
+"v": "checked",
+"e": {
+"plain": "How likely it is that something bad happens, combined with how bad it would be.",
+"uni": "The combination of the likelihood of harm and the severity of that harm, usually assessed per hazard and expressed as a risk class or as a frequency of a given consequence.",
+"def": "Each hazard in the hazard log gets a risk classification using the matrix and criteria set by the relevant regulator and Duty Holder. Risk is assessed before and after controls, giving a residual risk that must be shown to be ALARP and tolerable."
+},
+"civil": "HSE uses the same idea and frames decisions with the tolerability of risk triangle.",
+"cc": {
+"with": "term-hazard",
+"sum": "Risk is a measure attached to a hazard. You can lower the risk while the hazard still exists.",
+"wrong": "We have removed the risk by fitting a fire detector.",
+"right": "The fire detector reduces the risk by allowing earlier action. The fuel vapour hazard is still present."
+},
+"rel": [
+"term-hazard",
+"term-residual-risk",
+"term-tolerability",
+"term-alarp"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-harm",
+"term": "Harm",
+"acronym": null,
+"module": "foundations",
+"src": "Def Stan 00-056 Issue 8; IEC 61508",
+"v": "checked",
+"e": {
+"plain": "The actual damage done, such as injury, death, illness or damage to property or the environment.",
+"uni": "Physical injury or damage to the health of people, or damage to property or the environment. Harm is the outcome that risk measures the likelihood and severity of.",
+"def": "Defence safety management centres on Risk to Life, so harm to people drives risk acceptance. Environmental harm is managed alongside it through the safety and environmental management system."
+},
+"civil": "IEC 61508 defines harm in much the same way, as injury, damage to health, or damage to property or the environment.",
+"cc": {
+"with": "term-hazard",
+"sum": "Harm is the damage done. A hazard is the condition that could lead to it.",
+"wrong": "The fire was the hazard that injured the crew.",
+"right": "Fuel near hot ducting was the hazard. The fire was the accident, and the crew's injuries were the harm."
+},
+"rel": [
+"term-hazard",
+"term-accident",
+"term-risk"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-accident",
+"term": "Accident",
+"acronym": null,
+"module": "foundations",
+"src": "Def Stan 00-056 Issue 8",
+"v": "checked",
+"e": {
+"plain": "An unplanned event that actually causes harm.",
+"uni": "An unintended event or sequence of events that results in harm. In system safety terms it is the transition from a hazardous state to a loss.",
+"def": "Defence accidents are investigated by service inquiries and the Defence Accident Investigation Branch, and their findings feed back into hazard logs and safety cases across similar equipment."
+},
+"civil": "Civil safety bodies use similar definitions, and many now prefer to talk about losses or harmful events.",
+"cc": {
+"with": "term-incident",
+"sum": "An accident causes harm. An incident is an unplanned event that did not, or could have.",
+"wrong": "The near collision was a serious accident.",
+"right": "The near collision was an incident. Had the aircraft touched, it would have been an accident."
+},
+"rel": [
+"term-incident",
+"term-near-miss",
+"term-harm",
+"term-hazard"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-incident",
+"term": "Incident",
+"acronym": null,
+"module": "foundations",
+"src": "JSP 815",
+"v": "checked",
+"e": {
+"plain": "Something unplanned that went wrong, whether or not anyone got hurt.",
+"uni": "An unplanned event that resulted in, or had the potential to result in, harm. Accidents are a subset of incidents.",
+"def": "Defence reporting systems ask for incidents to be reported even when no one was hurt, because the same causes could produce an accident next time. Watch the wording. The defence health and safety master glossary (JSP 375) uses incident narrowly, for an event that damages property, plant or equipment, with accident for injury and near miss for no harm. Check which meaning your organisation uses."
+},
+"civil": "Civil occurrence reporting schemes work the same way, for example mandatory occurrence reporting in aviation.",
+"cc": {
+"with": "term-accident",
+"sum": "Every accident is an incident, but most incidents are not accidents.",
+"wrong": "No one was hurt, so there is nothing to report.",
+"right": "No one was hurt, but it was an incident and the causes still need reporting and analysis."
+},
+"rel": [
+"term-accident",
+"term-near-miss"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-near-miss",
+"term": "Near Miss",
+"acronym": null,
+"module": "foundations",
+"src": "JSP 815; HSE guidance",
+"v": "checked",
+"e": {
+"plain": "A close call, where something nearly caused harm but did not.",
+"uni": "An incident in which harm was avoided only by chance or by late intervention, with no injury or damage resulting.",
+"def": "Near misses are free lessons. A reporting culture that captures them is one of the strongest early warnings that a safety barrier is weakening."
+},
+"civil": "HSE and industry encourage near miss reporting for the same reason, and Heinrich's ratio was an early attempt to link them to serious accidents.",
+"rel": [
+"term-incident",
+"term-accident",
+"theory-heinrich",
+"theory-just-culture"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-rtl",
+"term": "Risk to Life",
+"acronym": "RtL",
+"module": "foundations",
+"src": "JSP 815; MAA Regulatory Articles",
+"v": "checked",
+"e": {
+"plain": "The chance that an activity or a piece of equipment kills or seriously injures someone.",
+"uni": "The subset of safety risk concerned with death or serious injury, kept separate from project, financial or capability risk.",
+"def": "Duty Holders are personally accountable for Risk to Life arising from activities in their area. Keeping RtL separate from project risk stops safety issues being traded off quietly against cost or schedule."
+},
+"civil": "Civil safety management covers the same ground under general health and safety duties, usually without a separate named category.",
+"cc": {
+"with": "term-risk",
+"sum": "Risk to Life is safety risk to people. Project risk is about cost, time and performance.",
+"wrong": "The late delivery is our biggest Risk to Life item.",
+"right": "Late delivery is a project risk. The unguarded hot duct is a Risk to Life item."
+},
+"rel": [
+"term-risk",
+"term-duty-holder",
+"term-hazard-log"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-residual-risk",
+"term": "Residual Risk",
+"acronym": null,
+"module": "foundations",
+"src": "Def Stan 00-056 Issue 8",
+"v": "checked",
+"e": {
+"plain": "The risk that is still left after all the safety measures are in place.",
+"uni": "The risk remaining after risk reduction measures have been applied. It must be shown to be ALARP and tolerable before it is accepted.",
+"def": "Residual risk is what a Duty Holder actually accepts. The hazard log records it alongside the controls it depends on, so if a control is lost the residual risk must be reassessed."
+},
+"civil": "The same idea appears in IEC 61508 and HSE guidance.",
+"cc": {
+"with": "term-risk",
+"sum": "Residual risk is risk after controls. Initial risk is before them.",
+"wrong": "The hazard was classed as intolerable, so we cannot use the system.",
+"right": "The initial risk was intolerable. With the added controls the residual risk is tolerable and ALARP."
+},
+"rel": [
+"term-risk",
+"term-mitigation",
+"term-alarp",
+"term-duty-holder"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-mitigation",
+"term": "Mitigation",
+"acronym": null,
+"module": "foundations",
+"src": "Def Stan 00-056 Issue 8",
+"v": "checked",
+"e": {
+"plain": "Something you do to make a hazard less likely to cause harm, or to make the harm less bad.",
+"uni": "A risk reduction measure acting on likelihood, severity or both. Preferred order runs from eliminating the hazard, through engineering controls, to procedures, training and protective equipment.",
+"def": "Defence safety cases must show the mitigations claimed actually exist and are maintained, and that safety does not rest on procedures alone where a design change is reasonably practicable."
+},
+"civil": "HSE's hierarchy of control sets the same order of preference.",
+"cc": {
+"with": "term-residual-risk",
+"sum": "A mitigation is the measure. Residual risk is what is left after it.",
+"wrong": "The residual risk is the fire extinguisher.",
+"right": "The fire extinguisher is a mitigation. The residual risk is the fire risk that remains with it in place."
+},
+"rel": [
+"term-residual-risk",
+"term-risk",
+"term-bow-tie"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-tolerability",
+"term": "Tolerability",
+"acronym": null,
+"module": "foundations",
+"src": "HSE Reducing Risks, Protecting People (R2P2)",
+"v": "checked",
+"e": {
+"plain": "Whether a risk is one society will put up with in return for the benefits, provided it keeps being managed down.",
+"uni": "HSE's tolerability of risk framework splits risk into three regions. Unacceptable, tolerable only if ALARP, and broadly acceptable. R2P2 suggests an individual risk of death of 1 in 1,000 per year as the upper limit for workers, 1 in 10,000 for members of the public, and about 1 in 1,000,000 as broadly acceptable.",
+"def": "Defence regulators set their own tolerability criteria and risk classes, which feed the risk matrices used in hazard logs. Tolerable never means acceptable without an ALARP argument."
+},
+"civil": "The framework comes from HSE's R2P2 (2001) and is used across UK industry.",
+"cc": {
+"with": "term-alarp",
+"sum": "Tolerability asks whether a risk level can be lived with. ALARP asks whether you have done all that is reasonably practicable to reduce it.",
+"wrong": "The risk is tolerable, so we do not need to reduce it further.",
+"right": "The risk is in the tolerable region, so we must still show it is ALARP."
+},
+"rel": [
+"term-alarp",
+"term-risk",
+"term-residual-risk"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-alarp",
+"term": "As Low As Reasonably Practicable",
+"acronym": "ALARP",
+"module": "foundations",
+"src": "JSP 815; HSE R2P2",
+"v": "checked",
+"e": {
+"plain": "A risk is ALARP when making it any safer would cost far more in money, time or effort than the safety it would buy.",
+"uni": "A principle from UK case law, notably Edwards v National Coal Board (1949). Risk must be reduced unless the sacrifice of further reduction is grossly disproportionate to the benefit.",
+"def": "The delivery team builds the ALARP argument and evidence in the safety case. The residual risk is then accepted at a Duty Holder level set by its size, under the rules of the relevant domain regulator."
+},
+"civil": "Same legal root as in civil industry, set out in HSE R2P2. Defence arguments can also weigh the effect on operational capability.",
+"cc": {
+"with": "term-sfairp",
+"sum": "SFAIRP is the wording in the Health and Safety at Work etc. Act 1974. ALARP is the wording usually used in safety cases. HSE treats them as the same test.",
+"wrong": "ALARP and SFAIRP are two different numerical thresholds.",
+"right": "Showing a risk is ALARP is how a safety case demonstrates the legal SFAIRP duty has been met."
+},
+"rel": [
+"term-sfairp",
+"term-tolerability",
+"term-duty-holder",
+"term-safety-case"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-sfairp",
+"term": "So Far As Is Reasonably Practicable",
+"acronym": "SFAIRP",
+"module": "foundations",
+"src": "Health and Safety at Work etc. Act 1974; JSP 815",
+"v": "checked",
+"e": {
+"plain": "The legal wording for doing everything sensible to keep people safe, short of steps whose cost would be wildly out of proportion to the benefit.",
+"uni": "The qualifying phrase on the general duties in the Health and Safety at Work etc. Act 1974. It sets the same gross disproportion test as ALARP.",
+"def": "Defence policy in JSP 815 commits to meeting statutory duties and, where defence activities are exempt, to outcomes at least as good so far as reasonably practicable."
+},
+"civil": "This is the civil statutory wording itself.",
+"cc": {
+"with": "term-alarp",
+"sum": "Same test, different settings. SFAIRP is in the law, ALARP is how safety cases usually express it.",
+"wrong": "Our system is ALARP, so the SFAIRP duty does not apply.",
+"right": "Our ALARP argument is the evidence that we meet the SFAIRP duty."
+},
+"rel": [
+"term-alarp",
+"term-duty-holder",
+"term-jsp-815"
+],
+"chk": "law",
+"lc": "2026-12-13"
+},
+{
+"id": "term-safety-case",
+"term": "Safety Case",
+"acronym": null,
+"module": "safety-case",
+"src": "Def Stan 00-056 Issue 8; ASEMS",
+"v": "checked",
+"e": {
+"plain": "The whole living body of evidence and reasoning that shows a system is safe enough to use for a stated job in a stated environment.",
+"uni": "A structured argument, backed by evidence, that convincingly and validly shows a system is acceptably safe for a given use in a given environment. This closely follows the Def Stan 00-056 definition.",
+"def": "The safety case is maintained through the whole CADMID or CADMIT lifecycle and includes the hazard log and in-service failure data. The safety case report is a point in time summary of it."
+},
+"civil": "UK nuclear licensing used safety cases early on, and the Cullen inquiry into Piper Alpha led to the offshore safety case regime. Civil aviation uses safety assessment processes such as ARP 4761 instead.",
+"cc": {
+"with": "term-safety-case-report",
+"sum": "The safety case is the living argument and evidence. The report is a snapshot of it at a milestone.",
+"wrong": "We put the safety case in a binder three years ago.",
+"right": "We update the safety case with in-service failure data and issue a new report before the next major change."
+},
+"rel": [
+"term-safety-case-report",
+"term-safety-argument",
+"term-safety-evidence",
+"term-hazard-log"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-safety-case-report",
+"term": "Safety Case Report",
+"acronym": "SCR",
+"module": "safety-case",
+"src": "Def Stan 00-056 Issue 8",
+"v": "to_verify",
+"e": {
+"plain": "A document that sums up the safety case at a particular moment, so decision makers can see where things stand.",
+"uni": "A point in time report presenting the safety argument, the key evidence, the residual risks and any limitations, written to support a specific decision.",
+"def": "SCRs are issued at lifecycle milestones and before significant changes, such as acceptance into service. An old SCR is a warning sign if the equipment or its use has changed since."
+},
+"civil": "Civil regimes also separate the living case from the document submitted to the regulator.",
+"cc": {
+"with": "term-safety-case",
+"sum": "The report is a snapshot. The case is the living whole.",
+"wrong": "The SCR was signed in 2019, so the safety case is complete.",
+"right": "The safety case has moved on since 2019. A new SCR is needed for the modification decision."
+},
+"rel": [
+"term-safety-case",
+"term-hazard-log"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-hazard-log",
+"term": "Hazard Log",
+"acronym": null,
+"module": "safety-case",
+"src": "Def Stan 00-056 Issue 8",
+"v": "to_verify",
+"e": {
+"plain": "The running list of everything that could hurt someone, what causes it, what controls are in place and how risky it still is.",
+"uni": "A controlled record of identified hazards with their causes, consequences, controls, risk classes before and after controls, owners and status, kept through the system's life.",
+"def": "The hazard log is the backbone of the safety case. In-service failure data should feed it, so a recurring fault that touches a hazard updates the risk rather than being closed as routine maintenance."
+},
+"civil": "Civil industries keep equivalent hazard registers, often built from HAZOP and bow-tie studies.",
+"cc": {
+"with": "term-safety-case",
+"sum": "The hazard log records the hazards. The safety case argues, using the log as evidence, that they are controlled.",
+"wrong": "Our hazard log is our safety case.",
+"right": "Our hazard log is a key part of the evidence in our safety case."
+},
+"rel": [
+"term-hazard",
+"term-risk",
+"term-safety-case",
+"term-fracas"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-safety-requirement",
+"term": "Safety Requirement",
+"acronym": null,
+"module": "safety-case",
+"src": "Def Stan 00-056 Issue 8; IEC 61508",
+"v": "to_verify",
+"e": {
+"plain": "Something the system must do, or must never do, to stay safe, written down so it can be designed and tested.",
+"uni": "A requirement derived from hazard analysis that specifies a safety function or a safety integrity target, traceable back to the hazard it controls and forward to the evidence that it is met.",
+"def": "Safety requirements are set early in the lifecycle and flowed down to contractors. The safety case must show each one is met, with traceability through design, test and in-service data."
+},
+"civil": "IEC 61508 splits safety requirements into what a safety function does and how reliably it must do it, the safety integrity requirement.",
+"rel": [
+"term-safety-integrity",
+"term-sil",
+"term-safety-evidence",
+"term-pha"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-safety-argument",
+"term": "Safety Argument",
+"acronym": null,
+"module": "safety-case",
+"src": "Def Stan 00-056 Issue 8; GSN Community Standard",
+"v": "to_verify",
+"e": {
+"plain": "The reasoning that links the evidence to the claim that the system is safe.",
+"uni": "The structured chain of claims, sub-claims and inferences connecting a top level safety claim to its supporting evidence, often shown in GSN or CAE notation.",
+"def": "Haddon-Cave warned that a safety case can bury the argument under volumes of paper. A clear, compact argument makes gaps and weak evidence visible to reviewers and Duty Holders."
+},
+"civil": "The same argument notations are used in nuclear, rail and automotive safety cases.",
+"cc": {
+"with": "term-safety-evidence",
+"sum": "The argument is the reasoning. The evidence is the facts the reasoning rests on.",
+"wrong": "Our test reports are the safety argument.",
+"right": "Our test reports are evidence. The argument explains why they show the hazard is controlled."
+},
+"rel": [
+"term-safety-evidence",
+"term-gsn",
+"term-cae",
+"term-safety-case"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-safety-evidence",
+"term": "Safety Evidence",
+"acronym": null,
+"module": "safety-case",
+"src": "Def Stan 00-056 Issue 8",
+"v": "to_verify",
+"e": {
+"plain": "The facts that back up a safety claim, such as test results, analyses, inspections and service records.",
+"uni": "Information whose relevance, trustworthiness and coverage support a claim in the safety argument. Its strength depends on independence, rigour and how directly it bears on the claim.",
+"def": "In-service reliability and defect data are among the most powerful evidence there is, because they show how the equipment really behaves. Ignoring it, as happened with Nimrod fuel leaks, leaves the case built on assumption."
+},
+"civil": "Civil assessors weigh evidence the same way, and look for diverse and independent sources.",
+"rel": [
+"term-safety-argument",
+"term-fracas",
+"term-safety-case"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-gsn",
+"term": "Goal Structuring Notation",
+"acronym": "GSN",
+"module": "safety-case",
+"src": "GSN Community Standard",
+"v": "to_verify",
+"e": {
+"plain": "A diagram style for drawing a safety argument, with boxes for claims and evidence joined by arrows.",
+"uni": "A graphical argument notation developed at the University of York in the 1990s. Its main elements are goals (claims), strategies, solutions (evidence), context, assumptions and justifications.",
+"def": "GSN is widely used in UK defence and aviation safety cases. Note that the evidence element is called a solution, which often catches people out."
+},
+"civil": "Also used in rail, automotive and medical device safety cases.",
+"cc": {
+"with": "term-cae",
+"sum": "Both draw safety arguments. GSN uses goals, strategies and solutions. CAE uses claims, arguments and evidence.",
+"wrong": "In GSN the evidence nodes are called evidence.",
+"right": "In GSN evidence is shown as a solution. CAE calls it evidence."
+},
+"rel": [
+"term-cae",
+"term-safety-argument",
+"term-safety-evidence"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-cae",
+"term": "Claims Argument Evidence",
+"acronym": "CAE",
+"module": "safety-case",
+"src": "Adelard CAE guidance",
+"v": "to_verify",
+"e": {
+"plain": "Another way of laying out a safety argument, as claims, the reasoning behind them and the evidence.",
+"uni": "An argument framework developed by Adelard (Bishop and Bloomfield) in which claims are supported by arguments that rest on evidence, with defined building blocks for common argument patterns.",
+"def": "CAE appears in defence and especially nuclear safety cases. Being able to read both CAE and GSN is a useful interview point."
+},
+"civil": "Common in the UK nuclear sector.",
+"cc": {
+"with": "term-gsn",
+"sum": "Same purpose, different notation.",
+"wrong": "CAE and GSN cannot both be used to express the same argument.",
+"right": "The same argument can be drawn in either notation."
+},
+"rel": [
+"term-gsn",
+"term-safety-argument"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-isa",
+"term": "Independent Safety Auditor",
+"acronym": "ISA",
+"module": "safety-case",
+"src": "Def Stan 00-056 Issue 8",
+"v": "to_verify",
+"e": {
+"plain": "An independent expert who checks the safety work was done properly and says so.",
+"uni": "An individual or team, independent of the project, that audits safety management and the safety case for compliance and adequacy and reports their opinion.",
+"def": "An ISA is often required for higher risk defence projects. On Nimrod the independent advisor role did not stop serious errors, a reminder that independence needs competence, scope and challenge to be worth anything."
+},
+"civil": "IEC 61508 calls for functional safety assessment with independence scaled to the SIL.",
+"rel": [
+"term-safety-case",
+"term-duty-holder"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-duty-holder",
+"term": "Duty Holder",
+"acronym": "DH",
+"module": "framework",
+"src": "JSP 815; MAA Regulatory Articles",
+"v": "checked",
+"e": {
+"plain": "A named senior person who is personally accountable for the safety of people affected by the military activities in their area.",
+"uni": "A personal accountability structure for Risk to Life with three levels, Senior, Operating and Delivery Duty Holder. Risks are owned at a level matched to their size, and can be referred upward.",
+"def": "Support delivery teams are not Duty Holders. They supply the safety case and evidence the Duty Holder relies on. In the air domain the delivery team leader acts as the Type Airworthiness Authority."
+},
+"civil": "Civil law places duties on employers and organisations. The defence construct adds named personal accountability in the chain of command.",
+"cc": {
+"with": "term-safety-case",
+"sum": "The Duty Holder owns and accepts the risk. The safety case is the evidence they rely on.",
+"wrong": "The contractor's safety case accepted the risk.",
+"right": "The safety case argued the risk was ALARP and the Operating Duty Holder accepted it."
+},
+"rel": [
+"term-rtl",
+"term-alarp",
+"term-taa",
+"term-maa"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-taa",
+"term": "Type Airworthiness Authority",
+"acronym": "TAA",
+"module": "framework",
+"src": "MAA Regulatory Articles",
+"v": "checked",
+"e": {
+"plain": "The person responsible for making sure an aircraft type stays airworthy, usually the leader of the team that supports it.",
+"uni": "In the military air domain, the post holder accountable for the type airworthiness of an aircraft type, including its design integrity and safety case, supporting the Duty Holder.",
+"def": "The TAA owns the type's airworthiness and safety case evidence. The Duty Holder relies on that to accept the Risk to Life of operating it."
+},
+"civil": "The civil comparison is the type certificate holder and the design organisation approved by the aviation authority.",
+"rel": [
+"term-duty-holder",
+"term-maa",
+"term-safety-case"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-dsa",
+"term": "Defence Safety Authority",
+"acronym": "DSA",
+"module": "framework",
+"src": "GOV.UK Defence Safety Authority pages",
+"v": "checked",
+"e": {
+"plain": "The independent body that regulates safety across UK defence.",
+"uni": "The MOD's independent safety regulator and investigator, launched on 1 April 2015. Its regulators are the MAA, the Defence Maritime Regulator, the Defence Land Safety Regulator, the Defence Nuclear Safety Regulator, the Defence OME Safety Regulator, the Defence Fire Safety Regulator, the Defence Environmental Protection Regulator and the Defence Medical Services Regulator, with the Defence Accident Investigation Branch.",
+"def": "The DSA sets and enforces regulation where defence activities are exempt from, or go beyond, civil law. Its regulators audit delivery teams and Duty Holders."
+},
+"civil": "The civil comparison is HSE and sector regulators such as the CAA and the Office for Nuclear Regulation.",
+"rel": [
+"term-maa",
+"term-dmr",
+"term-dlsr",
+"term-dnsr",
+"term-dosr",
+"term-dfsr",
+"term-daib",
+"term-jsp-815"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-maa",
+"term": "Military Aviation Authority",
+"acronym": "MAA",
+"module": "framework",
+"src": "GOV.UK MAA pages; The Nimrod Review",
+"v": "checked",
+"e": {
+"plain": "The independent regulator for military flying in the UK.",
+"uni": "The regulator for defence air operations and airworthiness, set up in response to the Nimrod Review and now part of the Defence Safety Authority. It publishes the MAA Regulatory Publications, including the Regulatory Articles.",
+"def": "The MAA regulates the air Duty Holder construct, airworthiness and the air safety case. Its Regulatory Articles are the rulebook delivery teams and Duty Holders work to."
+},
+"civil": "The civil comparison is the Civil Aviation Authority.",
+"rel": [
+"term-dsa",
+"term-duty-holder",
+"term-taa",
+"case-nimrod-xv230"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-jsp-815",
+"term": "JSP 815",
+"acronym": null,
+"module": "framework",
+"src": "GOV.UK JSP 815",
+"v": "checked",
+"e": {
+"plain": "The MOD rulebook for how defence manages health, safety and environmental protection.",
+"uni": "The Joint Service Publication that sets out the Defence Safety Management System, including the Secretary of State's policy statement, roles, and the elements every part of defence must apply.",
+"def": "JSP 815 is the spine. Domain regulations, standards such as Def Stan 00-056, and acquisition policy such as JSP 376 sit alongside it. The current version is V1.3, September 2026."
+},
+"civil": "The civil comparison is an organisation's safety management system under the 1974 Act and HSE guidance.",
+"rel": [
+"term-sms",
+"term-dsa",
+"term-sfairp"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-def-stan-00-056",
+"term": "Def Stan 00-056",
+"acronym": null,
+"module": "framework",
+"src": "Def Stan 00-056 Part 1 Issue 8 (October 2023), via UK Defence Standardization",
+"v": "checked",
+"e": {
+"plain": "The defence standard that says how safety must be managed on defence equipment projects.",
+"uni": "Defence Standard 00-056, Safety Management Requirements for Defence Systems. It sets requirements for safety management, hazard analysis, the hazard log and the safety case.",
+"def": "Contracts often call up Def Stan 00-056, making it the shared language between MOD delivery teams and industry. Part 1 Issue 8 was published in October 2023, with Part 2 as guidance. Always check the live issue on DStan."
+},
+"civil": "Civil equivalents include IEC 61508 for functional safety and sector standards such as ARP 4761 for aircraft.",
+"rel": [
+"term-safety-case",
+"term-hazard-log",
+"term-jsp-815",
+"term-isa"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-asems",
+"term": "Acquisition Safety and Environmental Management System",
+"acronym": "ASEMS",
+"module": "framework",
+"src": "Defence acquisition guidance",
+"v": "to_verify",
+"e": {
+"plain": "The guidance defence acquisition teams follow to manage safety and environmental issues on the equipment they buy and support.",
+"uni": "The MOD acquisition framework of procedures and guidance for safety and environmental management through the equipment lifecycle.",
+"def": "ASEMS turns JSP 815 and Def Stan 00-056 into practical steps for delivery teams. Check the current version and status, as acquisition guidance is revised often. Defence acquisition safety policy is also set out in JSP 376, so check which applies to your project."
+},
+"civil": "The civil comparison is a company's product safety and environmental management procedures.",
+"rel": [
+"term-jsp-815",
+"term-def-stan-00-056",
+"term-cadmid",
+"term-jsp-376"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-cadmid",
+"term": "CADMID",
+"acronym": "CADMID",
+"module": "framework",
+"src": "Defence acquisition guidance",
+"v": "to_verify",
+"e": {
+"plain": "The six life stages of defence equipment, from first idea to getting rid of it.",
+"uni": "Concept, Assessment, Demonstration, Manufacture, In-service and Disposal. CADMIT replaces Disposal with Termination for services.",
+"def": "Safety activities map onto every phase. Hazard identification starts at Concept, evidence builds through Demonstration, and In-service is where real failure data keeps the safety case honest."
+},
+"civil": "Civil projects use similar lifecycle models, such as the IEC 61508 overall safety lifecycle.",
+"rel": [
+"term-pha",
+"term-safety-case",
+"term-fracas"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-sms",
+"term": "Safety Management System",
+"acronym": "SMS",
+"module": "framework",
+"src": "JSP 815",
+"v": "checked",
+"e": {
+"plain": "The organised way an organisation runs safety, covering who is responsible, how risks are found and controlled, and how it checks itself.",
+"uni": "A systematic approach to managing safety, including organisational structures, accountabilities, policies and procedures, risk management, assurance and promotion of a safety culture.",
+"def": "Every defence organisation operates within the Defence SMS in JSP 815. Haddon-Cave found that Nimrod's real failures were in safety management, not just technical analysis."
+},
+"civil": "Aviation, rail and offshore all require an SMS.",
+"rel": [
+"term-jsp-815",
+"term-duty-holder",
+"theory-hro"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-safety-integrity",
+"term": "Safety Integrity",
+"acronym": null,
+"module": "reliability",
+"src": "IEC 61508",
+"v": "checked",
+"e": {
+"plain": "How reliably a safety feature does its job when it is needed.",
+"uni": "The probability of a safety related system satisfactorily performing its required safety functions under all stated conditions within a stated period. It covers hardware failures and systematic failures such as design and software faults.",
+"def": "Defence projects use integrity requirements to set how much rigour design, software and testing need. Higher integrity means more evidence and more independence."
+},
+"civil": "Defined in IEC 61508 and its sector standards.",
+"cc": {
+"with": "term-sil",
+"sum": "Safety integrity is the property. SIL is a banded scale for specifying it.",
+"wrong": "Our system has high safety integrity, so it is SIL 4.",
+"right": "Our safety function needs SIL 2, a band of safety integrity with defined failure targets."
+},
+"rel": [
+"term-sil",
+"term-safety-requirement",
+"term-failure-rate"
+],
+"chk": "pub",
+"lc": "2026-12-13"
+},
+{
+"id": "term-sil",
+"term": "Safety Integrity Level",
+"acronym": "SIL",
+"module": "reliability",
+"src": "IEC 61508",
+"v": "checked",
+"e": {
+"plain": "A rating from 1 to 4 for how reliable a safety function must be. 4 is the most demanding.",
+"uni": "A discrete level from SIL 1 to SIL 4 specifying target failure measures for a safety function. In low demand mode SIL 1 means an average probability of failure on demand of at least 1 in 100 but less than 1 in 10, and each level is ten times stricter.",
+"def": "SILs are applied to a safety function, never to a whole system. Defence use varies by domain, so check which integrity scheme the project's standards call up."
+},
+"civil": "Core to IEC 61508 and IEC 61511, and applied to overfill protection after Buncefield.",
+"cc": {
+"with": "term-safety-integrity",
+"sum": "SIL is a band of the safety integrity property.",
+"wrong": "The whole aircraft is SIL 3.",
+"right": "The fuel shut off function is specified to SIL 3."
+},
+"rel": [
+"term-safety-integrity",
+"term-failure-rate",
+"case-buncefield"
+],
+"chk": "pub",
+"lc": "2026-12-13"
+},
+{
+"id": "term-ccf",
+"term": "Common Cause Failure",
+"acronym": "CCF",
+"module": "reliability",
+"src": "IEC 61508; ARP 4761",
+"v": "to_verify",
+"e": {
+"plain": "When one cause knocks out several things at once, including the backups that were meant to save you.",
+"uni": "Failure of multiple items, often redundant channels, from a single shared cause such as a design flaw, environment, maintenance error or physical location.",
+"def": "Redundancy only helps if the channels fail independently. Ariane 5's two identical inertial units failed for the same software reason within milliseconds, the textbook example."
+},
+"civil": "ARP 4761 includes common cause analysis with zonal safety analysis and particular risks analysis.",
+"cc": {
+"with": "term-spf",
+"sum": "A single point failure is one item whose failure causes the loss. A common cause failure defeats several items together.",
+"wrong": "We have two pumps, so a common cause failure is impossible.",
+"right": "Two identical pumps in the same flooded bay can both fail from one common cause."
+},
+"rel": [
+"term-spf",
+"term-zha",
+"case-ariane-5",
+"term-fta"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-spf",
+"term": "Single Point Failure",
+"acronym": "SPF",
+"module": "reliability",
+"src": "Def Stan 00-056; MIL-STD-1629A",
+"v": "to_verify",
+"e": {
+"plain": "One part that, if it fails, brings the whole thing down, with no backup.",
+"uni": "A failure of a single item that by itself leads to the loss of a function or to a hazardous state, with no redundancy or alternative.",
+"def": "Single point failures with catastrophic effects need strong justification in a safety case. Boeing's MCAS relying on one angle of attack sensor is a widely cited example."
+},
+"civil": "FMECA and fault tree analysis are the usual ways to find them.",
+"cc": {
+"with": "term-ccf",
+"sum": "An SPF is one item with no backup. A CCF beats the backups too.",
+"wrong": "MCAS was a common cause failure.",
+"right": "MCAS took its input from a single sensor, a single point failure design."
+},
+"rel": [
+"term-ccf",
+"term-fmea",
+"case-737-max"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-mtbf",
+"term": "Mean Time Between Failures",
+"acronym": "MTBF",
+"module": "reliability",
+"src": "Reliability engineering practice",
+"v": "checked",
+"e": {
+"plain": "The average running time between one failure and the next for a repairable item.",
+"uni": "The expected operating time between failures of a repairable item. For a constant failure rate it is the reciprocal of the failure rate, so a rate of 1 in 10,000 hours gives an MTBF of 10,000 hours.",
+"def": "MTBF figures from in-service data are reliability evidence. They say nothing about which failures are dangerous, so safety cases need failure mode data, not just averages."
+},
+"civil": "Used identically across industry.",
+"cc": {
+"with": "term-failure-rate",
+"sum": "Failure rate is failures per hour. MTBF is hours per failure, its reciprocal when the rate is constant.",
+"wrong": "An MTBF of 10,000 hours means it will run 10,000 hours before failing.",
+"right": "An MTBF of 10,000 hours is an average. Some units will fail much sooner."
+},
+"rel": [
+"term-failure-rate",
+"term-fracas"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-failure-rate",
+"term": "Failure Rate",
+"acronym": null,
+"module": "reliability",
+"src": "Reliability engineering practice; IEC 61508",
+"v": "checked",
+"e": {
+"plain": "How often something tends to fail, usually given as failures per hour or per million hours.",
+"uni": "The frequency of failures per unit time, written lambda. Over a product's life it often follows the bathtub curve, with early failures, a flat useful life and wear out.",
+"def": "Failure rates from FRACAS data feed fault trees and integrity claims. Field data beats handbook estimates, provided it is complete and the failure modes are recorded."
+},
+"civil": "Used identically across industry.",
+"rel": [
+"term-mtbf",
+"term-fta",
+"term-fracas",
+"term-sil"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-fracas",
+"term": "Failure Reporting, Analysis and Corrective Action System",
+"acronym": "FRACAS",
+"module": "reliability",
+"src": "Reliability engineering practice",
+"v": "to_verify",
+"e": {
+"plain": "The process for logging failures, finding out why they happened and fixing the cause.",
+"uni": "A closed loop system that records failures, analyses root causes and tracks corrective actions to closure, producing reliability data for the life of the equipment.",
+"def": "FRACAS is where reliability meets safety. A failure that touches a hazard must flow into the hazard log as safety evidence. Nimrod's recurring fuel leaks show what happens when it does not."
+},
+"civil": "Widely used in aerospace, rail and automotive.",
+"rel": [
+"term-hazard-log",
+"term-safety-evidence",
+"term-failure-rate",
+"case-nimrod-xv230"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-hazid",
+"term": "Hazard Identification",
+"acronym": "HAZID",
+"module": "methods",
+"src": "Def Stan 00-056; industry practice",
+"v": "to_verify",
+"e": {
+"plain": "A structured session where people brainstorm everything that could go wrong and cause harm.",
+"uni": "A systematic, often workshop based, identification of hazards using checklists, guidewords and past experience, usually early in a project.",
+"def": "HAZID populates the first hazard log. It is only as good as the mix of people in the room, so users, maintainers and designers all need to be there."
+},
+"civil": "Standard in oil and gas, process and construction.",
+"rel": [
+"term-pha",
+"term-hazop",
+"term-hazard-log"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-pha",
+"term": "Preliminary Hazard Analysis",
+"acronym": "PHA",
+"module": "methods",
+"src": "Def Stan 00-056; MIL-STD-882",
+"v": "to_verify",
+"e": {
+"plain": "An early first look at the hazards of a new system, before the design is fixed.",
+"uni": "An early lifecycle analysis that identifies hazards, their causes and effects, gives an initial risk estimate and proposes safety requirements while design changes are still cheap.",
+"def": "PHA belongs in Concept and Assessment. Its output becomes the first hazard log and the first set of safety requirements."
+},
+"civil": "Defined in MIL-STD-882 and widely used.",
+"rel": [
+"term-hazid",
+"term-safety-requirement",
+"term-cadmid"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-hazop",
+"term": "Hazard and Operability Study",
+"acronym": "HAZOP",
+"module": "methods",
+"src": "IEC 61882",
+"v": "checked",
+"e": {
+"plain": "A team goes through a system line by line asking what if there was more, less, none or the reverse of what should happen.",
+"uni": "A structured team study applying guidewords such as no, more, less, as well as, part of, reverse and other than to process parameters, to find deviations, causes, consequences and safeguards. It began in the UK chemical industry in the 1960s.",
+"def": "HAZOP suits fluid, fuel, power and software interfaces on defence platforms. Applied to fuel and hot air systems in the same bay, it could have flagged the Nimrod hazard."
+},
+"civil": "Standard in process industries, described in IEC 61882.",
+"rel": [
+"term-hazid",
+"term-zha",
+"case-nimrod-xv230"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-fmea",
+"term": "Failure Modes and Effects Analysis",
+"acronym": "FMEA",
+"module": "methods",
+"src": "IEC 60812; MIL-STD-1629A",
+"v": "checked",
+"e": {
+"plain": "Going through each part and asking how it could fail and what would happen if it did.",
+"uni": "A bottom up, inductive analysis of component failure modes and their local and system effects. FMECA adds criticality, ranking each mode by severity and likelihood.",
+"def": "FMECA links reliability and safety. Its catastrophic and critical failure modes should trace into the hazard log, and in-service data should check its assumptions."
+},
+"civil": "Described in IEC 60812 and MIL-STD-1629A.",
+"cc": {
+"with": "term-fta",
+"sum": "FMEA works bottom up from failures. FTA works top down from an unwanted event.",
+"wrong": "We did an FTA by listing each component failure mode.",
+"right": "We did an FMEA by listing each failure mode, and an FTA starting from the loss of braking."
+},
+"rel": [
+"term-fta",
+"term-spf",
+"term-failure-rate"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-fta",
+"term": "Fault Tree Analysis",
+"acronym": "FTA",
+"module": "methods",
+"src": "IEC 61025",
+"v": "checked",
+"e": {
+"plain": "Start with the disaster at the top and work down through AND and OR gates to find every combination of failures that could cause it.",
+"uni": "A top down, deductive analysis that models how combinations of basic events lead to a top event using logic gates. It produces minimal cut sets and, with failure rates, a top event probability. It was developed at Bell Labs around 1961 for the Minuteman missile.",
+"def": "Fault trees quantify safety claims using FRACAS failure rates. Watch for common cause, because AND gates assume independence."
+},
+"civil": "Described in IEC 61025.",
+"cc": {
+"with": "term-eta",
+"sum": "FTA works backwards from a top event to causes. ETA works forwards from an initiating event to outcomes.",
+"wrong": "An event tree starts from the accident and works back.",
+"right": "An event tree starts from the initiating event and branches on whether each safety function works."
+},
+"rel": [
+"term-eta",
+"term-fmea",
+"term-ccf",
+"term-failure-rate"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-eta",
+"term": "Event Tree Analysis",
+"acronym": "ETA",
+"module": "methods",
+"src": "Industry practice; WASH-1400",
+"v": "to_verify",
+"e": {
+"plain": "Start from one thing going wrong and branch out on whether each safety measure works, to see all the possible outcomes.",
+"uni": "A forward, inductive analysis from an initiating event, branching on the success or failure of each safety function to give outcome sequences and their frequencies. It was used heavily in the 1975 WASH-1400 nuclear reactor study.",
+"def": "Useful for showing how layers of protection reduce the frequency of a severe outcome, such as fire detection, suppression and crew escape."
+},
+"civil": "Common in nuclear and process safety.",
+"rel": [
+"term-fta",
+"term-bow-tie"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-bow-tie",
+"term": "Bow-Tie Analysis",
+"acronym": null,
+"module": "methods",
+"src": "Industry practice",
+"v": "to_verify",
+"e": {
+"plain": "A picture with the hazardous event in the middle, the causes and barriers on the left and the consequences and recovery measures on the right.",
+"uni": "A barrier based diagram combining a fault tree style left side (threats and preventive barriers) with an event tree style right side (consequences and mitigating barriers) around a top event, plus escalation factors that weaken barriers.",
+"def": "Bow-ties communicate well to Duty Holders and operators because each barrier can be given an owner and checked."
+},
+"civil": "Widely used in oil and gas and aviation.",
+"rel": [
+"term-fta",
+"term-eta",
+"term-mitigation",
+"theory-swiss-cheese"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-stpa",
+"term": "System Theoretic Process Analysis",
+"acronym": "STPA",
+"module": "methods",
+"src": "Leveson and Thomas, STPA Handbook",
+"v": "checked",
+"e": {
+"plain": "A method that looks at how control and feedback in a system can go wrong, rather than just at parts breaking.",
+"uni": "A hazard analysis based on STAMP. It models the control structure and identifies unsafe control actions of four types. Not provided, provided when unsafe, provided too early, too late or out of order, and stopped too soon or applied too long.",
+"def": "STPA suits software heavy and highly automated defence systems, where accidents come from interactions rather than component failures."
+},
+"civil": "Growing use in automotive, aviation and medical devices.",
+"rel": [
+"theory-stamp",
+"term-fta",
+"case-737-max",
+"case-therac-25"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-zha",
+"term": "Zonal Hazard Analysis",
+"acronym": null,
+"module": "methods",
+"src": "ARP 4761 (zonal safety analysis)",
+"v": "to_verify",
+"e": {
+"plain": "Looking at each physical area of a vehicle to see whether systems sitting next to each other could harm each other.",
+"uni": "An analysis of each physical zone for installation hazards and interactions between systems, such as fluid leaks onto hot surfaces or chafing of wiring. ARP 4761 calls it zonal safety analysis, part of common cause analysis.",
+"def": "Nimrod is the defence lesson. Fuel and hot air ducting in the same bay was exactly the interaction a zonal analysis looks for."
+},
+"civil": "Required for civil aircraft through ARP 4761.",
+"rel": [
+"term-ccf",
+"term-hazop",
+"case-nimrod-xv230"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-hfi",
+"term": "Human Factors Integration",
+"acronym": "HFI",
+"module": "framework",
+"src": "JSP 815; Def Stan 00-251",
+"v": "to_verify",
+"e": {
+"plain": "Designing equipment, controls, procedures and training around how real people think, see and act under stress, rather than expecting them never to make mistakes.",
+"uni": "A systematic engineering and management process that addresses human capabilities and limitations across the lifecycle, covering areas such as human engineering, training, manpower, personnel, health hazards and system safety.",
+"def": "HFI is expected across MOD acquisition so equipment is safe and usable by real crews and maintainers under operational workload. Ignoring it produces systems that work as imagined but fail as done."
+},
+"civil": "Civil aviation, rail and nuclear all build human factors into safety assessment and control room design.",
+"cc": {
+"with": "theory-just-culture",
+"sum": "Just culture is about how people are treated after an error. HFI is about designing out error traps before the system enters service.",
+"wrong": "The operator misread the gauge, so we need stricter disciplinary rules.",
+"right": "The gauge was ambiguous under high workload, so an HFI review should redesign the display."
+},
+"rel": [
+"term-sms",
+"theory-safety-ii",
+"case-tmi",
+"case-tenerife",
+"case-clapham"
+],
+"chk": "txt",
+"lc": "2026-12-13"
+},
+{
+"id": "term-rbd",
+"term": "Reliability Block Diagram",
+"acronym": "RBD",
+"module": "reliability",
+"src": "IEC 61078",
+"v": "checked",
+"e": {
+"plain": "A diagram showing which parts must keep working for the system to work. Blocks in a line mean any one failure stops the system. Blocks side by side mean there is a backup.",
+"uni": "A success oriented model of system reliability in which components are blocks connected in series (all must work) or parallel (at least one must work), used to calculate system reliability and availability from component failure rates.",
+"def": "RBDs turn FRACAS failure rates into quantitative evidence for availability and redundancy claims, and they sit naturally beside fault trees in a safety case."
+},
+"civil": "Described in IEC 61078 and used across aerospace, rail and power.",
+"cc": {
+"with": "term-fta",
+"sum": "An RBD models what must work for success. A fault tree models what combinations of failures cause an unwanted event.",
+"wrong": "Two parallel blocks in an RBD mean both must work.",
+"right": "Two parallel blocks mean the system works as long as either one does."
+},
+"rel": [
+"term-fta",
+"term-failure-rate",
+"term-mtbf",
+"term-ccf"
+],
+"chk": "gov",
+"lc": "2026-12-13"
+},
+{
+"id": "term-software-assurance",
+"term": "Software Safety Assurance",
+"acronym": null,
+"module": "reliability",
+"src": "Def Stan 00-055; DO-178C; IEC 61508-3",
+"v": "checked",
+"e": {
+"plain": "Showing that software cannot cause an accident or fail to prevent one, by checking its requirements, its logic, how it handles bad inputs, and whether reused code fits the new system.",
+"uni": "The lifecycle processes, architectural measures and verification evidence that give confidence software meets its allocated safety integrity requirements without systematic faults.",
+"def": "Software does not wear out, so hardware style failure rates do not fit it. Assurance rests on design rigour, requirements traceability, independent verification and avoiding common cause faults in redundant channels."
+},
+"civil": "Civil aviation uses DO-178C with Design Assurance Levels A to E. Industry uses IEC 61508-3.",
+"cc": {
+"with": "term-failure-rate",
+"sum": "Hardware fails randomly over time. Software fails systematically whenever particular inputs or timing occur.",
+"wrong": "Our flight software has run 5,000 hours without crashing, so its failure rate is low enough to certify.",
+"right": "Operating hours alone do not prove software safe. Ariane 5 and Therac-25 failed under conditions that had not been tested."
+},
+"rel": [
+"term-safety-integrity",
+"term-sil",
+"term-ccf",
+"case-ariane-5",
+"case-therac-25",
+"case-737-max",
+"case-chinook-zd576"
+],
+"chk": "pub",
+"lc": "2026-12-13"
+}
 ]
