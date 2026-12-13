@@ -216,6 +216,7 @@ def match_case(title, cases):
 
 def main():
     md = open(sys.argv[1], encoding="utf-8").read(); write = "--write" in sys.argv
+    md = re.sub(r"\\([#\[\]*_~>.\-&])", r"\1", md)                 # undo Google Docs markdown escaping (\#\#\# and \[CORRECT\])
     cases = [(p, json.load(open(p, encoding="utf-8"))) for p in sorted(glob.glob(os.path.join(ROOT, "data/cases/*.json")))]
     todo = []
     parts_by_case = sections18(md) if SEC18.search(md) and re.search(r"^\s*(?:#{1,4}\s*)?\**\s*1\.\s+CASE\b", md, re.M) else sections(md)
