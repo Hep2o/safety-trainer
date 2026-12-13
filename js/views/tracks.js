@@ -51,10 +51,10 @@ function trEthics(){const E=TR.ukspec,list=trCases(t=>!TRS.e||t.e.includes(TRS.e
 const prac=o?`<div class="card" id="trprac" style="border-left:6px solid var(--acc)"><div class="kick">Chartership Revision Sheet // ${esc(o.short)} // ${esc(o.date)}</div><h2 style="font-size:22px;margin:4px 0 6px">${esc(o.title)}</h2><p class="big noprint">${esc(o.t2.hook)}</p><p class="sm mut noprint">Answer out loud or make notes, then compare with the marking guide. Use a real example from your own work if you can.</p><textarea data-trnote="${o.id}" rows="5" style="width:100%" aria-label="Your answer notes">${esc(TRS.notes[o.id]||"")}</textarea><div class="seg noprint" style="margin-top:8px"><button class="go" data-trshow>${TRS.show?"Hide":"Show"} the marking guide</button><button class="prt-sheet" data-print="trprac">Print Revision Sheet</button><a class="btn" href="#${o.id}">Open the case →</a><button data-tropen="">Close</button></div>
 ${TRS.show?`<div class="sec noprint"><h3>Essay question</h3><p>${esc(o.t2.essay.q)}</p><h3>What a good answer covers</h3><ul class="pts">${(o.t2.essay.guide||[]).map(g=>`<li>${esc(g)}</li>`).join("")}</ul><h3>Where people disagree</h3><ul class="pts">${o.t2.contested.map(g=>`<li>${esc(g)}</li>`).join("")}</ul><h3>Key lesson</h3><p>${esc(o.t2.defl)}</p><p class="sm mut">UK-SPEC areas: ${trTag(o.id).e.map(x=>esc(x+" "+E[x][0])).join(", ")}.</p></div>`:""}${trPrintSheet(o)}</div>`:"";
 return`<p class="mut">Practise for a professional review interview with real cases. Each case is tagged to the UK-SPEC Competence E areas it shows best.</p>
-<div class="grid2">${Object.entries(E).map(([k,[n,d]])=>`<div class="card"><div class="lab">${k} ${esc(n)}</div><p class="sm" style="margin:4px 0 0">${esc(d)}</p></div>`).join("")}</div><p class="sm mut">${esc(TR.ukspec_note)}</p>
 <div class="seg" style="margin:8px 0">${trLab("escalate","ethics and escalation")}</div>
 ${trChips("e",Object.entries(E).map(([k,[n]])=>[k,k+" "+n]),v=>trCases(t=>t.e.includes(v)).length)}${prac}
-<div class="grid3">${list.map(c=>`<div class="card"><span class="pill">${esc(c.date)}</span> ${trTag(c.id).e.map(x=>`<span class="pill">${x}</span>`).join(" ")}<h3 style="font-size:18px;margin:6px 0"><a class="lk" href="#${c.id}">${esc(c.short)}</a></h3><p class="sm">${esc(c.t2.hook)}</p><button class="go" data-tropen="${c.id}">Practise this question</button></div>`).join("")}</div>`}
+<div class="grid3">${list.map(c=>`<div class="card"><span class="pill">${esc(c.date)}</span> ${trTag(c.id).e.map(x=>`<span class="pill">${x}</span>`).join(" ")}<h3 style="font-size:18px;margin:6px 0"><a class="lk" href="#${c.id}">${esc(c.short)}</a></h3><p class="sm">${esc(c.t2.hook)}</p><button class="go" data-tropen="${c.id}">Practise this question</button></div>`).join("")}</div>
+<div class="sec"><h3 style="margin-bottom:8px">UK-SPEC Competence E reference</h3><div class="grid2">${Object.entries(E).map(([k,[n,d]])=>`<div class="card"><div class="lab">${k} ${esc(n)}</div><p class="sm" style="margin:4px 0 0">${esc(d)}</p></div>`).join("")}</div><p class="sm mut">${esc(TR.ukspec_note)}</p></div>`}
 
 function trSectors(){const secs=SORD.filter(s=>trCases(t=>t.sectors.includes(s)).length),list=TRS.sec?trCases(t=>t.sectors.includes(TRS.sec)):[],ids=new Set(list.map(c=>c.id)),nq=TRS.sec?Q.filter(q=>q.r.some(r=>ids.has(r))).length:0;
 return`<p class="mut">Filter the cases by sector. Cases that span two sectors, such as a munitions ship, appear in both.</p>${trChips("sec",secs.map(s=>[s,s]),v=>trCases(t=>t.sectors.includes(v)).length)}
@@ -95,10 +95,10 @@ return`<p class="mut">The commercial, schedule and cultural forces behind the ac
 <div class="grid3" style="margin-top:12px">${keys.map(k=>`<div class="card"><div class="lab">${esc(O[k][0])}</div><p class="sm" style="margin:4px 0 0">${esc(O[k][1])}</p></div>`).join("")}</div><div>${["theory-turner","theory-normalisation","theory-rasmussen","theory-drift"].map(chip).join("")}</div>`}
 
 Object.assign(views,{
-tracks(){if(!TR)return'<p class="mut">The study tracks did not load.</p>';const f={ethics:trEthics,sectors:trSectors,hf:trHF,ram:trRAM,life:trLife,mgmt:trMgmt}[TRS.tab];
+tracks(){if(!TR)return'<p class="mut">The study tracks did not load.</p>';const f={ethics:trEthics,sectors:trSectors,hf:trHF,ram:trRAM,life:trLife,mgmt:trMgmt}[TRS.tab]||trEthics,curTab=(TRTABS.find(([k])=>k==TRS.tab)||TRTABS[0])[1];
 return`<h1 style="font-size:clamp(28px,4vw,40px)">Study tracks</h1><p class="mut">Six ways through the same ${D.cases.length} cases: for chartership, for your sector, and for human factors, reliability, lifecycle assurance and management.</p>
-${typeof renderCompareBar==="function"?renderCompareBar():""}
-<div class="seg ftabs" role="tablist">${TRTABS.map(([k,n])=>`<button role="tab" data-trtab="${k}" aria-selected="${k==TRS.tab}" class="${k==TRS.tab?"on":""}">${n}</button>`).join("")}</div>${f()}`}
+<div class="seg ftabs" role="tablist">${TRTABS.map(([k,n])=>`<button role="tab" data-trtab="${k}" aria-selected="${k==TRS.tab}" class="${k==TRS.tab?"on":""}">${n}</button>`).join("")}</div>
+<h2 class="tr-subhead" style="font-size:22px;margin:14px 0 6px">${esc(curTab)}${TRS.tab=="ethics"&&TRS.e?` — UK-SPEC ${esc(TRS.e)}`:""}</h2>${f()}`}
 });
 
 document.addEventListener("click",e=>{const b=e.target.closest("button,a");if(!b||!TR)return;const d=b.dataset;

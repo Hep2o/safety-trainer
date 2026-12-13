@@ -39,7 +39,7 @@ if(b.hasAttribute("data-menu-close")){closeStartModal();return}
 if(b.hasAttribute("data-ui-mode")){setUiMode(getUiMode()==="disco"?"clean":"disco");draw();if(smodal&&!smodal.hidden)renderStartModal();return}
 if(b.closest("#start-modal"))closeStartModal();
 if(d.goTrack){TRS.tab=d.goTrack;TRS.e=d.goE||"";TRS.open="";TRS.show=false;if(location.hash=="#tracks")draw();else location.hash="tracks";window.scrollTo(0,0);return}
-if(b.hasAttribute("data-go-compare")){if(CMP.length<2)CMP=["case-piper-alpha","case-buncefield"];if(location.hash=="#cases")draw();else location.hash="cases";setTimeout(()=>{const m=document.getElementById("compare-matrix")||document.querySelector(".cmp-bar");m&&m.scrollIntoView({block:"start"})},60);return}
+if(b.hasAttribute("data-go-compare")){if(CMP.length<2)CMP=["case-piper-alpha","case-buncefield"];if(location.hash=="#compare")draw();else location.hash="compare";window.scrollTo(0,0);return}
 if(d.retmode){mode=d.retmode;if(location.hash=="#drill"){e.preventDefault();draw();window.scrollTo(0,0)}return}
 if(b.hasAttribute("data-rd")){const p=document.getElementById("rdp");const o=!p.classList.contains("open");p.classList.toggle("open",o);b.setAttribute("aria-expanded",o);if(o)rdDraw();return}
 if(d.rfs!=null){S.rd.fs=+d.rfs;save();applyRd();rdDraw();return}if(d.rls!=null){S.rd.ls=+d.rls;save();applyRd();rdDraw();return}if(b.hasAttribute("data-rdx")){S.rd.dx=S.rd.dx?0:1;save();applyRd();rdDraw();return}if(b.hasAttribute("data-rdclose")){document.getElementById("rdp").classList.remove("open");return}
@@ -82,7 +82,7 @@ if(b.hasAttribute("data-clf-flagged")){CLF.flagged=!CLF.flagged;draw();return}
 if(d.cmpToggle){const i=CMP.indexOf(d.cmpToggle);if(i>=0)CMP.splice(i,1);else if(CMP.length<3)CMP.push(d.cmpToggle);draw();return}
 if(d.cmpRemove){CMP=CMP.filter(x=>x!==d.cmpRemove);draw();return}
 if(b.hasAttribute("data-cmp-clear")){CMP=[];draw();return}
-if(d.cmpPreset){CMP=d.cmpPreset.split(",").filter(id=>ALL[id]&&ALL[id].k=="case").slice(0,3);draw();const m=document.getElementById("compare-matrix");if(m)m.scrollIntoView({block:"start"});return}
+if(d.cmpPreset){CMP=d.cmpPreset.split(",").filter(id=>ALL[id]&&ALL[id].k=="case").slice(0,3);if(location.hash=="#compare")draw();else location.hash="compare";setTimeout(()=>{const m=document.getElementById("compare-matrix");m&&m.scrollIntoView({block:"start"})},60);return}
 if(b.hasAttribute("data-again")){const lab=QZ.lab,ret=QZ.ret,ids=new Set(QZ.l.map(x=>x.q.id));startQuiz(q=>ids.has(q.id),lab,ret);return}
 if(b.hasAttribute("data-fc-go")){mode="flash";fc=null;location.hash="drill";return}
 if(d.stop){stopSheet(d.stop);return}
