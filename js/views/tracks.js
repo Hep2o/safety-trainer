@@ -14,9 +14,42 @@ const trTile=(c,extra)=>`<a class="card tile" href="#${c.id}" style="border-top:
 const TRKEY=[["Concept",/concept|assessment/],["Design",/design|subsystem|safety case|facility/],["Construction",/construct|manufactur/],["Trials and acceptance",/trial|accept|commission|demonstr|certif|test planning/],["Operations",/operat|in.service|storage|emergency/],["Maintenance",/mainten|overhaul|recert|refurb/],["Modification",/modif/]];
 function trStage(s){s=(s||"").toLowerCase();let best=null,at=1e9;for(const[n,re]of TRKEY){const m=s.search(re);if(m>=0&&m<at){at=m;best=n}}return best||"Operations"}
 
+function trPrintSheet(o){
+  const t=o.t2||{},bow=t.bow||{},cx=new Set(t.cx||[]),E=TR.ukspec;
+  const barLines=list=>(list||[]).map(([tx,st])=>{const b=TRBST[st]||TRBST.weak;return`<li><span class="pill bst-pill">[${b[0]}]</span> ${esc(tx)}</li>`}).join("")||"<li>None recorded</li>";
+  const primary=(o.lenses||[]).filter(l=>!cx.has(l[0])).map(l=>`<li><b>${esc(label(l[0]))}:</b> ${esc(l[1])}</li>`).join("");
+  const counter=(o.lenses||[]).filter(l=>cx.has(l[0])).map(l=>`<li><b>[Counter] ${esc(label(l[0]))}:</b> ${esc(l[1])}</li>`).join("");
+  const kfRows=(t.kf||[]).slice(0,6).map(k=>`<tr><th scope="row">${esc(k[0])}</th><td>${esc(k[1])}</td></tr>`).join("");
+  const guide=(t.essay&&t.essay.guide||[]).map(g=>`<li>${esc(g)}</li>`).join("");
+  return`<div class="rev-print-sheet" aria-label="Printable revision sheet">
+    <div class="rev-print-grid">
+      <div>
+        <h3>Key Facts</h3>
+        <table class="kf"><tbody>${kfRows}</tbody></table>
+        <h3>Theories (Primary &amp; Counter)</h3>
+        <ul class="pts">${primary}${counter}</ul>
+      </div>
+      <div>
+        <h3>Bow-Tie Barrier Summary</h3>
+        <p class="sm"><b>Top event:</b> ${esc(bow.top||"")}</p>
+        <p class="sm"><b>Preventive barriers:</b></p><ul class="pts">${barLines(bow.prev)}</ul>
+        <p class="sm"><b>Mitigative barriers:</b></p><ul class="pts">${barLines(bow.rec)}</ul>
+      </div>
+    </div>
+    <h3>Interview Hook</h3>
+    <p class="sm">${esc(t.hook||"")}</p>
+    <h3>Essay Rubric</h3>
+    <p class="sm"><b>Prompt:</b> ${esc(t.essay&&t.essay.q||"")}</p>
+    <ul class="pts">${guide}</ul>
+    <h3>Key Lesson</h3>
+    <p class="sm">${esc(t.defl||"")}</p>
+    <p class="sm mut">UK-SPEC: ${trTag(o.id).e.map(x=>esc(x+" "+E[x][0])).join(", ")} · Lifecycle stage: ${esc(trTag(o.id).seed||"")}</p>
+  </div>`;
+}
+
 function trEthics(){const E=TR.ukspec,list=trCases(t=>!TRS.e||t.e.includes(TRS.e)),o=TRS.open&&ALL[TRS.open]?ALL[TRS.open].o:null;
-const prac=o?`<div class="card" id="trprac" style="border-left:6px solid var(--acc)"><div class="kick">Interview practice // ${esc(o.short)}</div><p class="big">${esc(o.t2.hook)}</p><p class="sm mut">Answer out loud or make notes, then compare with the marking guide. Use a real example from your own work if you can.</p><textarea data-trnote="${o.id}" rows="5" style="width:100%" aria-label="Your answer notes">${esc(TRS.notes[o.id]||"")}</textarea><div class="seg" style="margin-top:8px"><button class="go" data-trshow>${TRS.show?"Hide":"Show"} the marking guide</button><a class="btn" href="#${o.id}">Open the case →</a><button data-tropen="">Close</button></div>
-${TRS.show?`<div class="sec"><h3>Essay question</h3><p>${esc(o.t2.essay.q)}</p><h3>What a good answer covers</h3><ul class="pts">${(o.t2.essay.guide||[]).map(g=>`<li>${esc(g)}</li>`).join("")}</ul><h3>Where people disagree</h3><ul class="pts">${o.t2.contested.map(g=>`<li>${esc(g)}</li>`).join("")}</ul><h3>Key lesson</h3><p>${esc(o.t2.defl)}</p><p class="sm mut">UK-SPEC areas: ${trTag(o.id).e.map(x=>esc(x+" "+E[x][0])).join(", ")}.</p></div>`:""}</div>`:"";
+const prac=o?`<div class="card" id="trprac" style="border-left:6px solid var(--acc)"><div class="kick">Chartership Revision Sheet // ${esc(o.short)} // ${esc(o.date)}</div><h2 style="font-size:22px;margin:4px 0 6px">${esc(o.title)}</h2><p class="big noprint">${esc(o.t2.hook)}</p><p class="sm mut noprint">Answer out loud or make notes, then compare with the marking guide. Use a real example from your own work if you can.</p><textarea data-trnote="${o.id}" rows="5" style="width:100%" aria-label="Your answer notes">${esc(TRS.notes[o.id]||"")}</textarea><div class="seg noprint" style="margin-top:8px"><button class="go" data-trshow>${TRS.show?"Hide":"Show"} the marking guide</button><button class="prt-sheet" data-print="trprac">Print Revision Sheet</button><a class="btn" href="#${o.id}">Open the case →</a><button data-tropen="">Close</button></div>
+${TRS.show?`<div class="sec noprint"><h3>Essay question</h3><p>${esc(o.t2.essay.q)}</p><h3>What a good answer covers</h3><ul class="pts">${(o.t2.essay.guide||[]).map(g=>`<li>${esc(g)}</li>`).join("")}</ul><h3>Where people disagree</h3><ul class="pts">${o.t2.contested.map(g=>`<li>${esc(g)}</li>`).join("")}</ul><h3>Key lesson</h3><p>${esc(o.t2.defl)}</p><p class="sm mut">UK-SPEC areas: ${trTag(o.id).e.map(x=>esc(x+" "+E[x][0])).join(", ")}.</p></div>`:""}${trPrintSheet(o)}</div>`:"";
 return`<p class="mut">Practise for a professional review interview with real cases. Each case is tagged to the UK-SPEC Competence E areas it shows best.</p>
 <div class="grid2">${Object.entries(E).map(([k,[n,d]])=>`<div class="card"><div class="lab">${k} ${esc(n)}</div><p class="sm" style="margin:4px 0 0">${esc(d)}</p></div>`).join("")}</div><p class="sm mut">${esc(TR.ukspec_note)}</p>
 <div class="seg" style="margin:8px 0">${trLab("escalate","ethics and escalation")}</div>
@@ -40,7 +73,7 @@ const inSide=r=>TRS.side=="all"||r.side==TRS.side,cnt=s=>rows.filter(r=>r.s==s&&
 const by={};sel.forEach(r=>{(by[r.c.id]=by[r.c.id]||[]).push(r)});
 return`<p class="mut">Every barrier from all ${D.cases.length} bow ties, colour coded by how it performed. Use it to see which kinds of barrier fail most and why.</p>
 <div class="card"><div class="lab">${tot} barriers</div><div style="display:flex;height:22px;border:2px solid var(--ink);margin:8px 0">${Object.entries(TRBST).map(([k,[n,col]])=>{const v=cnt(k);return v?`<span title="${n}: ${v}" style="flex:${v};background:${col}"></span>`:""}).join("")}</div><p class="sm">${Object.entries(TRBST).map(([k,[n,col]])=>`<span style="display:inline-block;width:10px;height:10px;background:${col};margin-right:4px"></span>${n} ${cnt(k)}`).join(" · ")}</p></div>
-<div class="seg" style="margin:8px 0"><button data-trside="all" class="${TRS.side=="all"?"on":""}">Both sides</button><button data-trside="Prevention" class="${TRS.side=="Prevention"?"on":""}">Prevention</button><button data-trside="Recovery" class="${TRS.side=="Recovery"?"on":""}">Recovery</button>${trLab("barrier","barrier degradation")}</div>
+<div class="seg" style="margin:8px 0"><button data-trside="all" class="${TRS.side=="all"?"on":""}">Both sides</button><button data-trside="Prevention" class="${TRS.side=="Prevention"?"on":""}">Prevention</button><button data-trside="Recovery" class="${TRS.side=="Recovery"?"on":""}">Recovery</button>${trLab("barrier","barrier degradation")}${trLab("area-14-bowtie-sandbox","bow-tie barrier sandbox")}</div>
 ${trChips("bs",Object.entries(TRBST).map(([k,[n]])=>[k,n]),cnt)}
 <div class="grid2">${Object.entries(by).map(([id,rs])=>`<div class="card"><h3 style="font-size:17px;margin:0 0 6px"><a class="lk" href="#${id}">${esc(rs[0].c.short)}</a></h3><ul class="pts">${rs.map(r=>`<li><span class="pill" style="background:${TRBST[r.s][1]};color:#fff;border-color:${TRBST[r.s][1]}">${TRBST[r.s][0]}</span> ${esc(r.t)} <span class="sm mut">${r.side}</span></li>`).join("")}</ul></div>`).join("")}</div>
 <p class="sm mut">Barrier states come from each case's bow tie. A barrier marked held worked as intended; weak or failed ones were there but did not do the job; missing ones were never in place.</p><div>${["term-bow-tie","term-proof-test"].map(chip).join("")}</div>`}
@@ -55,7 +88,7 @@ ${cur?`<div class="card"><div class="lab">${esc(cur)}</div><p class="sm">${esc(T
 <div>${["term-cadmid","term-isa","term-sms"].map(chip).join("")}</div>`}
 
 function trMgmt(){const O=TR.org,keys=Object.keys(O),list=trCases(t=>t.org.length),o=TRS.open&&ALL[TRS.open]?ALL[TRS.open].o:null;
-const brief=o?`<div class="card" id="trbrief" style="border-left:6px solid var(--acc)"><div class="kick">Executive brief // ${esc(o.short)} // ${esc(o.date)}</div><h2 style="font-size:24px;margin:4px 0">${esc(o.title)}</h2><p>${esc(o.summary)}</p><h3>Warning signs</h3><ul class="pts">${trTag(o.id).org.map(k=>`<li><b>${esc(O[k][0])}.</b> ${esc(O[k][1])}</li>`).join("")}</ul><h3>Why it happened</h3><p>${esc(o.t2.why)}</p><h3>The lesson for leaders</h3><p>${esc(o.t2.defl)}</p><h3>Question to ask your own project</h3><p>${esc(o.t2.hook)}</p><div class="seg"><a class="btn go" href="#${o.id}">Open the full case →</a><button data-tropen="">Close</button></div></div>`:"";
+const brief=o?`<div class="card" id="trbrief" style="border-left:6px solid var(--acc)"><div class="kick">Executive Brief // ${esc(o.short)} // ${esc(o.date)}</div><h2 style="font-size:24px;margin:4px 0">${esc(o.title)}</h2><div class="noprint"><p>${esc(o.summary)}</p><h3>Warning signs</h3><ul class="pts">${trTag(o.id).org.map(k=>`<li><b>${esc(O[k][0])}.</b> ${esc(O[k][1])}</li>`).join("")}</ul><h3>Why it happened</h3><p>${esc(o.t2.why)}</p><h3>The lesson for leaders</h3><p>${esc(o.t2.defl)}</p><h3>Question to ask your own project</h3><p>${esc(o.t2.hook)}</p><div class="seg"><button class="prt-sheet" data-print="trbrief">Print Revision Sheet</button><a class="btn go" href="#${o.id}">Open the full case →</a><button data-tropen="">Close</button></div></div>${trPrintSheet(o)}</div>`:"";
 return`<p class="mut">The commercial, schedule and cultural forces behind the accidents, for project and engineering managers. Tap a case for its executive brief.</p>${brief}
 <div class="seg" style="margin:8px 0">${trLab("warnsign","management warning signs")}</div>
 <div style="overflow-x:auto"><table class="trm"><thead><tr><th>Case</th>${keys.map(k=>`<th title="${esc(O[k][1])}"><span>${esc(O[k][0])}</span></th>`).join("")}</tr></thead><tbody>${list.map(c=>`<tr><td><button class="lk" data-tropen="${c.id}" style="background:none;border:0;padding:0;text-align:left">${esc(c.short)}</button></td>${keys.map(k=>`<td>${trTag(c.id).org.includes(k)?"●":""}</td>`).join("")}</tr>`).join("")}<tr><td><b>Cases</b></td>${keys.map(k=>`<td><b>${list.filter(c=>trTag(c.id).org.includes(k)).length}</b></td>`).join("")}</tr></tbody></table></div>
@@ -64,6 +97,7 @@ return`<p class="mut">The commercial, schedule and cultural forces behind the ac
 Object.assign(views,{
 tracks(){if(!TR)return'<p class="mut">The study tracks did not load.</p>';const f={ethics:trEthics,sectors:trSectors,hf:trHF,ram:trRAM,life:trLife,mgmt:trMgmt}[TRS.tab];
 return`<h1 style="font-size:clamp(28px,4vw,40px)">Study tracks</h1><p class="mut">Six ways through the same ${D.cases.length} cases: for chartership, for your sector, and for human factors, reliability, lifecycle assurance and management.</p>
+${typeof renderCompareBar==="function"?renderCompareBar():""}
 <div class="seg ftabs" role="tablist">${TRTABS.map(([k,n])=>`<button role="tab" data-trtab="${k}" aria-selected="${k==TRS.tab}" class="${k==TRS.tab?"on":""}">${n}</button>`).join("")}</div>${f()}`}
 });
 

@@ -7,143 +7,272 @@ Visits every term, theory and case, clicks every case tab, runs a case quiz with
 checks the Back to Quiz bar, the 30 second nudges (shortened), the formula drill link, flashcards,
 phone width in light and dark, reduced motion, and the quiz dock. Screenshots go to /tmp/shots.
 """
-import os,subprocess,sys,time,atexit
-ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-srv=subprocess.Popen([sys.executable,"-m","http.server","8767"],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);atexit.register(srv.kill);time.sleep(1)
-CHROME=os.environ.get("CHROME","/usr/bin/google-chrome")
-import sys,json
+import os,subprocess,sys,time,json
 from playwright.sync_api import sync_playwright
-BASE="http://localhost:8767/"
-out="/tmp/shots"
-import os;os.makedirs(out,exist_ok=True)
-errs=[]
-with sync_playwright() as p:
-    b=p.chromium.launch(executable_path=CHROME,args=["--no-sandbox"])
-    def page(w,h,scheme="light",motion="no-preference"):
-        ctx=b.new_context(viewport={"width":w,"height":h},color_scheme=scheme,reduced_motion=motion,service_workers="block")
-        pg=ctx.new_page()
-        pg.add_init_script("window.__t=s=>(0,eval)(s)")
-        pg.on("pageerror",lambda e:errs.append(str(e)));pg.on("console",lambda m:m.type=="error" and errs.append(m.text))
-        return pg
-    pg=page(1280,860)
-    pg.goto(BASE+"#home");pg.wait_for_selector(".hero",timeout=15000)
-    ids=pg.evaluate("__t('Object.keys(ALL)')")
-    views=["home","glossary","cases","theory","tools","drill","timeline","progress","cpd","saved","confusion"]
-    for v in views:
-        pg.evaluate(f"location.hash='{v}'");pg.wait_for_timeout(120)
-    for i,id_ in enumerate(ids):
-        pg.evaluate(f"location.hash='{id_}'");pg.wait_for_timeout(15)
-    print("visited",len(ids),"records")
-    # case tabs on every case
-    cases=[x for x in ids if x.startswith("case-")]
-    for c in cases:
-        pg.evaluate(f"location.hash='{c}'");pg.wait_for_timeout(20)
-        for t in range(4):
-            pg.click(f".ftabs [data-ctab='{t}']");
-            vis=pg.evaluate("[...document.querySelectorAll('.cpanel')].filter(x=>!x.hidden).length")
-            assert vis==1,(c,t,vis)
-        pg.click("[data-cexp]");assert pg.evaluate("[...document.querySelectorAll('.cpanel')].filter(x=>!x.hidden).length")==4
-        pg.click("[data-cexp]")
-    print("case tabs ok on",len(cases))
-    pg.evaluate("location.hash='case-nimrod-xv230'");pg.wait_for_timeout(300)
-    pg.screenshot(path=out+"/case-desktop.png",full_page=False)
-    pg.click(".ftabs [data-ctab='1']");pg.wait_for_timeout(100);pg.screenshot(path=out+"/case-tab2.png")
-    # case quiz and return
-    pg.click(".chead .hbtns .go");pg.wait_for_timeout(200)
-    lab=pg.inner_text(".qcard .kick");print("quiz label:",lab)
-    pg.keyboard.press("1");pg.wait_for_timeout(100)
-    print("verdict:",pg.inner_text(".verdict"));pg.screenshot(path=out+"/quiz-answered.png")
-    pills=pg.eval_on_selector_all(".actrow .apill","e=>e.map(x=>x.textContent)");print("pills",pills)
-    pg.keyboard.press("Enter");pg.wait_for_timeout(100);print("after enter:",pg.inner_text(".qcard .kick"))
-    pg.keyboard.press("c");pg.wait_for_timeout(200);print("after C hash:",pg.evaluate("location.hash"),"retbar:",pg.inner_text("#retbar"))
-    pg.screenshot(path=out+"/retbar.png")
-    pg.click("#retbar a");pg.wait_for_timeout(200);print("back:",pg.evaluate("location.hash"),pg.inner_text(".qcard .kick"))
-    # finish quiz
-    for _ in range(45):
-        if not pg.query_selector(".opts [data-m]"):break
-        pg.keyboard.press("2");pg.wait_for_timeout(30);pg.keyboard.press("Enter");pg.wait_for_timeout(30)
-    print("results return:",pg.eval_on_selector_all(".btn.go","e=>e.map(x=>x.textContent)"))
-    pg.screenshot(path=out+"/results.png")
-    # nudge with shortened timer
-    pg.evaluate("location.hash='term-alarp'");pg.wait_for_timeout(200)
-    pg.evaluate("__t('NG.ms=1500')");pg.wait_for_timeout(2600)
-    print("term nudge:",pg.evaluate("!!document.querySelector('.nudge-active')"),pg.evaluate("document.querySelector('.nudge-active')?.textContent"))
-    pg.screenshot(path=out+"/term-nudge.png")
-    pg.hover(".nudge-active");pg.wait_for_timeout(100);print("stopped on hover:",not pg.evaluate("!!document.querySelector('.nudge-active')"))
-    pg.evaluate("location.hash='case-piper-alpha'");pg.wait_for_timeout(200);pg.evaluate("__t('NG.ms=1500')");pg.wait_for_timeout(2600)
-    print("case nudge:",pg.evaluate("document.querySelector('.nudge-active')?.className"))
-    pg.screenshot(path=out+"/case-nudge.png")
-    pg.click(".ndis");print("dismissed:",not pg.evaluate("!!document.querySelector('.nudge-active')"))
-    pg.evaluate("__t(`startQuiz(()=>true,'Mixed round')`)");pg.wait_for_timeout(200);pg.evaluate("__t('NG.ms=1500')");pg.wait_for_timeout(2600)
-    print("quiz hint:",pg.evaluate("!!document.querySelector('#main .refr .chip.nudge-active')"))
-    pg.screenshot(path=out+"/quiz-hint.png")
-    # practice lab: answer every exercise correctly and expect full marks
-    pg.evaluate("location.hash='drill'");pg.wait_for_timeout(150);pg.evaluate("__t(`mode='lab';draw()`)")
-    labs=pg.evaluate("__t('LABS.map(l=>[l.id,l.items.length,l.kind])')");bad=[]
-    for lid,n,kd in labs:
-        for i in range(n):
-            pg.evaluate(f"__t(`labNew('{lid}',{i});draw()`)")
-            for sel in pg.query_selector_all("[data-labsel]"):
-                j=sel.get_attribute("data-labsel")
-                if kd=="sort": val=pg.evaluate(f"__t(`labItem().rows[{j}][1]`)")
-                else: val="0"
-                sel.select_option(val)
-            pg.click("[data-labchk]")
-            if pg.evaluate("__t('LB.score')")!=pg.evaluate("__t('labCount()')"): bad.append((lid,i))
-    print("lab exercises full marks:",sum(n for _,n,_ in labs)-len(bad),"of",sum(n for _,n,_ in labs),bad)
-    pg.evaluate(f"__t(`labNew('bowtie',0);draw()`)");pg.screenshot(path=out+"/lab-bowtie.png")
-    nav=pg.eval_on_selector_all("#nav a","e=>e.map(x=>x.textContent)");print("tabs:",nav)
-    # formula drill button
-    pg.evaluate("location.hash='term-mtbf'");pg.wait_for_timeout(200)
-    fb=pg.query_selector("[data-drill]");print("formula button:",fb and fb.inner_text())
-    if fb: fb.click();pg.wait_for_timeout(200);print("drill mode:",pg.evaluate("__t(`mode+' '+CT`)"))
-    for v in ["home","glossary","drill","tools"]:
-        pg.evaluate(f"location.hash='{v}'");pg.wait_for_timeout(250);pg.screenshot(path=f"{out}/{v}-desktop.png")
-    # flashcards space
-    pg.evaluate("location.hash='drill'");pg.wait_for_timeout(150);pg.evaluate("__t(`mode='flash';fc=null;draw()`)");pg.keyboard.press("Space");pg.wait_for_timeout(100);print("flash flipped:",pg.evaluate("__t('shown')"))
-    # study tracks: every tab renders, filters work, practice opens, sector quiz and lab links work
-    pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(250)
-    print("tracks nav on:",pg.inner_text("#nav a.on"))
-    for tab in ["ethics","sectors","hf","ram","life","mgmt"]:
-        pg.click(f"[data-trtab='{tab}']");pg.wait_for_timeout(120)
-        f=pg.query_selector("[data-trf][data-v]:not([data-v=''])")
-        if f: f.click();pg.wait_for_timeout(120)
-        n=pg.evaluate("document.querySelectorAll('#main .tile,#main .trm tbody tr,#main .grid2 .card,#main .stack tbody tr').length")
-        if not n: errs.append(f"tracks {tab}: nothing rendered after filter")
-        pg.screenshot(path=f"{out}/tracks-{tab}.png",full_page=False);print("track",tab,"items",n)
-    pg.click("[data-trtab='ethics']");pg.wait_for_timeout(100);pg.click("[data-tropen]");pg.wait_for_timeout(120);pg.click("[data-trshow]");pg.wait_for_timeout(120)
-    if not pg.query_selector("#trprac .sec"): errs.append("tracks: marking guide did not open")
-    pg.click("[data-trtab='mgmt']");pg.wait_for_timeout(100);pg.click(".trm [data-tropen]");pg.wait_for_timeout(120)
-    if not pg.query_selector("#trbrief"): errs.append("tracks: executive brief did not open")
-    pg.click("[data-trtab='sectors']");pg.wait_for_timeout(100);pg.evaluate("__t(`TRS.sec='Defence';draw()`)");pg.wait_for_timeout(100);pg.click("[data-trq]");pg.wait_for_timeout(250)
-    print("sector quiz:",pg.evaluate("location.hash"),pg.evaluate("__t('QZ&&QZ.lab')"))
-    pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(150);pg.click("[data-labgo]");pg.wait_for_timeout(250)
-    print("lab link:",pg.evaluate("location.hash"),pg.evaluate("__t('mode+\\' \\'+LB.ex')"))
-    m0=page(390,844);m0.goto(BASE+"#tracks");m0.wait_for_selector("[data-trtab]");m0.click("[data-trtab='mgmt']");m0.wait_for_timeout(200)
-    print("tracks phone scrollWidth",m0.evaluate("document.documentElement.scrollWidth"));m0.screenshot(path=f"{out}/tracks-phone.png")
-    # dark, phone
-    for scheme in ["dark","light"]:
-        m=page(390,844,scheme)
-        m.goto(BASE+"#case-nimrod-xv230");m.wait_for_selector(".chead",timeout=15000);m.wait_for_timeout(300)
-        m.screenshot(path=f"{out}/case-phone-{scheme}.png")
-        m.evaluate("location.hash='home'");m.wait_for_timeout(300);m.screenshot(path=f"{out}/home-phone-{scheme}.png")
-        m.evaluate("location.hash='glossary'");m.wait_for_timeout(300);m.screenshot(path=f"{out}/glossary-phone-{scheme}.png")
-        m.evaluate("__t(`startQuiz(()=>true,'Mixed round')`)");m.wait_for_timeout(300);m.click(".opts [data-m]");m.wait_for_timeout(100);m.screenshot(path=f"{out}/quiz-phone-{scheme}.png")
-        sw=m.evaluate("document.documentElement.scrollWidth");print(scheme,"phone scrollWidth",sw)
-    d=page(1280,860,"dark");d.goto(BASE+"#case-nimrod-xv230");d.wait_for_selector(".chead");d.wait_for_timeout(300);d.screenshot(path=out+"/case-desktop-dark.png")
-    r=page(1280,860,"light","reduce");r.goto(BASE+"#term-alarp");r.wait_for_selector(".actrow");r.evaluate("__t('NG.ms=1000')");r.wait_for_timeout(2200)
-    print("reduced motion anim:",r.evaluate("getComputedStyle(document.querySelector('.nudge-active')).animationName"),r.evaluate("getComputedStyle(document.querySelector('.nudge-active')).backgroundColor"))
-    b.close()
-print("ERRORS:",errs[:10],len(errs))
 
-with sync_playwright() as p:
-    b=p.chromium.launch(executable_path=CHROME,args=["--no-sandbox"])
-    for w in (390,1000):
-        c=b.new_context(viewport={"width":w,"height":800},service_workers="block");m=c.new_page()
-        m.goto(BASE+"#case-nimrod-xv230");m.wait_for_selector(".chead");m.wait_for_timeout(300)
-        print(w,"dock at top:",m.evaluate("document.querySelector('.dock').classList.contains('show')"))
-        m.mouse.wheel(0,1400);m.wait_for_timeout(400)
-        print(w,"dock after scroll:",m.evaluate("getComputedStyle(document.querySelector('.dock')).display"))
-        m.screenshot(path=f"{out}/case-scrolled-{w}.png")
-        m.evaluate("location.hash='glossary'");m.wait_for_timeout(200);m.screenshot(path=f"{out}/nav-{w}.png",clip={"x":0,"y":0,"width":w,"height":200})
-    b.close()
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CHROME=os.environ.get("CHROME","/usr/bin/google-chrome")
+BASE="http://localhost:8767/"
+
+def _check_compare_no_overlap(pg, label):
+    """Verify #compare-matrix renders cleanly with zero horizontal page overflow and zero DOM cell overlap."""
+    pg.wait_for_selector("#compare-matrix table.cmp-table", timeout=5000)
+    res = pg.evaluate("""() => {
+      const vw = window.innerWidth, sw = document.documentElement.scrollWidth;
+      const tbl = document.querySelector('#compare-matrix table.cmp-table');
+      const rows = tbl.querySelectorAll('tbody tr').length;
+      const cells = [...tbl.querySelectorAll('th, td')].filter(el => {
+        const st = getComputedStyle(el);
+        const r = el.getBoundingClientRect();
+        return st.display !== 'none' && st.visibility !== 'hidden' && r.width > 0 && r.height > 0;
+      });
+      const rects = cells.map(el => {
+        const r = el.getBoundingClientRect();
+        return { l: r.left, t: r.top, r: r.right, b: r.bottom, txt: el.textContent.slice(0, 30) };
+      });
+      const overlaps = [];
+      for (let i = 0; i < rects.length; i++) {
+        for (let j = i + 1; j < rects.length; j++) {
+          const a = rects[i], b = rects[j];
+          const ow = Math.min(a.r, b.r) - Math.max(a.l, b.l);
+          const oh = Math.min(a.b, b.b) - Math.max(a.t, b.t);
+          if (ow > 1.5 && oh > 1.5) overlaps.push([a.txt, b.txt, ow, oh]);
+        }
+      }
+      return { vw, sw, rows, cellCount: rects.length, overlaps, text: tbl.textContent };
+    }""")
+    assert res["rows"] >= 8, (label, "expected >=8 comparison rows", res["rows"])
+    assert res["sw"] <= res["vw"] + 1, (label, "horizontal overflow", res["sw"], res["vw"])
+    assert not res["overlaps"], (label, "DOM cell overlap detected", res["overlaps"][:5])
+    assert any(st in res["text"] for st in ("[Failed]", "[Missing]", "[Weak]", "[Overwhelmed]", "[Held]")), (label, "missing bow-tie barrier states")
+    print(f"compare ok ({label}): {res['rows']} rows, {res['cellCount']} cells, scrollWidth {res['sw']}/{res['vw']}, 0 overlaps")
+
+def test_smoke():
+    srv=subprocess.Popen([sys.executable,"-m","http.server","8767"],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    time.sleep(1)
+    out="/tmp/shots"
+    os.makedirs(out,exist_ok=True)
+    errs=[]
+    try:
+        with sync_playwright() as p:
+            b=p.chromium.launch(executable_path=CHROME,args=["--no-sandbox"])
+            def page(w,h,scheme="light",motion="no-preference"):
+                ctx=b.new_context(viewport={"width":w,"height":h},color_scheme=scheme,reduced_motion=motion,service_workers="block")
+                pg=ctx.new_page()
+                pg.add_init_script("window.__t=s=>(0,eval)(s)")
+                pg.on("pageerror",lambda e:errs.append(str(e)));pg.on("console",lambda m:m.type=="error" and errs.append(m.text))
+                return pg
+            pg=page(1280,860)
+            pg.goto(BASE+"#home");pg.wait_for_selector(".hero",timeout=15000)
+            ids=pg.evaluate("__t('Object.keys(ALL)')")
+            views=["home","glossary","cases","theory","tools","drill","timeline","progress","cpd","saved","confusion"]
+            for v in views:
+                pg.evaluate(f"location.hash='{v}'");pg.wait_for_timeout(120)
+            for i,id_ in enumerate(ids):
+                pg.evaluate(f"location.hash='{id_}'");pg.wait_for_timeout(15)
+            print("visited",len(ids),"records")
+            # case tabs on every case
+            cases=[x for x in ids if x.startswith("case-")]
+            for c in cases:
+                pg.evaluate(f"location.hash='{c}'");pg.wait_for_timeout(20)
+                for t in range(4):
+                    pg.click(f".ftabs [data-ctab='{t}']")
+                    vis=pg.evaluate("[...document.querySelectorAll('.cpanel')].filter(x=>!x.hidden).length")
+                    assert vis==1,(c,t,vis)
+                pg.click("[data-cexp]");assert pg.evaluate("[...document.querySelectorAll('.cpanel')].filter(x=>!x.hidden).length")==4
+                pg.click("[data-cexp]")
+            print("case tabs ok on",len(cases))
+            pg.evaluate("location.hash='case-nimrod-xv230'");pg.wait_for_timeout(300)
+            pg.screenshot(path=out+"/case-desktop.png",full_page=False)
+            pg.click(".ftabs [data-ctab='1']");pg.wait_for_timeout(100);pg.screenshot(path=out+"/case-tab2.png")
+            # case quiz and return
+            pg.click(".chead .hbtns .go");pg.wait_for_timeout(200)
+            lab=pg.inner_text(".qcard .kick");print("quiz label:",lab)
+            pg.keyboard.press("1");pg.wait_for_timeout(100)
+            print("verdict:",pg.inner_text(".verdict"));pg.screenshot(path=out+"/quiz-answered.png")
+            pills=pg.eval_on_selector_all(".actrow .apill","e=>e.map(x=>x.textContent)");print("pills",pills)
+            pg.keyboard.press("Enter");pg.wait_for_timeout(100);print("after enter:",pg.inner_text(".qcard .kick"))
+            pg.keyboard.press("c");pg.wait_for_timeout(200);print("after C hash:",pg.evaluate("location.hash"),"retbar:",pg.inner_text("#retbar"))
+            pg.screenshot(path=out+"/retbar.png")
+            pg.click("#retbar a");pg.wait_for_timeout(200);print("back:",pg.evaluate("location.hash"),pg.inner_text(".qcard .kick"))
+            # finish quiz
+            for _ in range(45):
+                if not pg.query_selector(".opts [data-m]"):break
+                pg.keyboard.press("2");pg.wait_for_timeout(30);pg.keyboard.press("Enter");pg.wait_for_timeout(30)
+            print("results return:",pg.eval_on_selector_all(".btn.go","e=>e.map(x=>x.textContent)"))
+            pg.screenshot(path=out+"/results.png")
+            # nudge with shortened timer
+            pg.evaluate("location.hash='term-alarp'");pg.wait_for_timeout(200)
+            pg.evaluate("__t('NG.ms=1500')");pg.wait_for_timeout(2600)
+            print("term nudge:",pg.evaluate("!!document.querySelector('.nudge-active')"),pg.evaluate("document.querySelector('.nudge-active')?.textContent"))
+            pg.screenshot(path=out+"/term-nudge.png")
+            pg.hover(".nudge-active");pg.wait_for_timeout(100);print("stopped on hover:",not pg.evaluate("!!document.querySelector('.nudge-active')"))
+            pg.evaluate("location.hash='case-piper-alpha'");pg.wait_for_timeout(200);pg.evaluate("__t('NG.ms=1500')");pg.wait_for_timeout(2600)
+            print("case nudge:",pg.evaluate("document.querySelector('.nudge-active')?.className"))
+            pg.screenshot(path=out+"/case-nudge.png")
+            pg.click(".ndis");print("dismissed:",not pg.evaluate("!!document.querySelector('.nudge-active')"))
+            pg.evaluate("__t(`startQuiz(()=>true,'Mixed round')`)");pg.wait_for_timeout(200);pg.evaluate("__t('NG.ms=1500')");pg.wait_for_timeout(2600)
+            print("quiz hint:",pg.evaluate("!!document.querySelector('#main .refr .chip.nudge-active')"))
+            pg.screenshot(path=out+"/quiz-hint.png")
+            # practice lab: verify Area 14 present with 10 exercises & answer every exercise correctly for full marks
+            pg.evaluate("location.hash='drill'");pg.wait_for_timeout(150);pg.evaluate("__t(`mode='lab';draw()`)")
+            labs=pg.evaluate("__t('LABS.map(l=>[l.id,l.items.length,l.kind])')");bad=[]
+            assert len(labs)>=14, f"expected >=14 lab areas, got {len(labs)}"
+            assert ["area-14-bowtie-sandbox",10,"fields"] in labs, f"Area 14 missing or wrong count: {labs}"
+            assert sum(n for _,n,_ in labs)>=140, f"expected >=140 exercises, got {sum(n for _,n,_ in labs)}"
+            for lid,n,kd in labs:
+                for i in range(n):
+                    pg.evaluate(f"__t(`labNew('{lid}',{i});draw()`)")
+                    for sel in pg.query_selector_all("[data-labsel]"):
+                        j=sel.get_attribute("data-labsel")
+                        if kd=="sort": val=pg.evaluate(f"__t(`labItem().rows[{j}][1]`)")
+                        else: val="0"
+                        sel.select_option(val)
+                    pg.click("[data-labchk]")
+                    if pg.evaluate("__t('LB.score')")!=pg.evaluate("__t('labCount()')"): bad.append((lid,i))
+            print("lab exercises full marks:",sum(n for _,n,_ in labs)-len(bad),"of",sum(n for _,n,_ in labs),bad)
+            assert not bad, f"lab exercises did not score full marks: {bad}"
+            pg.evaluate("__t(`labNew('area-14-bowtie-sandbox',0);draw()`)");pg.screenshot(path=out+"/lab-area14.png")
+
+            # Phase 2: RevisionStore (st_weak_mcqs, st_weak_labs, st_flagged_cases), Review Weak Areas, Flag for Review, Reset Progress
+            pg.click("#reset-progress");pg.wait_for_timeout(100)
+            assert pg.evaluate("localStorage.getItem('st_weak_mcqs')") is None
+            assert pg.evaluate("localStorage.getItem('st_weak_labs')") is None
+            assert pg.evaluate("localStorage.getItem('st_flagged_cases')") is None
+            # Miss one MCQ and verify st_weak_mcqs
+            pg.evaluate("__t(`startQuiz(()=>true,'Weak test')`)");pg.wait_for_timeout(150)
+            wrong_btn=pg.query_selector(".opts button[data-m]:not([data-m='0'])")
+            assert wrong_btn is not None
+            wrong_btn.click();pg.wait_for_timeout(100)
+            weak_mcqs=pg.evaluate("JSON.parse(localStorage.getItem('st_weak_mcqs')||'[]')")
+            assert len(weak_mcqs)==1, f"expected 1 weak mcq, got {weak_mcqs}"
+            # Miss one lab row in Area 14 and verify st_weak_labs
+            pg.evaluate("__t(`mode='lab';labNew('area-14-bowtie-sandbox',0);draw()`)");pg.wait_for_timeout(100)
+            for idx_s, sel in enumerate(pg.query_selector_all("[data-labsel]")):
+                sel.select_option("1" if idx_s==0 else "0")
+            pg.click("[data-labchk]");pg.wait_for_timeout(100)
+            weak_labs=pg.evaluate("JSON.parse(localStorage.getItem('st_weak_labs')||'[]')")
+            assert "area-14-bowtie-sandbox:0:0" in weak_labs, f"expected missed Area 14 row in st_weak_labs, got {weak_labs}"
+            # Flag a case card on Cases view and test Flagged filter
+            pg.evaluate("location.hash='cases'");pg.wait_for_timeout(150)
+            pg.click("[data-flag-case='case-piper-alpha']");pg.wait_for_timeout(100)
+            flagged=pg.evaluate("JSON.parse(localStorage.getItem('st_flagged_cases')||'[]')")
+            assert "case-piper-alpha" in flagged, f"expected case-piper-alpha in st_flagged_cases, got {flagged}"
+            pg.click("[data-clf-flagged]");pg.wait_for_timeout(100)
+            assert pg.evaluate("document.querySelectorAll('.case-card').length")==1
+            pg.click("[data-clf-flagged]");pg.wait_for_timeout(100)
+            # Review Weak Areas quiz filter
+            pg.evaluate("location.hash='drill'");pg.wait_for_timeout(100)
+            pg.evaluate("__t(`mode='quiz';QZ=null;draw()`)");pg.wait_for_timeout(100)
+            pg.click("[data-weak]");pg.wait_for_timeout(150)
+            assert pg.evaluate("__t('QZ && QZ.lab')")=="Review Weak Areas"
+            assert pg.evaluate("__t('QZ.l.length')")>=1
+            # Reset Progress clears all RevisionStore keys
+            pg.click("#reset-progress");pg.wait_for_timeout(100)
+            assert pg.evaluate("localStorage.getItem('st_weak_mcqs')") is None
+            assert pg.evaluate("localStorage.getItem('st_weak_labs')") is None
+            assert pg.evaluate("localStorage.getItem('st_flagged_cases')") is None
+            print("RevisionStore & Reset Progress ok")
+
+            # Phase 2: Compare Cases (renderComparisonMatrix) on Cases & Study Tracks (desktop + mobile zero-overlap)
+            pg.evaluate("location.hash='cases'");pg.wait_for_timeout(150)
+            pg.click("[data-cmp-preset='case-piper-alpha,case-buncefield']");pg.wait_for_timeout(150)
+            _check_compare_no_overlap(pg, "cases-2-desktop")
+            pg.click("[data-cmp-preset='case-challenger,case-columbia,case-titan']");pg.wait_for_timeout(150)
+            _check_compare_no_overlap(pg, "cases-3-desktop")
+            pg.screenshot(path=out+"/compare-cases-desktop.png")
+            pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(200)
+            _check_compare_no_overlap(pg, "tracks-3-desktop")
+            pg.click("[data-cmp-clear]");pg.wait_for_timeout(100)
+
+            nav=pg.eval_on_selector_all("#nav a","e=>e.map(x=>x.textContent)");print("tabs:",nav)
+            # formula drill button
+            pg.evaluate("location.hash='term-mtbf'");pg.wait_for_timeout(200)
+            fb=pg.query_selector("[data-drill]");print("formula button:",fb and fb.inner_text())
+            if fb: fb.click();pg.wait_for_timeout(200);print("drill mode:",pg.evaluate("__t(`mode+' '+CT`)"))
+            for v in ["home","glossary","drill","tools"]:
+                pg.evaluate(f"location.hash='{v}'");pg.wait_for_timeout(250);pg.screenshot(path=f"{out}/{v}-desktop.png")
+            # flashcards space
+            pg.evaluate("location.hash='drill'");pg.wait_for_timeout(150);pg.evaluate("__t(`mode='flash';fc=null;draw()`)");pg.keyboard.press("Space");pg.wait_for_timeout(100);print("flash flipped:",pg.evaluate("__t('shown')"))
+            # study tracks: every tab renders, filters work, practice opens, print revision sheet works, sector quiz and lab links work
+            pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(250)
+            print("tracks nav on:",pg.inner_text("#nav a.on"))
+            for tab in ["ethics","sectors","hf","ram","life","mgmt"]:
+                pg.click(f"[data-trtab='{tab}']");pg.wait_for_timeout(120)
+                f=pg.query_selector("[data-trf][data-v]:not([data-v=''])")
+                if f: f.click();pg.wait_for_timeout(120)
+                n=pg.evaluate("document.querySelectorAll('#main .tile,#main .trm tbody tr,#main .grid2 .card,#main .stack tbody tr').length")
+                if not n: errs.append(f"tracks {tab}: nothing rendered after filter")
+                pg.screenshot(path=f"{out}/tracks-{tab}.png",full_page=False);print("track",tab,"items",n)
+            pg.click("[data-trtab='ethics']");pg.wait_for_timeout(100);pg.click("[data-tropen]");pg.wait_for_timeout(120);pg.click("[data-trshow]");pg.wait_for_timeout(120)
+            if not pg.query_selector("#trprac .sec"): errs.append("tracks: marking guide did not open")
+            assert pg.query_selector("#trprac [data-print='trprac']") is not None, "missing Print Revision Sheet button on Chartership Prep"
+            # Verify @media print hides nav/tabs/buttons and reveals printable revision sheet on Chartership Prep
+            pg.emulate_media(media="print");pg.wait_for_timeout(100)
+            assert pg.evaluate("getComputedStyle(document.querySelector('header.top')).display")=="none"
+            assert pg.evaluate("getComputedStyle(document.querySelector('.ftabs')).display")=="none"
+            assert pg.evaluate("getComputedStyle(document.querySelector('#trprac .rev-print-sheet')).display")=="block"
+            sheet_txt=pg.inner_text("#trprac .rev-print-sheet")
+            for heading in ("Key Facts","Bow-Tie Barrier Summary","Theories","Interview Hook","Essay Rubric","Key Lesson"):
+                assert heading.lower() in sheet_txt.lower(), f"missing '{heading}' in print revision sheet"
+            pg.emulate_media(media="screen");pg.wait_for_timeout(80)
+            pg.click("[data-trtab='mgmt']");pg.wait_for_timeout(100);pg.click(".trm [data-tropen]");pg.wait_for_timeout(120)
+            if not pg.query_selector("#trbrief"): errs.append("tracks: executive brief did not open")
+            assert pg.query_selector("#trbrief [data-print='trbrief']") is not None, "missing Print Revision Sheet button on Executive Brief"
+            pg.emulate_media(media="print");pg.wait_for_timeout(100)
+            assert pg.evaluate("getComputedStyle(document.querySelector('#trbrief .rev-print-sheet')).display")=="block"
+            pg.emulate_media(media="screen");pg.wait_for_timeout(80)
+            print("Print Revision Sheet (@media print) ok on Chartership Prep & Executive Brief")
+
+            pg.click("[data-trtab='sectors']");pg.wait_for_timeout(100);pg.evaluate("__t(`TRS.sec='Defence';draw()`)");pg.wait_for_timeout(100);pg.click("[data-trq]");pg.wait_for_timeout(250)
+            print("sector quiz:",pg.evaluate("location.hash"),pg.evaluate("__t('QZ&&QZ.lab')"))
+            pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(150);pg.click("[data-labgo]");pg.wait_for_timeout(250)
+            print("lab link:",pg.evaluate("location.hash"),pg.evaluate("__t('mode+\\' \\'+LB.ex')"))
+
+            # Mobile phone checks: Tracks, Compare Cases zero-overlap, dark/light
+            m0=page(390,844);m0.goto(BASE+"#tracks");m0.wait_for_selector("[data-trtab]")
+            m0.click("[data-cmp-preset='case-challenger,case-columbia,case-titan']");m0.wait_for_timeout(150)
+            _check_compare_no_overlap(m0, "tracks-3-mobile")
+            m0.screenshot(path=f"{out}/compare-mobile.png")
+            m0.click("[data-cmp-clear]");m0.wait_for_timeout(100)
+            m0.click("[data-trtab='mgmt']");m0.wait_for_timeout(200)
+            print("tracks phone scrollWidth",m0.evaluate("document.documentElement.scrollWidth"));m0.screenshot(path=f"{out}/tracks-phone.png")
+            assert m0.evaluate("document.documentElement.scrollWidth")<=391
+            # dark, phone
+            for scheme in ["dark","light"]:
+                m=page(390,844,scheme)
+                m.goto(BASE+"#case-nimrod-xv230");m.wait_for_selector(".chead",timeout=15000);m.wait_for_timeout(300)
+                m.screenshot(path=f"{out}/case-phone-{scheme}.png")
+                m.evaluate("location.hash='home'");m.wait_for_timeout(300);m.screenshot(path=f"{out}/home-phone-{scheme}.png")
+                m.evaluate("location.hash='cases'");m.wait_for_timeout(250)
+                m.click("[data-cmp-preset='case-piper-alpha,case-buncefield']");m.wait_for_timeout(150)
+                _check_compare_no_overlap(m, f"cases-2-mobile-{scheme}")
+                m.evaluate("location.hash='glossary'");m.wait_for_timeout(300);m.screenshot(path=f"{out}/glossary-phone-{scheme}.png")
+                m.evaluate("__t(`startQuiz(()=>true,'Mixed round')`)");m.wait_for_timeout(300);m.click(".opts [data-m]");m.wait_for_timeout(100);m.screenshot(path=f"{out}/quiz-phone-{scheme}.png")
+                sw=m.evaluate("document.documentElement.scrollWidth");print(scheme,"phone scrollWidth",sw)
+                assert sw<=391,(scheme,"phone scrollWidth overflow",sw)
+            d=page(1280,860,"dark");d.goto(BASE+"#case-nimrod-xv230");d.wait_for_selector(".chead");d.wait_for_timeout(300);d.screenshot(path=out+"/case-desktop-dark.png")
+            r=page(1280,860,"light","reduce");r.goto(BASE+"#term-alarp");r.wait_for_selector(".actrow");r.evaluate("__t('NG.ms=1000')");r.wait_for_timeout(2200)
+            print("reduced motion anim:",r.evaluate("getComputedStyle(document.querySelector('.nudge-active')).animationName"),r.evaluate("getComputedStyle(document.querySelector('.nudge-active')).backgroundColor"))
+            b.close()
+        print("ERRORS:",errs[:10],len(errs))
+        assert not errs, f"Browser errors: {errs}"
+
+        with sync_playwright() as p:
+            b=p.chromium.launch(executable_path=CHROME,args=["--no-sandbox"])
+            for w in (390,1000):
+                c=b.new_context(viewport={"width":w,"height":800},service_workers="block");m=c.new_page()
+                m.goto(BASE+"#case-nimrod-xv230");m.wait_for_selector(".chead");m.wait_for_timeout(300)
+                print(w,"dock at top:",m.evaluate("document.querySelector('.dock').classList.contains('show')"))
+                m.mouse.wheel(0,1400);m.wait_for_timeout(400)
+                print(w,"dock after scroll:",m.evaluate("getComputedStyle(document.querySelector('.dock')).display"))
+                m.screenshot(path=f"{out}/case-scrolled-{w}.png")
+                m.evaluate("location.hash='glossary'");m.wait_for_timeout(200);m.screenshot(path=f"{out}/nav-{w}.png",clip={"x":0,"y":0,"width":w,"height":200})
+            b.close()
+    finally:
+        srv.terminate()
+        try: srv.wait(timeout=5)
+        except Exception: srv.kill()
+
+if __name__=="__main__":
+    test_smoke()
