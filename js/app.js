@@ -1,44 +1,43 @@
 /* Router, drawing, click handling, install prompt, offline cache and content loading. Loaded last. */
 const supify=h=>h.replace(/10([⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g,(m,x)=>"10<sup>"+x.split("").map(c=>UNSUP[c]).join("")+"</sup>");
 const route=()=>{const h=location.hash.slice(1);if(ALL[h])return h;return views[h]&&!["term","theoryd","case"].includes(h)?h:"home"};
-const NAV_TRACKS=[["ethics","Chartership & Ethics (UK-SPEC E)",""],["ethics","Ethics Focus: UK-SPEC E5","E5"],["sectors","Sectors",""],["hf","Human Factors",""],["ram","Barriers & RAM Explorer",""],["life","Lifecycle Assurance",""],["mgmt","Management & Exec Briefs",""]];
-function closeNavMenus(){document.querySelectorAll(".nav-dd.open").forEach(el=>{el.classList.remove("open");const a=el.querySelector(".nav-dd-a");a&&a.setAttribute("aria-expanded","false")})}
-function navHtml(nk){
-  const item=([v,l])=>{
-    const on=v==nk;
-    if(v=="tracks"){
-      return`<div class="nav-dd"><a href="#tracks" class="nav-dd-a${on?" on":""}" aria-haspopup="menu" aria-expanded="false"${on?' aria-current="page"':""}>Study Tracks <span class="caret" aria-hidden="true">▾</span></a><div class="nav-dd-menu" role="menu" aria-label="Study Tracks"><a role="menuitem" href="#tracks">All Study Tracks</a>${NAV_TRACKS.map(([t,lbl,e])=>`<button role="menuitem" data-go-track="${t}"${e?` data-go-e="${e}"`:""}>${esc(lbl)}</button>`).join("")}</div></div>`;
-    }
-    if(v=="tools"){
-      return`<div class="nav-dd nav-dd-r"><a href="#tools" class="nav-dd-a${on?" on":""}" aria-haspopup="menu" aria-expanded="false"${on?' aria-current="page"':""}>Tools<span class="nx">&nbsp;&amp; Labs</span> <span class="caret" aria-hidden="true">▾</span></a><div class="nav-dd-menu" role="menu" aria-label="Tools and Labs"><a role="menuitem" href="#tools">Tools &amp; Cheat Sheets</a><button role="menuitem" data-mode2="lab">Practice Lab (14 Areas)</button><button role="menuitem" data-labgo="area-14-bowtie-sandbox">Area 14: Bow-Tie Sandbox</button><button role="menuitem" data-go-compare>Compare Cases Matrix</button><button role="menuitem" data-mode2="calc">Calculations Drill</button><button role="menuitem" data-mode2="exam">Mock Exam</button><a role="menuitem" href="#timeline">Historical Timeline</a></div></div>`;
-    }
-    return`<a href="#${v}" class="${on?"on":""}"${on?' aria-current="page"':""}>${l}</a>`;
-  };
-  return V.map(item).join("");
+const smodal=document.getElementById("start-modal"),smodalDlg=document.getElementById("start-modal-dlg");
+function navHtml(nk){return V.map(([v,l])=>`<a href="#${v}" class="${v==nk?"on":""}"${v==nk?' aria-current="page"':""}>${l}</a>`).join("")}
+function renderStartModal(){
+  if(!smodalDlg||!D||!D.cases)return;
+  const examQ=Q.filter(q=>!q.gen).length,labsN=LABS.reduce((a,l)=>a+l.items.length,0),rc=RevisionStore.counts(),wq=rc.mcqs+rc.cases,isDisco=getUiMode()==="disco";
+  const tickerText=`${D.cases.length} CASE STUDIES • ${examQ} EXAM QUESTIONS • ${labsN} PRACTICE LABS • 6 STUDY TRACKS`;
+  smodalDlg.innerHTML=`<div class="smodal-head"><span id="smodal-title" class="smodal-title">SAFETY_TRAINER // ${APP_VER} (${APP_DATE})</span><div class="smodal-acts"><button id="smodal-mode-btn" data-ui-mode class="hbtn mode-toggle${isDisco?" on":""}" aria-pressed="${isDisco}" title="Switch between Clean Mode and Disco Neon Mode">${isDisco?"[ DISCO ]":"[ CLEAN ]"}</button><button id="smodal-close" data-menu-close class="hbtn smodal-x" aria-label="Close menu">[ X ]</button></div></div>
+  <div class="telemetry-ticker smodal-ticker" role="region" aria-label="Live application telemetry"><div class="ticker-track"><span class="ticker-item">${esc(tickerText)}</span><span class="ticker-item" aria-hidden="true">${esc(tickerText)}</span></div></div>
+  <div class="smodal-grid" role="navigation" aria-label="Quick launch navigation">
+    <button class="smodal-btn go" data-go-track="ethics" data-go-e="E5">Chartership &amp; Ethics (UK-SPEC E5)</button>
+    <button class="smodal-btn" data-go-track="ram">Barriers &amp; RAM (Bow-Tie / RCM)</button>
+    <button class="smodal-btn" data-labgo="area-14-bowtie-sandbox">Area 14: Bow-Tie Sandbox</button>
+    <button class="smodal-btn" data-go-compare>Compare Cases Matrix</button>
+    <button class="smodal-btn${wq?" rev-hot":""}" data-weak>Review Weak Areas${wq?` (${wq})`:""}</button>
+    <button class="smodal-btn" data-go-track="sectors">Sectors &amp; Regulators</button>
+    <button class="smodal-btn" data-go-track="hf">Human Factors (HFI / CRM)</button>
+    <button class="smodal-btn" data-go-track="mgmt">Management &amp; Drift Briefs</button>
+  </div>
+  <div class="smodal-note"><b>What's New (${APP_VER}):</b> Area 14 Bow-Tie Sandbox (10 flagship cases / ${labsN} labs), side-by-side Compare Cases Matrix, persistent Weak-Area Queue, A4 Revision Printouts &amp; Clean / Disco Neon console mode.</div>
+  <div class="smodal-foot"><label class="smodal-chk"><input type="checkbox" id="smodal-nostart"${isStartModalHidden()?" checked":""}><span>Don't show on startup</span></label></div>`;
 }
+function openStartModal(){if(!smodal)return;renderStartModal();smodal.hidden=false;syncUiMode()}
+function closeStartModal(){if(!smodal)return;smodal.hidden=true}
+window.openStartModal=openStartModal;window.closeStartModal=closeStartModal;
 function draw(){const r=route(),k=ALL[r]?.k,navk=k=="term"?"glossary":k=="theory"?"theory":k=="case"?"cases":r;
 const nk=NAVOF[navk]||navk;nav.innerHTML=navHtml(nk);syncUiMode();document.getElementById("cpdb").classList.toggle("on",["progress","cpd","saved"].includes(r));statusDraw(r,k);
 main.innerHTML=supify(k?views[k=="theory"?"theoryd":k](ALL[r].o):views[r]());retDraw(r);const hs=document.getElementById("hs");if(hs){const y=HSY==null?(hs.clientWidth<700?1900:1820):HSY;hs.scrollLeft=(y-1760)*PX;hs.addEventListener("scroll",()=>{HSY=hs.scrollLeft/PX+1760},{passive:true});let px=null,sl=0,mv=false;hs.addEventListener("pointerdown",e=>{if(e.pointerType!="mouse")return;px=e.clientX;sl=hs.scrollLeft;mv=false});hs.addEventListener("pointermove",e=>{if(px==null)return;const dx=e.clientX-px;if(Math.abs(dx)>5)mv=true;if(mv)hs.scrollLeft=sl-dx});["pointerup","pointerleave"].forEach(t=>hs.addEventListener(t,()=>{px=null}));hs.addEventListener("click",e=>{if(mv){e.stopPropagation();e.preventDefault();mv=false}},true);hs.addEventListener("keydown",e=>{if(e.key=="ArrowRight")hs.scrollLeft+=240;if(e.key=="ArrowLeft")hs.scrollLeft-=240})}
 const gi=document.getElementById("gq");if(gi&&gq){gi.focus();gi.setSelectionRange(gq.length,gq.length)}nudgeSync(r,k)}
-let LASTR="";window.addEventListener("hashchange",()=>{closeNavMenus();closeSheet();gway="plain";const r=route();if(r!=LASTR){CTAB=0;CEXP=false}LASTR=r;draw();window.scrollTo(0,0)});
+let LASTR="";window.addEventListener("hashchange",()=>{closeStartModal();closeSheet();gway="plain";const r=route();if(r!=LASTR){CTAB=0;CEXP=false}LASTR=r;draw();window.scrollTo(0,0)});
 
 const answer=(ok,xp,kd)=>{const d=S.days[today()]||{n:0,c:0};d.n++;if(ok){d.c++;S.xp+=xp}S.days[today()]=d;cpdQ(ok,kd);save()};
 function click(e){
-if(!e.target.closest(".nav-dd"))closeNavMenus();
 const b=e.target.closest("button,a");if(!b)return;const d=b.dataset;
-if(b.classList.contains("nav-dd-a")){
-  const dd=b.closest(".nav-dd"),isNarrow=window.matchMedia("(max-width:760px),(hover:none)").matches;
-  if(isNarrow&&dd){
-    e.preventDefault();
-    const wasOpen=dd.classList.contains("open");
-    closeNavMenus();
-    if(!wasOpen){dd.classList.add("open");b.setAttribute("aria-expanded","true")}
-    return;
-  }
-  closeNavMenus();return;
-}
-if(b.closest(".nav-dd-menu")){closeNavMenus();b.blur&&b.blur()}
-if(b.hasAttribute("data-ui-mode")){setUiMode(getUiMode()==="disco"?"clean":"disco");draw();return}
+if(b.hasAttribute("data-menu-open")){openStartModal();return}
+if(b.hasAttribute("data-menu-close")){closeStartModal();return}
+if(b.hasAttribute("data-ui-mode")){setUiMode(getUiMode()==="disco"?"clean":"disco");draw();if(smodal&&!smodal.hidden)renderStartModal();return}
+if(b.closest("#start-modal"))closeStartModal();
 if(d.goTrack){TRS.tab=d.goTrack;TRS.e=d.goE||"";TRS.open="";TRS.show=false;if(location.hash=="#tracks")draw();else location.hash="tracks";window.scrollTo(0,0);return}
 if(b.hasAttribute("data-go-compare")){if(CMP.length<2)CMP=["case-piper-alpha","case-buncefield"];if(location.hash=="#cases")draw();else location.hash="cases";setTimeout(()=>{const m=document.getElementById("compare-matrix")||document.querySelector(".cmp-bar");m&&m.scrollIntoView({block:"start"})},60);return}
 if(d.retmode){mode=d.retmode;if(location.hash=="#drill"){e.preventDefault();draw();window.scrollTo(0,0)}return}
@@ -130,7 +129,8 @@ document.getElementById("palq").addEventListener("input",e=>palRun(e.target.valu
 document.getElementById("palq").addEventListener("keydown",e=>{if(e.key=="ArrowDown"){PSEL=Math.min(PRES.length-1,PSEL+1);palDraw();e.preventDefault()}else if(e.key=="ArrowUp"){PSEL=Math.max(0,PSEL-1);palDraw();e.preventDefault()}else if(e.key=="Enter"){palGo(PSEL);e.preventDefault()}else if(e.key=="Escape")palClose()});
 document.addEventListener("keydown",e=>{const t=e.target,typing=t&&(t.tagName=="INPUT"||t.tagName=="TEXTAREA");if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()=="k"){e.preventDefault();palOpen()}else if(e.key=="/"&&!typing){e.preventDefault();palOpen()}});
 sheet.addEventListener("click",e=>{if(e.target==sheet)closeSheet()});
-document.addEventListener("keydown",e=>{if(e.key=="Escape"){closeSheet();closeNavMenus()}});
+if(smodal){smodal.addEventListener("click",e=>{if(e.target==smodal)closeStartModal()});smodal.addEventListener("change",e=>{if(e.target&&e.target.id=="smodal-nostart")setStartModalHidden(e.target.checked)})}
+document.addEventListener("keydown",e=>{if(e.key=="Escape"){closeSheet();closeStartModal()}});
 main.addEventListener("input",e=>{const t=e.target;if(t.dataset.pnote!=null){const k=t.dataset.pnote,v=t.value;if(v.trim())S.pn[k]=v;else delete S.pn[k];save()}if(t.dataset.refl){cpdDay();(S.cpd[t.dataset.refl]||{}).r=t.value;save()}if(t.id=="gq"){gq=t.value;draw()}if(t.dataset.note){S.notes[t.dataset.note]=t.value;save()}});
 
 let dp=null;const ib=document.getElementById("inst");window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;ib.hidden=false});ib.addEventListener("click",async()=>{if(!dp)return;dp.prompt();try{await dp.userChoice}catch(x){}dp=null;ib.hidden=true});window.addEventListener("appinstalled",()=>{ib.hidden=true});
@@ -139,4 +139,4 @@ try{if("serviceWorker" in navigator&&(location.protocol=="https:"||location.host
 const DATA=["terms","law-terms","terms3","terms4","theories","cases","milestones","acronyms","eras","abbr","refs","q1","q2","q3","q4","q5","q6","q7","q8","q9","q-cases","labs","tracks"];
 Promise.all(DATA.map(f=>fetch("data/"+f+".json").then(r=>{if(!r.ok)throw new Error(f);return r.json()}))).then(arr=>{const g=Object.fromEntries(DATA.map((f,i)=>[f,arr[i]]));ACR=g.acronyms;LABS=g.labs;TR=g.tracks;ER=g.eras;AB=g.abbr;RF=g.refs;const terms=g.terms.concat(g["law-terms"],g.terms3,g.terms4),theories=g.theories,ms=g.milestones;
 const cases=g.cases.sort((a,b)=>(a.d||"").localeCompare(b.d||""));D={terms,theories,cases,ms};terms.forEach(o=>ALL[o.id]={k:"term",o});theories.forEach(o=>ALL[o.id]={k:"theory",o});cases.forEach(o=>ALL[o.id]={k:"case",o});
-buildLinks();buildQ(DATA.filter(f=>/^q/.test(f)).flatMap(f=>g[f]));buildIdx();draw()}).catch(err=>{main.innerHTML=`<div class="card"><h2>Could not load the content</h2><p class="mut">${esc(err.message)} did not load. Refresh to try again.</p></div>`});
+buildLinks();buildQ(DATA.filter(f=>/^q/.test(f)).flatMap(f=>g[f]));buildIdx();draw();if(!isStartModalHidden()&&(!location.hash||location.hash=="#home"))openStartModal()}).catch(err=>{main.innerHTML=`<div class="card"><h2>Could not load the content</h2><p class="mut">${esc(err.message)} did not load. Refresh to try again.</p></div>`});
