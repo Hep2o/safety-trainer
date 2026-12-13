@@ -40,7 +40,7 @@ table.kf th{font-size:12px;text-transform:uppercase;letter-spacing:.04em}table.k
 .brand{font-family:var(--mono);font-weight:700;color:var(--ink);font-size:15px;letter-spacing:0;padding-bottom:10px;white-space:nowrap}.brand span{color:var(--mut);font-weight:400}
 .htools{margin-left:auto;display:flex;gap:8px;padding-bottom:9px;align-items:center}
 .htools button,.hbtn{min-height:36px;padding:4px 10px;font-size:14px;box-shadow:2px 2px 0 var(--ink)}
-.hbtn{display:inline-flex;align-items:center;border:2px solid var(--ink);border-radius:2px;background:var(--card);color:var(--ink);text-decoration:none;font-family:var(--mono);font-weight:700;font-size:13px}.hbtn:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}.hbtn.on{background:var(--accent-pop);color:#141619}
+.hbtn{display:inline-flex;align-items:center;gap:5px;border:2px solid var(--ink);border-radius:2px;background:var(--card);color:var(--ink);text-decoration:none;font-family:var(--mono);font-weight:700;font-size:13px}.hbtn:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}.hbtn.on{background:var(--accent-pop);color:#141619}
 #inst{background:var(--acc);color:var(--on-acc)}
 .kbd{font-size:11px;opacity:.75;border:1px solid currentColor;border-radius:2px;padding:0 4px;margin-left:4px}
 nav{flex-basis:auto;display:flex;gap:4px;padding:0;align-items:flex-end;overflow-x:auto;scrollbar-width:none;margin-bottom:-2px}
@@ -110,3 +110,53 @@ nav a.on{background:var(--bg);color:var(--ink);min-height:44px;padding-bottom:10
 .trm{border-collapse:collapse;font-size:13px;min-width:720px}.trm th,.trm td{border:1px solid var(--line);padding:4px 6px;text-align:center}.trm td:first-child,.trm th:first-child{text-align:left;white-space:nowrap}.trm th span{display:inline-block;max-width:80px;line-height:1.15}.trm tbody tr:hover{background:var(--card)}
 textarea[data-trnote]{font:inherit;padding:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:0}
 .trm button.lk{all:unset;cursor:pointer;color:var(--accent-primary);text-decoration:underline;font-weight:600}.trm button.lk:focus-visible{outline:2px solid var(--accent-pop)}
+
+/* Phase 2: Flag for Review, Revision Queue, Compare Cases matrix & Print Revision Sheet */
+.case-card{display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.case-card-link{display:block;text-decoration:none;color:inherit;flex:1}
+.case-card-actions{display:flex;flex-wrap:wrap;gap:6px;padding-top:8px;border-top:1.5px solid var(--line)}
+.sm-btn{min-height:34px;padding:4px 10px;font-size:12.5px;box-shadow:2px 2px 0 var(--ink)}
+.flag-btn.on,.cmp-btn.on,.rev-hot{background:var(--accent-pop);color:#141619}
+.cmp-bar,.cmp-wrap,.cmp-empty{margin:12px 0}
+.cmp-bar-top,.cmp-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.cmp-slots{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cmp-slots label{display:flex;flex-direction:column;gap:4px}
+.cmp-slots label span{font-family:var(--mono);font-size:11.5px;text-transform:uppercase;color:var(--mut);font-weight:700}
+@media(max-width:720px){.cmp-slots{grid-template-columns:minmax(0,1fr)}}
+.cmp-scroll{max-width:100%;overflow-x:auto}
+.cmp-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:13.5px}
+.cmp-table th,.cmp-table td{border:1.5px solid var(--ink);padding:8px 10px;vertical-align:top;overflow-wrap:anywhere;word-break:break-word}
+.cmp-table thead th{background:var(--bg-subtle);color:var(--ink);font-family:var(--mono);font-size:12.5px}
+.cmp-table tbody th{width:19%;background:var(--bg-subtle);color:var(--ink);font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em}
+.cmp-col-head{display:flex;align-items:flex-start;justify-content:space-between;gap:6px}
+.cmp-rm{min-height:24px;width:24px;padding:0;font-size:14px;line-height:1;box-shadow:1px 1px 0 var(--ink);flex:none}
+.cmp-list{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.cmp-list li{line-height:1.35}
+.bst-pill{font-size:10.5px;padding:1px 5px;margin-right:4px;display:inline-block}
+.cmp-tag{display:inline-block}
+@media(max-width:680px){
+  .cmp-table,.cmp-table tbody,.cmp-table tr,.cmp-table tbody th,.cmp-table td{display:block;width:100%}
+  .cmp-table thead{display:none}
+  .cmp-table tr{margin-bottom:10px;border:2px solid var(--ink);background:var(--card)}
+  .cmp-table tbody th{width:100%;border:0;border-bottom:1.5px solid var(--ink);padding:6px 10px}
+  .cmp-table td{border:0;border-bottom:1px solid var(--line);padding:8px 10px}
+  .cmp-table td:last-child{border-bottom:0}
+  .cmp-table td::before{content:attr(data-case);display:block;font-family:var(--mono);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--acc);margin-bottom:4px}
+}
+.rev-print-sheet{display:none}
+@media print{
+  header.top,#nav,nav,.ftabs,.seg,.dbar,.clf,.cmp-bar,.hz-jump,.prt,.prt-sheet,.case-card-actions,button,textarea,.trm,#backq,.sheet,.pal,#rdp,.pbar,details.mynote,.qbtn,#inst,.status,#retbar,.dock,.actbar,.ndis,footer,.noprint{display:none!important}
+  .rev-print-sheet{display:block!important}
+  #main:has(#trprac,#trbrief)>:not(#trprac):not(#trbrief){display:none!important}
+  #trprac,#trbrief{border:1.5px solid #000!important;box-shadow:none!important;background:#fff!important;color:#000!important;padding:10px 12px!important;font-size:10pt!important;line-height:1.3!important;margin:0!important;break-inside:avoid}
+  #trprac h2,#trbrief h2{font-size:14pt!important;margin:2px 0 6px!important;color:#000!important}
+  #trprac h3,#trbrief h3{font-size:9.5pt!important;text-transform:uppercase;letter-spacing:.04em;margin:6px 0 2px!important;border-bottom:1px solid #000;padding-bottom:1px;color:#000!important}
+  .rev-print-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:10px!important}
+  .rev-print-sheet table.kf{font-size:9pt!important;margin:2px 0 4px!important}
+  .rev-print-sheet table.kf th,.rev-print-sheet table.kf td{padding:2px 4px!important;border-bottom:.5px solid #888!important;color:#000!important}
+  .rev-print-sheet ul{margin:2px 0 4px!important;padding-left:16px!important}
+  .rev-print-sheet li{margin:1px 0!important;color:#000!important}
+  .rev-print-sheet p{margin:2px 0 4px!important;color:#000!important}
+  .rev-print-sheet .pill,.rev-print-sheet .bst-pill{border:1px solid #000!important;background:#fff!important;color:#000!important;font-size:8pt!important;padding:0 4px!important}
+  @page{size:A4 portrait;margin:10mm}
+}

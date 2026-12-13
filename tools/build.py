@@ -121,7 +121,8 @@ for p, c in cases:
 
 # Practice lab exercises (data/labs.json)
 LAB_IDS = set()
-for L in load("data/labs.json"):
+LAB_DATA = load("data/labs.json")
+for L in LAB_DATA:
     w = f"data/labs.json {L.get('id')}"
     if L.get("id") in LAB_IDS: err(w, "duplicate lab id")
     LAB_IDS.add(L.get("id"))
@@ -138,6 +139,26 @@ for L in load("data/labs.json"):
         else:
             for f in lst(it, "f", wi):
                 if len(f) != 2 or len(f[1]) < 2 or len(set(f[1])) != len(f[1]): err(wi, f"field must be [label, [correct first, then other distinct options]]: {f[0] if f else f}")
+
+# Phase 2 assertions: Practice Area 14 (area-14-bowtie-sandbox) + responsive comparison & print CSS
+area14 = next((L for L in LAB_DATA if L.get("id") == "area-14-bowtie-sandbox"), None)
+if area14 is None:
+    err("data/labs.json", "missing Practice Area 14 ('area-14-bowtie-sandbox')")
+else:
+    a14_items = area14.get("items", [])
+    if len(a14_items) != 10:
+        err("data/labs.json area-14-bowtie-sandbox", f"expected 10 exercises, found {len(a14_items)}")
+    flagships = ("Buncefield", "Texas City", "Piper Alpha", "Grenfell", "Challenger", "Clapham", "Aberfan", "Titan", "Three Mile Island", "Flixborough")
+    titles = " | ".join(it.get("t", "") for it in a14_items)
+    for name in flagships:
+        if name.lower() not in titles.lower():
+            err("data/labs.json area-14-bowtie-sandbox", f"missing flagship case '{name}'")
+if len(LAB_DATA) < 14 or sum(len(L.get("items", [])) for L in LAB_DATA) < 140:
+    err("data/labs.json", f"expected at least 14 areas and 140 lab exercises, found {len(LAB_DATA)} areas / {sum(len(L.get('items', [])) for L in LAB_DATA)} exercises")
+skin_css = open("css/skin.css", encoding="utf-8").read()
+for needle in (".cmp-table", "@media(max-width:680px)", "@media print", ".rev-print-sheet"):
+    if needle not in skin_css:
+        err("css/skin.css", f"missing Phase 2 stylesheet rule '{needle}'")
 
 # Study tracks (data/tracks.json): every case tagged, every tag valid
 TRK = load("data/tracks.json")

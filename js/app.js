@@ -43,7 +43,15 @@ if(d.th!=null){S.rd.th=+d.th;save();applyRd();rdDraw();return}
 if(d.qtopic){closeSheet();const s=ST.find(x=>x[2]==d.qtopic);startQuiz(q=>q.t==d.qtopic,s[1]);return}
 if(b.hasAttribute("data-quick")){startQuiz(()=>true,"Mixed round");return}
 if(b.hasAttribute("data-scen")){startQuiz(q=>q.s,"Applied scenarios");return}
-if(b.hasAttribute("data-weak")){const n=Object.keys(S.qbad).length;startQuiz(n?q=>S.qbad[q.id]:()=>true,n?"Weak spots":"Mixed round");return}
+if(b.hasAttribute("data-weak")){const weakIds=new Set([...RevisionStore.getWeakMcqs(),...Object.keys(S.qbad||{})]),flagged=new Set(RevisionStore.getFlaggedCases());if(weakIds.size)startQuiz(q=>weakIds.has(q.id),"Review Weak Areas");else if(flagged.size)startQuiz(q=>q.r.some(r=>flagged.has(r)),"Review Weak Areas (Flagged Cases)");else startQuiz(()=>true,"Review Weak Areas");return}
+if(d.flagCase){RevisionStore.toggleFlaggedCase(d.flagCase);draw();return}
+if(b.hasAttribute("data-lab-weak")){const wl=RevisionStore.getWeakLabs();if(wl.length){const[lid,idx]=wl[0].split(":");labNew(lid,+idx||0);mode="lab";if(location.hash=="#drill")draw();else location.hash="drill"}return}
+if(b.hasAttribute("data-reset-progress")){RevisionStore.resetAll();draw();const m=document.getElementById("msg");if(m)m.textContent="Progress and revision queue reset.";return}
+if(b.hasAttribute("data-clf-flagged")){CLF.flagged=!CLF.flagged;draw();return}
+if(d.cmpToggle){const i=CMP.indexOf(d.cmpToggle);if(i>=0)CMP.splice(i,1);else if(CMP.length<3)CMP.push(d.cmpToggle);draw();return}
+if(d.cmpRemove){CMP=CMP.filter(x=>x!==d.cmpRemove);draw();return}
+if(b.hasAttribute("data-cmp-clear")){CMP=[];draw();return}
+if(d.cmpPreset){CMP=d.cmpPreset.split(",").filter(id=>ALL[id]&&ALL[id].k=="case").slice(0,3);draw();const m=document.getElementById("compare-matrix");if(m)m.scrollIntoView({block:"start"});return}
 if(b.hasAttribute("data-again")){const lab=QZ.lab,ret=QZ.ret,ids=new Set(QZ.l.map(x=>x.q.id));startQuiz(q=>ids.has(q.id),lab,ret);return}
 if(b.hasAttribute("data-fc-go")){mode="flash";fc=null;location.hash="drill";return}
 if(d.stop){stopSheet(d.stop);return}
@@ -66,7 +74,7 @@ if(d.jump){if(tsec!="All"&&ALL[d.jump].o.sector!=tsec){tsec="All";draw()}const e
 if(d.way){gway=d.way;draw();return}
 if(d.gmod){gmod=d.gmod;draw();return}
 if(d.mode){mode=d.mode;fc=null;cf=null;draw();return}
-if(d.m!=null&&QZ&&QZ.p[QZ.k]==null){const q=QZ.l[QZ.k].q,ok=d.m=="0";QZ.p[QZ.k]=+d.m;if(ok){S.qok[q.id]=1;delete S.qbad[q.id]}else S.qbad[q.id]=1;answer(ok,10);draw();return}
+if(d.m!=null&&QZ&&QZ.p[QZ.k]==null){const q=QZ.l[QZ.k].q,ok=d.m=="0";QZ.p[QZ.k]=+d.m;if(ok){S.qok[q.id]=1;delete S.qbad[q.id];RevisionStore.removeWeakMcq(q.id)}else{S.qbad[q.id]=1;RevisionStore.addWeakMcq(q.id)}answer(ok,10);draw();return}
 if(b.hasAttribute("data-qnext")){QZ.k++;draw();window.scrollTo(0,0);return}
 if(b.hasAttribute("data-show")){shown=true;draw();return}
 if(d.fc!=null){const n=S.box[fc.k]||1;S.box[fc.k]=d.fc=="1"?Math.min(5,n+1):1;if(d.fc=="1")S.xp+=2;save();fc=null;draw();return}
@@ -77,11 +85,12 @@ if(d.ph!=null){S.ph=+d.ph;save();draw();return}
 const msg=document.getElementById("msg");
 if(b.id=="cp"){navigator.clipboard.writeText(JSON.stringify(S)).then(()=>msg.textContent="Backup copied.",()=>{document.getElementById("bk").select();msg.textContent="Copy was blocked. The text is selected, so copy it by hand."})}
 if(b.id=="ld"){try{const v=JSON.parse(document.getElementById("bk").value);if(typeof v!="object"||!v.qok)throw 0;S=Object.assign(S,v);save();draw();document.getElementById("msg").textContent="Backup loaded."}catch(x){msg.textContent="That text is not a valid backup."}}
-if(b.id=="rs"){if(b.dataset.sure){S=Object.assign(S,{qok:{},qbad:{},box:{},days:{},notes:{},xp:0});save();draw()}else{b.dataset.sure=1;b.textContent="Tap again to confirm reset"}}}
+if(b.id=="rs"){if(b.dataset.sure){RevisionStore.resetAll();draw()}else{b.dataset.sure=1;b.textContent="Tap again to confirm reset"}}}
 document.addEventListener("click",click);
 main.addEventListener("change",e=>{const t=e.target;if(t.dataset.labsel!=null&&LB){const j=t.dataset.labsel;LB.sel[j]=labOf(LB.ex).kind=="sort"?t.value:(t.value===""?"":+t.value);const n=Object.values(LB.sel).filter(v=>v!==""&&v!=null).length,bt=main.querySelector("[data-labchk]");if(bt)bt.disabled=n<labCount();return}
 if(t.id=="exo"){EXO=t.checked;return}
 if(t.dataset.clf){CLF[t.dataset.clf]=t.value;draw();return}
+if(t.dataset.cmpSlot!=null){const i=+t.dataset.cmpSlot,v=t.value,next=[CMP[0]||"",CMP[1]||"",CMP[2]||""];next[i]=v;CMP=[...new Set(next.filter(Boolean))].slice(0,3);draw();return}
 if(t.id=="ulb"&&t.files&&t.files[0]){const r=new FileReader();r.onload=()=>{const msg=document.getElementById("msg");try{const v=JSON.parse(r.result);if(typeof v!="object"||!v.qok)throw 0;S=Object.assign(S,v);save();applyRd();draw();const m2=document.getElementById("msg");if(m2)m2.textContent="Backup restored from file."}catch(x){if(msg)msg.textContent="That file is not a valid backup."}};r.readAsText(t.files[0])}});
 main.addEventListener("keydown",e=>{if(e.key=="Enter"&&e.target.id=="cin"){e.preventDefault();const b=main.querySelector("[data-csub]");b&&b.click()}});
 document.getElementById("pal").addEventListener("click",e=>{if(e.target.id=="pal")palClose()});

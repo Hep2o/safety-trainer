@@ -3610,5 +3610,719 @@
     ]
    }
   ]
+ },
+ {
+  "id": "area-14-bowtie-sandbox",
+  "name": "Bow-tie barrier sandbox",
+  "kind": "fields",
+  "unit": "case",
+  "prompt": "Sort each barrier onto the preventive or mitigative side of the bow tie and assign its real-world state ([Held], [Weak], [Failed], [Missing], or [Overwhelmed]).",
+  "note": "Preventive barriers sit left of the top event to stop loss of control. Mitigative (recovery) barriers sit right of the top event to limit harm. Real-world inquiry states distinguish barriers that were never built ([Missing]) from those that degraded ([Weak]/[Failed]) or were exceeded ([Overwhelmed]).",
+  "links": [
+   "term-bow-tie",
+   "term-hazard",
+   "term-mitigation",
+   "term-proof-test"
+  ],
+  "items": [
+   {
+    "t": "Buncefield (2005)",
+    "intro": [
+     [
+      "Hazard",
+      "Bulk inventory of volatile unleaded petrol stored at ambient conditions"
+     ],
+     [
+      "Top event",
+      "Loss of primary containment of petrol via tank roof vents and formation of vapour cloud"
+     ]
+    ],
+    "q": "Classify each barrier as Preventive or Mitigative and assign its real-world performance state.",
+    "f": [
+     [
+      "Automated servo level gauge telemetry",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Control room high-level alarm",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Independent High-Level Switch (IHLS) automatic pipeline shutdown",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Secondary bund containment",
+      [
+       "Mitigative — [Failed]",
+       "Mitigative — [Missing]",
+       "Preventive — [Failed]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Tertiary drainage and firewater catchment lagoons",
+      [
+       "Mitigative — [Failed]",
+       "Mitigative — [Missing]",
+       "Preventive — [Failed]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Emergency response foam application",
+      [
+       "Mitigative — [Weak]",
+       "Mitigative — [Failed]",
+       "Preventive — [Weak]",
+       "Preventive — [Missing]"
+      ]
+     ]
+    ],
+    "w": "Tank 912 overfilled after both its servo level gauge and independent high-level switch failed to trip; once petrol spilled, unsealed bund joints failed to contain the liquid and firewater foam was weak against the multi-tank blaze."
+   },
+   {
+    "t": "Texas City Refinery (2005)",
+    "intro": [
+     [
+      "Hazard",
+      "High-inventory volatile liquid hydrocarbons under high temperature and pressure"
+     ],
+     [
+      "Top event",
+      "Hydraulic overfilling of splitter tower and discharge through relief valves into blowdown drum"
+     ]
+    ],
+    "q": "Classify each barrier as Preventive or Mitigative and assign its real-world performance state.",
+    "f": [
+     [
+      "Redundant electronic high-level alarms",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Operator shift handover communication and board oversight",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Automated start-up feed interlock cutoff",
+      [
+       "Preventive — [Missing]",
+       "Preventive — [Failed]",
+       "Mitigative — [Missing]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Closed flare system for relief valve discharge",
+      [
+       "Mitigative — [Missing]",
+       "Mitigative — [Failed]",
+       "Preventive — [Missing]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Safe setback separation distance for occupied trailers",
+      [
+       "Mitigative — [Failed]",
+       "Mitigative — [Missing]",
+       "Preventive — [Failed]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Ignition source exclusion and vehicle perimeter control",
+      [
+       "Mitigative — [Failed]",
+       "Mitigative — [Missing]",
+       "Preventive — [Failed]",
+       "Preventive — [Weak]"
+      ]
+     ]
+    ],
+    "w": "Preventive level alarms and shift handovers failed while automated start-up interlocks were missing; on the mitigative side, venting through an open blowdown stack instead of a closed flare and siting trailers close to the unit failed to protect workers."
+   },
+   {
+    "t": "Piper Alpha (1988)",
+    "intro": [
+     [
+      "Top event",
+      "Gas leak ignites and explodes in the gas compression module"
+     ]
+    ],
+    "q": "Classify each barrier as Preventive or Mitigative and assign its real-world performance state.",
+    "f": [
+     [
+      "Permit to work system",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Shift handover of maintenance status",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Temporary closure of the open pipework",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Fire and explosion protection",
+      [
+       "Mitigative — [Overwhelmed]",
+       "Mitigative — [Failed]",
+       "Preventive — [Overwhelmed]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Control of connected pipelines",
+      [
+       "Mitigative — [Weak]",
+       "Mitigative — [Failed]",
+       "Preventive — [Weak]",
+       "Preventive — [Missing]"
+      ]
+     ],
+     [
+      "Emergency command and evacuation",
+      [
+       "Mitigative — [Failed]",
+       "Mitigative — [Missing]",
+       "Preventive — [Failed]",
+       "Preventive — [Weak]"
+      ]
+     ]
+    ],
+    "w": "A broken permit-to-work system, poor shift handover, and an unsecured blind flange let gas escape; explosion walls were overwhelmed by blast overpressure, connected pipelines kept feeding fuel, and emergency command failed."
+   },
+   {
+    "t": "Grenfell Tower (2017)",
+    "intro": [
+     [
+      "Top event",
+      "Fire escapes flat and spreads rapidly up the external wall system, breaching compartmentation"
+     ]
+    ],
+    "q": "Classify each barrier as Preventive or Mitigative and assign its real-world performance state.",
+    "f": [
+     [
+      "Building regulations and Approved Document B guidance",
+      [
+       "Preventive — [Weak]",
+       "Preventive — [Failed]",
+       "Mitigative — [Weak]",
+       "Mitigative — [Missing]"
+      ]
+     ],
+     [
+      "Independent product testing and certification",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Competent fire-safety design and oversight during refurbishment",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Cavity barriers inside the cladding system",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "\"Stay put\" fire strategy",
+      [
+       "Mitigative — [Failed]",
+       "Mitigative — [Missing]",
+       "Preventive — [Failed]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Single-staircase evacuation and emergency control-room coordination",
+      [
+       "Mitigative — [Overwhelmed]",
+       "Mitigative — [Failed]",
+       "Preventive — [Overwhelmed]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Personal Emergency Evacuation Plans for vulnerable residents",
+      [
+       "Mitigative — [Missing]",
+       "Mitigative — [Failed]",
+       "Preventive — [Missing]",
+       "Preventive — [Weak]"
+      ]
+     ]
+    ],
+    "w": "Weak Building Regulations guidance, failed product certification, incompetent fire-safety oversight, and defective cavity barriers let fire breach compartmentation; 'stay put' failed, the single staircase was overwhelmed, and PEEPs were missing."
+   },
+   {
+    "t": "Space Shuttle Challenger (1986)",
+    "intro": [
+     [
+      "Hazard",
+      "High-pressure solid rocket propellant combustion within sectional metal casings"
+     ],
+     [
+      "Top event",
+      "Uncontained hot gas blow-by and structural burn-through of SRB aft field joint"
+     ]
+    ],
+    "q": "Classify each barrier as Preventive or Mitigative and assign its real-world performance state.",
+    "f": [
+     [
+      "Launch Commit Criteria minimum joint temperature thresholds",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Dual O-ring seal elasticity and compression recovery",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Contractor engineering launch-readiness veto",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "External tank thermal barrier insulation",
+      [
+       "Mitigative — [Overwhelmed]",
+       "Mitigative — [Failed]",
+       "Preventive — [Overwhelmed]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Abort to launch site aerodynamic emergency separation",
+      [
+       "Mitigative — [Missing]",
+       "Mitigative — [Failed]",
+       "Preventive — [Missing]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Crew compartment impact survival escape capsule",
+      [
+       "Mitigative — [Missing]",
+       "Mitigative — [Failed]",
+       "Preventive — [Missing]",
+       "Preventive — [Weak]"
+      ]
+     ]
+    ],
+    "w": "Launch commit temperature limits, dual O-ring resiliency, and contractor engineering veto all failed before ignition; once hot gas breached the SRB joint, tank insulation was overwhelmed and both abort separation and crew escape capsules were missing."
+   },
+   {
+    "t": "Clapham Junction (1988)",
+    "intro": [
+     [
+      "Hazard",
+      "Heavy passenger train operations at high speed in dense commuter corridors"
+     ],
+     [
+      "Top event",
+      "Signal WF138 displaying a false green aspect to the Poole train"
+     ]
+    ],
+    "q": "Classify each barrier as Preventive or Mitigative and assign its real-world performance state.",
+    "f": [
+     [
+      "Wiring disconnection and cut-back standards",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Independent technician wire-count verification",
+      [
+       "Preventive — [Missing]",
+       "Preventive — [Failed]",
+       "Mitigative — [Missing]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Independent functional principles testing",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Driver sighting and visual emergency braking",
+      [
+       "Mitigative — [Overwhelmed]",
+       "Mitigative — [Failed]",
+       "Preventive — [Overwhelmed]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Cab crashworthiness and passenger survival space",
+      [
+       "Mitigative — [Failed]",
+       "Mitigative — [Missing]",
+       "Preventive — [Failed]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Post-collision emergency response and medical rescue",
+      [
+       "Mitigative — [Held]",
+       "Mitigative — [Weak]",
+       "Preventive — [Held]",
+       "Preventive — [Failed]"
+      ]
+     ]
+    ],
+    "w": "Failed wiring cut-back discipline, missing independent wire counts, and failed testing allowed a false green aspect; driver braking was overwhelmed by stopping distance and cab crashworthiness failed, while emergency medical rescue held."
+   },
+   {
+    "t": "Aberfan (1966)",
+    "intro": [
+     [
+      "Hazard",
+      "110,000 cubic metres of loose colliery spoil perched on a steep slope above an inhabited valley"
+     ],
+     [
+      "Top event",
+      "Rotational slip and catastrophic liquefaction flow of Tip 7"
+     ]
+    ],
+    "q": "Classify each barrier as Preventive or Mitigative and assign its real-world performance state.",
+    "f": [
+     [
+      "Geotechnical site survey and slope stability assessment",
+      [
+       "Preventive — [Missing]",
+       "Preventive — [Failed]",
+       "Mitigative — [Missing]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Sub-surface spring diversion and drainage culverts",
+      [
+       "Preventive — [Missing]",
+       "Preventive — [Failed]",
+       "Mitigative — [Missing]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Ceasing tipping when ground movement was noticed",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Valley catch-dams and deflection bunds",
+      [
+       "Mitigative — [Missing]",
+       "Mitigative — [Failed]",
+       "Preventive — [Missing]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Community early warning siren",
+      [
+       "Mitigative — [Missing]",
+       "Mitigative — [Failed]",
+       "Preventive — [Missing]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Immediate survivor rescue operations",
+      [
+       "Mitigative — [Overwhelmed]",
+       "Mitigative — [Failed]",
+       "Preventive — [Overwhelmed]",
+       "Preventive — [Weak]"
+      ]
+     ]
+    ],
+    "w": "Geotechnical surveys and spring drainage were never put in place and tipping continued despite earlier slips; valley deflection bunds and community warning sirens were missing, and local rescue was overwhelmed by the slide."
+   },
+   {
+    "t": "Titan Submersible (2023)",
+    "intro": [
+     [
+      "Top event",
+      "Structural failure and catastrophic implosion of the pressure hull"
+     ]
+    ],
+    "q": "Classify each barrier as Preventive or Mitigative and assign its real-world performance state.",
+    "f": [
+     [
+      "Independent classification and third-party design verification",
+      [
+       "Preventive — [Missing]",
+       "Preventive — [Failed]",
+       "Mitigative — [Missing]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Validated non-destructive testing and cyclic fatigue qualification",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Acting on prior acoustic events and internal safety dissent",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Statutory regulatory oversight in international waters",
+      [
+       "Preventive — [Missing]",
+       "Preventive — [Failed]",
+       "Mitigative — [Missing]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "No recovery barrier: catastrophic implosion at deep depth is instantaneous",
+      [
+       "Mitigative — [Missing]",
+       "Mitigative — [Failed]",
+       "Preventive — [Missing]",
+       "Preventive — [Weak]"
+      ]
+     ]
+    ],
+    "w": "Third-party classification and international statutory oversight were missing while NDT qualification and acting on acoustic dissent failed; at abyssal pressure, hull implosion is instantaneous so no recovery barrier can exist."
+   },
+   {
+    "t": "Three Mile Island (1979)",
+    "intro": [
+     [
+      "Hazard",
+      "High-pressure primary reactor coolant carrying intense radioactive decay heat"
+     ],
+     [
+      "Top event",
+      "Uncontrolled loss of primary reactor coolant and sustained core uncovery"
+     ]
+    ],
+    "q": "Classify each barrier as Preventive or Mitigative and assign its real-world performance state.",
+    "f": [
+     [
+      "Auxiliary feedwater alignment and valve status indication",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Automatic PORV closure and positive acoustic position telemetry",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Operator recognition of small-break LOCA",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Emergency Core Cooling System (ECCS) continuous high-pressure injection",
+      [
+       "Mitigative — [Failed]",
+       "Mitigative — [Missing]",
+       "Preventive — [Failed]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Reactor containment isolation and radioactive gas retention",
+      [
+       "Mitigative — [Held]",
+       "Mitigative — [Weak]",
+       "Preventive — [Held]",
+       "Preventive — [Failed]"
+      ]
+     ],
+     [
+      "Hydrogen recombiners and waste gas scrubbing",
+      [
+       "Mitigative — [Held]",
+       "Mitigative — [Weak]",
+       "Preventive — [Held]",
+       "Preventive — [Failed]"
+      ]
+     ]
+    ],
+    "w": "Closed auxiliary feedwater block valves, a stuck-open PORV with misleading indication, and misdiagnosis of the small-break LOCA caused core uncovery; operators throttled ECCS (failed), but reactor containment and hydrogen controls held."
+   },
+   {
+    "t": "Flixborough (1974)",
+    "intro": [
+     [
+      "Hazard",
+      "Bulk inventory of superheated flammable cyclohexane under high pressure"
+     ],
+     [
+      "Top event",
+      "Massive loss of primary containment of flashing cyclohexane vapour"
+     ]
+    ],
+    "q": "Classify each barrier as Preventive or Mitigative and assign its real-world performance state.",
+    "f": [
+     [
+      "Engineering design calculation and structural stress verification",
+      [
+       "Preventive — [Missing]",
+       "Preventive — [Failed]",
+       "Mitigative — [Missing]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Formal Management of Change procedure",
+      [
+       "Preventive — [Missing]",
+       "Preventive — [Failed]",
+       "Mitigative — [Missing]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Professional mechanical engineering review",
+      [
+       "Preventive — [Failed]",
+       "Preventive — [Missing]",
+       "Mitigative — [Failed]",
+       "Mitigative — [Weak]"
+      ]
+     ],
+     [
+      "Fixed water deluge and fire isolation systems",
+      [
+       "Mitigative — [Overwhelmed]",
+       "Mitigative — [Failed]",
+       "Preventive — [Overwhelmed]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Blast-resistant control room architecture",
+      [
+       "Mitigative — [Missing]",
+       "Mitigative — [Failed]",
+       "Preventive — [Missing]",
+       "Preventive — [Weak]"
+      ]
+     ],
+     [
+      "Site perimeter separation distance to surrounding villages",
+      [
+       "Mitigative — [Weak]",
+       "Mitigative — [Failed]",
+       "Preventive — [Weak]",
+       "Preventive — [Missing]"
+      ]
+     ]
+    ],
+    "w": "Design stress calculations and formal Management of Change were missing for the dog-leg bypass pipe and mechanical review failed; water deluge was overwhelmed, blast-resistant control room protection was missing, and perimeter separation was weak."
+   }
+  ]
  }
 ]

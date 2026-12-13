@@ -16,6 +16,29 @@ let S={qok:{},qbad:{},box:{},days:{},notes:{},xp:0,lk:3,sv:1,ph:4};
 try{const v=JSON.parse(localStorage.getItem("safety-progress-v2"));if(v)S=Object.assign(S,v);else{const o=JSON.parse(localStorage.getItem("safety-progress-v1"));if(o){if(o.box)S.box=o.box;["lk","sv","ph"].forEach(k=>{if(o[k]!=null)S[k]=o[k]});if(o.notes)Object.entries(o.notes).forEach(([i,t])=>S.notes["case-nimrod-xv230:"+i]=t)}}}catch(e){}
 const save=()=>{try{localStorage.setItem("safety-progress-v2",JSON.stringify(S))}catch(e){}};
 
+/* Phase 2: Spaced-repetition / weak-area revision queue backed by dedicated localStorage keys. */
+const RevisionStore={
+  KEYS:{mcqs:"st_weak_mcqs",labs:"st_weak_labs",cases:"st_flagged_cases"},
+  _read(k){try{const v=JSON.parse(localStorage.getItem(k)||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}},
+  _write(k,arr){try{localStorage.setItem(k,JSON.stringify([...new Set(arr)]))}catch(e){}},
+  getWeakMcqs(){return this._read(this.KEYS.mcqs)},
+  addWeakMcq(id){if(!id)return;const a=this.getWeakMcqs();if(!a.includes(id)){a.push(id);this._write(this.KEYS.mcqs,a)}},
+  removeWeakMcq(id){if(!id)return;const a=this.getWeakMcqs().filter(x=>x!==id);this._write(this.KEYS.mcqs,a)},
+  getWeakLabs(){return this._read(this.KEYS.labs)},
+  addWeakLab(key){if(!key)return;const a=this.getWeakLabs();if(!a.includes(key)){a.push(key);this._write(this.KEYS.labs,a)}},
+  removeWeakLab(key){if(!key)return;const a=this.getWeakLabs().filter(x=>x!==key);this._write(this.KEYS.labs,a)},
+  getFlaggedCases(){return this._read(this.KEYS.cases)},
+  isCaseFlagged(id){return this.getFlaggedCases().includes(id)},
+  toggleFlaggedCase(id){if(!id)return false;const a=this.getFlaggedCases(),i=a.indexOf(id);if(i>=0){a.splice(i,1);this._write(this.KEYS.cases,a);return false}a.push(id);this._write(this.KEYS.cases,a);return true},
+  counts(){const mcqs=new Set([...this.getWeakMcqs(),...Object.keys(S.qbad||{})]).size,labs=this.getWeakLabs().length,cases=this.getFlaggedCases().length;return{mcqs,labs,cases,total:mcqs+labs+cases}},
+  resetAll(){
+    Object.values(this.KEYS).forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
+    S=Object.assign(S,{qok:{},qbad:{},box:{},days:{},notes:{},xp:0,calc:{n:0,c:0},lab:{n:0,c:0},ex:[]});
+    QZ=null;LB=null;fc=null;cf=null;save();
+  }
+};
+window.RevisionStore=RevisionStore;
+
 let AB=[],RF=[],DOM="All",IDX=[],PSEL=0,PRES=[],D,ALL={},Q=[],RX,MAP={},ACR={},ER={eras:[],firsts:[]},PX=30,HSY=null,HZD=false,HZH=false,HL={era:1,first:1,acc:1,law:1};
 let gway="plain",gmod="all",gq="",mode="quiz",QZ=null,fc=null,shown=false,cf=null,cfa=null;
 
