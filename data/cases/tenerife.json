@@ -88,6 +88,12 @@
     "A"
    ],
    [
+    "FAA Lessons Learned from Civil Aviation Accidents: KLM Flight 4805 (PH-BUF) / Pan Am Flight 1736 (N736PA), Tenerife",
+    "2026",
+    "https://www.faa.gov/lessons_learned/transport_airplane/accidents/PH-BUF",
+    "B"
+   ],
+   [
     "ICAO Circular 153-AN/56, Aircraft Accident Digest No. 24, 1980 (",
     "1980",
     "https://www.icao.int/",
@@ -191,7 +197,7 @@
     "Joint Official Report"
    ]
   ],
-  "nrec": "The joint investigation reports made recommendations on phraseology and procedures; (Gemini's final pass gives 14, not yet confirmed.)",
+  "nrec": "The Spanish Accident Board made 3 formal recommendations on clearance compliance, standard phraseology, and separating ATC route and take-off clearances (confirmed via FAA Lessons Learned). The joint investigation reports made further procedural findings; (Gemini's final pass gives 14, not yet confirmed.)",
   "changed": [
    [
     "ICAO standardized air traffic control phraseology strictly prohibiting the word take-off in clearances except when an aircraft is cleared to take off",
