@@ -544,7 +544,9 @@ function cpdExport(f){const rows=cpdRows().slice().reverse(),tot=Math.round(rows
 if(f=="csv"){const q=s=>`"${String(s).replace(/"/g,'""')}"`;return["Date,Minutes,Topics,Activities,UK-SPEC,Reflection",...rows.map(([k,d])=>[k,Math.round(d.m),q(cpdTop(d)),q(cpdAct(d)),q(cpdTags(d).join(" ")),q(d.r||"")].join(","))].join("\r\n")}
 if(f=="md")return`# CPD record. Safety engineering self-study\n\nTotal ${tot} minutes across ${pl(rows.length,"day")}.\n\n| Date | Minutes | Topics | Activities | UK-SPEC | Reflection |\n|---|---|---|---|---|---|\n`+rows.map(([k,d])=>`| ${nice(k)} | ${Math.round(d.m)} | ${cpdTop(d)||"None"} | ${cpdAct(d)||"Reading"} | ${cpdTags(d).join(", ")} | ${(d.r||"").replace(/\|/g,"/")} |`).join("\n")+`\n\nUK-SPEC key. A ${SPEC.A}. B ${SPEC.B}. E ${SPEC.E}.\n`;
 return`CPD record. Safety engineering self-study\nTotal ${tot} minutes across ${pl(rows.length,"day")}.\n\n`+rows.map(([k,d])=>`${nice(k)}. ${Math.round(d.m)} minutes. UK-SPEC ${cpdTags(d).join(", ")||"none"}.\nTopics. ${cpdTop(d)||"None recorded"}.\nActivities. ${cpdAct(d)||"Reading and review"}.\n${d.r?`Reflection. ${d.r}\n`:""}`).join("\n")+`\nUK-SPEC key. A ${SPEC.A}. B ${SPEC.B}. E ${SPEC.E}.\n`}
-function dl(name,text,type){try{const b=new Blob([text],{type});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},800);return true}catch(e){return false}}
+let DLNS=null;try{if(window.claude&&typeof claude.use=="function")claude.use("downloads").then(n=>{DLNS=n}).catch(()=>{})}catch(e){}
+function dl(name,text,type,cb){if(DLNS){DLNS.save({filename:name,data:text}).then(()=>cb&&cb("Saved."),er=>cb&&cb(er&&er.code=="declined"?"Save cancelled.":"Saving a file is not available here. Use copy instead."));return}
+try{const b=new Blob([text],{type});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},800);cb&&cb("Download started.")}catch(e){cb&&cb("Download was blocked. Use copy instead.")}}
 let CPDMSG="";
 
 /* Notes, bookmarks, verification badge, read aloud */
@@ -746,10 +748,10 @@ if(d.exm!=null&&EX&&!EX.done){exAnswer(+d.exm);return}if(b.hasAttribute("data-ex
 if(d.bm){S.bm[d.bm]=S.bm[d.bm]?0:1;if(!S.bm[d.bm])delete S.bm[d.bm];save();draw();return}
 if(b.hasAttribute("data-bmquiz")){startQuiz(q=>q.r.some(r=>S.bm[r]),"My bookmarks");return}
 if(d.speak){speak(d.speak);return}
-if(d.cpdx){const ext={txt:"txt",md:"md",csv:"csv"}[d.cpdx],ty={txt:"text/plain",md:"text/markdown",csv:"text/csv"}[d.cpdx];CPDMSG=dl("cpd-log."+ext,cpdExport(d.cpdx),ty+";charset=utf-8")?"Download started.":"Download was blocked. Use Copy plain text instead.";const m=document.getElementById("cpdmsg");if(m)m.textContent=CPDMSG;return}
+if(d.cpdx){const ext={txt:"txt",md:"md",csv:"csv"}[d.cpdx],ty={txt:"text/plain",md:"text/markdown",csv:"text/csv"}[d.cpdx];dl("cpd-log."+ext,cpdExport(d.cpdx),ty+";charset=utf-8",t=>{CPDMSG=t;const m=document.getElementById("cpdmsg");if(m)m.textContent=t});return}
 if(b.hasAttribute("data-cpdc")){const t=cpdExport("txt"),m=document.getElementById("cpdmsg");(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{m&&(m.textContent="Copied.")},()=>{m&&(m.textContent="Copy was blocked by the browser. Use a download instead.")});return}
 if(d.print){const el=document.getElementById(d.print);if(!el)return;document.body.classList.add("printing");el.classList.add("ptarget");const done=()=>{document.body.classList.remove("printing");el.classList.remove("ptarget");window.removeEventListener("afterprint",done)};window.addEventListener("afterprint",done);try{window.print()}catch(x){}setTimeout(done,1500);return}
-if(b.id=="dlb"){const ok=dl("safety-progress.json",JSON.stringify(S,null,1),"application/json");document.getElementById("msg").textContent=ok?"Backup file downloaded. Keep it somewhere safe.":"Download was blocked. Use Copy backup instead.";return}
+if(b.id=="dlb"){dl("safety-progress.json",JSON.stringify(S,null,1),"application/json",t=>{const m=document.getElementById("msg");if(m)m.textContent=t=="Download started."||t=="Saved."?"Backup file saved. Keep it somewhere safe.":t});return}
 if(b.hasAttribute("data-pal")){palOpen();return}
 if(d.go!=null&&b.closest("#pal")){palGo(+d.go);return}
 if(d.abbr){e.preventDefault();abbrSheet(d.abbr);return}
