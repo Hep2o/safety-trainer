@@ -1,0 +1,56 @@
+{
+ "id": "case-oppau",
+ "title": "Oppau explosion",
+ "short": "Oppau",
+ "year": 1921,
+ "d": "1921-09-21",
+ "date": "21 September 1921",
+ "domain": "Chemical, fertiliser storage",
+ "sector": "Process and chemical",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "German government investigation; BASF records; historical analyses",
+ "summary": "A silo of ammonium sulphate nitrate fertiliser exploded at the BASF works at Oppau in Germany, killing around 560 people and destroying much of the town.",
+ "org": "BASF. The fertiliser had caked solid in storage. Workers routinely used small explosive charges to break it up, a practice that had been done many times without incident.",
+ "tl": [
+  [
+   "Before 1921",
+   "Blasting caked fertiliser with small charges becomes routine.",
+   1
+  ],
+  [
+   "21 September 1921",
+   "A blast in the silo sets off a massive explosion.",
+   1
+  ],
+  [
+   "After",
+   "Investigations find the mixture's explosive properties had been underestimated.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "Thousands of successful blasts made a deadly practice look safe."
+  ],
+  [
+   "theory-drift",
+   "Changes to the mixture and handling crept in without a fresh hazard assessment."
+  ]
+ ],
+ "methods": [
+  "term-hazop",
+  "term-pha"
+ ],
+ "terms": [
+  "term-hazard",
+  "term-safety-evidence",
+  "term-residual-risk"
+ ],
+ "after": "Oppau is a founding case in the hazards of ammonium nitrate, a lesson that would be repeated at Texas City in 1947 and Beirut in 2020.",
+ "q": [
+  "Why is a practice that has worked thousands of times not proof of safety?",
+  "How should a change to a material's composition trigger a new hazard assessment?"
+ ]
+}

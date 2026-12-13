@@ -1,0 +1,67 @@
+{
+ "id": "case-quebec-bridge",
+ "title": "Quebec Bridge collapse",
+ "short": "Quebec Bridge",
+ "year": 1907,
+ "d": "1907-08-29",
+ "date": "29 August 1907",
+ "domain": "Civil engineering, bridge construction",
+ "sector": "Civil engineering",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Royal Commission on the Quebec Bridge (1908)",
+ "summary": "The south half of the Quebec Bridge collapsed into the St Lawrence River during construction, killing 75 workers. The structure was much heavier than its design assumed.",
+ "org": "Phoenix Bridge Company, with consulting engineer Theodore Cooper. The span was lengthened without the dead load being fully recalculated. Days before the collapse, bending of key compression members was reported, but work continued.",
+ "tl": [
+  [
+   "Design stage",
+   "The main span is lengthened. The bridge's own weight is underestimated.",
+   1
+  ],
+  [
+   "August 1907",
+   "Workers report growing bends in lower chord members.",
+   1
+  ],
+  [
+   "29 August 1907",
+   "The south arm collapses at the end of a working day.",
+   1
+  ],
+  [
+   "1908",
+   "A Royal Commission blames errors of judgement by the engineers.",
+   1
+  ],
+  [
+   "1916",
+   "During the rebuild, the centre span falls while being lifted, killing 13 more.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "Reported deformation was discussed but not treated as a stop work warning."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Design checking, oversight from a distance and site authority all had gaps."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-hazid"
+ ],
+ "terms": [
+  "term-safety-evidence",
+  "term-safety-requirement",
+  "term-isa"
+ ],
+ "after": "The disaster is linked, at least in legend, to the Iron Ring worn by Canadian engineers as a reminder of their duty. It is a classic case of design assumptions not being rechecked after change.",
+ "q": [
+  "Why must changes to a design trigger a recheck of its assumptions?",
+  "What should have happened when the chord members were seen to bend?",
+  "Why was managing the project from a distance a risk?"
+ ]
+}

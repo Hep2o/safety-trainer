@@ -1,0 +1,61 @@
+{
+ "id": "case-ronan-point",
+ "title": "Ronan Point collapse",
+ "short": "Ronan Point",
+ "year": 1968,
+ "d": "1968-05-16",
+ "date": "16 May 1968",
+ "domain": "Buildings, system built tower block",
+ "sector": "Buildings",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Report of the Inquiry into the collapse of flats at Ronan Point (1968)",
+ "summary": "A gas explosion in a flat on the 18th floor of Ronan Point, a new tower block in east London, blew out a load bearing wall panel. One corner of the building collapsed floor by floor, killing 4 people.",
+ "org": "The block was built from large precast concrete panels whose joints gave little alternative load path if one panel was lost.",
+ "tl": [
+  [
+   "1968",
+   "Ronan Point opens, built using a large panel system.",
+   1
+  ],
+  [
+   "16 May 1968",
+   "A gas explosion removes a wall panel on the 18th floor.",
+   1
+  ],
+  [
+   "Seconds later",
+   "The floors above and below collapse down one corner.",
+   1
+  ],
+  [
+   "After",
+   "Building regulations require resistance to disproportionate collapse.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normal-accidents",
+   "Tightly coupled panels let one local failure spread through the structure."
+  ],
+  [
+   "theory-drift",
+   "Fast construction methods outpaced understanding of their weaknesses."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-fta"
+ ],
+ "terms": [
+  "term-spf",
+  "term-ccf",
+  "term-safety-requirement"
+ ],
+ "after": "Ronan Point introduced the idea of disproportionate collapse into UK building regulations, so structures must not fail out of proportion to the damage that starts it.",
+ "q": [
+  "What is disproportionate collapse, and why is it a design requirement?",
+  "Why does a structure need an alternative load path?"
+ ]
+}

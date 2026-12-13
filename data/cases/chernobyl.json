@@ -1,0 +1,67 @@
+{
+ "id": "case-chernobyl",
+ "title": "Chernobyl",
+ "short": "Chernobyl",
+ "year": 1986,
+ "date": "26 April 1986",
+ "domain": "Nuclear power",
+ "sector": "Nuclear",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "IAEA INSAG-1 (1986) and INSAG-7 (1992)",
+ "summary": "During a safety test at low power, reactor 4 at the Chernobyl plant in Soviet Ukraine suffered a power surge, steam explosion and graphite fire, releasing large amounts of radioactivity across Europe. 31 people died in the immediate aftermath, and the long term toll is still debated.",
+ "org": "Soviet nuclear authorities and plant operators. The RBMK design had a positive void coefficient, so reactivity rose as steam formed, and graphite tipped control rods that briefly added reactivity when inserted from fully withdrawn. Operators ran the reactor outside safe limits to complete the test.",
+ "tl": [
+  [
+   "25 April 1986",
+   "A turbine rundown safety test is delayed, and the reactor runs at unstable low power.",
+   1
+  ],
+  [
+   "26 April 1986, 01:23",
+   "The test begins. Power surges, the reactor explodes and a fire starts.",
+   1
+  ],
+  [
+   "Following days",
+   "Firefighters and workers suffer severe radiation exposure. Pripyat is evacuated.",
+   1
+  ],
+  [
+   "1986",
+   "INSAG-1 introduces the term safety culture.",
+   1
+  ],
+  [
+   "1992",
+   "INSAG-7 revises the findings to give more weight to design flaws.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normal-accidents",
+   "A complex, tightly coupled reactor behaved in ways operators did not anticipate."
+  ],
+  [
+   "theory-just-culture",
+   "The first report blamed operators. The later one recognised design and organisational causes."
+  ]
+ ],
+ "methods": [
+  "term-fta",
+  "term-stpa"
+ ],
+ "terms": [
+  "term-sms",
+  "term-safety-requirement",
+  "term-tolerability"
+ ],
+ "after": "Chernobyl gave the world the idea of safety culture and led to stronger international nuclear safety cooperation, including peer review and conventions on early notification.",
+ "q": [
+  "Why did the second IAEA report shift the emphasis away from the operators?",
+  "What does safety culture mean, and why did it emerge from Chernobyl?",
+  "How should a safety test itself be risk assessed?"
+ ],
+ "d": "1986-04-26"
+}

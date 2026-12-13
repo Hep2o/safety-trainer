@@ -1,0 +1,67 @@
+/* Calculation drills and the SIL and LOPA cheat sheet. */
+const SUP={"-":"⁻","0":"⁰","1":"¹","2":"²","3":"³","4":"⁴","5":"⁵","6":"⁶","7":"⁷","8":"⁸","9":"⁹"},UNSUP=Object.fromEntries(Object.entries(SUP).map(([a,b])=>[b,a]));
+const grp=s=>{s=String(s);const[a,b]=s.split(".");return a.replace(/\B(?=(\d{3})+$)/g,",")+(b?"."+b:"")};
+const sci=(x,p=3)=>{if(!isFinite(x))return String(x);if(x===0)return"0";const e=Math.floor(Math.log10(Math.abs(x)));if(e>=-2&&e<6)return grp(+x.toPrecision(p));const m=+(x/10**e).toPrecision(p);return`${m} × 10${String(e).split("").map(c=>SUP[c]).join("")}`};
+const NEAR1=["avail","series","parallel"];
+function parseNum(raw){let s=String(raw||"").trim().toLowerCase();if(!s)return null;s=s.replace(/[⁻⁰¹²³⁴⁵⁶⁷⁸⁹]/g,c=>UNSUP[c]).replace(/,/g,"").replace(/\s+/g,"").replace(/[−–]/g,"-");const pct=/%$/.test(s);s=s.replace(/%$/,"").replace(/(x|×|\*)10\^?/,"e");if(!/^[-+]?(\d+\.?\d*|\.\d+)(e[-+]?\d+)?$/.test(s))return null;return{v:parseFloat(s),pct}}
+const CGN={avail:"Availability",mtbf:"Failure rate and MTBF",pfd:"PFDavg",sil:"SIL and RRF",series:"Series RBD",parallel:"Parallel RBD"};
+const CREF={avail:["term-availability","term-mttr"],mtbf:["term-mtbf"],pfd:["term-pfd","term-proof-test"],sil:["term-sil","term-lopa"],series:["term-rbd"],parallel:["term-rbd","term-ccf"]};
+const CG={
+avail(){const mtbf=pick([400,800,1200,2000,5000,8000]),dy=Math.random()<.4,mt=dy?pick([1,2,3]):pick([2,4,6,8,12,24]),h=dy?mt*24:mt,a=mtbf/(mtbf+h);
+return{k:"avail",t:CGN.avail,q:`A radar has an MTBF of ${grp(mtbf)} hours and a mean time to repair of ${mt} ${dy?(mt>1?"days":"day"):"hours"}. What is its inherent availability?`,a,u:"a decimal or a percentage",
+sol:["A = MTBF ÷ (MTBF + MTTR), with both in the same units",dy?`MTTR = ${mt} × 24 = ${h} hours, so A = ${grp(mtbf)} ÷ (${grp(mtbf)} + ${h})`:`A = ${grp(mtbf)} ÷ (${grp(mtbf)} + ${h})`,`A = ${a.toFixed(4)}, about ${(a*100).toFixed(2)} percent.${dy?" The trap is leaving the repair time in days.":""}`],
+wr:[dy?mtbf/(mtbf+mt):(mtbf-h)/mtbf*.999,h/(mtbf+h),mtbf/(mtbf+10*h)]}},
+mtbf(){const v=Math.floor(Math.random()*3);
+if(v==0){const k=pick([2,5,10,20,25,50]),h=1e6/k,y=h/8760;return{k:"mtbf",t:CGN.mtbf,q:`A valve has a constant failure rate of ${k} failures per million hours. What is its MTBF in years of continuous operation?`,a:y,u:"years",sol:["MTBF = 1 ÷ λ. A year of continuous running is 8,760 hours",`λ = ${k} × 10⁻⁶ per hour, so MTBF = 1,000,000 ÷ ${k} = ${grp(h)} hours`,`${grp(h)} ÷ 8,760 = ${sci(y)} years. The trap is dividing by 365 and getting days, not years.`],wr:[h/365,y*10,y/10]}}
+if(v==1){const m=pick([2000,4000,25000,50000,125000]),l=1e6/m;return{k:"mtbf",t:CGN.mtbf,q:`A pump has an MTBF of ${grp(m)} hours. What is its failure rate in failures per million hours?`,a:l,u:"failures per million hours",sol:["λ = 1 ÷ MTBF",`λ = 1 ÷ ${grp(m)} = ${sci(1/m)} per hour`,`Multiply by 1,000,000 to get ${sci(l)} per million hours. The trap is giving the per hour figure.`],wr:[1/m,l*10,m/1e6]}}
+const n=pick([8,10,12,16]),hrs=pick([2500,5000,6000]),f=pick([4,5,6,8]),T=n*hrs,mt=T/f;return{k:"mtbf",t:CGN.mtbf,q:`A fleet of ${n} identical pumps each ran ${grp(hrs)} hours last year. There were ${f} failures across the fleet. What is the MTBF of one pump, in hours?`,a:mt,u:"hours",sol:["MTBF = total operating hours ÷ number of failures",`Total hours = ${n} × ${grp(hrs)} = ${grp(T)}`,`MTBF = ${grp(T)} ÷ ${f} = ${sci(mt)} hours. The trap is using one pump's hours.`],wr:[hrs/f,T*f,mt/n]}},
+pfd(){const m=pick([1,2,4,5,8]),e=pick([6,7]),lam=m*10**-e,mo=pick([3,6,12,24]),T=mo*730,p=lam*T/2;
+return{k:"pfd",t:CGN.pfd,q:`A trip function has a dangerous undetected failure rate (λDU) of ${m} × 10⁻${SUP[e]} per hour. It is proof tested every ${mo} months. Estimate its PFDavg with the simple low demand approximation.`,a:p,u:"",
+sol:["PFDavg ≈ ½ × λDU × TI, with TI in hours",`TI = ${mo} × 730 = ${grp(T)} hours (8,760 ÷ 12 = 730 hours a month)`,`PFDavg ≈ 0.5 × ${m} × 10⁻${SUP[e]} × ${grp(T)} = ${sci(p)}. The approximation holds while λDU × TI is small.`],wr:[lam*T,lam*mo/2,p*10]}},
+sil(){const v=Math.floor(Math.random()*3),band=p=>p>=1e-2&&p<1e-1?1:p>=1e-3&&p<1e-2?2:p>=1e-4&&p<1e-3?3:p>=1e-5&&p<1e-4?4:0;
+const rp=()=>{let x;do{x=+(10**(-1-Math.random()*4)).toPrecision(2)}while(Math.abs(Math.log10(x)-Math.round(Math.log10(x)))<.06||!band(x));return x};
+const LOW="Low demand bands. SIL 1 ≥10⁻² to <10⁻¹. SIL 2 ≥10⁻³ to <10⁻². SIL 3 ≥10⁻⁴ to <10⁻³. SIL 4 ≥10⁻⁵ to <10⁻⁴";
+if(v==0){const p=rp(),s=band(p);return{k:"sil",t:"SIL band from PFDavg",q:`A safety function in low demand mode has a PFDavg of ${sci(p,2)}. Which SIL band does that fall in?`,ch:["SIL 1","SIL 2","SIL 3","SIL 4"],ci:s-1,sol:[LOW,`${sci(p,2)} is at least ${sci(10**-(s+1))} and below ${sci(10**-s)}`,`So it meets SIL ${s} on PFDavg alone. Hardware architecture and systematic capability must also meet SIL ${s}.`]}}
+if(v==1){const p=rp(),r=1/p;return{k:"sil",t:"Risk reduction factor",q:`A safety function has a PFDavg of ${sci(p,2)}. What risk reduction factor (RRF) does it provide?`,a:r,u:"",sol:["RRF = 1 ÷ PFDavg",`RRF = 1 ÷ ${sci(p,2)}`,`RRF = ${sci(r)}. A bigger RRF means more risk reduction.`],wr:[r/10,r*10,1-p]}}
+const rr=pick([15,40,60,250,600,3000,7000,20000,50000]),pt=1/rr,s=band(pt)||1;return{k:"sil",t:"SIL band from required RRF",q:`A LOPA shows a new safety function must give a risk reduction factor of ${grp(rr)}. Which SIL band is that?`,ch:["SIL 1","SIL 2","SIL 3","SIL 4"],ci:s-1,sol:["RRF bands. SIL 1 >10 to ≤100. SIL 2 >100 to ≤1,000. SIL 3 >1,000 to ≤10,000. SIL 4 >10,000 to ≤100,000",`Target PFDavg = 1 ÷ ${grp(rr)} = ${sci(pt)}`,`That is SIL ${s}. The function must still reach PFDavg ≤ ${sci(pt)}, not just anywhere in the band.`]}},
+series(){const n=pick([2,3,4]),rs=Array.from({length:n},()=>pick([0.9,0.95,0.98,0.99,0.995])),fq=Math.random()<.4,r=rs.reduce((a,b)=>a*b,1),qs=rs.map(x=>+(1-x).toFixed(3));
+return{k:"series",t:CGN.series,q:fq?`A mission needs ${n} subsystems that all have to work. Their probabilities of failing during the mission are ${qs.join(", ")}. What is the probability the mission succeeds?`:`A system has ${n} blocks in series with reliabilities ${rs.join(", ")}. What is the system reliability?`,a:r,u:"a decimal",
+sol:["R series = R1 × R2 × … × Rn",fq?`Turn each failure probability into a reliability first, then ${rs.join(" × ")}`:rs.join(" × "),`R = ${r.toFixed(4)}. Series systems are never more reliable than their weakest block.`],wr:[Math.min(...rs)+.001,rs.reduce((a,b)=>a+b)/n,1-rs.reduce((a,b)=>a*(1-b),1)]}},
+parallel(){const r1=pick([0.8,0.9,0.95,0.98]),r2=pick([0.8,0.9,0.95,0.98]),fq=Math.random()<.4,r=1-(1-r1)*(1-r2),q1=+(1-r1).toFixed(2),q2=+(1-r2).toFixed(2);
+return{k:"parallel",t:CGN.parallel,q:fq?`Two redundant channels each fail with probability ${q1} and ${q2} over a mission. Either channel alone is enough. What is the system reliability?`:`Two redundant channels have reliabilities ${r1} and ${r2}. Either channel alone is enough. What is the system reliability?`,a:r,u:"a decimal",
+sol:["R parallel = 1 − (1 − R1)(1 − R2)",`R = 1 − (${q1} × ${q2})`,`R = ${r.toFixed(4)}. This assumes the channels fail independently. A shared supply or common cause would break it.`],wr:[r1*r2,(r1+r2)/2,Math.max(r1,r2)]}}};
+const fmtV=(g,v)=>NEAR1.includes(g.k)?v.toFixed(4):sci(v);
+const fmtA=g=>g.k=="avail"?`${g.a.toFixed(4)}, about ${(g.a*100).toFixed(2)} percent`:fmtV(g,g.a)+(g.u&&!/^a /.test(g.u)?" "+g.u:"");
+function calcCheck(g,raw){const P=parseNum(raw);if(!P)return null;let x=P.v;if(P.pct||(NEAR1.includes(g.k)&&x>1&&x<=100))x/=100;if(NEAR1.includes(g.k)){const ga=1-g.a;return Math.abs(x-g.a)<=Math.max(.02*ga,6e-5)}return Math.abs(x-g.a)<=.02*Math.abs(g.a)}
+function calcMCQ(){for(let i=0;i<20;i++){const k=pick(Object.keys(CG)),g=CG[k]();let o;if(g.ch){const others=g.ch.filter((_,j)=>j!=g.ci);o=[g.ch[g.ci],...others]}else{o=[fmtV(g,g.a),...g.wr.map(v=>fmtV(g,v))]}if(new Set(o).size==4)return{id:"calc"+Math.random().toString(36).slice(2,8),t:"Methods",q:g.q,o,x:g.sol.join(". "),r:CREF[k],calc:1}}return null}
+let CT="mix",CZ=null,CMSG="";
+function calcV(){if(!CZ)CZ={g:CG[CT=="mix"?pick(Object.keys(CG)):CT](),r:null};const g=CZ.g,r=CZ.r;
+return`<div class="card"><h2 style="font-size:24px">Calculation drills</h2><p class="mut sm">New numbers every time. Pick a type or mix them.</p><div class="seg">${[["mix","Mixed"],...Object.entries(CGN)].map(([k,l])=>`<button data-ct="${k}" class="${k==CT?"on":""}">${l}</button>`).join("")}</div>
+<div class="kick" style="margin-top:8px">${esc(g.t)}</div><p class="big">${esc(g.q)}</p>
+${g.ch?`<div class="opts">${g.ch.map((c,i)=>`<button data-cch="${i}" class="${r?(i==g.ci?"good":i==r.c?"no":""):""}">${c}</button>`).join("")}</div>`:`<div class="calcin"><input id="cin" inputmode="decimal" autocomplete="off" placeholder="Your answer${g.u?", "+esc(g.u):""}" aria-label="Your answer" ${r?"disabled":""} value="${r?esc(r.raw):""}"><button class="go" data-csub ${r?"disabled":""}>Check</button></div><p class="sm mut">Answers within 2 percent count. You can type 0.00876, 8.76e-3 or 8.76x10^-3.${NEAR1.includes(g.k)?" For answers close to 1, give four decimal places.":""}</p>${CMSG?`<p class="sm" style="color:var(--bad)">${esc(CMSG)}</p>`:""}`}
+${r?`<p style="margin-top:12px"><b>${r.ok?"Correct. Plus 10 XP.":"Not quite."}</b> ${g.ch?"":`The answer is ${esc(fmtA(g))}.`}</p><div class="lab">Worked solution</div><ol class="sol">${g.sol.map(l=>`<li>${esc(l)}</li>`).join("")}</ol><div>${CREF[g.k].map(chip).join("")}</div><button class="go" data-cnext style="margin-top:8px">Next calculation</button>`:""}
+<p class="sm mut" style="margin-top:14px">${S.calc.c} of ${S.calc.n} correct so far. <a class="lk" href="#tools" data-gosec="sec-sil">SIL and LOPA cheat sheet</a></p></div>`}
+function calcDone(ok,raw,c){CZ.r={ok,raw,c};CMSG="";S.calc.n++;if(ok)S.calc.c++;answer(ok,10,"calc");draw()}
+
+/* SIL and LOPA sheet */
+const silSheet=()=>`<div class="sec card" id="sec-sil"><button class="prt" data-print="sec-sil">Print or save as PDF</button><h2>SIL and LOPA</h2><p class="sm mut">Target failure measures from IEC 61508, as reproduced by certification bodies. The standard itself is paywalled, so check the edition you work to.</p>
+<table class="silt"><thead><tr><th>SIL</th><th>Low demand PFDavg</th><th>Low demand RRF</th><th>High or continuous demand PFH (per hour)</th></tr></thead><tbody>
+<tr><td><b>4</b></td><td>≥10⁻⁵ to &lt;10⁻⁴</td><td>&gt;10,000 to ≤100,000</td><td>≥10⁻⁹ to &lt;10⁻⁸</td></tr>
+<tr><td><b>3</b></td><td>≥10⁻⁴ to &lt;10⁻³</td><td>&gt;1,000 to ≤10,000</td><td>≥10⁻⁸ to &lt;10⁻⁷</td></tr>
+<tr><td><b>2</b></td><td>≥10⁻³ to &lt;10⁻²</td><td>&gt;100 to ≤1,000</td><td>≥10⁻⁷ to &lt;10⁻⁶</td></tr>
+<tr><td><b>1</b></td><td>≥10⁻² to &lt;10⁻¹</td><td>&gt;10 to ≤100</td><td>≥10⁻⁶ to &lt;10⁻⁵</td></tr></tbody></table>
+<p class="sm">Low demand means a demand on the safety function no more than once a year. High demand means more than once a year, and continuous mode means the function is always active. A SIL claim also needs the hardware architecture and systematic capability to reach the same level, not just the number.</p>
+<h3 style="margin-top:18px">Worked LOPA. Fuel storage tank overfill</h3><p class="sm mut">Illustrative numbers. Real values come from your organisation's data and risk criteria. The scenario echoes <a class="lk" href="#case-buncefield">Buncefield</a>.</p>
+<table class="lopa"><thead><tr><th>Step</th><th>Item</th><th>Value</th></tr></thead><tbody>
+<tr><td>1</td><td>Initiating event. The basic process control system (BPCS) level loop fails and the tank keeps filling</td><td>0.1 per year</td></tr>
+<tr><td>2</td><td>Independent protection layer. A high level alarm on its own sensor, with the operator stopping the transfer</td><td>PFD 0.1</td></tr>
+<tr><td>3</td><td>Conditional modifier. Probability the vapour cloud finds an ignition source</td><td>0.5</td></tr>
+<tr><td>4</td><td>Not credited. The bund holds liquid but does not stop a vapour cloud. The BPCS's own high level alarm shares the failed loop</td><td>No credit</td></tr>
+<tr><td>5</td><td>Mitigated event frequency without a new safety function. 0.1 × 0.1 × 0.5</td><td>5 × 10⁻³ per year</td></tr>
+<tr><td>6</td><td>Target frequency for this consequence, from the organisation's risk criteria</td><td>1 × 10⁻⁵ per year</td></tr>
+<tr><td>7</td><td>Required PFD of a new safety instrumented function. 1 × 10⁻⁵ ÷ 5 × 10⁻³</td><td>2 × 10⁻³</td></tr>
+<tr><td>8</td><td>Required RRF and SIL. 1 ÷ 2 × 10⁻³ = 500, which is in the SIL 2 band</td><td><b>RRF 500, SIL 2</b></td></tr></tbody></table>
+<div class="callout"><b>Independence rule.</b> The BPCS cannot be both the initiating cause and a protection layer in the same scenario. If its level loop has failed, any alarm or trip driven by that same sensor, controller or logic has failed with it, so claiming it counts one piece of equipment twice. Every independent protection layer must be independent of the initiating event and of every other layer claimed. At Buncefield the tank gauge stuck and the independent high level switch was also inoperable, so two layers thought to be separate were both gone.</div>
+<div class="noprint" style="margin-top:8px">${["term-lopa","term-sil","term-pfd","term-proof-test","term-ccf"].map(chip).join("")}<button data-mode2="calc" style="min-height:36px;padding:4px 12px;border-radius:999px;font-size:14px">Practise SIL calculations</button></div></div>`;
+
+/* Practice lab */

@@ -1,0 +1,63 @@
+{
+ "id": "case-thresher",
+ "title": "Loss of USS Thresher",
+ "short": "USS Thresher",
+ "year": 1963,
+ "date": "10 April 1963",
+ "domain": "Defence, submarine",
+ "sector": "Defence",
+ "track": "defence",
+ "v": "to_verify",
+ "source": "US Navy Court of Inquiry (1963); SUBSAFE programme records",
+ "summary": "The nuclear submarine USS Thresher was lost with all 129 people on board during deep diving trials off New England. The Navy concluded the most likely cause was a failed piping joint flooding the engine room, followed by loss of propulsion and failure to blow the ballast tanks.",
+ "org": "US Navy, shortly after Thresher's shipyard overhaul. Records of piping joint quality were incomplete, and the emergency ballast system was later found prone to icing in its strainers.",
+ "tl": [
+  [
+   "1961 to 1963",
+   "Thresher undergoes a shipyard overhaul with known concerns over piping joint quality.",
+   0
+  ],
+  [
+   "10 April 1963",
+   "During deep dive trials the submarine reports problems and is lost.",
+   1
+  ],
+  [
+   "1963",
+   "The Court of Inquiry points to a probable piping failure and flooding.",
+   1
+  ],
+  [
+   "December 1963",
+   "The SUBSAFE programme is set up to certify submarine systems with objective quality evidence.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-hro",
+   "SUBSAFE became a classic example of a high reliability programme, with no SUBSAFE certified submarine lost since."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Joint quality, records, ballast system design and recovery all failed together."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-fta"
+ ],
+ "terms": [
+  "term-safety-evidence",
+  "term-safety-requirement",
+  "term-safety-integrity",
+  "term-hazard-log"
+ ],
+ "after": "SUBSAFE demands objective quality evidence for every certified item and audits it independently. It is often cited, including in defence safety training, as proof that disciplined evidence based assurance works.",
+ "q": [
+  "What is objective quality evidence, and why did SUBSAFE insist on it?",
+  "How does SUBSAFE compare with the paper safety culture found on Nimrod?",
+  "Which parts of SUBSAFE could you apply to an equipment safety case today?"
+ ],
+ "d": "1963-04-10"
+}

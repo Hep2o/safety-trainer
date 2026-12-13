@@ -1,0 +1,25 @@
+/* Safety Engineering Trainer. Fonts, colour tokens and base elements. Loaded first. */
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(../fonts/inter-400.woff2) format("woff2")}@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(../fonts/inter-600.woff2) format("woff2")}@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(../fonts/inter-700.woff2) format("woff2")}@font-face{font-family:"JetBrains Mono";font-weight:400;font-display:swap;src:url(../fonts/jbmono-400.woff2) format("woff2")}@font-face{font-family:"JetBrains Mono";font-weight:700;font-display:swap;src:url(../fonts/jbmono-700.woff2) format("woff2")}
+
+/* VOICE confident and precise, a study tool engineers want to open
+   IDEA a route map, every module a station and every concept a link to another
+   PICTURE the route itself, stations with mastery rings, and live linked text everywhere
+   COLOUR aluminium ground, deep ink band, one orange signal accent
+   TYPE Geist throughout; LAYOUT one column on phones, two on wide screens */
+:root{color-scheme:light dark;--bg-page:light-dark(#F4F3EE,#121417);--bg-surface:light-dark(#FFFFFF,#1B1F24);--bg-subtle:light-dark(#E8E6DF,#252A31);--ink-primary:light-dark(#141619,#F1F3F5);--ink-muted:light-dark(#525860,#9BA3AE);--accent-primary:light-dark(#0033A0,#5C9DFF);--accent-pop:#FFD100;--accent-alert:light-dark(#D9381E,#FF5A45);--accent-ok:light-dark(#0E7C4B,#32C48D);--on-acc:light-dark(#FFFFFF,#121417);--pop-tint:light-dark(#FFF6CC,#2E2A12);--ok-tint:light-dark(#E6F4EC,#11281D);--bad-tint:light-dark(#FBE9E5,#2E1714);--sans:Inter,"Helvetica Neue",Arial,sans-serif;--mono:"JetBrains Mono","Courier New",monospace;--bg:var(--bg-page);--card:var(--bg-surface);--ink:var(--ink-primary);--mut:var(--ink-muted);--line:light-dark(#C9C6BC,#3A414B);--acc:var(--accent-primary);--accs:var(--pop-tint);--band:var(--bg-subtle);--ok:var(--accent-ok);--bad:var(--accent-alert)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance;font-weight:650}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:8px 14px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.on,.go{background:var(--ink);color:var(--bg);border-color:var(--ink)}.go{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.mut{color:var(--mut)}.sm{font-size:14px}
+a{color:inherit}.lk{color:inherit;text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:3px;cursor:pointer}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px;margin:0 6px 6px 0;text-decoration:none}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--acc);flex:none}.chip.k-theory i{background:light-dark(#2f5d8a,#7fb0e0)}.chip.k-case i{background:var(--ink)}
+.chip.miss{opacity:.45;border-style:dashed}
+.note{background:var(--accs);border-left:3px solid var(--acc);padding:10px 14px;border-radius:8px;font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

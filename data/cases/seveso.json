@@ -1,0 +1,61 @@
+{
+ "id": "case-seveso",
+ "title": "Seveso disaster",
+ "short": "Seveso",
+ "year": 1976,
+ "d": "1976-07-10",
+ "date": "10 July 1976",
+ "domain": "Chemical, toxic release",
+ "sector": "Process and chemical",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Italian parliamentary and regional inquiries",
+ "summary": "A runaway reaction at the ICMESA chemical plant near Milan released a cloud containing dioxin over the town of Seveso. No one was killed at once, but many people developed skin disease, thousands of animals died and land was contaminated.",
+ "org": "ICMESA, part of a multinational group. A reactor left after shutdown overheated, and its relief system vented straight to the open air with no containment.",
+ "tl": [
+  [
+   "10 July 1976",
+   "A reactor making trichlorophenol overheats after shutdown and its relief disc bursts.",
+   1
+  ],
+  [
+   "Following days",
+   "Local people are not warned quickly. Animals die and children develop skin lesions.",
+   1
+  ],
+  [
+   "Weeks after",
+   "Parts of the area are evacuated.",
+   1
+  ],
+  [
+   "1982",
+   "The European Seveso Directive on major accident hazards is adopted.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Shutdown practice, relief design and emergency warning all failed."
+  ],
+  [
+   "theory-rasmussen",
+   "Production and cost pressure shaped how the plant was run."
+  ]
+ ],
+ "methods": [
+  "term-hazop",
+  "term-bow-tie"
+ ],
+ "terms": [
+  "term-mitigation",
+  "term-sms",
+  "term-hazard"
+ ],
+ "after": "The Seveso Directive, now in its third version, underpins major hazard law across Europe, including the UK's COMAH regulations.",
+ "q": [
+  "Why is venting a relief system to open air a design decision with consequences?",
+  "Why does slow public warning increase harm?"
+ ]
+}

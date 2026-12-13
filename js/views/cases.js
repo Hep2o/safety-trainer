@@ -1,0 +1,10 @@
+/* Case list with filters, and case pages (built by caseV3 in js/case.js). */
+let CLF={l:"",m:""};
+const clfOk=c=>(!CLF.l||c.lenses.some(l=>l[0]==CLF.l))&&(!CLF.m||c.methods.includes(CLF.m));
+const clfBar=()=>{const ths=D.theories.map(t=>[t.id,t.name]),ms=[...new Set(D.cases.flatMap(c=>c.methods))].filter(id=>ALL[id]).map(id=>[id,label(id)]).sort((a,b)=>a[1].localeCompare(b[1]));
+return`<div class="clf"><label>Theory lens <select data-clf="l"><option value="">Any</option>${ths.map(([i,n])=>`<option value="${i}"${CLF.l==i?" selected":""}>${esc(n)}</option>`).join("")}</select></label><label>Method <select data-clf="m"><option value="">Any</option>${ms.map(([i,n])=>`<option value="${i}"${CLF.m==i?" selected":""}>${esc(n)}</option>`).join("")}</select></label><span class="sm mut">${D.cases.filter(c=>inDom(c)&&clfOk(c)).length} cases. ${D.cases.filter(c=>c.v=="checked").length} checked against their sources.</span></div>`};
+
+Object.assign(views,{
+cases(){return`<h1 style="font-size:clamp(28px,4vw,40px)">Case studies</h1><p class="mut">${D.cases.length} published inquiries across ${SORD.length} sectors, defence first. Each case is read through theory, linked to methods and terms, and has its own quiz. <a class="lk" href="#timeline">See them on the timeline</a>.</p>${pills()}${clfBar()}${SORD.filter(s=>D.cases.some(c=>c.sector==s&&inDom(c)&&clfOk(c))).map(s=>`<h2 style="font-size:20px;margin:20px 0 10px;display:flex;align-items:center;gap:8px"><span style="width:12px;height:12px;border-radius:50%;background:${SC[s]}"></span>${esc(s)}</h2><div class="grid3">${D.cases.filter(c=>c.sector==s&&inDom(c)&&clfOk(c)).map(c=>`<a class="card tile" href="#${c.id}" style="border-top:4px solid ${SC[s]}"><span class="pill">${esc(c.date)}</span>${c.v=="checked"?' <span class="pill okp">✓ Checked</span>':""}<h3>${esc(c.title)}</h3><p class="sm mut" style="margin:0">${esc(c.domain)}. ${c.lenses.map(l=>label(l[0])).join(", ")}</p></a>`).join("")}</div>`).join("")}`},
+case(c){return caseV3(c)}
+});

@@ -1,0 +1,67 @@
+{
+ "id": "case-aberfan",
+ "title": "Aberfan disaster",
+ "short": "Aberfan",
+ "year": 1966,
+ "date": "21 October 1966",
+ "domain": "Mining, colliery spoil tip",
+ "sector": "Mining",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Report of the Tribunal appointed to inquire into the Disaster at Aberfan (1967)",
+ "summary": "A colliery spoil tip above the Welsh village of Aberfan slid down the hillside and engulfed Pantglas Junior School and nearby houses. 144 people died, 116 of them children.",
+ "org": "The National Coal Board. The tip had been placed over springs on the hillside, there had been earlier slips, and local concerns had been raised.",
+ "tl": [
+  [
+   "Before 1966",
+   "Spoil is tipped on the hillside, including over natural springs.",
+   1
+  ],
+  [
+   "Earlier years",
+   "Smaller slips occur and local concerns are raised.",
+   1
+  ],
+  [
+   "21 October 1966",
+   "After heavy rain, tip number 7 slides onto the school and houses.",
+   1
+  ],
+  [
+   "1967",
+   "The tribunal places responsibility on the National Coal Board.",
+   1
+  ],
+  [
+   "1969",
+   "The Mines and Quarries (Tips) Act regulates tip safety.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "Earlier slips were not treated as warnings of a catastrophic one."
+  ],
+  [
+   "theory-drift",
+   "Tipping practice continued for years without anyone owning the geotechnical risk."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-pha"
+ ],
+ "terms": [
+  "term-hazard",
+  "term-near-miss",
+  "term-duty-holder"
+ ],
+ "after": "Tip safety was brought under law and engineering control, and the disaster changed how UK public bodies are held to account for hazards they create.",
+ "q": [
+  "Why were earlier slips near misses that should have triggered action?",
+  "Who should have owned the geotechnical risk of the tip?",
+  "What would a hazard identification of the tip site have found?"
+ ],
+ "d": "1966-10-21"
+}

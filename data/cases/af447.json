@@ -1,0 +1,67 @@
+{
+ "id": "case-af447",
+ "title": "Air France Flight 447",
+ "short": "AF447",
+ "year": 2009,
+ "date": "1 June 2009",
+ "domain": "Civil aviation, automation",
+ "sector": "Aviation",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "BEA final report on the accident to Airbus A330 F-GZCP (2012)",
+ "summary": "An Airbus A330 flying from Rio de Janeiro to Paris stalled and fell into the Atlantic after its airspeed sensors iced up. All 228 people on board died.",
+ "org": "Air France and Airbus. Ice crystals blocked the pitot probes, giving inconsistent airspeed. The autopilot disconnected and the crew, surprised and without a clear picture, held the aircraft in a stall.",
+ "tl": [
+  [
+   "Before 2009",
+   "Several cases of pitot probe icing on the type are reported.",
+   1
+  ],
+  [
+   "1 June 2009",
+   "At cruise the probes ice, airspeed readings become inconsistent and the autopilot disconnects.",
+   1
+  ],
+  [
+   "Minutes later",
+   "The aircraft climbs, stalls and descends to the sea.",
+   1
+  ],
+  [
+   "2011",
+   "The flight recorders are recovered from the ocean floor.",
+   1
+  ],
+  [
+   "2012",
+   "The BEA publishes its final report.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-stamp",
+   "The crew's process model of the aircraft broke down when automation handed back control."
+  ],
+  [
+   "theory-normalisation",
+   "Earlier pitot icing events had not led to decisive action."
+  ]
+ ],
+ "methods": [
+  "term-stpa",
+  "term-fta"
+ ],
+ "terms": [
+  "term-ccf",
+  "term-safety-requirement",
+  "term-near-miss"
+ ],
+ "after": "Pitot probes were replaced, and training on manual flying, upset recovery and handling unreliable airspeed was strengthened.",
+ "q": [
+  "Why is icing of all pitot probes a common cause failure?",
+  "What does AF447 teach about handing control from automation to people?",
+  "How should earlier icing events have been treated?"
+ ],
+ "d": "2009-06-01"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "case-port-chicago",
+ "title": "Port Chicago disaster",
+ "short": "Port Chicago",
+ "year": 1944,
+ "d": "1944-07-17",
+ "date": "17 July 1944",
+ "domain": "Defence, naval munitions loading",
+ "sector": "Defence",
+ "track": "defence",
+ "v": "to_verify",
+ "source": "US Navy Court of Inquiry (1944)",
+ "summary": "Munitions being loaded onto ships at the Port Chicago naval magazine in California exploded, killing 320 people, most of them African American enlisted sailors doing the loading.",
+ "org": "US Navy. Loading crews had little training in handling explosives, officers reportedly encouraged speed, and work was organised along segregated lines.",
+ "tl": [
+  [
+   "1944",
+   "Loading rates increase under wartime pressure.",
+   1
+  ],
+  [
+   "17 July 1944",
+   "An explosion destroys two ships and the pier.",
+   1
+  ],
+  [
+   "August 1944",
+   "Sailors who refuse to return to loading without safety changes are court martialled.",
+   1
+  ],
+  [
+   "After",
+   "The Navy changes munitions handling procedures.",
+   1
+  ],
+  [
+   "17 July 2024",
+   "The Secretary of the Navy fully exonerates the remaining 256 defendants of the 1944 courts-martial that followed the explosion.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-rasmussen",
+   "Wartime speed targets pushed handling towards the boundary."
+  ],
+  [
+   "theory-just-culture",
+   "Those who raised safety concerns were punished rather than heard."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-bow-tie"
+ ],
+ "terms": [
+  "term-rtl",
+  "term-duty-holder",
+  "term-mitigation"
+ ],
+ "after": "Port Chicago changed naval munitions handling and became part of the story of desegregation in the US armed forces. It remains a defence lesson on training, pace and voice. In 2024 the US Navy exonerated the 256 sailors court-martialled after the explosion, finding significant legal errors.",
+ "q": [
+  "Why is speed of loading a safety variable for explosives?",
+  "What does the treatment of those who refused to work say about safety culture?"
+ ]
+}

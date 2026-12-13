@@ -1,0 +1,68 @@
+{
+ "id": "case-titanic",
+ "title": "RMS Titanic",
+ "short": "Titanic",
+ "year": 1912,
+ "date": "15 April 1912",
+ "domain": "Maritime, passenger liner",
+ "sector": "Maritime",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "British Wreck Commissioner's Inquiry and US Senate Inquiry (1912)",
+ "summary": "The liner Titanic struck an iceberg in the North Atlantic on her maiden voyage and sank in under three hours. More than 1,500 people died, many because there were lifeboats for only around half of those on board.",
+ "org": "White Star Line, operating under Board of Trade lifeboat rules that scaled with ship tonnage and had not kept pace with much larger ships. The ship kept a high speed despite ice warnings, and wireless was not staffed around the clock on all nearby ships.",
+ "tl": [
+  [
+   "Before 1912",
+   "Lifeboat rules are based on tonnage bands set years earlier, long before ships of Titanic's size.",
+   1
+  ],
+  [
+   "14 April 1912",
+   "Several ice warnings are received. The ship continues at high speed.",
+   1
+  ],
+  [
+   "Night of 14 to 15 April",
+   "Titanic strikes an iceberg. Water floods more watertight compartments than the design could survive.",
+   1
+  ],
+  [
+   "15 April 1912",
+   "The ship sinks. Many lifeboats leave partly full.",
+   1
+  ],
+  [
+   "1914",
+   "The first International Convention for the Safety of Life at Sea (SOLAS) is agreed.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "High speed in ice areas was normal practice and had not caused disaster before."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Outdated rules, speed, missed warnings, radio practice and lifeboat drill all had holes."
+  ]
+ ],
+ "methods": [
+  "term-eta",
+  "term-hazid"
+ ],
+ "terms": [
+  "term-residual-risk",
+  "term-mitigation",
+  "term-safety-requirement",
+  "term-tolerability"
+ ],
+ "after": "SOLAS required lifeboat places for everyone on board, round the clock radio watch and the International Ice Patrol. It is still the foundation of international ship safety law.",
+ "q": [
+  "Why is meeting the regulations not the same as being safe, as Titanic showed?",
+  "Which mitigations were missing, and which would have reduced the severity of the outcome?",
+  "How do lagging regulations still create risk in fast moving technologies today?"
+ ],
+ "d": "1912-04-15"
+}

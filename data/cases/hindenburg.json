@@ -1,0 +1,56 @@
+{
+ "id": "case-hindenburg",
+ "title": "Hindenburg disaster",
+ "short": "Hindenburg",
+ "year": 1937,
+ "d": "1937-05-06",
+ "date": "6 May 1937",
+ "domain": "Passenger airship",
+ "sector": "Aviation",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "US Department of Commerce investigation (1937)",
+ "summary": "The German airship Hindenburg caught fire while landing at Lakehurst, New Jersey, and was destroyed in under a minute. 36 people died.",
+ "org": "Deutsche Zeppelin-Reederei. The airship used flammable hydrogen for lift because helium was not available to it. The exact ignition source is still debated.",
+ "tl": [
+  [
+   "1936",
+   "Hindenburg enters service, filled with hydrogen.",
+   1
+  ],
+  [
+   "6 May 1937",
+   "During landing, fire breaks out near the tail and spreads rapidly.",
+   1
+  ],
+  [
+   "After",
+   "Public confidence in airship travel collapses.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normal-accidents",
+   "A large volume of hydrogen made any ignition catastrophic and fast."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Design choice of lifting gas, weather and landing procedure combined."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-fta"
+ ],
+ "terms": [
+  "term-hazard",
+  "term-tolerability",
+  "term-residual-risk"
+ ],
+ "after": "The disaster effectively ended the era of passenger airships and is a lasting image of how an inherent hazard can dominate a design's risk.",
+ "q": [
+  "Why is the choice of lifting gas an inherent safety decision?",
+  "When is a hazard too severe to be mitigated rather than eliminated?"
+ ]
+}

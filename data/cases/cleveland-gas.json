@@ -1,0 +1,61 @@
+{
+ "id": "case-cleveland-gas",
+ "title": "Cleveland East Ohio Gas explosion",
+ "short": "Cleveland gas",
+ "year": 1944,
+ "d": "1944-10-20",
+ "date": "20 October 1944",
+ "domain": "Liquefied natural gas storage",
+ "sector": "Process and chemical",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "US Bureau of Mines investigation (1946)",
+ "summary": "A liquefied natural gas storage tank in Cleveland, Ohio, failed and released gas that flowed into streets and sewers before igniting. 130 people died.",
+ "org": "East Ohio Gas Company. The tank's steel became brittle at very low temperatures, a property not well understood at the time, and wartime shortages affected material choice.",
+ "tl": [
+  [
+   "1941 to 1943",
+   "Early LNG storage tanks are built in Cleveland.",
+   1
+  ],
+  [
+   "20 October 1944",
+   "A tank fails and liquid gas spills into the area.",
+   1
+  ],
+  [
+   "Minutes later",
+   "Vapour ignites in sewers and streets, destroying homes.",
+   1
+  ],
+  [
+   "After",
+   "Development of LNG storage in the US slows for many years.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normal-accidents",
+   "A new technology behaved in ways designers had not foreseen."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Material choice, siting near homes and lack of containment combined."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-hazid"
+ ],
+ "terms": [
+  "term-safety-requirement",
+  "term-hazard",
+  "term-mitigation"
+ ],
+ "after": "The disaster shaped later rules on materials for cryogenic service, containment around storage tanks and siting away from homes.",
+ "q": [
+  "Why is a new technology risky when its material behaviour is not fully understood?",
+  "How would containment have changed the severity?"
+ ]
+}

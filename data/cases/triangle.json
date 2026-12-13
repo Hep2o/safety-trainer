@@ -1,0 +1,56 @@
+{
+ "id": "case-triangle",
+ "title": "Triangle Shirtwaist Factory fire",
+ "short": "Triangle factory",
+ "year": 1911,
+ "d": "1911-03-25",
+ "date": "25 March 1911",
+ "domain": "Garment manufacturing",
+ "sector": "Manufacturing",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "New York State Factory Investigating Commission reports",
+ "summary": "A fire on the upper floors of the Triangle Shirtwaist Factory in New York killed 146 garment workers, most of them young immigrant women. Many could not escape because doors were locked and the fire escape collapsed.",
+ "org": "The factory owners. Exit doors were locked, reportedly to prevent theft and unauthorised breaks. Fabric scraps fed the fire, and the fire escape was inadequate.",
+ "tl": [
+  [
+   "25 March 1911",
+   "Fire breaks out near closing time and spreads quickly through fabric waste.",
+   1
+  ],
+  [
+   "Minutes later",
+   "Workers find exits locked. The fire escape collapses and many fall or jump.",
+   1
+  ],
+  [
+   "1911 to 1914",
+   "The Factory Investigating Commission leads to new state labour and fire laws.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Locked exits, combustible waste, weak fire escapes and no drills combined."
+  ],
+  [
+   "theory-rasmussen",
+   "Production and theft control priorities pushed safety aside."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-bow-tie"
+ ],
+ "terms": [
+  "term-mitigation",
+  "term-hazard",
+  "term-sms"
+ ],
+ "after": "The fire drove major factory safety and labour reform in New York and influenced fire codes and workplace safety law across the United States.",
+ "q": [
+  "Why is a locked exit a safety decision even if it is made for security?",
+  "Which barriers in a bow-tie of this fire were missing?"
+ ]
+}

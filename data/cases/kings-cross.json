@@ -1,0 +1,67 @@
+{
+ "id": "case-kings-cross",
+ "title": "King's Cross Underground fire",
+ "short": "King's Cross",
+ "year": 1987,
+ "date": "18 November 1987",
+ "domain": "Rail, underground station",
+ "sector": "Rail",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Investigation into the King's Cross Underground Fire (Fennell, 1988)",
+ "summary": "A fire under a wooden escalator at King's Cross St Pancras Underground station grew and erupted into the ticket hall in a flashover. 31 people died.",
+ "org": "London Underground. Small escalator fires were common enough to be called smoulderings and treated as routine. Grease and debris had built up under the escalators.",
+ "tl": [
+  [
+   "Before 1987",
+   "Many small escalator fires occur and are seen as a normal part of operations.",
+   1
+  ],
+  [
+   "18 November 1987, evening",
+   "A fire starts beneath a Piccadilly line escalator, probably from a discarded match.",
+   1
+  ],
+  [
+   "About 20 minutes later",
+   "A flashover sends fire into the ticket hall.",
+   1
+  ],
+  [
+   "1988",
+   "The Fennell investigation reports on culture, maintenance and fire safety.",
+   1
+  ],
+  [
+   "After",
+   "Research identifies the trench effect, a previously unknown fire behaviour.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "Calling fires smoulderings normalised a deadly hazard."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Maintenance, materials, staff training and emergency response all had holes."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-eta"
+ ],
+ "terms": [
+  "term-near-miss",
+  "term-hazard",
+  "term-mitigation"
+ ],
+ "after": "Wooden escalators were replaced, smoking was banned on the Underground, and sub-surface station fire regulations followed. The trench effect changed fire science.",
+ "q": [
+  "What does the word smoulderings tell you about the culture?",
+  "How should repeated small fires have been treated?",
+  "Why can an unknown physical phenomenon defeat a safety case?"
+ ],
+ "d": "1987-11-18"
+}

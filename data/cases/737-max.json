@@ -1,0 +1,73 @@
+{
+ "id": "case-737-max",
+ "title": "Boeing 737 MAX MCAS accidents",
+ "short": "737 MAX",
+ "year": 2019,
+ "date": "29 October 2018 and 10 March 2019",
+ "domain": "Civil aviation",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Indonesian KNKT and Ethiopian investigation reports; US congressional and regulatory reviews",
+ "summary": "Two new Boeing 737 MAX aircraft, Lion Air 610 and Ethiopian Airlines 302, crashed within five months, killing 346 people. In both, a faulty angle of attack reading caused the MCAS flight control software to push the nose down repeatedly.",
+ "org": "Boeing and the US Federal Aviation Administration, which delegated much certification work to Boeing. MCAS took its input from a single sensor and was not described in pilot manuals.",
+ "tl": [
+  [
+   "Development",
+   "MCAS is added and later made more powerful, relying on one angle of attack sensor.",
+   1
+  ],
+  [
+   "29 October 2018",
+   "Lion Air 610 crashes after repeated MCAS activation.",
+   1
+  ],
+  [
+   "10 March 2019",
+   "Ethiopian Airlines 302 crashes in similar circumstances.",
+   1
+  ],
+  [
+   "March 2019",
+   "The 737 MAX is grounded worldwide.",
+   1
+  ],
+  [
+   "November 2020",
+   "The FAA approves the aircraft's return after software and training changes.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-stamp",
+   "Flawed process models in software and pilots, and weak control by the regulator over delegated certification."
+  ],
+  [
+   "theory-rasmussen",
+   "Commercial pressure to minimise pilot retraining pushed design choices towards the boundary."
+  ],
+  [
+   "theory-drift",
+   "Changes to MCAS's authority during development were not fully reflected in the safety assessment."
+  ]
+ ],
+ "methods": [
+  "term-stpa",
+  "term-fmea",
+  "term-fta"
+ ],
+ "terms": [
+  "term-spf",
+  "term-ccf",
+  "term-safety-requirement",
+  "term-safety-integrity"
+ ],
+ "after": "MCAS was redesigned to use both sensors and to activate only once per event, pilot training changed, and US certification law was reformed. The case is now a staple for software safety, human factors and regulatory independence.",
+ "q": [
+  "Why is a single sensor input to flight control software a safety red flag?",
+  "How did keeping MCAS out of the manuals affect the crews' ability to recover?",
+  "What does the case teach about delegated assurance and regulator independence?"
+ ],
+ "sector": "Aviation",
+ "d": "2018-10-29"
+}

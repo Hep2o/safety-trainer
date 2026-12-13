@@ -1,0 +1,65 @@
+{
+ "id": "case-longford",
+ "title": "Longford gas plant explosion",
+ "short": "Longford",
+ "year": 1998,
+ "d": "1998-09-25",
+ "date": "25 September 1998",
+ "domain": "Gas processing",
+ "sector": "Process and chemical",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Longford Royal Commission (1999); Hopkins, Lessons from Longford (2000)",
+ "summary": "A heat exchanger fractured at Esso's gas plant at Longford in Victoria, Australia, releasing gas that ignited. Two workers were killed and gas supply to Melbourne was cut for about two weeks.",
+ "org": "Esso Australia. A process upset made equipment extremely cold, and reintroducing warm oil caused brittle fracture. Operators had not been trained in this hazard, and engineering staff had been moved away from the site.",
+ "tl": [
+  [
+   "Before 1998",
+   "Engineers are relocated to head office. Process upsets become common.",
+   1
+  ],
+  [
+   "25 September 1998",
+   "A pump trip makes a heat exchanger very cold.",
+   1
+  ],
+  [
+   "Hours later",
+   "Warm oil is reintroduced, the vessel fractures and gas ignites.",
+   1
+  ],
+  [
+   "2000",
+   "Andrew Hopkins publishes Lessons from Longford.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "Frequent alarms and upsets had become normal for operators."
+  ],
+  [
+   "theory-hro",
+   "Removing engineers from site cut off deference to expertise."
+  ],
+  [
+   "theory-rasmussen",
+   "Cost cutting moved the organisation towards the boundary."
+  ]
+ ],
+ "methods": [
+  "term-hazop",
+  "term-fmea"
+ ],
+ "terms": [
+  "term-sms",
+  "term-safety-evidence",
+  "term-hfi"
+ ],
+ "after": "Hopkins' analysis made Longford a classic study of organisational causes, including the danger of measuring safety by injury rates. It influenced process safety thinking worldwide.",
+ "q": [
+  "Why did moving engineers off site matter?",
+  "Why might strong injury statistics hide a major hazard?"
+ ]
+}

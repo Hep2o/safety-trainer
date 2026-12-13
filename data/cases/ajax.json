@@ -1,0 +1,74 @@
+{
+ "id": "case-ajax",
+ "title": "Ajax armoured vehicle noise and vibration",
+ "short": "Ajax",
+ "year": 2021,
+ "d": "2021-12-10",
+ "date": "2020 to 2023",
+ "domain": "Defence, armoured vehicle programme",
+ "sector": "Defence",
+ "track": "defence",
+ "dom": "Land",
+ "v": "checked",
+ "source": "HS&EP Ajax Noise and Vibration Review (2021); Ajax Lessons Learned Review, Sheldon (2023)",
+ "url": "https://www.gov.uk/government/publications/ajax-noise-and-vibration-review",
+ "summary": "Soldiers trialling the Ajax family of armoured vehicles reported symptoms linked to noise and vibration, and some were medically downgraded or discharged. Trials were paused and two major reviews followed.",
+ "org": "MOD, the British Army and the prime contractor. Safety warnings about noise and vibration were not acted on quickly, and concerns from those doing the trials were too easily dismissed.",
+ "tl": [
+  [
+   "2010s",
+   "Ajax is ordered to replace the ageing CVR(T) fleet.",
+   1
+  ],
+  [
+   "2020",
+   "Trials crews report noise and vibration symptoms, and trials are paused.",
+   1
+  ],
+  [
+   "December 2021",
+   "An internal health and safety review finds warnings were not acted on.",
+   1
+  ],
+  [
+   "June 2023",
+   "The Sheldon review reports systemic and institutional failures, including a marked failure to escalate problems.",
+   1
+  ],
+  [
+   "Late 2025",
+   "Further symptoms are reported during an exercise, prompting a second lessons learned review in 2026.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "Early symptoms were not treated as safety signals."
+  ],
+  [
+   "theory-hro",
+   "Deference to expertise failed when shop floor voices were dismissed."
+  ],
+  [
+   "theory-drift",
+   "Programme pressure and fragmented responsibility let the problem grow."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-task-analysis"
+ ],
+ "terms": [
+  "term-hfi",
+  "term-rtl",
+  "term-dlsr",
+  "term-near-miss"
+ ],
+ "after": "The MOD accepted the Sheldon review's recommendations, including more routes for staff to raise safety concerns. Ajax is a modern defence case on human factors, escalation and listening to the people doing the work.",
+ "q": [
+  "Why are symptoms reported in trials safety evidence, not just programme issues?",
+  "What does a marked failure to escalate tell you about the safety management system?",
+  "How should a delivery team handle concerns raised by trials crews?"
+ ]
+}

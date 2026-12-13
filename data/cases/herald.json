@@ -1,0 +1,272 @@
+{
+ "id": "case-herald",
+ "title": "Herald of Free Enterprise",
+ "short": "Herald",
+ "year": 1987,
+ "date": "6 March 1987",
+ "domain": "Maritime ferry",
+ "track": "civil",
+ "v": "checked",
+ "source": "mv Herald of Free Enterprise, Report of Court No. 8074, Formal Investigation",
+ "summary": "On 6 March 1987 the ferry Herald of Free Enterprise capsized just after leaving Zeebrugge with her bow doors open, and 193 people died. The formal investigation found failures by three officers and, above all, by the company's management.",
+ "org": "Townsend Thoresen. The assistant bosun responsible for closing the doors had fallen asleep in his cabin during a break. The chief officer, who should have made sure the doors were closed, left for the bridge, and the master sailed without knowing they were open. There was no indicator on the bridge.",
+ "tl": [
+  [
+   "1983",
+   "On a sister ship, Pride of Free Enterprise, the assistant bosun falls asleep and the bow and stern doors are left open on sailing from Dover.",
+   1,
+   "Formal Investigation 10.4, 18.1"
+  ],
+  [
+   "1985 and 1986",
+   "Masters ask for bow door indicator lights on the bridge. Shore managers dismiss or delay the requests.",
+   1,
+   "Formal Investigation 18.4 to 18.7"
+  ],
+  [
+   "6 March 1987",
+   "At Zeebrugge the ship is trimmed by the head to use the berth. She sails with inner and outer bow doors open, water floods the vehicle deck and she capsizes.",
+   1,
+   "Formal Investigation 7.3, 8.1, 10.1"
+  ],
+  [
+   "July 1987",
+   "The formal investigation reports and finds a 'disease of sloppiness' throughout the company.",
+   1,
+   "Formal Investigation 14.1; Hansard 24 July 1987"
+  ],
+  [
+   "1989",
+   "The Marine Accident Investigation Branch is formed, one outcome of the investigation.",
+   1,
+   "MAIB report page"
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Crew, officers, bridge design and shore management each had a hole, and they lined up on the night. It is a classic layered defence failure."
+  ],
+  [
+   "theory-normalisation",
+   "A near miss on a sister ship in 1983 and repeated requests for indicator lights did not change practice. Sailing without positive confirmation of door status had become normal."
+  ],
+  [
+   "theory-just-culture",
+   "The court found three officers negligent but placed deeper responsibility on the company. The case shows why blaming the person at the sharp end alone misses the system that set them up to fail."
+  ],
+  [
+   "theory-safety-ii",
+   "Ferries had sailed safely for years because crews made the system work despite its gaps. Safety-II looks at how that everyday success depended on people remembering, and how it hid a missing barrier until the one night it failed."
+  ]
+ ],
+ "methods": [
+  "term-hfi",
+  "term-fmea",
+  "term-hazard-log",
+  "term-hazop"
+ ],
+ "terms": [
+  "term-sms",
+  "term-spf",
+  "term-mitigation"
+ ],
+ "after": "Indicator lights and monitoring were required on ro-ro ferries, and the disaster fed into international safety management rules for shipping. The failed corporate manslaughter prosecution fed into the later Corporate Manslaughter and Corporate Homicide Act 2007.",
+ "q": [
+  "Why was relying on one person to close and report the doors a design flaw?",
+  "What does the ignored request for indicator lights tell you about the safety management system?",
+  "How would you apply just culture principles to the assistant bosun?"
+ ],
+ "sector": "Maritime",
+ "d": "1987-03-06",
+ "t2": {
+  "status": "Final. Formal investigation reported July 1987",
+  "src": [
+   [
+    "mv Herald of Free Enterprise, Report of Court No. 8074, Formal Investigation",
+    "1987",
+    "https://assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf",
+    "A"
+   ],
+   [
+    "MAIB report page for Herald of Free Enterprise",
+    "",
+    "https://www.gov.uk/maib-reports/flooding-and-subsequent-capsize-of-ro-ro-passenger-ferry-herald-of-free-enterprise-off-the-port-of-zeebrugge-belgium-with-loss-of-193-lives",
+    "A"
+   ],
+   [
+    "Commons statement on the formal investigation, Hansard",
+    "1987",
+    "https://api.parliament.uk/historic-hansard/commons/1987/jul/24/herald-of-free-enterprise",
+    "B"
+   ],
+   [
+    "Law Commission Report No. 237, Involuntary Manslaughter. Proposed a corporate killing offence",
+    "1996",
+    "",
+    "B"
+   ],
+   [
+    "News archive report on the collapse of the 1990 manslaughter trial",
+    "1990",
+    "https://learningonscreen.ac.uk/lbc/search/index.php/segment/0010400580004",
+    "C"
+   ],
+   [
+    "Hansard written answer naming Townsend Thoresen Ltd",
+    "1987",
+    "https://api.parliament.uk/historic-hansard/written-answers/1987/nov/02/herald-of-free-enterprise",
+    "B"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "6 March 1987",
+    "Commons statement, 24 July 1987",
+    "B"
+   ],
+   [
+    "Place",
+    "Leaving the port of Zeebrugge, Belgium",
+    "MAIB report page",
+    "A"
+   ],
+   [
+    "Operator",
+    "Townsend Car Ferries Limited, trading as Townsend Thoresen",
+    "Formal Investigation, Court's decision; Hansard written answer, 2 November 1987",
+    "A"
+   ],
+   [
+    "On board",
+    "Crew of 80 and about 459 passengers",
+    "Formal Investigation 1.1",
+    "A"
+   ],
+   [
+    "Deaths",
+    "193",
+    "MAIB report page",
+    "A"
+   ],
+   [
+    "Cause",
+    "Sailed with inner and outer bow doors open, flooding the vehicle deck",
+    "Formal Investigation 10.1",
+    "A"
+   ]
+  ],
+  "tech": "To reach the upper vehicle deck at Zeebrugge, the ship was trimmed by the head, with a ballast tank that lacked a high capacity pump. She sailed with both the inner and outer bow doors open. As she gathered speed, water came over the bow and flooded the main vehicle deck. The ship lurched to port and capsized.",
+  "why": "The assistant bosun, whose job was to close the doors, was asleep and missed the call to harbour stations. The chief officer left the vehicle deck before the doors were closed, and the master sailed without confirming the ship was ready. There was no indicator on the bridge to show the doors were open, although masters had asked for one in 1985 and 1986. A similar near miss on a sister ship in 1983 had not led to change. The court found the faults ran up through the company to its board.",
+  "bow": {
+   "threats": [
+    "Bow doors left open on departure",
+    "Ship trimmed by the head, lowering the bow"
+   ],
+   "prev": [
+    [
+     "Assistant bosun closing the doors",
+     "failed"
+    ],
+    [
+     "Loading officer checking before leaving the deck",
+     "failed"
+    ],
+    [
+     "Master confirming the ship was ready for sea",
+     "failed"
+    ],
+    [
+     "Bow door indicator on the bridge",
+     "missing"
+    ]
+   ],
+   "top": "Water floods the open vehicle deck",
+   "rec": [
+    [
+     "Stability with water on the vehicle deck",
+     "overwhelmed"
+    ]
+   ],
+   "cons": [
+    "The ship capsizes",
+    "193 die"
+   ]
+  },
+  "finds": [
+   [
+    "The ship sailed with her inner and outer bow doors open and water flooded the vehicle deck.",
+    "10.1, 9.3"
+   ],
+   [
+    "The assistant bosun was asleep and did not close the doors.",
+    "10.2"
+   ],
+   [
+    "The chief officer and the master were each seriously negligent.",
+    "10.6, 10.8, 12.1, 12.5"
+   ],
+   [
+    "From top to bottom the company was infected with a 'disease of sloppiness', and the board did not accept responsibility for safe management.",
+    "14.1"
+   ],
+   [
+    "Requests for bow door indicator lights in 1985 and 1986 were dismissed or delayed.",
+    "18.4 to 18.7"
+   ]
+  ],
+  "nrec": "Recommendations in three groups, for immediate action, the near future and the longer term (index, paras 28, 41 and 45 onward).",
+  "changed": [
+   [
+    "The Marine Accident Investigation Branch was formed in 1989.",
+    null
+   ],
+   [
+    "The failed corporate manslaughter prosecution of the ferry company in 1990 fed the Law Commission's 1996 proposals and, in time, the Corporate Manslaughter and Corporate Homicide Act 2007.",
+    "term-cmcha"
+   ]
+  ],
+  "mx": [
+   [
+    "term-hfi",
+    "Human factors integration could have surfaced that door status depended on one person's memory, with no indication on the bridge.",
+    "Design and operations"
+   ],
+   [
+    "term-fmea",
+    "An FMEA of the door closing task could have surfaced a single person as a single point of failure.",
+    "Operations"
+   ],
+   [
+    "term-hazard-log",
+    "Recording the 1983 near miss and the masters' requests could have surfaced the pattern to shore management.",
+    "In service"
+   ]
+  ],
+  "defl": "No news is not good news. A safety critical task that depends on one person, with no positive confirmation, is a single point of failure whatever the crew's skill. For defence it reinforces positive reporting, management ownership of Risk to Life at the right level, and treating near misses on similar equipment as evidence for your own hazard log.",
+  "spec": [
+   "E",
+   "B"
+  ],
+  "hook": "Interview hook. Explain why management, not only the assistant bosun, carried responsibility for the Herald, and how a Duty Holder model addresses that.",
+  "contested": [
+   "Death toll. 193 is the figure on the MAIB report page. The court's decision recorded 188 lives lost at the time, and para 1.1 gives not less than 150 passengers and 38 crew."
+  ],
+  "essay": {
+   "q": "'From top to bottom the body corporate was infected with the disease of sloppiness.' Explain what the court meant and assess its relevance to defence safety management today.",
+   "guide": [
+    "Describe the immediate cause and the roles of the three officers",
+    "Explain the company and board failings, including the indicator light requests",
+    "Use the 1983 near miss to discuss normalisation",
+    "Link to corporate accountability and the 2007 Act",
+    "Apply the lessons to Duty Holder accountability in defence"
+   ]
+  },
+  "cx": [
+   "theory-safety-ii"
+  ]
+ },
+ "lc": "2026-12-13",
+ "url": "https://assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf"
+}

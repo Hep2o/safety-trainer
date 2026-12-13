@@ -1,0 +1,66 @@
+{
+ "id": "case-windscale",
+ "title": "Windscale fire",
+ "short": "Windscale",
+ "year": 1957,
+ "d": "1957-10-10",
+ "date": "10 October 1957",
+ "domain": "Defence, military plutonium production",
+ "sector": "Nuclear",
+ "track": "defence",
+ "v": "to_verify",
+ "source": "Report by Sir William Penney (1957, published 1988 in full)",
+ "summary": "A fire broke out in Pile 1 at Windscale in Cumbria, a reactor built to produce plutonium for Britain's nuclear weapons. It burned for days and released radioactive material, and milk from the surrounding area was destroyed.",
+ "org": "The UK Atomic Energy Authority. The fire started during a routine heating process to release stored energy in the graphite, with poor instruments and under pressure from the weapons programme.",
+ "tl": [
+  [
+   "1950s",
+   "The piles run under intense pressure to produce weapons material.",
+   1
+  ],
+  [
+   "8 October 1957",
+   "A heating process to release stored graphite energy begins.",
+   1
+  ],
+  [
+   "10 October 1957",
+   "Fire is found in the core.",
+   1
+  ],
+  [
+   "11 October 1957",
+   "The fire is put out by flooding the pile with water.",
+   1
+  ],
+  [
+   "1957",
+   "The Penney report is completed, but its full text is not published until 1988.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-rasmussen",
+   "Weapons production deadlines pushed operations towards the safety boundary."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Instruments, procedures and design margins all had gaps."
+  ]
+ ],
+ "methods": [
+  "term-fta",
+  "term-hazop"
+ ],
+ "terms": [
+  "term-rtl",
+  "term-safety-case",
+  "term-mitigation"
+ ],
+ "after": "Windscale is the worst nuclear accident in UK history. It shaped UK nuclear regulation and is a defence case on production pressure and openness about findings.",
+ "q": [
+  "Why does secrecy around findings weaken safety learning?",
+  "How did weapons programme pressure affect operating decisions?"
+ ]
+}

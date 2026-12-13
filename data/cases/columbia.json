@@ -1,0 +1,253 @@
+{
+ "id": "case-columbia",
+ "title": "Space Shuttle Columbia",
+ "short": "Columbia",
+ "year": 2003,
+ "date": "1 February 2003",
+ "domain": "Space",
+ "track": "space",
+ "v": "checked",
+ "source": "Columbia Accident Investigation Board Report, Volume I",
+ "summary": "On 1 February 2003 Space Shuttle Columbia broke apart during re-entry and all seven crew died. Foam from the external tank had struck the left wing at launch. The investigation board gave the organisational causes as much weight as the physical one.",
+ "org": "NASA. Foam shedding had been seen on many earlier flights. Engineers asked for imagery of the damaged wing during the mission, but the requests did not go forward.",
+ "tl": [
+  [
+   "16 January 2003",
+   "Columbia launches. About 81.7 seconds after launch, foam from the left bipod ramp strikes the left wing near RCC panel 8.",
+   1,
+   "CAIB Report, Executive Summary"
+  ],
+  [
+   "During the mission",
+   "Engineers make three separate requests for imagery of the wing. Managers decline to obtain it.",
+   1,
+   "CAIB Report, Chapters 2 and 6"
+  ],
+  [
+   "1 February 2003",
+   "Hot gas enters the damaged wing on re-entry. The orbiter breaks up and the crew are killed.",
+   1,
+   "CAIB Report, Executive Summary"
+  ],
+  [
+   "26 August 2003",
+   "The Columbia Accident Investigation Board publishes its report with 29 recommendations.",
+   1,
+   "NASA synopsis; Return to Flight Task Group report"
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "The board gave a whole chapter to comparing Columbia with Challenger. In both, a known anomaly was accepted again and again because flights kept returning safely."
+  ],
+  [
+   "theory-hro",
+   "High reliability organisations defer to expertise and are preoccupied with failure. Here, engineers' requests for imagery did not reach the people who could act on them."
+  ],
+  [
+   "theory-stamp",
+   "STAMP looks for missing control and feedback. The mission management process had no working path for engineering concern to become a decision."
+  ],
+  [
+   "theory-just-culture",
+   "With what they knew at the time, and no way to repair the wing in orbit, managers saw the strike as a maintenance issue. Hindsight makes the decision look obvious. A just culture reading asks why the system made that judgement feel reasonable."
+  ]
+ ],
+ "methods": [
+  "term-hazard-log",
+  "term-fta",
+  "term-stpa",
+  "term-eta"
+ ],
+ "terms": [
+  "term-safety-evidence",
+  "term-residual-risk",
+  "term-sms"
+ ],
+ "after": "The shuttle was flown again with new inspection and repair capability, and the programme was retired in 2011. The board's report is a key text on organisational causes. The Nimrod Review drew direct parallels with it.",
+ "q": [
+  "Why did a known, repeated foam problem not trigger a safety stop?",
+  "What would sensitivity to operations have looked like during the mission?",
+  "Compare Columbia with Nimrod XV230. What organisational patterns do they share?"
+ ],
+ "sector": "Space",
+ "d": "2003-02-01",
+ "t2": {
+  "status": "Final. Report published 26 August 2003",
+  "src": [
+   [
+    "Columbia Accident Investigation Board Report, Volume I",
+    "2003",
+    "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf",
+    "A"
+   ],
+   [
+    "NASA History Office synopsis of the CAIB report",
+    "",
+    "https://www.nasa.gov/?p=594145",
+    "B"
+   ],
+   [
+    "Final Report of the Return to Flight Task Group, NASA",
+    "2005",
+    "https://ntrs.nasa.gov/citations/20050201800",
+    "A"
+   ]
+  ],
+  "kf": [
+   [
+    "Launch",
+    "16 January 2003",
+    "CAIB Report, Chapter 6",
+    "A"
+   ],
+   [
+    "Loss",
+    "1 February 2003, during re-entry",
+    "CAIB Report, Executive Summary",
+    "A"
+   ],
+   [
+    "Operator",
+    "NASA, Space Shuttle mission STS-107",
+    "CAIB Report",
+    "A"
+   ],
+   [
+    "Deaths",
+    "7 crew",
+    "Return to Flight Task Group report",
+    "A"
+   ],
+   [
+    "Strike",
+    "Foam from the left bipod ramp, about 81.7 seconds after launch, near the lower half of RCC panel 8",
+    "Executive Summary",
+    "A"
+   ],
+   [
+    "Imagery",
+    "Three separate requests for imagery of the wing",
+    "Chapters 2 and 6",
+    "A"
+   ],
+   [
+    "Recommendations",
+    "29, of which 15 before return to flight",
+    "Return to Flight Task Group report",
+    "A"
+   ]
+  ],
+  "tech": "About 81.7 seconds after launch, a piece of foam insulation broke away from the left bipod ramp on the external tank and struck the leading edge of the left wing, near the lower half of reinforced carbon-carbon panel 8. On re-entry, superheated air passed through the breach, melted the aluminium structure of the wing and weakened it until aerodynamic forces caused loss of control, failure of the wing and break-up of the orbiter.",
+  "why": "The board traced the organisational causes to the programme's history and culture. Years of schedule pressure and constrained resources, treating the shuttle as operational rather than developmental, and relying on past success instead of sound engineering practice all played a part. Barriers blocked safety information and suppressed professional dissent. During the mission engineers asked three times for imagery of the wing, and managers declined to obtain it.",
+  "bow": {
+   "threats": [
+    "Foam shedding from the external tank bipod ramp"
+   ],
+   "prev": [
+    [
+     "Tank design that prevents foam loss",
+     "failed"
+    ],
+    [
+     "Treating debris strikes as a flight safety hazard",
+     "weak"
+    ]
+   ],
+   "top": "Foam breaches the left wing leading edge at RCC panel 8",
+   "rec": [
+    [
+     "On-orbit imaging of the damage",
+     "failed"
+    ],
+    [
+     "Damage assessment escalated to decision makers",
+     "failed"
+    ],
+    [
+     "On-orbit inspection and repair",
+     "missing"
+    ]
+   ],
+   "cons": [
+    "Hot gas enters the wing during re-entry",
+    "Orbiter breaks up and seven crew die"
+   ]
+  },
+  "finds": [
+   [
+    "Foam from the left bipod ramp struck the wing near RCC panel 8 about 81.7 seconds after launch.",
+    "Executive Summary"
+   ],
+   [
+    "Superheated air entered through the breach on re-entry, leading to wing failure and break-up.",
+    "Executive Summary"
+   ],
+   [
+    "The organisational causes carry about as much weight as the physical cause.",
+    "Executive Summary"
+   ],
+   [
+    "Barriers kept safety information from decision makers and suppressed professional dissent.",
+    "Executive Summary"
+   ],
+   [
+    "Engineers made three separate requests for imagery of the wing during the mission.",
+    "Chapter 2 section 2.5; Chapter 6"
+   ]
+  ],
+  "nrec": "29 recommendations, 15 to be met before return to flight (Return to Flight Task Group report).",
+  "changed": [
+   [
+    "Return to flight work covered preventing foam loss, better imaging of the vehicle and on-orbit inspection and repair of the thermal protection system.",
+    null
+   ],
+   [
+    "NASA was to make on-orbit imaging of each shuttle a standard requirement through an agreement with the national imagery agency (Recommendation 6.3-2).",
+    null
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazard-log",
+    "A hazard log that kept debris strikes open as a flight safety hazard, rather than closing them on past success, could have surfaced the risk.",
+    "Operations"
+   ],
+   [
+    "term-fta",
+    "A fault tree for loss of the thermal protection system could have surfaced foam impact as a credible path to catastrophe.",
+    "Design and operations"
+   ],
+   [
+    "term-stpa",
+    "STPA of the mission management process could have surfaced that engineers' concerns had no reliable route to decision makers.",
+    "Operations"
+   ]
+  ],
+  "defl": "Columbia warns every operator of a legacy platform against treating past success as evidence of safety, the same lesson the Nimrod Review drew in its chapter on Columbia. For a defence safety engineer it means keeping recurring anomalies open in the hazard log, making sure dissent reaches the Duty Holder, and asking what capability exists to respond if a barrier fails.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "Interview hook. Explain how you would make sure an engineering concern reaches a decision maker in time, using the Columbia imagery requests.",
+  "contested": [
+   "Columbia is often told simply as 'foam caused it'. The board weighed the organisational causes about equally with the physical one (Executive Summary)."
+  ],
+  "essay": {
+   "q": "'Columbia was an organisational accident.' Evaluate this statement using the CAIB report.",
+   "guide": [
+    "Describe the physical cause precisely",
+    "Explain the organisational causes the board named",
+    "Use the imagery requests as an example of blocked information",
+    "Compare with Challenger and normalisation of deviance",
+    "Conclude with lessons for defence safety management"
+   ]
+  },
+  "cx": [
+   "theory-just-culture"
+  ]
+ },
+ "lc": "2026-12-13",
+ "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf"
+}

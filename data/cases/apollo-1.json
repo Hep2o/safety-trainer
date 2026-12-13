@@ -1,0 +1,61 @@
+{
+ "id": "case-apollo-1",
+ "title": "Apollo 1 fire",
+ "short": "Apollo 1",
+ "year": 1967,
+ "d": "1967-01-27",
+ "date": "27 January 1967",
+ "domain": "Space, crewed capsule test",
+ "sector": "Space",
+ "track": "space",
+ "v": "to_verify",
+ "source": "Apollo 204 Review Board report (1967)",
+ "summary": "A fire swept through the Apollo 1 command module during a launch rehearsal on the pad, killing astronauts Gus Grissom, Ed White and Roger Chaffee.",
+ "org": "NASA and North American Aviation. The cabin was filled with pure oxygen above atmospheric pressure, there was a lot of flammable material, and the hatch opened inwards and could not be opened quickly.",
+ "tl": [
+  [
+   "1966",
+   "Development problems and wiring concerns are reported on the spacecraft.",
+   1
+  ],
+  [
+   "27 January 1967",
+   "During a ground test, a fire starts, probably from an electrical arc.",
+   1
+  ],
+  [
+   "Seconds later",
+   "The fire spreads in the pure oxygen and the crew cannot open the hatch.",
+   1
+  ],
+  [
+   "1967",
+   "The review board leads to a redesigned spacecraft.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "A ground test was not treated as hazardous."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Atmosphere, materials, wiring and hatch design combined."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-fmea"
+ ],
+ "terms": [
+  "term-hazard",
+  "term-mitigation",
+  "term-safety-requirement"
+ ],
+ "after": "The spacecraft was redesigned with a quick opening hatch, less flammable materials and a different ground test atmosphere. Apollo 1 is a core NASA lesson on test hazards.",
+ "q": [
+  "Why should a ground test be hazard assessed as seriously as a flight?",
+  "How did the hatch design turn an incident into an accident?"
+ ]
+}

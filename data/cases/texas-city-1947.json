@@ -1,0 +1,56 @@
+{
+ "id": "case-texas-city-1947",
+ "title": "Texas City disaster, 1947",
+ "short": "Texas City 1947",
+ "year": 1947,
+ "d": "1947-04-16",
+ "date": "16 April 1947",
+ "domain": "Port, ammonium nitrate cargo",
+ "sector": "Process and chemical",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "US Coast Guard and later court proceedings",
+ "summary": "The ship Grandcamp, loaded with ammonium nitrate fertiliser, caught fire and exploded in the port of Texas City, setting off fires and further explosions. Around 580 people died, the deadliest industrial accident in US history.",
+ "org": "Port and shipping operators. The cargo's explosive hazard was not well understood by those fighting the fire, and the port sat beside refineries and chemical plants.",
+ "tl": [
+  [
+   "16 April 1947, morning",
+   "Fire breaks out in Grandcamp's hold. Steam is used to try to put it out.",
+   1
+  ],
+  [
+   "09:12",
+   "The cargo explodes, setting the port and nearby plants alight.",
+   1
+  ],
+  [
+   "17 April 1947",
+   "A second ship carrying ammonium nitrate explodes.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normal-accidents",
+   "Port, ships and chemical plants were tightly coupled, spreading the disaster."
+  ],
+  [
+   "theory-normalisation",
+   "The cargo was treated as ordinary fertiliser rather than an explosive."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-eta"
+ ],
+ "terms": [
+  "term-hazard",
+  "term-ccf",
+  "term-tolerability"
+ ],
+ "after": "The disaster led to better rules for handling and storing ammonium nitrate and to the first class action lawsuit against the US government. Beirut in 2020 showed the lesson still had not been fully learned.",
+ "q": [
+  "Why did crowds near the burning ship add to the death toll?",
+  "Why should dangerous cargo be kept away from other major hazards?"
+ ]
+}

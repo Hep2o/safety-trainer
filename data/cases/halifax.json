@@ -1,0 +1,56 @@
+{
+ "id": "case-halifax",
+ "title": "Halifax explosion",
+ "short": "Halifax",
+ "year": 1917,
+ "d": "1917-12-06",
+ "date": "6 December 1917",
+ "domain": "Defence, wartime munitions shipping",
+ "sector": "Defence",
+ "track": "defence",
+ "v": "to_verify",
+ "source": "Wreck Commissioner's Inquiry (1918); historical accounts",
+ "summary": "The French cargo ship Mont-Blanc, loaded with wartime explosives, collided with the ship Imo in Halifax harbour, caught fire and exploded. About 2,000 people were killed and around 9,000 injured.",
+ "org": "Wartime shipping in a busy naval port. The munitions ship carried no warning flags, harbour traffic rules were loosely applied, and crowds gathered to watch the burning ship.",
+ "tl": [
+  [
+   "6 December 1917, morning",
+   "Mont-Blanc and Imo collide in the Narrows of Halifax harbour.",
+   1
+  ],
+  [
+   "About 20 minutes later",
+   "The burning ship drifts towards the shore as onlookers gather.",
+   1
+  ],
+  [
+   "09:04",
+   "The cargo explodes, devastating the north end of the city.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Traffic control, signalling of dangerous cargo and public warning all failed."
+  ],
+  [
+   "theory-rasmussen",
+   "Wartime pressure moved explosive cargo through a crowded port."
+  ]
+ ],
+ "methods": [
+  "term-eta",
+  "term-hazid"
+ ],
+ "terms": [
+  "term-hazard",
+  "term-rtl",
+  "term-tolerability"
+ ],
+ "after": "Halifax was the largest human made explosion before nuclear weapons. It shaped the handling of explosive cargo and emergency planning in ports, and remains a reference case for munitions safety.",
+ "q": [
+  "Why did the lack of warning to the public raise the death toll?",
+  "How should dangerous cargo be separated from busy traffic?"
+ ]
+}

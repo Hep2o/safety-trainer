@@ -1,0 +1,56 @@
+{
+ "id": "case-new-london",
+ "title": "New London School explosion",
+ "short": "New London",
+ "year": 1937,
+ "d": "1937-03-18",
+ "date": "18 March 1937",
+ "domain": "School, natural gas",
+ "sector": "Buildings",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Texas state investigation (1937)",
+ "summary": "Natural gas that had leaked into a crawl space under the New London School in Texas exploded, killing around 295 students and teachers.",
+ "org": "The school had tapped cheap untreated gas from a nearby oil field line to save on heating costs. The gas had no smell, so the leak went unnoticed.",
+ "tl": [
+  [
+   "Early 1937",
+   "The school switches to free residue gas from a local line.",
+   1
+  ],
+  [
+   "18 March 1937",
+   "Gas builds up under the building and is ignited by electrical equipment.",
+   1
+  ],
+  [
+   "Weeks after",
+   "Texas requires a warning odour to be added to natural gas.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-rasmussen",
+   "Saving money on gas pushed the school across the safety boundary."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Untreated gas, poor ventilation and an ignition source combined."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-pha"
+ ],
+ "terms": [
+  "term-mitigation",
+  "term-hazard",
+  "term-safety-requirement"
+ ],
+ "after": "Adding a smell to natural gas became law in Texas and then standard practice worldwide, a simple barrier that still saves lives.",
+ "q": [
+  "Why is a gas with no smell such a dangerous hazard?",
+  "Why is adding an odorant such an effective, low cost barrier?"
+ ]
+}

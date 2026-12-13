@@ -1,0 +1,70 @@
+{
+ "id": "case-tireless",
+ "title": "HMS Tireless oxygen generator explosion",
+ "short": "HMS Tireless",
+ "year": 2007,
+ "d": "2007-03-21",
+ "date": "21 March 2007",
+ "domain": "Defence, nuclear submarine",
+ "sector": "Defence",
+ "track": "defence",
+ "dom": "Maritime",
+ "v": "checked",
+ "source": "MOD Board of Inquiry report, published 12 June 2008",
+ "url": "",
+ "summary": "During an exercise under the Arctic ice, a self-contained oxygen generator exploded in the forward section of the submarine HMS Tireless. Two crew members were killed and a third was injured.",
+ "org": "Royal Navy. The oxygen generator, known as an oxygen candle, was part of the backup oxygen system and was lit during a routine drill. Oxygen generators had been seen as having a strong safety record.",
+ "tl": [
+  [
+   "March 2007",
+   "HMS Tireless takes part in a joint ice exercise with the US Navy under the Arctic ice cap.",
+   1
+  ],
+  [
+   "21 March 2007",
+   "A self-contained oxygen generator explodes moments after being lit during a drill.",
+   1
+  ],
+  [
+   "Shortly after",
+   "The submarine surfaces through the ice to vent smoke. The reactor is unaffected.",
+   1
+  ],
+  [
+   "June 2008",
+   "The Board of Inquiry is published. It finds a faulty generator caused the explosion, with oil contamination a possible factor.",
+   1
+  ],
+  [
+   "Later",
+   "A coroner criticises systemic failures, and the Armed Forces Minister accepts avoidable failings.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "A device with a good record was treated as low risk, so its condition and storage got less scrutiny."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Storage, contamination control, inspection and confined space escape all had holes."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-hazid"
+ ],
+ "terms": [
+  "term-latent-failure",
+  "term-dmr",
+  "term-safety-evidence",
+  "term-hazard-log"
+ ],
+ "after": "Use of the generators across the fleet was restricted until safety checks were made, and the inquiry's recommendations addressed the generators' handling and storage. It remains a key Royal Navy lesson in consumable hazards.",
+ "q": [
+  "Why can a good safety record make people less careful about an item's condition?",
+  "What hazard does an oxidising device create in a confined space?",
+  "How should backup equipment that is rarely used be checked?"
+ ]
+}

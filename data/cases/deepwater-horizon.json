@@ -1,0 +1,72 @@
+{
+ "id": "case-deepwater-horizon",
+ "title": "Deepwater Horizon",
+ "short": "Deepwater Horizon",
+ "year": 2010,
+ "date": "20 April 2010",
+ "domain": "Offshore drilling",
+ "sector": "Offshore",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "National Commission on the BP Deepwater Horizon Oil Spill and Offshore Drilling (2011)",
+ "summary": "A blowout of the Macondo well in the Gulf of Mexico caused explosions and fire on the Deepwater Horizon rig, killing 11 workers. Oil flowed into the sea for 87 days, the largest marine oil spill in history.",
+ "org": "BP, rig owner Transocean and cement contractor Halliburton. The cement barrier failed, a pressure test was misread as a success, and the blowout preventer failed to seal the well.",
+ "tl": [
+  [
+   "April 2010",
+   "The well runs behind schedule and over budget.",
+   1
+  ],
+  [
+   "20 April 2010",
+   "A negative pressure test gives warning signs but is accepted.",
+   1
+  ],
+  [
+   "Evening",
+   "Hydrocarbons flow up the well, ignite, and the blowout preventer fails to seal.",
+   1
+  ],
+  [
+   "22 April 2010",
+   "The rig sinks.",
+   1
+  ],
+  [
+   "15 July 2010",
+   "The well is capped after 87 days.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Cement, testing, monitoring, the blowout preventer and emergency systems all failed."
+  ],
+  [
+   "theory-normalisation",
+   "Anomalous test results were explained away."
+  ],
+  [
+   "theory-rasmussen",
+   "Schedule and cost pressure shaped decisions on the well design."
+  ]
+ ],
+ "methods": [
+  "term-bow-tie",
+  "term-fta",
+  "term-eta"
+ ],
+ "terms": [
+  "term-mitigation",
+  "term-ccf",
+  "term-safety-evidence"
+ ],
+ "after": "US offshore regulation was reorganised and strengthened, and barrier management and well control became major industry priorities.",
+ "q": [
+  "Why was the misread pressure test such a critical failure?",
+  "Which barriers in a bow-tie of this event failed?",
+  "How did schedule pressure enter safety decisions?"
+ ],
+ "d": "2010-04-20"
+}

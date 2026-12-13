@@ -1,0 +1,61 @@
+{
+ "id": "case-ladbroke-grove",
+ "title": "Ladbroke Grove rail crash",
+ "short": "Ladbroke Grove",
+ "year": 1999,
+ "d": "1999-10-05",
+ "date": "5 October 1999",
+ "domain": "Rail, signal passed at danger",
+ "sector": "Rail",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "The Ladbroke Grove Rail Inquiry (Cullen, 2000 and 2001)",
+ "summary": "A commuter train passed signal SN109 at danger near Paddington and collided with an express train. Fire followed and 31 people died.",
+ "org": "Railtrack, Thames Trains and others. SN109 was hard to see and had been passed at danger several times before. Concerns had been raised but not resolved.",
+ "tl": [
+  [
+   "1990s",
+   "Signal SN109 is passed at danger on several occasions.",
+   1
+  ],
+  [
+   "5 October 1999",
+   "A Thames Trains service passes SN109 and collides with a First Great Western express.",
+   1
+  ],
+  [
+   "2000 to 2001",
+   "Lord Cullen's inquiry reports on safety management on the railway.",
+   1
+  ],
+  [
+   "After",
+   "Train protection is fitted more widely and safety bodies are restructured.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "Repeated passings of the same signal were not treated as a warning."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Signal sighting, driver training and train protection all had gaps."
+  ]
+ ],
+ "methods": [
+  "term-fta",
+  "term-hazid"
+ ],
+ "terms": [
+  "term-near-miss",
+  "term-sms",
+  "term-spf"
+ ],
+ "after": "The crash led to wider fitting of train protection, changes to how rail safety is managed, and in time the creation of the Rail Safety and Standards Board.",
+ "q": [
+  "Why should repeated passings of the same signal have triggered action?",
+  "What is the role of near miss data in rail safety?"
+ ]
+}

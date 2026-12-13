@@ -1,0 +1,66 @@
+{
+ "id": "case-surfside",
+ "title": "Surfside condominium collapse",
+ "short": "Surfside",
+ "year": 2021,
+ "d": "2021-06-24",
+ "date": "24 June 2021",
+ "domain": "Buildings, residential tower",
+ "sector": "Buildings",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "US National Institute of Standards and Technology investigation. Technical findings released June 2026, final report in preparation",
+ "summary": "Part of the Champlain Towers South condominium in Surfside, Florida, collapsed in the middle of the night. 98 people died.",
+ "org": "The building's condominium association. A 2018 engineering report had warned of major structural damage below the pool deck, but costly repairs were delayed.",
+ "tl": [
+  [
+   "1981",
+   "The building is completed.",
+   1
+  ],
+  [
+   "2018",
+   "An engineering report warns of major structural damage.",
+   1
+  ],
+  [
+   "2018 to 2021",
+   "Repair plans and funding are debated.",
+   1
+  ],
+  [
+   "24 June 2021",
+   "Part of the building collapses.",
+   1
+  ],
+  [
+   "June 2026",
+   "NIST releases its technical findings. It finds the collapse began with punching shear failures and that safety margins were too narrow from the start. Its final report is still being written.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-drift",
+   "Delays in acting on structural warnings over several years."
+  ],
+  [
+   "theory-rasmussen",
+   "Repair costs for residents pushed decisions towards delay."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-hazid"
+ ],
+ "terms": [
+  "term-safety-evidence",
+  "term-duty-holder",
+  "term-residual-risk"
+ ],
+ "after": "Florida introduced new rules on inspection of older condominium buildings and on reserve funds for repairs.",
+ "q": [
+  "What should happen when an engineering report warns of major damage?",
+  "Who should own structural risk in a jointly owned building?"
+ ]
+}

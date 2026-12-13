@@ -1,0 +1,56 @@
+{
+ "id": "case-cleveland-clinic",
+ "title": "Cleveland Clinic fire",
+ "short": "Cleveland Clinic",
+ "year": 1929,
+ "d": "1929-05-15",
+ "date": "15 May 1929",
+ "domain": "Hospital, X-ray film storage",
+ "sector": "Medical",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "City of Cleveland and coroner's investigations (1929)",
+ "summary": "Nitrocellulose X-ray film stored in the basement of the Cleveland Clinic decomposed and burned, releasing toxic gases through the building. 123 people died.",
+ "org": "Cleveland Clinic. Large amounts of highly flammable film were stored near a steam pipe and a light bulb, and the gases spread through the building's ventilation.",
+ "tl": [
+  [
+   "Before 1929",
+   "Nitrocellulose film is stored in bulk in the basement.",
+   1
+  ],
+  [
+   "15 May 1929",
+   "Heat sets off decomposition of the film and toxic gas fills the building.",
+   1
+  ],
+  [
+   "After",
+   "Codes for film storage tighten and safer acetate film is adopted.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Storage design, heat sources and ventilation combined."
+  ],
+  [
+   "theory-normalisation",
+   "Film storage was an everyday practice that no one saw as a major hazard."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-zha"
+ ],
+ "terms": [
+  "term-hazard",
+  "term-mitigation",
+  "term-harm"
+ ],
+ "after": "The fire led to fire codes for nitrate film storage and helped speed the move to safety film. It is a case of an ordinary material being a major hazard.",
+ "q": [
+  "Why can an everyday material become a major hazard in bulk storage?",
+  "How did the building's ventilation change the severity of the outcome?"
+ ]
+}

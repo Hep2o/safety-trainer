@@ -1,0 +1,56 @@
+{
+ "id": "case-monongah",
+ "title": "Monongah mining disaster",
+ "short": "Monongah",
+ "year": 1907,
+ "d": "1907-12-06",
+ "date": "6 December 1907",
+ "domain": "Coal mining",
+ "sector": "Mining",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "US government and West Virginia state records",
+ "summary": "Explosions in two connected coal mines at Monongah, West Virginia, killed at least 362 men and boys, the worst mining disaster in US history. The true toll is thought to be higher.",
+ "org": "Fairmont Coal Company. Ignition of methane and coal dust spread through connected workings. Records of who was underground were incomplete.",
+ "tl": [
+  [
+   "6 December 1907",
+   "Explosions rip through mines 6 and 8.",
+   1
+  ],
+  [
+   "December 1907",
+   "December becomes the deadliest month in US mining history, with several other disasters.",
+   1
+  ],
+  [
+   "1910",
+   "The US Bureau of Mines is created to research mine safety.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Ventilation, ignition control and dust management all failed together."
+  ],
+  [
+   "theory-heinrich",
+   "An era when accidents were widely blamed on individual miners."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-fta"
+ ],
+ "terms": [
+  "term-hazard",
+  "term-rtl",
+  "term-mitigation"
+ ],
+ "after": "Monongah and the disasters around it led directly to the US Bureau of Mines in 1910, an early example of a government safety research body.",
+ "q": [
+  "Why did incomplete records of who was underground matter?",
+  "What does Monongah show about connected systems spreading harm?"
+ ]
+}

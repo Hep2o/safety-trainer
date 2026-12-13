@@ -1,0 +1,62 @@
+{
+ "id": "case-challenger",
+ "title": "Space Shuttle Challenger",
+ "short": "Challenger",
+ "year": 1986,
+ "date": "28 January 1986",
+ "domain": "Space",
+ "track": "space",
+ "v": "to_verify",
+ "source": "Report of the Presidential Commission on the Space Shuttle Challenger Accident (Rogers Commission, 1986)",
+ "summary": "Challenger broke apart 73 seconds after launch, killing all seven crew. A rubber O-ring seal in a joint of the right solid rocket booster failed in unusually cold weather, letting hot gas escape and burn through to the external tank.",
+ "org": "NASA, with booster contractor Morton Thiokol. Thiokol engineers recommended against launching in the cold the night before. After pressure from NASA, Thiokol management reversed the recommendation.",
+ "tl": [
+  [
+   "Early 1980s",
+   "O-ring erosion and blow-by are seen on earlier flights and gradually accepted as within experience.",
+   1
+  ],
+  [
+   "27 January 1986",
+   "Thiokol engineers argue against launch because of the cold. Management overrules them in a teleconference with NASA.",
+   1
+  ],
+  [
+   "28 January 1986",
+   "Challenger launches in freezing conditions and breaks apart 73 seconds into flight.",
+   1
+  ],
+  [
+   "June 1986",
+   "The Rogers Commission reports technical and decision making failures. Richard Feynman demonstrates O-ring stiffness in iced water.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "Vaughan's study of this launch decision is where the idea comes from."
+  ],
+  [
+   "theory-hro",
+   "Deference to expertise failed when engineering judgement was overruled by managers under schedule pressure."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-fta"
+ ],
+ "terms": [
+  "term-residual-risk",
+  "term-safety-evidence",
+  "term-ccf"
+ ],
+ "after": "The shuttle fleet was grounded for almost three years. The booster joint was redesigned and NASA changed its safety organisation, though Columbia later showed the cultural lessons had not stuck.",
+ "q": [
+  "Why did past O-ring damage make people more confident rather than less?",
+  "What does the reversal of the engineers' recommendation tell you about where the burden of proof should sit?",
+  "How would you design a decision process so a no go from engineers cannot quietly become a go?"
+ ],
+ "sector": "Space",
+ "d": "1986-01-28"
+}

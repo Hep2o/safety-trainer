@@ -1,0 +1,61 @@
+{
+ "id": "case-st-francis-dam",
+ "title": "St Francis Dam failure",
+ "short": "St Francis Dam",
+ "year": 1928,
+ "d": "1928-03-12",
+ "date": "12 March 1928",
+ "domain": "Civil engineering, dam",
+ "sector": "Civil engineering",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "California governor's commission and coroner's inquest (1928)",
+ "summary": "The St Francis Dam in California failed just before midnight, sending a flood wave down the valley that killed more than 400 people.",
+ "org": "The Los Angeles Bureau of Water Works and Supply under William Mulholland. The dam sat on rock that weakened when wet. Leaks were inspected on the day of the failure and judged safe.",
+ "tl": [
+  [
+   "1924 to 1926",
+   "The dam is built and its height raised during construction.",
+   1
+  ],
+  [
+   "12 March 1928, morning",
+   "New leaks are inspected and the dam is declared safe.",
+   1
+  ],
+  [
+   "Just before midnight",
+   "The dam collapses and the reservoir floods the valley.",
+   1
+  ],
+  [
+   "1929",
+   "California creates a state dam safety programme.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normalisation",
+   "Leaks had become familiar and were read as normal for the dam."
+  ],
+  [
+   "theory-just-culture",
+   "Mulholland publicly accepted responsibility, rare for the time."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-hazid"
+ ],
+ "terms": [
+  "term-safety-evidence",
+  "term-isa",
+  "term-hazard"
+ ],
+ "after": "The failure led to state oversight of dams in California and is still taught as a lesson in geology, independent review and reading warning signs.",
+ "q": [
+  "Why is a single expert's judgement on the day a weak barrier?",
+  "What independent checks should a major dam have before and after filling?"
+ ]
+}

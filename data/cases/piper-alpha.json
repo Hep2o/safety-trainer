@@ -1,0 +1,282 @@
+{
+ "id": "case-piper-alpha",
+ "title": "Piper Alpha",
+ "short": "Piper Alpha",
+ "year": 1988,
+ "date": "6 July 1988",
+ "domain": "Offshore oil and gas",
+ "track": "civil",
+ "v": "checked",
+ "source": "The Public Inquiry into the Piper Alpha Disaster, Lord Cullen. Not freely available online",
+ "summary": "On 6 July 1988 explosions and fire destroyed the Piper Alpha oil and gas platform in the North Sea, killing 167 men. Lord Cullen's inquiry led to the offshore safety case regime and moved offshore safety regulation to the Health and Safety Executive.",
+ "org": "Occidental Petroleum's platform. A condensate pump had its pressure safety valve removed for maintenance. Through a failure of the permit to work system at shift handover, the night shift started the pump without knowing the valve was missing.",
+ "tl": [
+  [
+   "6 July 1988",
+   "A safety valve has been removed from pipework connected to a condensate pump for overhaul, and the pump is under maintenance.",
+   1,
+   "JESIP summary"
+  ],
+  [
+   "Evening",
+   "The pipework is pressurised when the pump is started, gas leaks and an explosion occurs in the gas compression module.",
+   1,
+   "JESIP summary; Commons statement, 12 November 1990"
+  ],
+  [
+   "Following minutes",
+   "Heat from the fires ruptures the riser of a gas pipeline from another installation, causing a further massive explosion and fireball.",
+   1,
+   "JESIP summary"
+  ],
+  [
+   "November 1988",
+   "Lord Cullen's public inquiry begins.",
+   1,
+   "JESIP summary"
+  ],
+  [
+   "November 1990",
+   "The Cullen Report is published with 106 recommendations.",
+   1,
+   "Commons statement, 12 November 1990"
+  ],
+  [
+   "1992",
+   "The Offshore Installations (Safety Case) Regulations come into force.",
+   1,
+   "JESIP summary; HSE evaluation"
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Permit to work, shift handover, fire protection and emergency command each had weaknesses, and on the night they lined up. It is the clearest example in the app of layered defences failing together."
+  ],
+  [
+   "theory-normal-accidents",
+   "Platforms and pipelines were tightly coupled. Gas from another installation fed the disaster, so the escalation ran through connections no single crew controlled."
+  ],
+  [
+   "theory-rasmussen",
+   "A single department responsible for both production and safety faced a built-in conflict. Cullen's remedy was a separate safety regulator, a structural answer to that pressure."
+  ],
+  [
+   "theory-just-culture",
+   "It is tempting to blame the shift that started the pump. Cullen placed the causes in communication and management control. The people at the pump acted on the information the system gave them."
+  ]
+ ],
+ "methods": [
+  "term-hazop",
+  "term-bow-tie",
+  "term-eta"
+ ],
+ "terms": [
+  "term-safety-case",
+  "term-sms",
+  "term-mitigation"
+ ],
+ "after": "The Offshore Installations (Safety Case) Regulations 1992 required operators to submit safety cases to the regulator, now HSE. Piper Alpha is why goal based safety cases are central to UK high hazard industry.",
+ "q": [
+  "Why was the permit to work failure a management system failure, not just a human error?",
+  "How did the connected platforms turn an incident into a catastrophe?",
+  "Trace the line from the Cullen Report to the defence safety case. What did defence borrow?"
+ ],
+ "sector": "Offshore",
+ "d": "1988-07-06",
+ "t2": {
+  "status": "Final. Report published November 1990",
+  "src": [
+   [
+    "The Public Inquiry into the Piper Alpha Disaster, Lord Cullen, Cm 1310, Volume 1",
+    "1990",
+    "https://www.hse.gov.uk/offshore/assets/docs/piper-alpha-public-inquiry-volume1.pdf",
+    "A"
+   ],
+   [
+    "The Public Inquiry into the Piper Alpha Disaster, Volume 2, recommendations",
+    "1990",
+    "https://www.hse.gov.uk/offshore/assets/docs/piper-alpha-public-inquiry-volume2.pdf",
+    "A"
+   ],
+   [
+    "Commons statement on the Cullen Report, Hansard",
+    "1990",
+    "https://api.parliament.uk/historic-hansard/commons/1990/nov/12/piper-alpha",
+    "B"
+   ],
+   [
+    "JESIP summary of the Piper Alpha explosion",
+    "",
+    "https://jesip.org.uk/uploads/media/incident_reports_and_inquiries/Piper%20Alpha%20Explosion.pdf",
+    "B"
+   ],
+   [
+    "HSE interim evaluation of the Offshore Installations (Safety Case) Regulations 1992",
+    "",
+    "https://www.hse.gov.uk/PUBNS/priced/evaluation-offshore-regs.pdf",
+    "B"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "6 July 1988",
+    "JESIP summary",
+    "B"
+   ],
+   [
+    "Operator",
+    "Occidental Petroleum (Caledonia) Ltd",
+    "JESIP summary",
+    "B"
+   ],
+   [
+    "Deaths",
+    "167",
+    "Commons statement, 12 November 1990",
+    "B"
+   ],
+   [
+    "Survivors",
+    "62",
+    "JESIP summary",
+    "B"
+   ],
+   [
+    "Initial event",
+    "Explosion in the gas compression module",
+    "Commons statement",
+    "B"
+   ],
+   [
+    "Inquiry",
+    "Began November 1988, reported November 1990",
+    "JESIP summary",
+    "B"
+   ],
+   [
+    "Recommendations",
+    "106",
+    "Commons statement",
+    "B"
+   ]
+  ],
+  "tech": "A pressure safety valve had been removed from pipework connected to a condensate pump for overhaul, and the pump itself was under maintenance. When the pipework was pressurised at start-up, gas escaped and exploded in the gas compression module. The fires that followed ruptured the riser of a gas pipeline coming from another installation, and the resulting explosion and fireball engulfed the platform. Many of those who died were in the accommodation.",
+  "why": "The Department of Energy's technical investigation identified possible failings in Occidental's permit to work system, and the handover of maintenance work between shifts was weak. Cullen found the underlying causes were failures of communication and weaknesses in management control. He found significant flaws in how the company managed safety, with senior managers too easily satisfied that safety was maintained and staff not trained for a major emergency. The same government department was responsible for both oil production and offshore safety.",
+  "bow": {
+   "threats": [
+    "Pump started with its pressure safety valve removed",
+    "Pipework pressurised during start-up"
+   ],
+   "prev": [
+    [
+     "Permit to work system",
+     "failed"
+    ],
+    [
+     "Shift handover of maintenance status",
+     "failed"
+    ],
+    [
+     "Temporary closure of the open pipework",
+     "failed"
+    ]
+   ],
+   "top": "Gas leak ignites and explodes in the gas compression module",
+   "rec": [
+    [
+     "Fire and explosion protection",
+     "overwhelmed"
+    ],
+    [
+     "Control of connected pipelines",
+     "weak"
+    ],
+    [
+     "Emergency command and evacuation",
+     "failed"
+    ]
+   ],
+   "cons": [
+    "Gas riser ruptures and the platform is destroyed",
+    "167 men killed"
+   ]
+  },
+  "finds": [
+   [
+    "The initial event was an explosion in the gas compression module.",
+    "Commons statement, 12 November 1990"
+   ],
+   [
+    "The underlying causes were failures of communication and weaknesses in management control.",
+    "Commons statement"
+   ],
+   [
+    "There were significant flaws in Occidental's management of safety, and staff were not trained for a major emergency.",
+    "Commons statement"
+   ],
+   [
+    "Fewer people might have died in the accommodation had they been told to escape by any means available.",
+    "Commons statement"
+   ]
+  ],
+  "nrec": "106 recommendations, all accepted (Commons statement, 12 November 1990; JESIP summary).",
+  "changed": [
+   [
+    "The Offshore Installations (Safety Case) Regulations 1992 require an accepted safety case before an installation operates.",
+    "term-safety-case"
+   ],
+   [
+    "Offshore safety regulation moved from the Department of Energy to a dedicated division of the Health and Safety Executive.",
+    null
+   ],
+   [
+    "Goal setting regulations largely replaced prescriptive rules, including the 1995 regulations on fire, explosion and emergency response.",
+    null
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazop",
+    "A HAZOP of the maintenance and start-up configuration could have surfaced the danger of pressurising pipework with its relief valve removed.",
+    "Operations and maintenance planning"
+   ],
+   [
+    "term-bow-tie",
+    "A bow tie for a gas release could have surfaced the reliance on a single permit system and the weak recovery barriers for people in the accommodation.",
+    "Operations"
+   ],
+   [
+    "term-eta",
+    "Event tree analysis from an initial explosion could have surfaced escalation through connected pipelines and riser rupture.",
+    "Design and safety case"
+   ]
+  ],
+  "defl": "Piper Alpha is the origin of the goal setting safety case that UK defence also uses. The idea that the operator must show the regulator its risks are controlled, rather than tick off rules, runs through Def Stan 00-056 and the Duty Holder construct. The move to an independent safety regulator has the same logic as the Defence Safety Authority's independence from the parts of defence it regulates.",
+  "spec": [
+   "E",
+   "B"
+  ],
+  "hook": "Interview hook. Explain how a permit to work and shift handover failure can be a management system failure, using Piper Alpha.",
+  "contested": [
+   "Sources differ slightly on the number aboard. 167 died and 62 survived (JESIP summary; Commons statement)."
+  ],
+  "essay": {
+   "q": "Trace how the Cullen Report changed UK offshore safety regulation, and assess what UK defence safety management has in common with it.",
+   "guide": [
+    "Summarise the physical sequence and the management failures",
+    "Explain the safety case recommendation and the move to HSE",
+    "Explain goal setting versus prescriptive regulation",
+    "Compare with the defence safety case and the independent Defence Safety Authority",
+    "Conclude on the strengths and limits of the safety case approach"
+   ]
+  },
+  "cx": [
+   "theory-just-culture"
+  ],
+  "tnote": "The full Cullen Report is on HSE's website, but only as a scanned copy without searchable text. Key facts are checked against the Commons statement on the report and official summaries (tier B). Paragraph references to the report will be added when they can be confirmed."
+ },
+ "lc": "2026-12-13",
+ "url": "https://www.hse.gov.uk/offshore/piper-alpha-disaster-public-inquiry.htm"
+}

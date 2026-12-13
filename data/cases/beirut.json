@@ -1,0 +1,56 @@
+{
+ "id": "case-beirut",
+ "title": "Beirut port explosion",
+ "short": "Beirut",
+ "year": 2020,
+ "d": "2020-08-04",
+ "date": "4 August 2020",
+ "domain": "Port, ammonium nitrate storage",
+ "sector": "Process and chemical",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Lebanese judicial investigation (ongoing); international reports",
+ "summary": "About 2,750 tonnes of ammonium nitrate stored for years in a warehouse at the port of Beirut caught fire and exploded, killing more than 200 people and devastating much of the city.",
+ "org": "The cargo had been unloaded from a ship in 2014 and stored at the port. Officials had been warned repeatedly about the danger, but the material was not removed.",
+ "tl": [
+  [
+   "2014",
+   "Ammonium nitrate is unloaded from the ship Rhosus and stored in a warehouse.",
+   1
+  ],
+  [
+   "2014 to 2020",
+   "Repeated warnings about the cargo are sent between officials.",
+   1
+  ],
+  [
+   "4 August 2020",
+   "A fire in the warehouse sets off a huge explosion.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-drift",
+   "Years of passing warnings between bodies without anyone owning the risk."
+  ],
+  [
+   "theory-normalisation",
+   "A dangerous store became part of the furniture."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-bow-tie"
+ ],
+ "terms": [
+  "term-duty-holder",
+  "term-hazard",
+  "term-rtl"
+ ],
+ "after": "Beirut repeated the lessons of Oppau and Texas City a century on. It is a stark case of risk ownership, because warnings existed but no one acted on them.",
+ "q": [
+  "Why is it dangerous when no single person owns a hazard?",
+  "Compare Beirut with Oppau and Texas City 1947. What lesson repeats?"
+ ]
+}

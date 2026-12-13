@@ -1,0 +1,62 @@
+{
+ "id": "case-courrieres",
+ "title": "Courrières mine disaster",
+ "short": "Courrières",
+ "year": 1906,
+ "d": "1906-03-10",
+ "date": "10 March 1906",
+ "domain": "Coal mining",
+ "sector": "Mining",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "French mining inspectorate reports; historical accounts",
+ "summary": "A coal dust explosion tore through the Courrières mines in northern France, killing 1,099 miners. It remains the worst mining disaster in European history.",
+ "org": "Compagnie des mines de Courrières. A fire had been burning in part of the mine before the explosion. Coal dust spread the blast through many kilometres of workings, and rescue was slow and poorly equipped.",
+ "tl": [
+  [
+   "Days before",
+   "An underground fire is being fought in one seam while work continues elsewhere.",
+   1
+  ],
+  [
+   "10 March 1906",
+   "A coal dust explosion spreads through the workings.",
+   1
+  ],
+  [
+   "Following days",
+   "German rescue teams with breathing apparatus help in the search.",
+   1
+  ],
+  [
+   "30 March 1906",
+   "Thirteen survivors emerge after 20 days underground.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normal-accidents",
+   "Coal dust turned a local ignition into a mine-wide explosion, a tightly coupled chain."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Fire management, dust control and rescue capability all failed."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-eta"
+ ],
+ "terms": [
+  "term-hazard",
+  "term-mitigation",
+  "term-tolerability"
+ ],
+ "after": "The disaster pushed research into coal dust explosions and the creation of trained mine rescue teams with breathing apparatus across Europe.",
+ "q": [
+  "Why does continuing work near a known underground fire raise the risk so sharply?",
+  "How does coal dust change the severity of an ignition?",
+  "Why are trained rescue teams a recovery barrier, not a prevention barrier?"
+ ]
+}

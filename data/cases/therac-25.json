@@ -1,0 +1,69 @@
+{
+ "id": "case-therac-25",
+ "title": "Therac-25 radiation overdoses",
+ "short": "Therac-25",
+ "year": 1986,
+ "date": "1985 to 1987",
+ "domain": "Medical devices",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Leveson and Turner, An Investigation of the Therac-25 Accidents, IEEE Computer (1993)",
+ "summary": "The Therac-25 radiation therapy machine gave massive overdoses to patients in six known accidents between 1985 and 1987, several of them fatal. Software faults let the machine fire a high power beam without the safeguards in place.",
+ "org": "Atomic Energy of Canada Limited (AECL). Earlier models had hardware interlocks. The Therac-25 relied on software alone, reusing code from older machines, and the company was slow to accept that its software was at fault.",
+ "tl": [
+  [
+   "Design",
+   "Hardware interlocks from earlier models are removed and safety is entrusted to software.",
+   1
+  ],
+  [
+   "1985",
+   "The first overdoses occur. The manufacturer doubts the machine could be the cause.",
+   1
+  ],
+  [
+   "1986",
+   "A race condition is found. Fast operator editing could set up the beam wrongly.",
+   1
+  ],
+  [
+   "1987",
+   "After further accidents the machine is recalled for major changes.",
+   1
+  ],
+  [
+   "1993",
+   "Leveson and Turner publish the definitive analysis.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-stamp",
+   "Leveson's own case. Unsafe control by software, with no independent constraint enforcement."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Removing hardware interlocks took away a whole slice of defence."
+  ]
+ ],
+ "methods": [
+  "term-stpa",
+  "term-fta",
+  "term-fmea"
+ ],
+ "terms": [
+  "term-spf",
+  "term-safety-integrity",
+  "term-safety-evidence",
+  "term-incident"
+ ],
+ "after": "Therac-25 became the founding case study for software safety. It shaped expectations that safety critical software is independently analysed and that hardware interlocks are not removed lightly.",
+ "q": [
+  "Why was removing the hardware interlocks such a significant decision?",
+  "What should have happened after the first unexplained overdose report?",
+  "Why is software reused from an older machine not automatically proven safe?"
+ ],
+ "sector": "Medical",
+ "d": "1985-06-01"
+}

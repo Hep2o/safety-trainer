@@ -1,0 +1,67 @@
+{
+ "id": "case-flixborough",
+ "title": "Flixborough chemical plant explosion",
+ "short": "Flixborough",
+ "year": 1974,
+ "date": "1 June 1974",
+ "domain": "Chemical process",
+ "sector": "Process and chemical",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "The Flixborough Disaster, Report of the Court of Inquiry (1975)",
+ "summary": "A temporary bypass pipe failed at the Nypro chemical plant near Flixborough, releasing a large cloud of cyclohexane that ignited in a massive explosion. 28 people on site were killed and the plant was destroyed.",
+ "org": "Nypro (UK). A cracked reactor was removed and a temporary bypass pipe fitted between the neighbouring reactors to keep production going. The modification was not properly designed or assessed by a qualified engineer.",
+ "tl": [
+  [
+   "March 1974",
+   "A crack is found in one of six reactors. It is removed to keep the plant running.",
+   1
+  ],
+  [
+   "Shortly after",
+   "A temporary bypass pipe with bellows is fitted, without full engineering design or assessment.",
+   1
+  ],
+  [
+   "1 June 1974",
+   "The bypass fails and cyclohexane vapour ignites.",
+   1
+  ],
+  [
+   "1975",
+   "The inquiry reports. An Advisory Committee on Major Hazards is formed.",
+   1
+  ],
+  [
+   "1984",
+   "The CIMAH Regulations bring major hazard sites under control, later followed by COMAH.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-rasmussen",
+   "Pressure to restart production pushed a modification through without engineering control."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Design, management of change and site competence defences all failed."
+  ]
+ ],
+ "methods": [
+  "term-hazop",
+  "term-fmea"
+ ],
+ "terms": [
+  "term-mitigation",
+  "term-safety-requirement",
+  "term-sms"
+ ],
+ "after": "Flixborough made management of change a core part of process safety, and it led to UK major hazard regulation that became COMAH. HAZOP became standard practice in the industry.",
+ "q": [
+  "Why is a temporary modification just as much a design change as a permanent one?",
+  "What would a management of change process have required before the bypass was fitted?",
+  "How does Flixborough relate to modifications on defence platforms?"
+ ],
+ "d": "1974-06-01"
+}

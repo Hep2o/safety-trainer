@@ -1,0 +1,63 @@
+{
+ "id": "case-bhopal",
+ "title": "Bhopal gas tragedy",
+ "short": "Bhopal",
+ "year": 1984,
+ "date": "2 to 3 December 1984",
+ "domain": "Chemical, pesticide plant",
+ "sector": "Process and chemical",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Indian government and independent investigations; academic analyses",
+ "summary": "Water entered a storage tank of methyl isocyanate at the Union Carbide India pesticide plant in Bhopal, causing a runaway reaction and a release of toxic gas over a densely populated city. Thousands died in the following days and many more were harmed over the long term.",
+ "org": "Union Carbide India Limited. Several safety systems, including the refrigeration, gas scrubber and flare, were out of service or not able to cope, and the plant sat close to housing.",
+ "tl": [
+  [
+   "Before 1984",
+   "The plant faces losses and cost cutting. Safety systems and staffing are reduced.",
+   1
+  ],
+  [
+   "Night of 2 December 1984",
+   "Water enters tank 610 and a runaway reaction begins.",
+   1
+  ],
+  [
+   "Early 3 December",
+   "Toxic gas escapes and spreads over the city.",
+   1
+  ],
+  [
+   "Afterwards",
+   "Death toll estimates vary widely, and legal and health consequences continue for decades.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-rasmussen",
+   "Cost pressure pushed the plant across the safety boundary as barriers were reduced."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Multiple barriers were missing or degraded at the same time."
+  ]
+ ],
+ "methods": [
+  "term-hazop",
+  "term-bow-tie",
+  "term-eta"
+ ],
+ "terms": [
+  "term-mitigation",
+  "term-sms",
+  "term-residual-risk"
+ ],
+ "after": "Bhopal reshaped process safety worldwide, including industry codes on responsible chemical management and community right to know laws, and it remains the worst industrial disaster on record.",
+ "q": [
+  "Why is it dangerous to run a plant while several safety systems are out of service?",
+  "How should land use planning account for major hazard sites?",
+  "What does Bhopal teach about cost cutting and safety barriers?"
+ ],
+ "d": "1984-12-03"
+}

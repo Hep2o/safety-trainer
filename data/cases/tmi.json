@@ -1,0 +1,63 @@
+{
+ "id": "case-tmi",
+ "title": "Three Mile Island",
+ "short": "Three Mile Island",
+ "year": 1979,
+ "date": "28 March 1979",
+ "domain": "Nuclear power",
+ "sector": "Nuclear",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Report of the President's Commission on the Accident at Three Mile Island (Kemeny, 1979)",
+ "summary": "Unit 2 at Three Mile Island in Pennsylvania suffered a partial core meltdown after a relief valve stuck open and operators, misled by their instruments, cut back emergency cooling. No one was killed, but it was the most serious accident in US commercial nuclear history.",
+ "org": "Metropolitan Edison. A control panel light showed that the relief valve had been commanded shut, not that it actually was. Operators had been trained to avoid overfilling the system and acted on a wrong picture of the plant.",
+ "tl": [
+  [
+   "28 March 1979, early hours",
+   "A feedwater problem trips the plant and a relief valve opens, then fails to close.",
+   1
+  ],
+  [
+   "Minutes later",
+   "The panel shows the valve commanded closed. Operators believe the system is full and throttle emergency cooling.",
+   1
+  ],
+  [
+   "Following hours",
+   "Coolant is lost and the core partially melts.",
+   1
+  ],
+  [
+   "October 1979",
+   "The Kemeny Commission reports on equipment, operators, training and regulation.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normal-accidents",
+   "Perrow's book drew directly on TMI as a case of complex, tightly coupled interaction."
+  ],
+  [
+   "theory-stamp",
+   "Operators acted on a process model that did not match the real plant state."
+  ]
+ ],
+ "methods": [
+  "term-fta",
+  "term-stpa",
+  "term-fmea"
+ ],
+ "terms": [
+  "term-safety-integrity",
+  "term-spf",
+  "term-incident"
+ ],
+ "after": "Control room design, operator training and human factors became central to nuclear safety, and the industry set up shared operating experience programmes.",
+ "q": [
+  "Why is showing a command rather than a measured state dangerous?",
+  "How did operators' training lead them to make things worse?",
+  "Which lessons from TMI apply to cockpit and control system displays?"
+ ],
+ "d": "1979-03-28"
+}

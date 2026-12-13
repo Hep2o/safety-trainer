@@ -1,0 +1,64 @@
+{
+ "id": "case-buncefield",
+ "title": "Buncefield oil storage depot explosion",
+ "short": "Buncefield",
+ "year": 2005,
+ "date": "11 December 2005",
+ "domain": "Process, fuel storage",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Buncefield Major Incident Investigation Board reports (2006 to 2008)",
+ "summary": "A fuel storage tank at the Buncefield depot in Hertfordshire overfilled with petrol early on a Sunday morning. The vapour cloud ignited in a massive explosion and fire. 43 people were injured and, by fortune of timing, no one was killed.",
+ "org": "Hertfordshire Oil Storage Ltd. The tank's automatic gauge had stuck, so it showed a constant level while filling continued. The independent high level switch, the last automatic barrier, was inoperable.",
+ "tl": [
+  [
+   "Before December 2005",
+   "The tank gauge sticks on several occasions. The faults are not properly resolved.",
+   1
+  ],
+  [
+   "11 December 2005, night",
+   "Tank 912 fills with petrol while the gauge shows no change.",
+   1
+  ],
+  [
+   "About 06:00",
+   "The high level switch fails to stop the flow, petrol overflows and forms a vapour cloud.",
+   1
+  ],
+  [
+   "Shortly after 06:00",
+   "The vapour cloud ignites, causing a huge explosion and fire.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Gauge, switch, operator monitoring and containment barriers all failed."
+  ],
+  [
+   "theory-rasmussen",
+   "Increased throughput and workload pushed operations towards the safety boundary."
+  ]
+ ],
+ "methods": [
+  "term-bow-tie",
+  "term-hazop",
+  "term-fta"
+ ],
+ "terms": [
+  "term-sil",
+  "term-safety-integrity",
+  "term-ccf",
+  "term-fracas"
+ ],
+ "after": "Overfill protection was brought under functional safety standards with SIL assessment, and vapour cloud explosion understanding was revised. It is a key case for safety integrity and barrier management.",
+ "q": [
+  "Why should a recurring stuck gauge have been treated as safety evidence?",
+  "What would SIL assessment of the overfill protection have demanded?",
+  "How independent were the gauge and the high level switch really?"
+ ],
+ "sector": "Process and chemical",
+ "d": "2005-12-11"
+}

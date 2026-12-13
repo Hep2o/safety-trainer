@@ -1,0 +1,276 @@
+{
+ "id": "case-nimrod-xv230",
+ "title": "Loss of RAF Nimrod MR2 XV230",
+ "short": "Nimrod XV230",
+ "year": 2006,
+ "date": "2 September 2006",
+ "domain": "Defence, air",
+ "track": "defence",
+ "v": "checked",
+ "source": "The Nimrod Review, Charles Haddon-Cave QC, HC 1025",
+ "url": "https://www.gov.uk/government/publications/the-nimrod-review",
+ "summary": "On 2 September 2006 RAF Nimrod MR2 XV230 caught fire over Afghanistan shortly after air to air refuelling and was lost with all 14 people on board. The Nimrod Review found escaped fuel ignited on a hot air duct, and that the safety case written to protect the fleet had missed the danger.",
+ "org": "Nimrod MR2 maritime patrol aircraft, operated by the RAF and supported by the MOD Nimrod Integrated Project Team (IPT), with BAE Systems as design organisation and QinetiQ as independent advisor on the safety case.",
+ "tl": [
+  [
+   "Original design",
+   "The Nimrod design routes hot engine bleed air through a cross-feed duct inside the fuselage.",
+   1,
+   "Nimrod Review, Chapter 4"
+  ],
+  [
+   "1982",
+   "An air to air refuelling capability is fitted to Nimrods during the Falklands campaign.",
+   1,
+   "Hansard, 24 January 1984"
+  ],
+  [
+   "1980s to 2006",
+   "Fuel leaks and other incidents recur across the fleet. The review later lists them as previous incidents and missed opportunities.",
+   1,
+   "Nimrod Review, Chapter 8"
+  ],
+  [
+   "2001 to 2005",
+   "The Nimrod Safety Case is produced by BAE Systems (Phases 1 and 2) and the Nimrod IPT (Phase 3), with QinetiQ as independent adviser.",
+   1,
+   "Nimrod Review, Ch 1 para 9"
+  ],
+  [
+   "2 September 2006",
+   "XV230 suffers an in-flight fire after air to air refuelling and is lost.",
+   1,
+   "Nimrod Review, covering letter"
+  ],
+  [
+   "28 October 2009",
+   "The Nimrod Review is published as HC 1025.",
+   1,
+   "GOV.UK"
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-drift",
+   "Years of flying without a catastrophic fire were read as proof the design was safe. The review describes exactly this belief turning the safety case into a formality. Drift explains how margins can erode while every individual decision looks reasonable."
+  ],
+  [
+   "theory-normalisation",
+   "Earlier fuel leaks and incidents were absorbed as routine maintenance. Each one that did not end in disaster made the next feel normal. Chapter 8 lists them as missed opportunities."
+  ],
+  [
+   "theory-rasmussen",
+   "Financial targets, cuts and reorganisation from 1998 pushed the organisation toward the edge of safe performance. The review names these pressures directly as underlying causes."
+  ],
+  [
+   "theory-just-culture",
+   "The review named organisations and individuals it held responsible. A just culture reading asks whether naming people helps learning, or whether the contracted safety case and IPT structure made poor work likely whoever did it. The review argues accountability matters too, so weigh both views."
+  ]
+ ],
+ "methods": [
+  "term-zha",
+  "term-fracas",
+  "term-hazard-log",
+  "term-hazop",
+  "term-fmea"
+ ],
+ "terms": [
+  "term-safety-case",
+  "term-safety-case-report",
+  "term-hazard-log",
+  "term-fracas",
+  "term-isa",
+  "term-duty-holder",
+  "term-maa"
+ ],
+ "after": "The review, titled A Failure of Leadership, Culture and Priorities, called the Nimrod Safety Case a lamentable job from start to finish and criticised a culture of paper safety. The Military Aviation Authority was set up in response and the Duty Holder construct was strengthened. The Defence Safety Authority came later as part of wider reforms.",
+ "q": [
+  "Why does a safety case produced to satisfy a requirement, rather than to find real dangers, give false assurance, and how does the Duty Holder model try to prevent that?",
+  "How did treating recurring fuel leaks as routine maintenance hide the fire hazard, and what would a FRACAS to hazard log link have changed?",
+  "If you reviewed a legacy equipment safety case today, what signs would suggest paper safety rather than real engineering?"
+ ],
+ "sector": "Defence",
+ "d": "2006-09-02",
+ "t2": {
+  "status": "Final. Review published 28 October 2009",
+  "src": [
+   [
+    "The Nimrod Review, Charles Haddon-Cave QC, HC 1025",
+    "2009",
+    "https://www.gov.uk/government/publications/the-nimrod-review",
+    "A"
+   ],
+   [
+    "Hansard written answer on fitting air to air refuelling in 1982",
+    "1984",
+    "https://api.parliament.uk/historic-hansard/written-answers/1984/jan/24/aircraft-air-to-air-receiver-role",
+    "B"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "2 September 2006",
+    "Review covering letter",
+    "A"
+   ],
+   [
+    "Operator",
+    "Royal Air Force",
+    "Review title page",
+    "A"
+   ],
+   [
+    "Aircraft",
+    "RAF Nimrod MR2 XV230",
+    "Review title page",
+    "A"
+   ],
+   [
+    "Deaths",
+    "14, everyone on board",
+    "Review summary",
+    "A"
+   ],
+   [
+    "Fuel source",
+    "Most likely an overflow during air to air refuelling. Second most likely a coupling leak in the starboard No. 7 Tank Dry Bay",
+    "Ch 1 para 5",
+    "A"
+   ],
+   [
+    "Ignition source",
+    "The Cross-Feed/SCP hot air duct in the same dry bay",
+    "Ch 1 para 4",
+    "A"
+   ],
+   [
+    "Safety case",
+    "2001 to 2005. BAE Systems, the Nimrod IPT and QinetiQ",
+    "Ch 1 para 9",
+    "A"
+   ],
+   [
+    "Hazards left",
+    "BAE Systems left 40 percent of hazards Open and 30 percent Unclassified",
+    "Ch 1 para 12",
+    "A"
+   ]
+  ],
+  "tech": "After air to air refuelling, fuel collected in the starboard No. 7 Tank Dry Bay. The review judged an overflow during refuelling the most likely source, with a leaking fuel coupling the next most likely. The same bay held an exposed section of the Cross-Feed/SCP duct, which carries very hot engine bleed air. Fuel meeting the hot duct ignited, the fire could not be controlled, and the aircraft was lost. The hazard was not new. Fuel system components and a hot air duct had sat side by side for decades, and the refuelling modification of 1982 added another way for fuel to escape into that space.",
+  "why": "The safety case was meant to find exactly this kind of hazard, and it did not. The review found it was treated as a paperwork exercise because people believed the Nimrod was already safe after years of service. The Integrated Project Team did not act as an intelligent customer and handed the work to a junior member of staff. From 1998 to 2006, cuts, financial targets and repeated reorganisation drew attention away from airworthiness. Earlier fuel leaks were handled as routine defects rather than as evidence about a fire hazard.",
+  "bow": {
+   "threats": [
+    "Fuel overflow during air to air refuelling",
+    "Leak from a fuel coupling in the No. 7 Tank Dry Bay"
+   ],
+   "prev": [
+    [
+     "Physical separation of fuel and hot air ducting",
+     "missing"
+    ],
+    [
+     "Hazard analysis in the safety case",
+     "failed"
+    ],
+    [
+     "Learning from earlier fuel leaks",
+     "failed"
+    ],
+    [
+     "Independent safety advice",
+     "failed"
+    ]
+   ],
+   "top": "Escaped fuel ignites on the hot Cross-Feed/SCP duct",
+   "rec": [
+    [
+     "Crew emergency drills and diversion",
+     "overwhelmed"
+    ]
+   ],
+   "cons": [
+    "Loss of the aircraft",
+    "All 14 on board killed"
+   ]
+  },
+  "finds": [
+   [
+    "The most likely fuel source was an overflow during air to air refuelling, with a coupling leak the next most likely.",
+    "Ch 1 para 5"
+   ],
+   [
+    "The ignition source was the Cross-Feed/SCP duct in the same dry bay.",
+    "Ch 1 para 4"
+   ],
+   [
+    "The Nimrod Safety Case was a 'lamentable job', full of errors and missing the key dangers.",
+    "Ch 1 para 10"
+   ],
+   [
+    "A belief that the aircraft was safe anyway turned the safety case into a box ticking exercise.",
+    "Ch 1 para 11"
+   ],
+   [
+    "Cuts, financial pressure and reorganisation from 1998 to 2006 distracted from airworthiness.",
+    "Ch 1 paras 19 to 21"
+   ]
+  ],
+  "nrec": "Recommendations in eight key areas, listed in Chapter 1 para 29, with the full set in Chapter 28.",
+  "changed": [
+   [
+    "The review recommended an independent Military Airworthiness Authority. The Military Aviation Authority was set up in 2010.",
+    "term-maa"
+   ],
+   [
+    "Safety cases were to be brought in house, renamed Risk Cases and made more focused, proportionate and relevant.",
+    "term-safety-case"
+   ],
+   [
+    "The Defence Safety Authority, formed in 2015, now brings the MAA and the other defence regulators together.",
+    "term-dsa"
+   ]
+  ],
+  "mx": [
+   [
+    "term-zha",
+    "Zonal analysis could have surfaced fuel components and a hot air duct sharing the No. 7 Tank Dry Bay, both at design and when the refuelling modification was fitted.",
+    "Design and every modification"
+   ],
+   [
+    "term-fracas",
+    "A FRACAS feeding the hazard log could have surfaced the pattern of earlier fuel leaks as safety evidence rather than routine defects.",
+    "In service"
+   ],
+   [
+    "term-hazard-log",
+    "A hazard log with hazards closed only on evidence could have surfaced the fire risk instead of leaving it Open or Unclassified.",
+    "Safety case production"
+   ]
+  ],
+  "defl": "A safety case is a tool for finding hazards, not a certificate of past safety. Nimrod shows why a contracted safety case still needs an intelligent customer who challenges it, why independent advice must be truly independent, and why in-service defect data must reach the hazard log. Today the same ideas sit in Def Stan 00-056, the Duty Holder's ownership of Risk to Life, and the MAA's requirements for Air System Safety Cases.",
+  "spec": [
+   "B",
+   "E"
+  ],
+  "hook": "Interview hook. Describe how you would test whether a legacy safety case reflects real in-service data, using Nimrod's Open and Unclassified hazards as the example.",
+  "contested": [
+   "The 40 and 30 percent figures are often swapped in secondary sources. The review's own wording is 40 percent Open and 30 percent Unclassified (Ch 1 para 12).",
+   "The exact fuel source cannot be proven. The review ranks a refuelling overflow first and a coupling leak second (Ch 1 para 5)."
+  ],
+  "essay": {
+   "q": "'The loss of Nimrod XV230 was a failure of process, not of people.' Discuss, using the Nimrod Review.",
+   "guide": [
+    "Explain the physical cause and why the safety case missed it (Ch 1 paras 4, 5, 10)",
+    "Analyse the organisational causes, including the belief in inherent safety, the intelligent customer failure and financial pressure (paras 11, 14, 19 to 21)",
+    "Weigh the review's naming of individuals against a just culture view",
+    "Assess the reforms, including the MAA and Risk Cases (para 29)",
+    "Conclude with what a defence safety engineer should do differently"
+   ]
+  },
+  "cx": [
+   "theory-just-culture"
+  ]
+ },
+ "lc": "2026-12-13"
+}

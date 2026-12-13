@@ -1,0 +1,61 @@
+{
+ "id": "case-comet",
+ "title": "de Havilland Comet accidents",
+ "short": "Comet",
+ "year": 1954,
+ "d": "1954-01-10",
+ "date": "10 January and 8 April 1954",
+ "domain": "Civil aviation, early jet airliner",
+ "sector": "Aviation",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Court of Inquiry into the Comet accidents (1955)",
+ "summary": "Two de Havilland Comets, the world's first jet airliner, broke up in flight over the Mediterranean within months of each other in 1954. Both crashes killed everyone on board.",
+ "org": "de Havilland and BOAC. Metal fatigue from repeated pressurisation cycles started cracks at corners of openings in the fuselage. Earlier testing had not revealed the problem.",
+ "tl": [
+  [
+   "1952",
+   "The Comet enters service as the first jet airliner.",
+   1
+  ],
+  [
+   "10 January 1954",
+   "A Comet breaks up off Elba.",
+   1
+  ],
+  [
+   "8 April 1954",
+   "A second Comet breaks up off Naples. The fleet is grounded.",
+   1
+  ],
+  [
+   "1954",
+   "The Royal Aircraft Establishment tests a whole fuselage in a water tank and finds fatigue cracks.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normal-accidents",
+   "A new technology produced a failure mode its designers did not anticipate."
+  ],
+  [
+   "theory-safety-ii",
+   "The tank testing became a model of learning by testing the real thing."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-fta"
+ ],
+ "terms": [
+  "term-safety-evidence",
+  "term-safety-integrity",
+  "term-failure-rate"
+ ],
+ "after": "The Comet investigation founded modern fatigue testing and damage tolerant design, and full scale fatigue testing became standard for airliners.",
+ "q": [
+  "Why did testing a full fuselage reveal what component tests had missed?",
+  "How does fatigue differ from a one off overload failure?"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "case-castlemartin",
+ "title": "Challenger 2 incident at Castlemartin",
+ "short": "Castlemartin",
+ "year": 2017,
+ "d": "2017-06-14",
+ "date": "14 June 2017",
+ "domain": "Defence, armoured vehicle live firing",
+ "sector": "Defence",
+ "track": "defence",
+ "dom": "Land",
+ "v": "checked",
+ "source": "DSA Service Inquiry report (2018); coroner's inquest (2018)",
+ "url": "https://www.gov.uk/government/publications/service-inquiry-report-into-the-challenger-2-incident-at-castlemartin-ranges-pembrokeshire-on-14-june-2017",
+ "summary": "During live firing at Castlemartin ranges in Pembrokeshire, an explosion and fire inside a Challenger 2 tank fatally injured two soldiers and seriously injured two others.",
+ "org": "British Army, Royal Tank Regiment. The coroner found the tank was able to fire without a key sealing component in place in the gun's breech. Charges had also been stowed incorrectly in the turret, which led to a secondary explosion.",
+ "tl": [
+  [
+   "Before June 2017",
+   "Crews develop a practice of storing charges wrongly in the turret.",
+   1
+  ],
+  [
+   "14 June 2017",
+   "A gun breech blast and fire occur during a live firing exercise.",
+   1
+  ],
+  [
+   "June 2017",
+   "The DSA convenes a Service Inquiry.",
+   1
+  ],
+  [
+   "July 2018",
+   "The coroner concludes the main cause was the tank being able to fire without the component present, a design flaw that went undetected.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "A design that allowed firing without a safety component, unsafe stowage and gaps in supervision combined."
+  ],
+  [
+   "theory-normalisation",
+   "Incorrect stowage of charges had become routine."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-fta",
+  "term-hazop"
+ ],
+ "terms": [
+  "term-spf",
+  "term-service-inquiry",
+  "term-dlsr",
+  "term-dosr"
+ ],
+ "after": "The incident led to changes in weapon system safety and procedures. It shows why designs should prevent unsafe operation rather than rely on crews to notice a missing part.",
+ "q": [
+  "Why is a design that can operate with a safety component missing a single point failure?",
+  "How did unsafe stowage turn one failure into a worse outcome?",
+  "What could a FMECA of the breech have revealed?"
+ ]
+}

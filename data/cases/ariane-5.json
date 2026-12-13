@@ -1,0 +1,62 @@
+{
+ "id": "case-ariane-5",
+ "title": "Ariane 5 Flight 501",
+ "short": "Ariane 5",
+ "year": 1996,
+ "date": "4 June 1996",
+ "domain": "Space",
+ "track": "space",
+ "v": "to_verify",
+ "source": "Ariane 5 Flight 501 Failure, Report by the Inquiry Board (Lions, 1996)",
+ "summary": "The first Ariane 5 veered off course about 37 seconds after lift-off and was destroyed. There was no crew, but the launcher and its payload were lost.",
+ "org": "European Space Agency and CNES, with industrial contractors. Inertial reference software was reused from Ariane 4 without revalidating its assumptions for Ariane 5's faster trajectory.",
+ "tl": [
+  [
+   "Before 1996",
+   "Inertial reference system software from Ariane 4 is reused, including an alignment function not needed after lift-off.",
+   1
+  ],
+  [
+   "4 June 1996, about 37 s",
+   "A 64 bit floating point value for horizontal velocity overflows when converted to a 16 bit integer, and the software shuts down.",
+   1
+  ],
+  [
+   "Same moment",
+   "The backup inertial unit, running identical software, has already failed the same way.",
+   1
+  ],
+  [
+   "Seconds later",
+   "Diagnostic data is read as flight data, the nozzles swing to full deflection and the launcher self destructs.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normal-accidents",
+   "A tightly coupled system where one software exception cascaded to total loss in seconds."
+  ],
+  [
+   "theory-stamp",
+   "The controller's process model held assumptions from Ariane 4 that no longer matched reality."
+  ]
+ ],
+ "methods": [
+  "term-fta",
+  "term-fmea"
+ ],
+ "terms": [
+  "term-ccf",
+  "term-safety-requirement",
+  "term-safety-integrity"
+ ],
+ "after": "The board recommended reviewing all flight software, including reused code, against the real trajectory, and not shutting down a processor on an exception that could be handled. It remains the classic example of common cause failure in redundant software.",
+ "q": [
+  "Why did having two inertial reference units give no protection?",
+  "What should happen when proven software is reused in a new system?",
+  "How would a requirements based test with real Ariane 5 trajectory data have changed the outcome?"
+ ],
+ "sector": "Space",
+ "d": "1996-06-04"
+}

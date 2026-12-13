@@ -1,0 +1,62 @@
+{
+ "id": "case-tenerife",
+ "title": "Tenerife airport disaster",
+ "short": "Tenerife",
+ "year": 1977,
+ "date": "27 March 1977",
+ "domain": "Civil aviation, runway collision",
+ "sector": "Aviation",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Spanish Ministry of Transport and Netherlands Aviation Safety Board reports",
+ "summary": "Two Boeing 747s collided on the fog covered runway at Los Rodeos airport, Tenerife, when a KLM aircraft began its take-off while a Pan Am aircraft was still on the runway. 583 people died, the deadliest accident in aviation history.",
+ "org": "Both aircraft had been diverted to a small, congested airport after an incident at Gran Canaria. Fog, unclear radio phrases, a blocked simultaneous transmission and a steep authority gradient on the KLM flight deck combined.",
+ "tl": [
+  [
+   "27 March 1977",
+   "Flights divert to Los Rodeos, which becomes congested.",
+   1
+  ],
+  [
+   "Afternoon",
+   "Fog reduces visibility as both 747s backtrack along the runway.",
+   1
+  ],
+  [
+   "Moments before",
+   "Ambiguous radio exchanges about take-off clearance, and one transmission blocks another.",
+   1
+  ],
+  [
+   "Seconds later",
+   "The KLM aircraft begins its take-off roll and collides with the Pan Am aircraft.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Diversion, fog, congestion, phraseology and flight deck dynamics lined up."
+  ],
+  [
+   "theory-hro",
+   "Deference to expertise failed when the flight engineer's doubt was not acted on."
+  ]
+ ],
+ "methods": [
+  "term-stpa",
+  "term-hazid"
+ ],
+ "terms": [
+  "term-mitigation",
+  "term-safety-requirement",
+  "term-incident"
+ ],
+ "after": "Standard radio phraseology was tightened, including restricting the phrase take-off to clearances. The accident was a major driver of crew resource management training, now used across aviation and defence.",
+ "q": [
+  "Why is unambiguous phraseology a safety barrier?",
+  "How does crew resource management address the authority gradient seen here?",
+  "Which of these lessons apply to defence flight decks and control rooms?"
+ ],
+ "d": "1977-03-27"
+}

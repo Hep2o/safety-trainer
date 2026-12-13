@@ -1,0 +1,62 @@
+{
+ "id": "case-clapham",
+ "title": "Clapham Junction rail crash",
+ "short": "Clapham Junction",
+ "year": 1988,
+ "date": "12 December 1988",
+ "domain": "Rail, signalling",
+ "sector": "Rail",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Investigation into the Clapham Junction Railway Accident (Hidden, 1989)",
+ "summary": "A crowded commuter train ran into the back of another near Clapham Junction, and a third train hit the wreckage. 35 people died. A signal had shown a false proceed aspect because of a wiring fault.",
+ "org": "British Rail. During resignalling work an old wire was left connected and uninsulated. The technician had been working long hours over many weeks, and no independent wire count or test was done.",
+ "tl": [
+  [
+   "Weeks before",
+   "Resignalling work proceeds with staff working very long hours.",
+   1
+  ],
+  [
+   "Late November 1988",
+   "An old wire is left connected, creating a wrong side signal failure.",
+   1
+  ],
+  [
+   "12 December 1988",
+   "A signal shows proceed when it should show danger, and trains collide.",
+   1
+  ],
+  [
+   "1989",
+   "The Hidden report criticises working hours, testing and supervision.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Fatigue, absent independent testing and weak supervision lined up behind one wiring error."
+  ],
+  [
+   "theory-just-culture",
+   "The technician's error was the product of the system he worked in."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-fta"
+ ],
+ "terms": [
+  "term-safety-integrity",
+  "term-isa",
+  "term-safety-evidence"
+ ],
+ "after": "Independent testing of signalling work and limits on working hours became standard. Hidden's report is an early landmark on fatigue and on testing as safety evidence.",
+ "q": [
+  "Why does a wrong side failure matter more than a right side one?",
+  "What would independent testing have provided as safety evidence?",
+  "How should fatigue be managed as a safety risk?"
+ ],
+ "d": "1988-12-12"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "case-lewisham",
+ "title": "Lewisham rail crash",
+ "short": "Lewisham",
+ "year": 1957,
+ "d": "1957-12-04",
+ "date": "4 December 1957",
+ "domain": "Rail, signals passed at danger",
+ "sector": "Rail",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Ministry of Transport accident report (1958)",
+ "summary": "In thick fog near St Johns, Lewisham, a steam train passed signals at danger and ran into the back of an electric train. The collision brought down a flyover onto the wreckage, and 90 people died.",
+ "org": "British Railways. Visibility from the steam locomotive's cab was poor in fog, and the route had no automatic warning system to alert the driver.",
+ "tl": [
+  [
+   "4 December 1957, evening",
+   "Fog and delays slow trains on the route.",
+   1
+  ],
+  [
+   "About 18:20",
+   "The steam train passes caution and danger signals.",
+   1
+  ],
+  [
+   "Moments later",
+   "It strikes the electric train, and the flyover above collapses.",
+   1
+  ],
+  [
+   "After",
+   "Fitting of an automatic warning system on British lines speeds up.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-swiss-cheese",
+   "Fog, cab design and the lack of a warning system combined."
+  ],
+  [
+   "theory-just-culture",
+   "The driver's error came from conditions the system had left unprotected."
+  ]
+ ],
+ "methods": [
+  "term-fta",
+  "term-eta"
+ ],
+ "terms": [
+  "term-mitigation",
+  "term-spf",
+  "term-safety-requirement"
+ ],
+ "after": "Lewisham helped drive the spread of the Automatic Warning System on British railways, one of a long line of rail safety barriers against signals passed at danger.",
+ "q": [
+  "Why is relying on a driver seeing signals in fog a single point of failure?",
+  "How does an automatic warning system act as a barrier?"
+ ]
+}

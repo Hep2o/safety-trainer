@@ -1,0 +1,68 @@
+{
+ "id": "case-grenfell",
+ "title": "Grenfell Tower fire",
+ "short": "Grenfell",
+ "year": 2017,
+ "date": "14 June 2017",
+ "domain": "Buildings, residential tower",
+ "sector": "Buildings",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Independent Review of Building Regulations and Fire Safety (Hackitt, 2018); Grenfell Tower Inquiry (2019 and 2024)",
+ "summary": "A fire that started in a flat in Grenfell Tower in west London spread rapidly up the outside of the building through its cladding. 72 people died.",
+ "org": "The building had been refurbished with aluminium composite cladding and insulation that helped the fire spread. Residents were advised to stay put. The inquiry found failures across government, industry and the building's management.",
+ "tl": [
+  [
+   "Years before",
+   "Warnings about combustible cladding are not acted on in regulation.",
+   1
+  ],
+  [
+   "2016",
+   "Refurbishment adds new cladding and insulation.",
+   1
+  ],
+  [
+   "14 June 2017",
+   "A fire in a flat spreads up the exterior and across the building.",
+   1
+  ],
+  [
+   "2018",
+   "The Hackitt review finds the building safety system not fit for purpose.",
+   1
+  ],
+  [
+   "2022",
+   "The Building Safety Act introduces a new regime, including safety case reports for higher risk buildings.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-drift",
+   "Years of small decisions on products, testing and regulation added up to a catastrophe."
+  ],
+  [
+   "theory-rasmussen",
+   "Cost and commercial pressure shaped product choices and testing."
+  ]
+ ],
+ "methods": [
+  "term-hazid",
+  "term-bow-tie"
+ ],
+ "terms": [
+  "term-safety-case-report",
+  "term-safety-case",
+  "term-duty-holder",
+  "term-tolerability"
+ ],
+ "after": "The Building Safety Act 2022 created a new regulator and accountable persons for high rise residential buildings, who must hold safety case reports. The idea of the safety case reached housing.",
+ "q": [
+  "Why is the Building Safety Act's use of safety case reports significant?",
+  "How does the accountable person compare with the defence Duty Holder?",
+  "What does Grenfell teach about trusting product test results?"
+ ],
+ "d": "2017-06-14"
+}

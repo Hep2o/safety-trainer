@@ -1,0 +1,67 @@
+{
+ "id": "case-texas-city",
+ "title": "Texas City refinery explosion",
+ "short": "Texas City",
+ "year": 2005,
+ "date": "23 March 2005",
+ "domain": "Oil refining",
+ "sector": "Process and chemical",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "US Chemical Safety Board investigation report (2007); Baker Panel report (2007)",
+ "summary": "During start-up of a unit at BP's Texas City refinery a distillation tower was overfilled, and hydrocarbons spilled from a vent stack and ignited. 15 people were killed and around 180 injured, many of them in temporary trailers nearby.",
+ "org": "BP. Level instruments and alarms did not work as needed, the vent stack design was outdated, and trailers were sited close to process units. The site had strong personal injury statistics but weak process safety management.",
+ "tl": [
+  [
+   "Before 2005",
+   "Cost pressure and maintenance backlogs at the refinery.",
+   1
+  ],
+  [
+   "23 March 2005, morning",
+   "Start-up of the isomerisation unit begins, and the tower is overfilled.",
+   1
+  ],
+  [
+   "About 13:20",
+   "Hydrocarbons spill from the blowdown stack and ignite.",
+   1
+  ],
+  [
+   "2007",
+   "The Chemical Safety Board and the Baker Panel report on process safety culture.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-rasmussen",
+   "Cost and production pressure moved operations towards the safety boundary."
+  ],
+  [
+   "theory-drift",
+   "Good lost time injury figures hid the erosion of process safety."
+  ],
+  [
+   "theory-normalisation",
+   "Running towers above their alarm levels during start-up had become normal."
+  ]
+ ],
+ "methods": [
+  "term-hazop",
+  "term-bow-tie"
+ ],
+ "terms": [
+  "term-sms",
+  "term-sil",
+  "term-mitigation",
+  "term-fracas"
+ ],
+ "after": "Texas City made the difference between personal safety and process safety famous, and led to process safety indicators that do not rely on injury rates.",
+ "q": [
+  "Why can good injury statistics hide a major hazard?",
+  "What process safety indicators would have warned of this?",
+  "Why were the trailers' locations a safety decision, not just an office decision?"
+ ],
+ "d": "2005-03-23"
+}

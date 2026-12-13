@@ -1,0 +1,61 @@
+{
+ "id": "case-r101",
+ "title": "R101 airship disaster",
+ "short": "R101",
+ "year": 1930,
+ "d": "1930-10-05",
+ "date": "5 October 1930",
+ "domain": "Government airship programme",
+ "sector": "Aviation",
+ "track": "defence",
+ "v": "to_verify",
+ "source": "Report of the R101 Inquiry (Simon, 1931)",
+ "summary": "The British government airship R101 crashed and burned near Beauvais in France on its first overseas flight, bound for India. 48 of the 54 people on board died, including the Secretary of State for Air.",
+ "org": "The Air Ministry's Imperial Airship Scheme. The airship had been modified late, including adding a new gas bag section, and the flight went ahead in poor weather with limited trials and strong political pressure to depart.",
+ "tl": [
+  [
+   "1929 to 1930",
+   "Trials reveal problems with lift and gas bag chafing. The airship is lengthened.",
+   1
+  ],
+  [
+   "Early October 1930",
+   "The India flight is scheduled with limited further testing.",
+   1
+  ],
+  [
+   "5 October 1930",
+   "R101 loses height in bad weather and crashes, and its hydrogen burns.",
+   1
+  ],
+  [
+   "1931",
+   "The inquiry reports. Britain abandons its rigid airship programme.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-rasmussen",
+   "Political deadlines pushed the airship into service before testing was complete."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Late modification, limited trials and bad weather lined up."
+  ]
+ ],
+ "methods": [
+  "term-fmea",
+  "term-hazid"
+ ],
+ "terms": [
+  "term-safety-evidence",
+  "term-safety-case",
+  "term-duty-holder"
+ ],
+ "after": "The loss ended Britain's airship programme and is often cited as an early warning about schedule pressure overriding test evidence on government aircraft programmes.",
+ "q": [
+  "Why is flight testing after a major modification safety evidence, not a formality?",
+  "How did senior passengers on board add to the pressure to fly?"
+ ]
+}

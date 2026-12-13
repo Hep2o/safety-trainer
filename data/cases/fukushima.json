@@ -1,0 +1,68 @@
+{
+ "id": "case-fukushima",
+ "title": "Fukushima Daiichi",
+ "short": "Fukushima",
+ "year": 2011,
+ "date": "11 March 2011",
+ "domain": "Nuclear power",
+ "sector": "Nuclear",
+ "track": "civil",
+ "v": "to_verify",
+ "source": "Fukushima Nuclear Accident Independent Investigation Commission (2012); IAEA report (2015)",
+ "summary": "A tsunami following the Great East Japan Earthquake overtopped the seawall at Fukushima Daiichi, flooding backup power and causing meltdowns in three reactors and hydrogen explosions. Large areas were evacuated.",
+ "org": "Tokyo Electric Power Company and Japanese regulators. The plant's defences were designed for a smaller tsunami, and backup generators and switchgear were vulnerable to flooding. Warnings about larger tsunamis had been raised before.",
+ "tl": [
+  [
+   "Before 2011",
+   "Studies suggest larger tsunamis are possible. Defences are not upgraded.",
+   1
+  ],
+  [
+   "11 March 2011",
+   "The earthquake cuts off-site power and the reactors shut down.",
+   1
+  ],
+  [
+   "About 50 minutes later",
+   "The tsunami floods the site, knocking out backup power.",
+   1
+  ],
+  [
+   "Following days",
+   "Cooling is lost, cores melt and hydrogen explosions damage buildings.",
+   1
+  ],
+  [
+   "2012",
+   "The independent commission calls it a disaster made by people, not just nature.",
+   1
+  ]
+ ],
+ "lenses": [
+  [
+   "theory-normal-accidents",
+   "Tight coupling turned loss of power into multiple meltdowns."
+  ],
+  [
+   "theory-drift",
+   "Warnings about the tsunami design basis were not acted on over years."
+  ]
+ ],
+ "methods": [
+  "term-eta",
+  "term-zha",
+  "term-fta"
+ ],
+ "terms": [
+  "term-ccf",
+  "term-safety-requirement",
+  "term-tolerability"
+ ],
+ "after": "Nuclear regulators worldwide reassessed extreme external events and protection against total loss of power, and Japan reformed its nuclear regulator.",
+ "q": [
+  "Why did flooding create a common cause failure of the backup systems?",
+  "How should a design basis event be chosen and reviewed?",
+  "What does the commission's verdict imply about natural disasters and safety?"
+ ],
+ "d": "2011-03-11"
+}
