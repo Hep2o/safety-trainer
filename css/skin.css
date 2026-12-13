@@ -164,6 +164,9 @@ textarea[data-trnote]{font:inherit;padding:8px;border:2px solid var(--ink);backg
 /* v6.3.0: Centered Retro Start/Navigation Modal, Single-Row Mobile Tabs, Risk Matrix Mobile Fix, Telemetry Ticker, What's New Launchpad, Clean/Disco Neon Mode */
 @media(max-width:1360px){nav{order:3;flex-basis:100%}.top .in{align-items:center}.brand,.htools{padding-bottom:0}}
 .menu-btn{background:var(--accent-pop);color:#141619}
+.subtabs{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch;margin:0 0 14px;padding:0 0 10px;border-bottom:2px solid var(--ink)}
+.subtabs button{border:2px solid var(--ink);border-radius:2px;min-height:38px;padding:6px 10px;font-size:13px;font-weight:700;background:var(--bg-subtle);color:var(--mut);box-shadow:2px 2px 0 var(--ink)!important}
+.subtabs button.on{min-height:38px;background:var(--accent-pop);color:#141619;box-shadow:2px 2px 0 var(--ink)!important}
 .smodal{position:fixed;inset:0;display:grid;place-items:center;padding:12px;background:rgba(0,0,0,0.72);z-index:1000}
 .smodal[hidden]{display:none!important}
 .smodal-dlg{width:min(540px,calc(100vw - 24px));max-height:88vh;overflow-y:auto;background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:2px;box-shadow:6px 6px 0 var(--ink);padding:14px;box-sizing:border-box}
@@ -276,6 +279,9 @@ textarea[data-trnote]{font:inherit;padding:8px;border:2px solid var(--ink);backg
 :root.disco-mode .menu-btn{background:#B8FF00;color:#0B0718;border-color:#00F5FF}
 :root.disco-mode button.go,:root.disco-mode .btn.go,:root.disco-mode .chip.go{background:#00F5FF;color:#0B0718;border-color:#B8FF00;box-shadow:3px 3px 0 #FF2EF5,0 0 10px rgba(0,245,255,.5)}
 :root.disco-mode .ftabs button.on,:root.disco-mode .seg button.on,:root.disco-mode .dbar button.on,:root.disco-mode button.chip.on{background:#B8FF00;color:#0B0718;border-color:#00F5FF;box-shadow:inset 0 3px 0 #FF2EF5,0 0 10px rgba(184,255,0,.45)!important}
+:root.disco-mode .subtabs{border-bottom-color:#00F5FF}
+:root.disco-mode .subtabs button{background:#1A1038;color:#C8C4F0;border-color:#00F5FF;box-shadow:2px 2px 0 #FF2EF5!important}
+:root.disco-mode .subtabs button.on{background:#B8FF00;color:#0B0718;border-color:#00F5FF;box-shadow:2px 2px 0 #FF2EF5,0 0 10px rgba(184,255,0,.45)!important}
 :root.disco-mode .mode-toggle.on{background:#FF2EF5;color:#0B0718;border-color:#B8FF00;box-shadow:3px 3px 0 #00F5FF,0 0 12px rgba(255,46,245,.75)}
 :root.disco-mode nav>a{background:#1A1038;color:#C8C4F0;border-color:#00F5FF}
 :root.disco-mode nav>a.on{background:#0B0718;color:#B8FF00;box-shadow:inset 0 3px 0 #FF2EF5,0 0 10px rgba(0,245,255,.35)}

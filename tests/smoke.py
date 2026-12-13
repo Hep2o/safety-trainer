@@ -322,17 +322,24 @@ def test_smoke():
             assert pg.evaluate("localStorage.getItem('st_flagged_cases')") is None
             print("RevisionStore & Reset Progress ok")
 
-            # Dedicated Compare Cases page wired under Tools; verify #cases and #tracks stay clean (no inline .cmp-bar)
+            # Dedicated Compare Cases page wired under Labs sub-tabs; verify #cases and #tracks stay clean (no inline .cmp-bar)
             pg.evaluate("location.hash='cases'");pg.wait_for_timeout(150)
             assert pg.query_selector(".cmp-bar") is None, "Compare bar should no longer clutter top of #cases"
             pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(150)
             assert pg.query_selector(".cmp-bar") is None, "Compare bar should no longer clutter top of #tracks"
+            assert pg.evaluate("document.querySelector('.subtabs').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2"), "Study sub-tabs should sit above Study h1"
             pg.evaluate("location.hash='timeline'");pg.wait_for_timeout(150)
             assert pg.query_selector("#nav a[href='#timeline'].on") is not None, "Timeline tab should be highlighted on #timeline"
             pg.evaluate("location.hash='tools'");pg.wait_for_timeout(150)
-            pg.click("#sec-cmp [data-cmp-preset='case-piper-alpha,case-buncefield']");pg.wait_for_timeout(150)
+            assert pg.evaluate("document.querySelector('.subtabs').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2"), "Labs sub-tabs should sit above Labs h1"
+            for tlt in ("lab","methods","refs","life","risk"):
+                pg.click(f"[data-tltab='{tlt}']");pg.wait_for_timeout(80)
+                assert pg.query_selector(f"[data-tltab='{tlt}'].on") is not None
+            pg.click("[data-tltab='compare']");pg.wait_for_timeout(150)
             assert pg.evaluate("location.hash")=="#compare"
-            assert pg.query_selector("#nav a[href='#tools'].on") is not None
+            assert pg.query_selector("#nav a[href='#tools'].on") is not None and pg.query_selector("[data-tltab='compare'].on") is not None
+            assert pg.evaluate("document.querySelector('.subtabs').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2"), "Labs sub-tabs should sit above Compare h1"
+            pg.click("[data-cmp-preset='case-piper-alpha,case-buncefield']");pg.wait_for_timeout(150)
             _check_compare_no_overlap(pg, "compare-2-desktop")
             pg.click("[data-cmp-preset='case-challenger,case-columbia,case-titan']");pg.wait_for_timeout(150)
             _check_compare_no_overlap(pg, "compare-3-desktop")
@@ -406,7 +413,7 @@ def test_smoke():
                 });
                 return {tabs,navSw:nav.scrollWidth,navCw:nav.clientWidth,sw:document.documentElement.scrollWidth};
             }""")
-            assert [t["t"] for t in nav_info["tabs"]]==["Quiz","Cases","Theories","Timeline","Tracks","Labs","Glossary"], f"Unexpected mobile tabs: {nav_info}"
+            assert [t["t"] for t in nav_info["tabs"]]==["Quiz","Cases","Theories","Timeline","Study","Labs","Glossary"], f"Unexpected mobile tabs: {nav_info}"
             bots=[t["bot"] for t in nav_info["tabs"]]
             tops=[t["top"] for t in nav_info["tabs"]]
             assert max(bots)-min(bots)<=2 and max(tops)-min(tops)<=10, f"Mobile top tabs wrapped onto multiple rows: {nav_info}"
@@ -414,22 +421,25 @@ def test_smoke():
             for t in nav_info["tabs"]:
                 assert t["l"]>=-0.5 and t["r"]<=390.5, f"Mobile tab clipped: {t}"
             print("Mobile single-row 7-tab bar ok:", [t["t"] for t in nav_info["tabs"]])
-            # Verify Study Tracks menu clicks & tab switches visibly update heading and highlight active tab in Disco Mode
+            # Verify Study Tracks menu clicks & tab switches visibly update heading, sub-tabs sit above h1, and highlight active tab in Disco Mode
             m0.click("#menu-btn");m0.wait_for_timeout(100)
             m0.click("#start-modal [data-go-track='ram']");m0.wait_for_timeout(150)
             assert m0.evaluate("location.hash")=="#tracks" and m0.inner_text(".tr-subhead").strip()=="Barriers"
+            assert m0.evaluate("document.querySelector('.subtabs').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2")
             assert m0.evaluate("getComputedStyle(document.querySelector('.ftabs button.on')).backgroundColor")=="rgb(184, 255, 0)", "Active Study Track tab not highlighted in Disco Mode"
             m0.click("[data-trtab='sectors']");m0.wait_for_timeout(120)
             assert m0.inner_text(".tr-subhead").strip()=="Sectors"
             m0.screenshot(path=f"{out}/tracks-disco-mobile.png",full_page=False)
-            print("Mobile Study Tracks switching & Disco highlight ok")
-            # Switch to Clean Mode, capture home-clean-mobile, then verify Risk Matrix headers on #tools at 390px
+            print("Mobile Study sub-tabs above title & Disco highlight ok")
+            # Switch to Clean Mode, capture home-clean-mobile, then verify Labs sub-tabs & Risk Matrix headers on #tools at 390px
             m0.evaluate("location.hash='home'");m0.wait_for_timeout(120)
             m0.click("#ui-mode-btn");m0.wait_for_timeout(120)
             assert not m0.evaluate("document.documentElement.classList.contains('disco-mode')")
             _check_home_no_overlap(m0, "home-clean-mobile")
             m0.screenshot(path=f"{out}/home-clean-mobile.png",full_page=False)
             m0.click("#nav a[href='#tools']");m0.wait_for_selector(".mx .h-col",timeout=10000);m0.wait_for_timeout(150)
+            assert m0.evaluate("document.querySelector('.subtabs').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2")
+            m0.screenshot(path=f"{out}/labs-clean-mobile.png",full_page=False)
             mx_info=m0.evaluate("""()=>{
                 const cols=[...document.querySelectorAll('.mx .h-col')].map(el=>{
                     const r=el.getBoundingClientRect(),cs=getComputedStyle(el);
@@ -447,11 +457,12 @@ def test_smoke():
             assert mx_info["sw"]<=391, f"Risk Matrix caused page overflow on 390px: {mx_info['sw']}"
             m0.locator("#sec-rm").scroll_into_view_if_needed();m0.wait_for_timeout(100)
             m0.screenshot(path=f"{out}/tools-risk-matrix-mobile.png",full_page=False)
-            print("Mobile Risk Matrix non-breaking headers ok")
-            # Launch Compare Cases from Tools (#sec-cmp) and verify dedicated #compare page on 390px mobile
-            m0.locator("#sec-cmp").scroll_into_view_if_needed();m0.wait_for_timeout(80)
-            m0.click("#sec-cmp [data-cmp-preset='case-challenger,case-columbia,case-titan']");m0.wait_for_timeout(150)
-            assert m0.evaluate("location.hash")=="#compare"
+            print("Mobile Labs sub-tabs & Risk Matrix non-breaking headers ok")
+            # Switch to Compare cases via Labs sub-tab and verify dedicated #compare page on 390px mobile
+            m0.evaluate("window.scrollTo(0,0)");m0.wait_for_timeout(60)
+            m0.click("[data-tltab='compare']");m0.wait_for_timeout(150)
+            assert m0.evaluate("location.hash")=="#compare" and m0.query_selector("[data-tltab='compare'].on") is not None
+            m0.click("[data-cmp-preset='case-challenger,case-columbia,case-titan']");m0.wait_for_timeout(150)
             _check_compare_no_overlap(m0, "compare-3-mobile")
             m0.screenshot(path=f"{out}/compare-mobile.png")
             m0.click("[data-cmp-clear]");m0.wait_for_timeout(100)
