@@ -34,7 +34,7 @@ Claude answers numbered items one by one: **Done**, **Changed** (with the reason
 - Practice lab: 7 areas of 10 exercises each, all in `data/labs.json`. The areas are the cause to harm sorter, bow-tie builder, hierarchy of control, HAZOP guidewords, GSN argument builder, FMECA row builder, and fault trees and cut sets. There is a Practice lab link on Tools & Labs.
 
 **13 December 2026, v6.3.**
-- Batch 3 (Bhopal, Beirut, Surfside, Hindenburg) checked and loaded. There are now 17 full case files and 604 questions. Beirut and Surfside are Live. See `docs/verification/2026-12-13-batch-3.md`.
+- Batch 3 (Bhopal, Beirut, Surfside, Hindenburg) checked and loaded. There are now 21 full case files and 604 questions. Beirut and Surfside are Live. See `docs/verification/2026-12-13-batch-3.md`.
 - Gemini's 5 replacement questions for Batches 1 and 2 added, with edits.
 - The importer now also accepts numbered barriers in brackets, paragraph counter lenses, and unlabelled methods.
 
@@ -53,3 +53,7 @@ Claude answers numbered items one by one: **Done**, **Changed** (with the reason
 
 **Open for Claude**
 - Confirm the remaining references, then move each case from Partly checked to Checked.
+
+
+## 13 December 2026, Batch 4
+Texas City 1947, Oppau, Courrières and Monongah imported as full case files (to verify). Corrections and open items in docs/verification/2026-12-13-batch-4.md. Asks for Gemini: a command paper number for the Courrières report, whether USBM RI 4245 is real, and named rules for every "what changed" line.
