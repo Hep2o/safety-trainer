@@ -82,8 +82,8 @@ const SORD=["Defence","Space","Aviation","Maritime","Rail","Nuclear","Process an
 let tsec="All",TK={acc:1,law:1,rep:1,the:1},ukOnly=0;const MK={law:"law",report:"rep",theory:"the",standard:"the",defence:"the"};const MLAB=m=>m.k=="law"?m.j+" law":{report:"Report",theory:"Theory",standard:"Standard",defence:"Defence"}[m.k];
 const first=s=>(s.match(/^.*?\.(?=\s|$)/)||[s])[0];
 const similar=c=>D.cases.filter(x=>x.id!=c.id).map(x=>({x,s:x.lenses.filter(l=>c.lenses.some(m=>m[0]==l[0])).length*2+x.terms.filter(t=>c.terms.includes(t)).length+(x.sector==c.sector?1:0)})).filter(o=>o.s>1).sort((a,b)=>b.s-a.s).slice(0,4).map(o=>o.x.id);
-const V=[["drill","Quiz<span class=\"nx\">&nbsp;&amp; Exam</span>"],["cases","Cases"],["tracks","<span class=\"nx\">Study&nbsp;</span>Tracks"],["theory","Theories"],["tools","<span class=\"nx\">Tools&nbsp;&amp;&nbsp;</span>Labs"],["glossary","Glossary"]];
-const NAVOF={timeline:"cases",confusion:"glossary"};
+const V=[["drill","Quiz<span class=\"nx\">&nbsp;&amp; Exam</span>"],["cases","Cases"],["theory","Theories"],["timeline","Timeline"],["tracks","<span class=\"nx\">Study&nbsp;</span>Tracks"],["tools","<span class=\"nx\">Tools&nbsp;&amp;&nbsp;</span>Labs"],["glossary","Glossary"]];
+const NAVOF={compare:"tools",confusion:"glossary"};
 const APP_VER="v6.3.0",APP_DATE="13 Dec 2026";
 function getUiMode(){try{return localStorage.getItem("st_ui_mode")==="disco"?"disco":"clean"}catch(e){return"clean"}}
 function isStartModalHidden(){try{return localStorage.getItem("st_hide_start_modal")==="1"}catch(e){return false}}

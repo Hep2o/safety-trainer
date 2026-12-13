@@ -203,7 +203,8 @@ def test_smoke():
             assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
             pg.click("#whats-new [data-go-compare]");pg.wait_for_timeout(150)
-            assert pg.evaluate("location.hash")=="#cases" and pg.query_selector("#compare-matrix table.cmp-table") is not None
+            assert pg.evaluate("location.hash")=="#compare" and pg.query_selector("#compare-matrix table.cmp-table") is not None
+            assert pg.query_selector("#nav a[href='#tools'].on") is not None, "#compare should highlight Tools tab"
             pg.click("[data-cmp-clear]");pg.wait_for_timeout(80)
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
             pg.click("#whats-new [data-weak]");pg.wait_for_timeout(120)
@@ -212,7 +213,7 @@ def test_smoke():
             print("v6.3.0 Centered Start Modal, Clean/Disco Mode, telemetry ticker & What's New launchpad ok")
 
             ids=pg.evaluate("__t('Object.keys(ALL)')")
-            views=["home","glossary","cases","theory","tools","drill","timeline","progress","cpd","saved","confusion"]
+            views=["home","glossary","cases","theory","timeline","tracks","tools","compare","drill","progress","cpd","saved","confusion"]
             for v in views:
                 pg.evaluate(f"location.hash='{v}'");pg.wait_for_timeout(120)
             for i,id_ in enumerate(ids):
@@ -321,15 +322,21 @@ def test_smoke():
             assert pg.evaluate("localStorage.getItem('st_flagged_cases')") is None
             print("RevisionStore & Reset Progress ok")
 
-            # Phase 2: Compare Cases (renderComparisonMatrix) on Cases & Study Tracks (desktop + mobile zero-overlap)
+            # Dedicated Compare Cases page wired under Tools; verify #cases and #tracks stay clean (no inline .cmp-bar)
             pg.evaluate("location.hash='cases'");pg.wait_for_timeout(150)
-            pg.click("[data-cmp-preset='case-piper-alpha,case-buncefield']");pg.wait_for_timeout(150)
-            _check_compare_no_overlap(pg, "cases-2-desktop")
+            assert pg.query_selector(".cmp-bar") is None, "Compare bar should no longer clutter top of #cases"
+            pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(150)
+            assert pg.query_selector(".cmp-bar") is None, "Compare bar should no longer clutter top of #tracks"
+            pg.evaluate("location.hash='timeline'");pg.wait_for_timeout(150)
+            assert pg.query_selector("#nav a[href='#timeline'].on") is not None, "Timeline tab should be highlighted on #timeline"
+            pg.evaluate("location.hash='tools'");pg.wait_for_timeout(150)
+            pg.click("#sec-cmp [data-cmp-preset='case-piper-alpha,case-buncefield']");pg.wait_for_timeout(150)
+            assert pg.evaluate("location.hash")=="#compare"
+            assert pg.query_selector("#nav a[href='#tools'].on") is not None
+            _check_compare_no_overlap(pg, "compare-2-desktop")
             pg.click("[data-cmp-preset='case-challenger,case-columbia,case-titan']");pg.wait_for_timeout(150)
-            _check_compare_no_overlap(pg, "cases-3-desktop")
+            _check_compare_no_overlap(pg, "compare-3-desktop")
             pg.screenshot(path=out+"/compare-cases-desktop.png")
-            pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(200)
-            _check_compare_no_overlap(pg, "tracks-3-desktop")
             pg.click("[data-cmp-clear]");pg.wait_for_timeout(100)
 
             nav=pg.eval_on_selector_all("#nav a","e=>e.map(x=>x.textContent)");print("tabs:",nav)
@@ -399,15 +406,25 @@ def test_smoke():
                 });
                 return {tabs,navSw:nav.scrollWidth,navCw:nav.clientWidth,sw:document.documentElement.scrollWidth};
             }""")
-            assert [t["t"] for t in nav_info["tabs"]]==["Quiz","Cases","Tracks","Theories","Labs","Glossary"], f"Unexpected mobile tabs: {nav_info}"
+            assert [t["t"] for t in nav_info["tabs"]]==["Quiz","Cases","Theories","Timeline","Tracks","Labs","Glossary"], f"Unexpected mobile tabs: {nav_info}"
             bots=[t["bot"] for t in nav_info["tabs"]]
             tops=[t["top"] for t in nav_info["tabs"]]
             assert max(bots)-min(bots)<=2 and max(tops)-min(tops)<=10, f"Mobile top tabs wrapped onto multiple rows: {nav_info}"
             assert nav_info["navSw"]<=nav_info["navCw"]+1 and nav_info["sw"]<=391, f"Mobile top tabs overflowed: {nav_info}"
             for t in nav_info["tabs"]:
                 assert t["l"]>=-0.5 and t["r"]<=390.5, f"Mobile tab clipped: {t}"
-            print("Mobile single-row 6-tab bar ok:", [t["t"] for t in nav_info["tabs"]])
+            print("Mobile single-row 7-tab bar ok:", [t["t"] for t in nav_info["tabs"]])
+            # Verify Study Tracks menu clicks & tab switches visibly update heading and highlight active tab in Disco Mode
+            m0.click("#menu-btn");m0.wait_for_timeout(100)
+            m0.click("#start-modal [data-go-track='ram']");m0.wait_for_timeout(150)
+            assert m0.evaluate("location.hash")=="#tracks" and m0.inner_text(".tr-subhead").strip()=="Barriers"
+            assert m0.evaluate("getComputedStyle(document.querySelector('.ftabs button.on')).backgroundColor")=="rgb(184, 255, 0)", "Active Study Track tab not highlighted in Disco Mode"
+            m0.click("[data-trtab='sectors']");m0.wait_for_timeout(120)
+            assert m0.inner_text(".tr-subhead").strip()=="Sectors"
+            m0.screenshot(path=f"{out}/tracks-disco-mobile.png",full_page=False)
+            print("Mobile Study Tracks switching & Disco highlight ok")
             # Switch to Clean Mode, capture home-clean-mobile, then verify Risk Matrix headers on #tools at 390px
+            m0.evaluate("location.hash='home'");m0.wait_for_timeout(120)
             m0.click("#ui-mode-btn");m0.wait_for_timeout(120)
             assert not m0.evaluate("document.documentElement.classList.contains('disco-mode')")
             _check_home_no_overlap(m0, "home-clean-mobile")
@@ -431,17 +448,20 @@ def test_smoke():
             m0.locator("#sec-rm").scroll_into_view_if_needed();m0.wait_for_timeout(100)
             m0.screenshot(path=f"{out}/tools-risk-matrix-mobile.png",full_page=False)
             print("Mobile Risk Matrix non-breaking headers ok")
-            # Reopen modal via [ MENU ] from #tools and launch Area 14
+            # Launch Compare Cases from Tools (#sec-cmp) and verify dedicated #compare page on 390px mobile
+            m0.locator("#sec-cmp").scroll_into_view_if_needed();m0.wait_for_timeout(80)
+            m0.click("#sec-cmp [data-cmp-preset='case-challenger,case-columbia,case-titan']");m0.wait_for_timeout(150)
+            assert m0.evaluate("location.hash")=="#compare"
+            _check_compare_no_overlap(m0, "compare-3-mobile")
+            m0.screenshot(path=f"{out}/compare-mobile.png")
+            m0.click("[data-cmp-clear]");m0.wait_for_timeout(100)
+            # Reopen modal via [ MENU ] and launch Area 14
             m0.click("#menu-btn");m0.wait_for_timeout(100)
             assert not m0.evaluate("document.getElementById('start-modal').hidden")
             m0.click("#start-modal [data-labgo='area-14-bowtie-sandbox']");m0.wait_for_timeout(150)
             assert m0.evaluate("document.getElementById('start-modal').hidden")
             assert m0.evaluate("location.hash")=="#drill" and m0.evaluate("__t('mode')")=="lab" and m0.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
             m0.evaluate("location.hash='tracks'");m0.wait_for_selector("[data-trtab]")
-            m0.click("[data-cmp-preset='case-challenger,case-columbia,case-titan']");m0.wait_for_timeout(150)
-            _check_compare_no_overlap(m0, "tracks-3-mobile")
-            m0.screenshot(path=f"{out}/compare-mobile.png")
-            m0.click("[data-cmp-clear]");m0.wait_for_timeout(100)
             m0.click("[data-trtab='mgmt']");m0.wait_for_timeout(200)
             print("tracks phone scrollWidth",m0.evaluate("document.documentElement.scrollWidth"));m0.screenshot(path=f"{out}/tracks-phone.png")
             assert m0.evaluate("document.documentElement.scrollWidth")<=391
@@ -451,9 +471,9 @@ def test_smoke():
                 m.goto(BASE+"#case-nimrod-xv230");m.wait_for_selector(".chead",timeout=15000);m.wait_for_timeout(300)
                 m.screenshot(path=f"{out}/case-phone-{scheme}.png")
                 m.evaluate("location.hash='home'");m.wait_for_timeout(300);m.screenshot(path=f"{out}/home-phone-{scheme}.png")
-                m.evaluate("location.hash='cases'");m.wait_for_timeout(250)
+                m.evaluate("location.hash='compare'");m.wait_for_timeout(200)
                 m.click("[data-cmp-preset='case-piper-alpha,case-buncefield']");m.wait_for_timeout(150)
-                _check_compare_no_overlap(m, f"cases-2-mobile-{scheme}")
+                _check_compare_no_overlap(m, f"compare-2-mobile-{scheme}")
                 m.evaluate("location.hash='glossary'");m.wait_for_timeout(300);m.screenshot(path=f"{out}/glossary-phone-{scheme}.png")
                 m.evaluate("__t(`startQuiz(()=>true,'Mixed round')`)");m.wait_for_timeout(300);m.click(".opts [data-m]");m.wait_for_timeout(100);m.screenshot(path=f"{out}/quiz-phone-{scheme}.png")
                 sw=m.evaluate("document.documentElement.scrollWidth");print(scheme,"phone scrollWidth",sw)
