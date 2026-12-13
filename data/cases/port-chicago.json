@@ -41,17 +41,23 @@
  ],
  "lenses": [
   [
-   "theory-rasmussen",
-   "Wartime speed targets pushed handling towards the boundary."
+   "theory-just-culture",
+   "Punishing surviving sailors who refused to return to unchanged, lethal working conditions is a stark example of a blame-and-punishment culture suppressing safety voice."
   ],
   [
-   "theory-just-culture",
-   "Those who raised safety concerns were punished rather than heard."
+   "theory-rasmussen",
+   "Wartime logistics pressure and informal speed competitions pushed munitions loading past safe handling margins. Seen from the top: Viewing Port Chicago purely as an isolated injustice misses how higher-level wartime supply quotas and institutional structures created intense efficiency gradients that travelled all the way down from national logistics commands to the pier."
+  ],
+  [
+   "theory-swiss-cheese",
+   "Absence of training, defective winches, live fuzed ordnance, speed pressure, and racial segregation aligned without a single effective barrier."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-bow-tie"
+  "term-bow-tie",
+  "term-task-analysis",
+  "term-sms"
  ],
  "terms": [
   "term-rtl",
@@ -62,5 +68,233 @@
  "q": [
   "Why is speed of loading a safety variable for explosives?",
   "What does the treatment of those who refused to work say about safety culture?"
- ]
+ ],
+ "t2": {
+  "status": "Final. 2024 exoneration of 256 sailors",
+  "tnote": "The 1944 Court of Inquiry record is not freely available online, so its findings are cited through the Naval History and Heritage Command. References are still to confirm.",
+  "src": [
+   [
+    "US Navy Court of Inquiry into the Port Chicago Explosion, Twelfth Naval District (chaired by Captain Albert G. Cook, Jr.), 1944 (historical US Navy record)",
+    "1944",
+    "",
+    "A"
+   ],
+   [
+    "The Secretary of the Navy Exonerates 256 Defendants from 1944 Port Chicago General and Summary Courts-martial, US Navy Office of Information Press Release, 17 July 2024",
+    "1944",
+    "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/3841792/the-secretary-of-the-navy-exonerates-256-defendants-from-1944-port-chicago-gene/",
+    "B"
+   ],
+   [
+    "Port Chicago Disaster: Leadership Lessons Learned, Regina T. Akers, PhD, Naval History and Heritage Command (NHHC), 2019 (updated December 2024)",
+    "2019",
+    "https://www.history.navy.mil/browse-by-topic/wars-conflicts-and-operations/world-war-ii/1944/port-chicago/port-chicago-lessons-learned.html",
+    "B"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "17 July 1944",
+    "NHHC",
+    "B"
+   ],
+   [
+    "Location",
+    "Port Chicago Naval Magazine, Port Chicago, California, USA",
+    "NHHC",
+    "B"
+   ],
+   [
+    "Operator or owner",
+    "United States Navy",
+    "NHHC",
+    "B"
+   ],
+   [
+    "Deaths and injuries",
+    "320 killed and 390 injured; African American sailors accounted for nearly 75% of fatalities and 60% of injuries",
+    "NHHC",
+    "B"
+   ],
+   [
+    "Main official report",
+    "US Navy Court of Inquiry, convened 21 July 1944 (NHHC, Tier B); supplemented by the Secretary of the Navy exoneration decision, 17 July 2024",
+    "US Navy Press Release",
+    "B"
+   ]
+  ],
+  "tech": "On the night of 17 July 1944, segregated divisions of enlisted African American sailors were loading live munitions, including bombs, shells, and depth charges, onto the cargo vessel SS E. A. Bryan at Port Chicago Naval Magazine, alongside a second ship, SS Quinault Victory. Around 22:18, two massive explosions detonated thousands of tons of munitions, vaporising E. A. Bryan, destroying the pier and Quinault Victory, and shattering buildings miles away. Because everyone on the pier was killed and the ships were obliterated, the exact physical trigger of the initial detonation was never conclusively established, though rough handling of live munitions, defective winches, and high-speed loading were examined.",
+  "why": "Enlisted sailors assigned to load munitions had received no formal training in handling explosives, yet officers pushed for rapid loading rates under wartime supply pressure, even fostering informal competition between divisions. Racial segregation concentrated the hazardous, unskilled labour on Black enlisted men under white officers, with no safe channel to raise concerns. After the explosion, 258 surviving Black sailors refused to resume loading munitions under the same unchanged, unsafe conditions; 50 were convicted of mutiny in a general court-martial and 208 were convicted in summary courts-martial. In 2024, the Navy General Counsel found the trials had been marred by legal errors, including denial of meaningful right to counsel.",
+  "bow": {
+   "threats": [
+    "Handling live, fuzed munitions at high speed",
+    "Untrained loading crews and defective winch equipment"
+   ],
+   "prev": [
+    [
+     "Formal munitions-handling training",
+     "missing"
+    ],
+    [
+     "Safe pace and supervision of loading operations",
+     "failed"
+    ],
+    [
+     "Mechanical integrity of loading winches",
+     "weak"
+    ],
+    [
+     "Reporting channel for crew safety concerns",
+     "missing"
+    ]
+   ],
+   "top": "Accidental detonation of munitions during ship loading",
+   "rec": [
+    [
+     "No recovery barrier: catastrophic mass detonation of ~4,600 tons of explosives",
+     "missing"
+    ]
+   ],
+   "cons": [
+    "320 killed, 390 injured, two ships and the pier destroyed, and wrongful courts-martial of surviving sailors who protested unsafe conditions"
+   ]
+  },
+  "finds": [
+   [
+    "The 1944 Court of Inquiry could not determine the exact cause of the explosion, while noting unsafe handling practices and lack of training",
+    "1944 Court of Inquiry via NHHC, reference to confirm"
+   ],
+   [
+    "In July 2024, the Secretary of the Navy exonerated the remaining 256 defendants from the 1944 general and summary courts-martial after a legal review found significant procedural errors and denial of meaningful counsel",
+    "US Navy Press Release, 17 July 2024"
+   ]
+  ],
+  "nrec": "The 1944 Court of Inquiry's findings are held in US Navy archives. A 2024 legal review led to the exoneration of the 256 remaining defendants.",
+  "changed": [
+   [
+    "The US Navy revised munitions-handling procedures, safety training, and equipment standards for ordnance loading",
+    ""
+   ],
+   [
+    "The disaster and aftermath helped accelerate the desegregation of the US Navy",
+    ""
+   ],
+   [
+    "On 17 July 2024, the Secretary of the Navy formally exonerated the 256 court-martialled sailors and vacated their dishonorable discharges",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-task-analysis",
+    "Analysing the physical loading tasks, winch controls, and crew training requirements could have surfaced the impossibility of safely handling live munitions at the demanded pace.",
+    "Operations"
+   ],
+   [
+    "term-hazid",
+    "A structured hazard workshop on loading live fuzed bombs alongside bulk explosives could have identified mass-detonation and quantity-distance hazards.",
+    "Operations"
+   ],
+   [
+    "term-sms",
+    "Mandating verified munitions-handling competence before assigning crews to ordnance piers could have blocked untrained personnel from loading live weapons.",
+    "Operations"
+   ]
+  ],
+  "defl": "Speed and production pressure are direct safety variables when handling high-energy hazards like munitions. When workers lack training and a protected voice to stop unsafe work, catastrophic risk accumulates unchecked.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "Using Port Chicago, explain why a protected \"stop work\" authority and verified competence are essential barriers in defence ordnance and munitions handling.",
+  "contested": [
+   "Exact ignition cause: Because no one on the pier survived, the exact physical trigger (such as a dropped bomb, faulty winch, or sensitive fuze) remains unproven.",
+   "Disciplinary legacy: For decades the 1944 mutiny convictions were contested by historians, families, and lawmakers until the Secretary of the Navy formally exonerated the remaining 256 defendants on 17 July 2024 (one sailor, Freddie Meeks, had previously been pardoned in 1999)."
+  ],
+  "essay": {
+   "q": "'Port Chicago demonstrates that safety culture cannot be separated from power, voice, and competence.' Discuss, with reference to the 1944 disaster and the 2024 exoneration.",
+   "guide": [
+    "Outline the physical event and the lack of a proven single trigger",
+    "Analyse the organisational causes: untrained crews, wartime speed pressure, and racial segregation",
+    "Apply Just Culture and Rasmussen's framework",
+    "Discuss the significance of the 1944 courts-martial and the July 2024 exoneration",
+    "Connect to modern UK defence OME regulation (DOSR) and stop-work authority"
+   ]
+  },
+  "cx": []
+ },
+ "questions": [
+  [
+   "Cases",
+   "How many people were killed and injured in the 1944 Port Chicago munitions explosion?",
+   [
+    "320 killed and 390 injured",
+    "129 killed and 43 injured",
+    "580 killed and 180 injured",
+    "146 killed and 90 injured"
+   ],
+   "The explosion killed 320 sailors and civilians and injured 390 others, making it the deadliest home-front disaster in the US during the Second World War.",
+   [
+    "case-port-chicago"
+   ]
+  ],
+  [
+   "Cases",
+   "What happened to the 256 surviving Black sailors who were court-martialled after refusing to resume unsafe munitions loading?",
+   [
+    "They were formally exonerated by the Secretary of the Navy in July 2024",
+    "Their convictions were upheld permanently by a Supreme Court ruling in 2024",
+    "They were cleared immediately by the 1944 Court of Inquiry before any trial",
+    "They were transferred to the UK Royal Navy to complete their service"
+   ],
+   "On 17 July 2024, Secretary of the Navy Carlos Del Toro formally exonerated the remaining 256 defendants after a review found serious legal errors in the 1944 courts-martial.",
+   [
+    "case-port-chicago"
+   ]
+  ],
+  [
+   "Cases",
+   "Why could the 1944 Court of Inquiry not establish the exact physical trigger of the Port Chicago explosion?",
+   [
+    "Everyone on the pier was killed and both ships were obliterated in the blast",
+    "The explosion occurred deep underwater during a submarine diving trial",
+    "All records of the pier were destroyed in a separate fire two years later",
+    "The US Navy refused to convene a Court of Inquiry until after the war ended"
+   ],
+   "Because the detonation of thousands of tons of munitions destroyed the pier and killed all personnel on it, no direct eyewitnesses or physical evidence of the initial spark survived.",
+   [
+    "case-port-chicago"
+   ]
+  ],
+  [
+   "Cases",
+   "Which combination of organisational factors most contributed to unsafe conditions at Port Chicago?",
+   [
+    "Untrained loading crews, wartime speed pressure, and lack of a safety voice",
+    "Over-reliance on automated loading cranes and unverified control software",
+    "Refusal by officers to allow any munitions to be loaded during daylight hours",
+    "Excessive regulatory paperwork that delayed maintenance of the harbour seawall"
+   ],
+   "Enlisted sailors had no formal explosives training, officers pushed for rapid loading rates, and segregation prevented crews from safely challenging hazardous practices.",
+   [
+    "case-port-chicago"
+   ]
+  ],
+  [
+   "Cases",
+   "Which UK defence regulator oversees the modern equivalent of the ordnance and munitions hazards seen at Port Chicago?",
+   [
+    "The Defence Ordnance, Munitions and Explosives Safety Regulator (DOSR)",
+    "The Military Aviation Authority (MAA)",
+    "The Defence Maritime Regulator (DMR)",
+    "The Building Safety Regulator (BSR)"
+   ],
+   "Within the Defence Safety Authority, DOSR regulates ordnance, munitions, and explosives safety across all three UK services.",
+   [
+    "case-port-chicago"
+   ]
+  ]
+ ],
+ "lc": "2026-12-13"
 }

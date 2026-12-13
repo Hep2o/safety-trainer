@@ -40,21 +40,26 @@
  "lenses": [
   [
    "theory-stamp",
-   "Flawed process models in software and pilots, and weak control by the regulator over delegated certification."
+   "Flawed process models existed at every control level, MCAS acted on one false sensor, pilots lacked a mental model of MCAS because it was omitted from manuals, and the FAA lacked an accurate model of MCAS's expanded authority."
   ],
   [
    "theory-rasmussen",
-   "Commercial pressure to minimise pilot retraining pushed design choices towards the boundary."
+   "Intense commercial pressure to match the A320neo and promise \"no simulator training\" pushed engineering and certification choices across safety margins."
   ],
   [
    "theory-drift",
-   "Changes to MCAS's authority during development were not fully reflected in the safety assessment."
+   "Expanding MCAS's authority during development without revisiting the original hazard assessment allowed a \"major\" hazard assumption to drift silently into a catastrophic failure mode."
+  ],
+  [
+   "theory-safety-ii",
+   "Focusing only on the two fatal crashes can overlook that the previous crew on the exact same Lion Air aircraft (the flight before JT610) successfully cut out the runaway stabiliser through adaptive problem-solving with a jump-seat pilot, showing how everyday human adaptation briefly masked a lethal design flaw."
   ]
  ],
  "methods": [
   "term-stpa",
   "term-fmea",
-  "term-fta"
+  "term-fta",
+  "term-hfi"
  ],
  "terms": [
   "term-spf",
@@ -69,5 +74,246 @@
   "What does the case teach about delegated assurance and regulator independence?"
  ],
  "sector": "Aviation",
- "d": "2018-10-29"
+ "d": "2018-10-29",
+ "t2": {
+  "status": "Final. Criminal case dismissed November 2025",
+  "tnote": "The outcome of the US criminal case is checked against press reports of the court's order of 6 November 2025. Report section references are still to confirm.",
+  "src": [
+   [
+    "Aircraft Accident Investigation Report: PT. Lion Mentari Airlines Boeing 737-8 (MAX) PK-LQP, KNKT.18.10.35.04, Komite Nasional Keselamatan Transportasi (KNKT), Indonesia, October 2019",
+    "2019",
+    "",
+    "A"
+   ],
+   [
+    "Aircraft Accident Investigation Report: Ethiopian Airlines Flight 302 Boeing 737-8 (MAX) ET-AVJ, Ethiopian Aircraft Accident Investigation Bureau (EAIB), December 2022 (with NTSB and BEA comments)",
+    "2022",
+    "",
+    "A"
+   ],
+   [
+    "Final Committee Report: The Design, Development & Certification of the Boeing 737 MAX, US House Committee on Transportation and Infrastructure, September 2020",
+    "2020",
+    "",
+    "A"
+   ],
+   [
+    "Boeing 737 MAX Flight Control System: Observations, Findings, and Recommendations, Joint Authorities Technical Review (JATR), October 2019",
+    "2019",
+    "",
+    "A"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "29 October 2018 (Lion Air 610) and 10 March 2019 (Ethiopian Airlines 302)",
+    "KNKT 2019; EAIB 2022",
+    "A"
+   ],
+   [
+    "Location",
+    "Java Sea off Indonesia (Lion Air 610) and near Bishoftu, Ethiopia (Ethiopian 302)",
+    "KNKT 2019; EAIB 2022",
+    "A"
+   ],
+   [
+    "Operator or owner",
+    "Lion Air (JT610) and Ethiopian Airlines (ET302); aircraft manufacturer Boeing; certifying authority US Federal Aviation Administration (FAA)",
+    "KNKT 2019; EAIB 2022",
+    "A"
+   ],
+   [
+    "Deaths and injuries",
+    "346 killed across both crashes (189 on Lion Air 610; 157 on Ethiopian Airlines 302), no survivors",
+    "KNKT 2019; EAIB 2022",
+    "A"
+   ],
+   [
+    "Main official reports",
+    "KNKT Final Report (October 2019), JATR Report (October 2019), US House Committee Report (September 2020), and EAIB Final Report (December 2022), Tier A",
+    "",
+    "C"
+   ]
+  ],
+  "tech": "Larger, forward-mounted engines on the 737 MAX altered pitching behaviour at high angles of attack. Boeing added the Maneuvering Characteristics Augmentation System (MCAS), flight-control software that automatically pitched the nose down via the horizontal stabiliser. MCAS relied on a single Angle of Attack (AoA) sensor, could activate repeatedly with high trim authority, and was omitted from pilot flight manuals. On Lion Air 610, a miscalibrated replacement AoA sensor triggered repeated nose-down trim; on Ethiopian 302, an erroneous left AoA reading shortly after take-off triggered the same runaway nose-down commands, overwhelming both crews until the aircraft crashed.",
+  "why": "Commercial competition with the Airbus A320neo drove Boeing to market the 737 MAX as a derivative requiring no simulator retraining for existing 737 pilots. To avoid triggering simulator requirements, Boeing minimised MCAS's visibility in manuals and certification filings. When MCAS's authority was expanded during flight testing to operate at lower speeds, the Functional Hazard Assessment was not updated to reflect the catastrophic risk of uncommanded activation. Under the FAA's Organization Designation Authorization (ODA) system, extensive certification work was delegated to Boeing engineers who faced commercial schedule pressure without sufficient independent FAA oversight.",
+  "bow": {
+   "threats": [
+    "Single AoA sensor failure (miscalibration or external physical impact)",
+    "Expanded MCAS pitch-down authority not re-evaluated in safety assessments"
+   ],
+   "prev": [
+    [
+     "Dual-sensor redundancy and AoA disagreement comparison",
+     "missing"
+    ],
+    [
+     "Updated Functional Hazard Assessment after MCAS design changes",
+     "failed"
+    ],
+    [
+     "Independent FAA oversight of delegated ODA certification",
+     "weak"
+    ]
+   ],
+   "top": "Repeated uncommanded nose-down stabiliser trim driven by erroneous single-sensor input",
+   "rec": [
+    [
+     "Pilot manuals and simulator training covering MCAS",
+     "missing"
+    ],
+    [
+     "Runaway stabiliser checklist and trim cutout switches",
+     "overwhelmed"
+    ]
+   ],
+   "cons": [
+    "Loss of pitch control and fatal crashes",
+    "346 people killed and a 20-month global fleet grounding"
+   ]
+  },
+  "finds": [
+   [
+    "KNKT found that Boeing's design and certification assumptions about pilot response to MCAS were flawed, maintenance calibration errors affected the replacement AoA sensor, and omitting MCAS from manuals impaired crew recovery",
+    "KNKT Final Report, reference to confirm"
+   ],
+   [
+    "EAIB attributed ET302 primarily to erroneous AoA data triggering repetitive MCAS nose-down commands and inadequate Boeing/FAA design and training",
+    "EAIB Final Report, reference to confirm"
+   ],
+   [
+    "JATR and the US House Committee found that FAA certification delegation (ODA) lacked adequate independence and that Boeing failed to inform the FAA fully when MCAS's scope expanded",
+    "JATR 2019; House Report 2020, reference to confirm"
+   ]
+  ],
+  "nrec": "KNKT, JATR, the House Committee and EAIB each made recommendations. See each report.",
+  "changed": [
+   [
+    "The 737 MAX was grounded worldwide from March 2019 until November 2020 (US FAA return to service; other regulators followed)",
+    ""
+   ],
+   [
+    "MCAS was redesigned to compare both AoA sensors, activate only once per high-AoA event, and never overpower pilot control inputs; mandatory simulator training was introduced",
+    ""
+   ],
+   [
+    "The US Aircraft Certification, Safety, and Accountability Act (2020) reformed FAA certification oversight and ODA independence",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-fmea",
+    "Re-running FMEA when MCAS's authority was expanded could have flagged the single AoA sensor as a catastrophic single point of failure.",
+    "Design and Modification"
+   ],
+   [
+    "term-stpa",
+    "Modelling the pilot–automation–sensor control structure could have surfaced unsafe control actions from uncommanded trim and missing pilot feedback.",
+    "Design"
+   ],
+   [
+    "term-hfi",
+    "Testing realistic multiple-alert scenarios (stick shaker, airspeed disagree, runaway trim) with average line pilots could have invalidated the assumption that crews would diagnose and recover within seconds.",
+    "Demonstration and Certification"
+   ]
+  ],
+  "defl": "When a safety-critical software function's authority changes during development, its hazard assessment and certification basis must be reopened. Delegated assurance fails when commercial goals outweigh independent regulatory challenge.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "Using the 737 MAX, explain why delegating safety assurance to a contractor requires an intelligent customer and independent challenge, and how you would guard against \"change creep\" invalidating an earlier hazard assessment.",
+  "contested": [
+   "ET302 AoA failure and crew actions: In the December 2022 EAIB final report, Ethiopia attributed the AoA vane failure to an electrical/manufacturing fault and placed responsibility squarely on Boeing/FAA. Both the US NTSB and French BEA issued formal dissenting comments arguing that the vane was sheared off by a bird strike shortly after take-off and that leaving thrust at high power increased airspeed and aerodynamic loads on the manual trim wheel.",
+   "Criminal proceedings ended on 6 November 2025, when a US federal judge granted the Justice Department's motion to dismiss the conspiracy charge under a non-prosecution agreement. The judge criticised the agreement but found he lacked the power to refuse it."
+  ],
+  "essay": {
+   "q": "Evaluate how commercial pressure, delegated certification, and unassessed software changes combined in the Boeing 737 MAX accidents, and draw lessons for UK defence software assurance.",
+   "guide": [
+    "Explain MCAS's single-sensor architecture and expanded authority",
+    "Analyse the \"no simulator training\" commercial driver and ODA oversight failures (JATR/House Report)",
+    "Discuss the KNKT and EAIB findings (noting the NTSB/BEA dissent on ET302)",
+    "Apply STAMP and Drift into Failure",
+    "Connect to DO-178C, Def Stan 00-055, and independent ISA challenge"
+   ]
+  },
+  "cx": [
+   "theory-safety-ii"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What commercial objective most strongly influenced Boeing's decision to minimise MCAS's visibility in pilot manuals and certification filings?",
+   [
+    "Avoiding mandatory flight-simulator retraining for existing Boeing 737 pilots",
+    "Reducing the total weight of the flight-control computer hardware by half",
+    "Eliminating the need for any horizontal stabiliser trim switches in the cockpit",
+    "Meeting a military airworthiness requirement for silent flight-control automation"
+   ],
+   "Boeing marketed the 737 MAX as a derivative requiring no simulator retraining to compete against the Airbus A320neo, creating pressure to downplay MCAS.",
+   [
+    "case-737-max"
+   ]
+  ],
+  [
+   "Cases",
+   "What critical safety-assessment failure occurred when MCAS's authority was expanded during flight testing?",
+   [
+    "The Functional Hazard Assessment was not updated to reflect the increased severity",
+    "The aircraft was certified without any Angle of Attack sensors fitted to the nose",
+    "All flight-test pilots were prohibited from using manual trim during certification runs",
+    "The FAA revoked Boeing's manufacturing licence prior to the first delivery"
+   ],
+   "Expanding MCAS to operate at lower speeds with greater trim authority turned a previously \"major\" assumption into a catastrophic risk without reopening the hazard assessment.",
+   [
+    "case-737-max"
+   ]
+  ],
+  [
+   "Cases",
+   "What was the name of the FAA programme that delegated extensive certification work to Boeing employees?",
+   [
+    "Organization Designation Authorization (ODA)",
+    "Independent Safety Assurance Board (ISAB)",
+    "Type Airworthiness Authority (TAA)",
+    "Aviation Delegated Compliance Scheme (ADCS)"
+   ],
+   "Under the FAA's ODA programme, Boeing employees performed certification functions on the regulator's behalf, which JATR and Congress found lacked sufficient independence.",
+   [
+    "case-737-max"
+   ]
+  ],
+  [
+   "Cases",
+   "On what major point did the US NTSB and French BEA formally dissent from Ethiopia's 2022 final report on Flight 302?",
+   [
+    "Whether a bird strike sheared the AoA vane, and the crew's airspeed handling",
+    "Whether MCAS was actually installed on Ethiopian Airlines Flight 302 at the time",
+    "Whether the aircraft took off from Addis Ababa or from Jakarta during the accident",
+    "Whether 157 or 189 people were on board Ethiopian Airlines Flight 302"
+   ],
+   "EAIB blamed an electrical/manufacturing fault and downplayed crew actions, whereas NTSB and BEA argued a bird strike damaged the vane and high airspeed hindered manual trim recovery.",
+   [
+    "case-737-max"
+   ]
+  ],
+  [
+   "Cases",
+   "What does the successful recovery of the previous Lion Air flight (before JT610) illustrate through a Safety-II lens?",
+   [
+    "Adaptive human problem-solving temporarily masked a lethal latent design flaw",
+    "The MCAS software worked as intended whenever pilots followed standard manuals",
+    "A single Angle of Attack sensor is reliable enough for flight-critical control",
+    "Maintenance teams had already permanently resolved the AoA sensor fault"
+   ],
+   "On the flight prior to JT610, the crew (aided by a jump-seat pilot) cut out the runaway trim and landed safely, showing how everyday human adaptation can hide systemic hazards.",
+   [
+    "case-737-max"
+   ]
+  ]
+ ],
+ "lc": "2026-12-13"
 }

@@ -36,3 +36,14 @@ icons/                app icons
 manifest.webmanifest  install details for phones
 sw.js                 offline cache
 .nojekyll             tells GitHub Pages to serve the files as they are
+
+
+WORKING ON THE APP
+
+See docs/ARCHITECTURE.md for how the files fit together, docs/HANDOFF.md for the latest status and how Gemini and Claude share work, and docs/CASE-TEMPLATE.md for the case brief format.
+
+After any change run:
+  python3 tools/build.py      (checks content, builds bundles, refreshes the offline cache list)
+  python3 tests/smoke.py      (browser test, needs Python Playwright and Chrome)
+
+The build step replaces the manual sw.js version change described above.

@@ -41,16 +41,27 @@
  "lenses": [
   [
    "theory-normal-accidents",
-   "A complex, tightly coupled reactor behaved in ways operators did not anticipate."
+   "An interactively complex, tightly coupled reactor with unstable low-power physics behaved in ways operators could not anticipate or stop once the surge began."
   ],
   [
    "theory-just-culture",
-   "The first report blamed operators. The later one recognised design and organisational causes."
+   "The reversal from INSAG-1 (blaming operators) to INSAG-7 (exposing concealed design flaws and weak procedures) demonstrates why early blame-focused inquiries hide systemic causes."
+  ],
+  [
+   "theory-stamp",
+   "Safety constraints on the Operating Reactivity Margin and shutdown rod behaviour were not enforced by automatic interlocks, independent regulators, or accurate operator process models."
+  ],
+  [
+   "theory-heinrich",
+   "Focusing on minor procedural non-compliances by the night shift misses INSAG-7's core finding, no level of worker discipline could overcome an emergency shutdown system whose design briefly increased reactor power under low-ORM conditions."
   ]
  ],
  "methods": [
   "term-fta",
-  "term-stpa"
+  "term-stpa",
+  "term-hazop",
+  "term-fmea",
+  "term-isa"
  ],
  "terms": [
   "term-sms",
@@ -63,5 +74,252 @@
   "What does safety culture mean, and why did it emerge from Chernobyl?",
   "How should a safety test itself be risk assessed?"
  ],
- "d": "1986-04-26"
+ "d": "1986-04-26",
+ "t2": {
+  "status": "Final. INSAG-7 (1992) revised INSAG-1 (1986)",
+  "tnote": "Casualty figures follow UNSCEAR 2008 and the Chernobyl Forum. Section references inside INSAG-1, INSAG-7 and UNSCEAR are still to confirm.",
+  "src": [
+   [
+    "The Chernobyl Accident: Updating of INSAG-1 (INSAG-7), International Atomic Energy Agency (IAEA), 1992, Safety Series No. 75-INSAG-7",
+    "1992",
+    "",
+    "A"
+   ],
+   [
+    "Summary Report on the Post-Accident Review Meeting on the Chernobyl Accident (INSAG-1), IAEA, 1986, Safety Series No. 75-INSAG-1 (superseded in part by INSAG-7)",
+    "1986",
+    "",
+    "A"
+   ],
+   [
+    "Sources and Effects of Ionizing Radiation: UNSCEAR 2008 Report, Volume II, Annex D (Health effects due to radiation from the Chernobyl accident), United Nations Scientific Committee on the Effects of Atomic Radiation, 2011",
+    "2008",
+    "",
+    "A"
+   ],
+   [
+    "Chernobyl's Legacy: Health, Environmental and Socio-Economic Impacts, Chernobyl Forum (IAEA/WHO/UNDP), 2005–2006",
+    "2005",
+    "",
+    "B"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "26 April 1986, 01:23 local time",
+    "INSAG-7, reference to confirm",
+    "A"
+   ],
+   [
+    "Location",
+    "Chernobyl Nuclear Power Plant, near Pripyat, Ukrainian SSR (now Ukraine)",
+    "INSAG-7",
+    "A"
+   ],
+   [
+    "Operator or owner",
+    "Ministry of Energy and Electrification of the USSR / Chernobyl Nuclear Power Plant",
+    "INSAG-7",
+    "A"
+   ],
+   [
+    "Deaths and injuries",
+    "Immediate/acute toll: 2 plant workers died on the night of the explosion and 28 emergency responders/workers died of acute radiation syndrome (ARS) within months out of 134 confirmed ARS cases (UNSCEAR 2008 Annex D, reference not confirmed, Tier A; 31 is also widely cited including 1 immediate coronary death). Long-term toll is disputed: UNSCEAR 2008 documented roughly 6,000 childhood thyroid cancer cases (about 15 fatal by 2005), while the 2005 Chernobyl Forum projected up to roughly 4,000 eventual excess cancer deaths among the most exposed groups, and some non-UN studies estimate tens of thousands",
+    "UNSCEAR 2008",
+    "A"
+   ],
+   [
+    "Main official report",
+    "IAEA INSAG-7 (1992), updating INSAG-1 (1986), Tier A",
+    "",
+    "C"
+   ]
+  ],
+  "tech": "During a delayed turbine-rundown safety test at Reactor Unit 4, the RBMK-1000 reactor was run at unstable low power with most control rods withdrawn to counter xenon-135 poisoning, violating the minimum Operating Reactivity Margin (ORM). The RBMK design had a positive void coefficient, meaning steam bubbles in the coolant increased reactivity, and lacked a full-pressure containment building. When the operator pressed the emergency shutdown button (AZ-5) at 01:23, graphite displacer tips on the fully withdrawn control rods entered the bottom of the core first, displacing water and causing a sudden reactivity surge (\"positive scram\"). Power spiked within seconds, triggering steam explosions that blew off the reactor lid and ignited a multi-day graphite fire.",
+  "why": "INSAG-7 concluded that the disaster stemmed from profound flaws in reactor design, regulatory oversight, and safety culture rather than operator violations alone. Designers had observed the positive scram effect years earlier (at Ignalina in 1983) but failed to modify the rods or adequately warn plant crews. Operating procedures were unclear, the ORM was not enforced by automatic interlocks, and operators did not know that pressing AZ-5 could trigger a power surge. Weak regulatory independence within the Soviet nuclear establishment allowed production priorities and secrecy to override engineering warnings.",
+  "bow": {
+   "threats": [
+    "Operating an RBMK reactor at unstable low power with low ORM and low coolant subcooling",
+    "Positive void coefficient and graphite-tipped control rods causing a positive scram"
+   ],
+   "prev": [
+    [
+     "Inherently stable reactor physics / negative void coefficient",
+     "missing"
+    ],
+    [
+     "Automatic interlocks enforcing minimum Operating Reactivity Margin",
+     "missing"
+    ],
+    [
+     "Sharing prior Ignalina positive-scram warnings with operators",
+     "failed"
+    ],
+    [
+     "Safety review of the turbine-rundown test procedure",
+     "weak"
+    ]
+   ],
+   "top": "Uncontrolled power excursion and steam explosion destroying Reactor Unit 4",
+   "rec": [
+    [
+     "Emergency shutdown system AZ-5",
+     "failed"
+    ],
+    [
+     "Full-pressure concrete containment structure",
+     "missing"
+    ],
+    [
+     "Timely public evacuation and iodine prophylaxis",
+     "weak"
+    ]
+   ],
+   "cons": [
+    "~30–31 immediate deaths, radioactive fallout across Europe, permanent evacuation of Pripyat and the exclusion zone, and thousands of radiation-linked thyroid cancers"
+   ]
+  },
+  "finds": [
+   [
+    "INSAG-1 (1986) relied on initial Soviet reports and placed primary blame on operator rule violations, while introducing the term \"safety culture\"",
+    "INSAG-1, reference to confirm"
+   ],
+   [
+    "INSAG-7 (1992) revised those conclusions, finding that severe RBMK design flaws, especially the positive void coefficient and positive scram effect of graphite-tipped control rods, were decisive causes",
+    "INSAG-7, reference to confirm"
+   ],
+   [
+    "INSAG-7 found that the Soviet regulatory regime lacked independence, procedures were inadequate, and known design vulnerabilities had not been corrected or communicated to operators",
+    "INSAG-7, reference to confirm"
+   ]
+  ],
+  "nrec": "INSAG-7 set out recommendations on RBMK design and safety culture. See the report.",
+  "changed": [
+   [
+    "\"Safety culture\" became a foundational principle across nuclear, defence, and high-hazard engineering worldwide",
+    ""
+   ],
+   [
+    "Remaining RBMK reactors were modified to reduce the positive void coefficient, eliminate the positive scram effect, and speed up control-rod insertion",
+    ""
+   ],
+   [
+    "International conventions on Early Notification and Assistance in Nuclear Accidents (1986) and the Convention on Nuclear Safety (1994) were adopted, alongside WANO peer reviews",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazop",
+    "Applying guidewords such as \"More Reactivity\" and \"Low Flow/Subcooling\" to the delayed turbine-rundown test could have surfaced low-power instability before the test began.",
+    "Operations and Test Planning"
+   ],
+   [
+    "term-fmea",
+    "Analysing control-rod insertion from the fully withdrawn position could have surfaced the graphite-tip positive scram mechanism.",
+    "Design"
+   ],
+   [
+    "term-isa",
+    "Independent regulatory review could have forced redesign after the 1983 Ignalina positive-scram observation instead of leaving the flaw unfixed.",
+    "Design and Operations"
+   ]
+  ],
+  "defl": "An emergency protection system must never worsen the hazard it is designed to stop. Equally, early accident reports that blame front-line operators often reflect incomplete disclosure rather than true root causes.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How does the shift between IAEA INSAG-1 (1986) and INSAG-7 (1992) illustrate the danger of concluding \"operator error\" before design and organisational evidence is fully examined?",
+  "contested": [
+   "Long-term health toll: Beyond the acute ARS deaths and confirmed childhood thyroid cancers, epidemiological attribution of individual excess solid cancers is impossible. The 2005 Chernobyl Forum projected up to roughly 4,000 eventual excess cancer deaths among the most exposed groups, UNSCEAR 2008 cautioned against simple collective-dose extrapolations, and some non-UN/NGO studies estimate tens of thousands.",
+   "Weight of blame: INSAG-1 (1986) blamed operators; INSAG-7 (1992) shifted primary weight to RBMK design flaws and weak Soviet regulatory/safety culture."
+  ],
+  "essay": {
+   "q": "Compare the conclusions of IAEA INSAG-1 (1986) and INSAG-7 (1992) on the Chernobyl disaster, and assess what the revision teaches defence safety engineers about design assurance and safety culture.",
+   "guide": [
+    "Explain the RBMK physics (positive void coefficient, xenon poisoning, low ORM, graphite-tip positive scram)",
+    "Contrast INSAG-1's operator-blame narrative with INSAG-7's design and regulatory critique",
+    "Apply Just Culture, STAMP, and Normal Accidents",
+    "Link to UK defence independent regulation (DSA/DNSR) and no-blame investigation (DAIB)"
+   ]
+  },
+  "cx": [
+   "theory-heinrich"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What caused the sudden reactivity surge (\"positive scram\") when Chernobyl's operator pressed the AZ-5 emergency shutdown button?",
+   [
+    "Graphite displacer tips on fully withdrawn control rods entered the core first, displacing water",
+    "All control rods jammed completely outside the reactor and failed to move at all",
+    "Cold river water flooded the reactor core and caused an immediate thermal shock",
+    "The main turbine generator reversed direction and forced steam back into the core"
+   ],
+   "Because the control rods had graphite tips and were nearly all withdrawn, pressing AZ-5 initially displaced neutron-absorbing water with graphite at the bottom of the core, causing a power spike.",
+   [
+    "case-chernobyl"
+   ]
+  ],
+  [
+   "Cases",
+   "Why had operators withdrawn almost all of Unit 4's control rods before starting the turbine-rundown test?",
+   [
+    "To overcome xenon-135 poisoning, breaching the minimum Operating Reactivity Margin",
+    "To prepare the reactor for an immediate routine refuelling outage the next morning",
+    "To test whether the reactor could generate double its rated electrical output",
+    "Because the control-rod drive motors had failed in the raised position weeks earlier"
+   ],
+   "Prolonged low-power operation built up xenon-135 poison; operators withdrew control rods to maintain power, leaving the reactor below its minimum Operating Reactivity Margin.",
+   [
+    "case-chernobyl"
+   ]
+  ],
+  [
+   "Cases",
+   "What earlier operational warning about the RBMK positive scram effect had designers failed to fix or communicate effectively before 1986?",
+   [
+    "A similar reactivity surge observed during commissioning at the Ignalina plant in 1983",
+    "A full core meltdown at the Three Mile Island RBMK reactor in 1979",
+    "A public safety notice issued by the UK Nuclear Installations Inspectorate in 1981",
+    "A turbine-rundown explosion at Chernobyl Unit 1 during its opening year"
+   ],
+   "INSAG-7 noted that the positive scram effect had been observed at Ignalina in 1983, yet the design flaw was neither corrected nor clearly communicated to Chernobyl operators.",
+   [
+    "case-chernobyl"
+   ]
+  ],
+  [
+   "Cases",
+   "How do UNSCEAR 2008 and the 2005 Chernobyl Forum distinguish between immediate and long-term Chernobyl casualties?",
+   [
+    "About 30 early deaths are confirmed; long-term cancer deaths are projections",
+    "No immediate deaths occurred on site, and all fatalities happened decades later",
+    "Exactly 4,000 workers died of acute radiation syndrome inside the plant on 26 April 1986",
+    "Both bodies concluded that zero long-term thyroid cancers were linked to the release"
+   ],
+   "Acute fatalities (~2 immediate trauma deaths and 28 early ARS deaths) are directly confirmed, whereas long-term excess cancer totals rely on contested statistical modelling (with ~6,000 childhood thyroid cancers documented).",
+   [
+    "case-chernobyl"
+   ]
+  ],
+  [
+   "Cases",
+   "What key lesson does the Chernobyl turbine-rundown test hold for defence trials and safety tests?",
+   [
+    "A safety test itself can introduce severe hazards and requires its own formal risk assessment",
+    "Safety tests should always be carried out at night when fewer supervisors are present",
+    "Automatic safety interlocks should routinely be bypassed during equipment acceptance trials",
+    "Production schedules should take priority whenever a safety test is delayed"
+   ],
+   "Running an unreviewed, delayed safety test outside normal operating limits turned a protective verification into a catastrophe, a direct parallel to trials safety in defence.",
+   [
+    "case-chernobyl"
+   ]
+  ]
+ ],
+ "lc": "2026-12-13"
 }

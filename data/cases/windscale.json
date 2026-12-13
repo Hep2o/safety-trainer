@@ -42,16 +42,26 @@
  "lenses": [
   [
    "theory-rasmussen",
-   "Weapons production deadlines pushed operations towards the safety boundary."
+   "Urgent Cold War weapons-production deadlines pushed the UKAEA to load new isotopes and run annealing procedures without full instrumentation or updated safety margins."
+  ],
+  [
+   "theory-stamp",
+   "Operators relied on a flawed process model because thermocouples measured normal-operation zones rather than peak annealing temperatures, leading to an unsafe control action (the second nuclear heating)."
   ],
   [
    "theory-swiss-cheese",
-   "Instruments, procedures and design margins all had gaps."
+   "Incomplete procedures, poorly sited thermocouples, production pressure, and misread early stack-activity rises aligned to allow the fire to develop."
+  ],
+  [
+   "theory-hro",
+   "Once the fire was discovered, site engineers and operators demonstrated commitment to resilience and deference to technical judgement, taking the high-risk decision to flood the burning core with water despite explosion fears, preventing a far larger radiological release."
   ]
  ],
  "methods": [
   "term-fta",
-  "term-hazop"
+  "term-hazop",
+  "term-hfi",
+  "term-fmea"
  ],
  "terms": [
   "term-rtl",
@@ -62,5 +72,254 @@
  "q": [
   "Why does secrecy around findings weaken safety learning?",
   "How did weapons programme pressure affect operating decisions?"
- ]
+ ],
+ "t2": {
+  "status": "Final. Full Penney Report released in 1988",
+  "tnote": "The full Penney Report was withheld in 1957 and released at The National Archives in 1988. Paragraph references come from the research brief and are still to confirm against the report.",
+  "src": [
+   [
+    "Report on the accident at Windscale No. 1 Pile on 10 October 1957 (the Penney Report), released at The National Archives in 1988",
+    "1957",
+    "",
+    "A"
+   ],
+   [
+    "Accident at Windscale No. 1 Pile on 10th October 1957, Cmnd 302 (summary White Paper)",
+    "1957",
+    "",
+    "B"
+   ],
+   [
+    "Windscale 1957: Anatomy of a Nuclear Accident, Lorna Arnold",
+    "1992",
+    "",
+    "C"
+   ],
+   [
+    "Garland and Wakeford, re-evaluation of the Windscale release, Atmospheric Environment",
+    "2007",
+    "",
+    "C"
+   ],
+   [
+    "Crick and Linsley, NRPB assessment of the radiological impact of the Windscale fire",
+    "1984",
+    "",
+    "C"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "10–11 October 1957 (heating began 8 October 1957)",
+    "Penney Report, paras 23–33",
+    "A"
+   ],
+   [
+    "Location",
+    "Windscale Works (now Sellafield), Cumbria, UK",
+    "Penney Report",
+    "A"
+   ],
+   [
+    "Operator or owner",
+    "United Kingdom Atomic Energy Authority (UKAEA)",
+    "Penney Report",
+    "A"
+   ],
+   [
+    "Deaths and injuries",
+    "No immediate deaths. Modelled estimates of later cancers range from about 190 to 240 cases, of which roughly 100 might be fatal. Studies of local populations have not found a clear increase",
+    "Garland and Wakeford 2007; earlier NRPB estimates",
+    "C"
+   ],
+   [
+    "Main official report",
+    "Report on the accident at Windscale No. 1 Pile on 10 October 1957",
+    "Penney Report, 1957; TNA AB 86/25",
+    "A"
+   ]
+  ],
+  "tech": "Windscale Pile No. 1 was an air-cooled, graphite-moderated reactor built to produce plutonium for Britain's nuclear weapons programme. Neutron bombardment stored energy in the graphite moderator (\"Wigner energy\"), which had to be released periodically by controlled heating (annealing). On 8 October 1957, operators applied a second nuclear heating while parts of the core were still rising in temperature. Thermocouples were positioned for normal operation rather than annealing, so they did not show the hottest region of the core. One or more fuel cans failed, exposing metallic uranium (or a lithium-magnesium cartridge) to air, igniting a graphite and uranium fire that burned for days and released radioactive iodine-131 and polonium-210 through the chimney stack before being extinguished by flooding the pile with water.",
+  "why": "The Penney Report identified technical and organisational gaps rather than simple operator negligence. Operating instructions for Wigner releases were incomplete and lacked detailed guidance on how to judge when to apply a second nuclear heating. Instrumentation was inadequate for the annealing process, leaving the duty physicist with a misleading picture of core temperatures. Production pressure from Britain's urgent hydrogen-bomb programme had led to experimental isotope cartridges being loaded into the pile and reduced safety margins. After the fire, the UK government withheld the full Penney Report to avoid harming public confidence and Anglo-American nuclear cooperation.",
+  "bow": {
+   "threats": [
+    "Rapid temperature rise during a second nuclear heating for Wigner energy release",
+    "Inadequate thermocouple placement hiding peak core temperatures"
+   ],
+   "prev": [
+    [
+     "Written operating instructions for Wigner release",
+     "weak"
+    ],
+    [
+     "Core temperature instrumentation",
+     "weak"
+    ],
+    [
+     "Independent safety review of experimental cartridge loading",
+     "missing"
+    ]
+   ],
+   "top": "Fuel cartridge fails and ignites a fire in the graphite-moderated core",
+   "rec": [
+    [
+     "Chimney stack filters",
+     "overwhelmed"
+    ],
+    [
+     "Carbon dioxide injection",
+     "failed"
+    ],
+    [
+     "Flooding the pile with water",
+     "held"
+    ],
+    [
+     "Milk distribution ban around Windscale",
+     "held"
+    ]
+   ],
+   "cons": [
+    "Release of radioactive iodine-131 and polonium-210 across the UK and Europe",
+    "Permanent closure of both Windscale piles and estimated long-term statistical cancer risk"
+   ]
+  },
+  "finds": [
+   [
+    "The primary cause of the accident was the second nuclear heating carried out between 11:05 and 17:00 on 8 October 1957, applied too soon and too rapidly while parts of the pile were still rising in temperature",
+    "Penney Report, paras 32–33"
+   ],
+   [
+    "Thermocouple readings were lower than the actual maximum uranium temperatures during the Wigner release",
+    "Penney Report, para 42"
+   ],
+   [
+    "The most likely ignition mechanism was failure of one or more uranium fuel element cans, though failure of a lithium-magnesium cartridge could not be entirely rejected",
+    "Penney Report, paras 35–36"
+   ],
+   [
+    "A sharp rise in stack activity on 10 October was initially interpreted as a normal consequence of opening the dampers",
+    "Penney Report, para 23"
+   ]
+  ],
+  "nrec": "See the Penney Report and the 1957 White Paper. The White Paper published only a summary.",
+  "changed": [
+   [
+    "Both Windscale Piles No. 1 and No. 2 were permanently shut down",
+    ""
+   ],
+   [
+    "Milk from surrounding farms was collected and destroyed to limit iodine-131 intake",
+    ""
+   ],
+   [
+    "The Nuclear Installations (Licensing and Insurance) Act 1959 and the Nuclear Installations Inspectorate (later part of HSE, now the Office for Nuclear Regulation) strengthened independent UK nuclear regulation",
+    ""
+   ],
+   [
+    "Greater scrutiny was applied to reactor instrumentation, operating instructions, and emergency planning",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hazop",
+    "Applying guidewords such as \"More Temperature\" and \"Early/Too Soon\" to the Wigner annealing procedure could have surfaced the danger of a second nuclear heating with inadequate instrumentation.",
+    "Operations and Modification"
+   ],
+   [
+    "term-hfi",
+    "Reviewing control-room displays against abnormal tasks (annealing) could have surfaced that thermocouple locations did not reflect peak core temperatures.",
+    "Design and Operations"
+   ],
+   [
+    "term-fmea",
+    "Analysing fuel-can and experimental-cartridge failure modes under elevated annealing temperatures could have flagged oxidation and fire initiation.",
+    "Design and Modification"
+   ]
+  ],
+  "defl": "Instruments designed for normal operation can mislead operators during abnormal or maintenance procedures. Safety-critical operations require procedures and sensors validated specifically for transient and off-normal states.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How does the Windscale fire illustrate the danger of relying on normal-operation instrumentation during an abnormal or maintenance procedure?",
+  "contested": [
+   "Long-term health impact: no immediate deaths occurred and individual cancers cannot be attributed. Modelled estimates rose when polonium-210 and a larger release were included, from earlier NRPB figures to about 240 cases (Garland and Wakeford 2007), while local studies have not found a clear excess.",
+   "Exact ignition trigger: The Penney Report judged a uranium fuel-can failure most likely, while noting a lithium-magnesium cartridge failure could not be ruled out (paras 35–36).",
+   "Secrecy: Prime Minister Harold Macmillan suppressed the full Penney Report in 1957, publishing only the edited White Paper (Cmnd 302), which critics argued unfairly shifted focus onto operators rather than UKAEA management."
+  ],
+  "essay": {
+   "q": "Assess the technical and organisational causes of the 1957 Windscale fire, and evaluate how the suppression of the Penney Report affected public and professional learning.",
+   "guide": [
+    "Explain Wigner energy, the second nuclear heating, and the thermocouple limitation (Penney Report paras 32–42)",
+    "Discuss Cold War production pressure and weak procedures",
+    "Apply STAMP (flawed process model) and migration to the boundary",
+    "Evaluate the impact of withholding the full report until 1988 versus transparent safety reporting"
+   ]
+  },
+  "cx": [
+   "theory-hro"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What routine maintenance procedure was under way when the 1957 Windscale fire began?",
+   [
+    "A controlled release of stored Wigner energy from the graphite moderator",
+    "A full refuelling outage requiring removal of the reactor pressure vessel",
+    "A scheduled test of the emergency diesel backup generators at low power",
+    "A chemical flush of the primary steam turbine cooling circuit"
+   ],
+   "Pile No. 1 was undergoing a controlled Wigner energy release (annealing) when the second nuclear heating overheated the core.",
+   [
+    "case-windscale"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the Windscale thermocouples mislead operators during the October 1957 annealing?",
+   [
+    "They were positioned for normal operation rather than the hottest zone during annealing",
+    "They had been deliberately disconnected by maintenance staff the previous week",
+    "They measured only the outside air temperature at the top of the chimney stack",
+    "They were calibrated in Fahrenheit while the operating manual used Celsius"
+   ],
+   "The Penney Report found that thermocouple readings were lower than the maximum uranium temperatures because peak neutron flux during annealing sat elsewhere in the core.",
+   [
+    "case-windscale"
+   ]
+  ],
+  [
+   "Cases",
+   "What was the primary technical cause identified by the Penney Report?",
+   [
+    "A second nuclear heating applied too soon and too rapidly",
+    "A sudden collapse of the concrete biological shield onto the fuel channels",
+    "An external power cut that stopped the main cooling fans for six hours",
+    "A deliberate sabotage of the air intake dampers by an unknown intruder"
+   ],
+   "The Penney Report (paras 32–33) concluded that the second nuclear heating on 8 October was applied too soon and too rapidly while parts of the pile were still rising in temperature.",
+   [
+    "case-windscale"
+   ]
+  ],
+  [
+   "Cases",
+   "What happened to the full Penney Report immediately after it was completed in 1957?",
+   [
+    "It was withheld from publication and only released publicly in 1988",
+    "It was published in full in national newspapers within forty-eight hours",
+    "It was lost in a fire at the UKAEA headquarters and never recovered",
+    "It was handed to the United Nations to form the basis of the 1958 Geneva Convention"
+   ],
+   "Only a summary White Paper (Cmnd 302) was published in November 1957; the full Penney Report was not released at The National Archives until January 1988.",
+   [
+    "case-windscale"
+   ]
+  ]
+ ],
+ "lc": "2026-12-13"
 }

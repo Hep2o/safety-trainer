@@ -47,16 +47,26 @@
  "lenses": [
   [
    "theory-normalisation",
-   "Unexplained events during earlier dives were not treated as stop signals."
+   "Loud acoustic events on previous dives and hull-monitoring anomalies were rationalised as normal composite behaviour rather than treated as stop-work signals."
   ],
   [
    "theory-just-culture",
-   "Those who raised concerns were not heeded."
+   "Employees who documented safety concerns were fired or threatened with legal action, extinguishing internal reporting and independent challenge."
+  ],
+  [
+   "theory-hro",
+   "Leadership rejected deference to expertise and preoccupation with failure, dismissing warnings from veteran submersible engineers as resistance to innovation."
+  ],
+  [
+   "theory-rasmussen",
+   "Explaining Titan solely as a reckless CEO misses the upper-level regulatory gap, operating in international waters under a \"mission specialist\" label meant no statutory authority actively enforced safety constraints at the top of the control hierarchy."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-fta"
+  "term-fta",
+  "term-isa",
+  "term-hazard-log"
  ],
  "terms": [
   "term-isa",
@@ -69,5 +79,240 @@
   "How should warnings from staff and experts be handled?",
   "Compare Titan with Titanic, more than a century apart."
  ],
- "url": "https://www.news.uscg.mil/Press-Releases/Article/4265651/coast-guard-marine-board-of-investigation-releases-report-on-titan-submersible/"
+ "url": "https://www.news.uscg.mil/Press-Releases/Article/4265651/coast-guard-marine-board-of-investigation-releases-report-on-titan-submersible/",
+ "t2": {
+  "status": "Final. Three investigation reports, 2025 to 2026",
+  "tnote": "Report dates, recommendation counts, the dive history and the location are checked against the NTSB and TSB Canada reports. Section references are still to confirm.",
+  "src": [
+   [
+    "Report of the Marine Board of Investigation into the Implosion of the Submersible Titan, US Coast Guard",
+    "2025",
+    "",
+    "A"
+   ],
+   [
+    "Hull Failure and Implosion of Submersible Titan, NTSB, MIR-25-36",
+    "2025",
+    "",
+    "A"
+   ],
+   [
+    "Marine transportation safety investigation report M23A0169, Transportation Safety Board of Canada",
+    "2026",
+    "https://www.tsb.gc.ca/eng/enquetes-investigations/marine/2023/m23a0169/m23a0169.html",
+    "A"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "18 June 2023",
+    "USCG MBI / NTSB / TSB, reference to confirm",
+    "A"
+   ],
+   [
+    "Location",
+    "North Atlantic near the Titanic wreck, about 370 nautical miles south-east of St John's and 372 nautical miles south-south-east of Cape Race, Newfoundland",
+    "NTSB MIR-25-36; TSB M23A0169",
+    "A"
+   ],
+   [
+    "Operator or owner",
+    "OceanGate Expeditions / OceanGate Inc",
+    "reference to confirm",
+    "A"
+   ],
+   [
+    "Deaths and injuries",
+    "All 5 people on board died",
+    "TSB M23A0169, Executive summary",
+    "A"
+   ],
+   [
+    "Main official reports",
+    "USCG MBI Report (5 August 2025), NTSB Final Report (15 October 2025), and TSB Canada Final Report (17 June 2026), Tier A",
+    "",
+    "C"
+   ]
+  ],
+  "tech": "Titan was an experimental deep-sea submersible built with a cylindrical carbon-fibre composite hull bonded to titanium end domes. On 18 June 2023, during a descent to the Titanic wreck, communication and tracking with its support vessel Polar Prince ceased at deep depth. Investigations found that the carbon-fibre hull suffered progressive structural degradation, cyclic fatigue, delamination, and manufacturing anomalies, compounded by repeated deep dives and inadequate inspection and storage. Under extreme hydrostatic pressure near the wreck site, the weakened pressure hull suffered a sudden, catastrophic inward implosion, killing all five occupants instantaneously.",
+  "why": "OceanGate bypassed independent classification and third-party certification, portraying conventional maritime safety standards as barriers to innovation. It designated paying passengers as \"mission specialists\" to avoid US passenger-vessel certification rules and operated in international waters where regulatory oversight was fragmented. Internal engineers and external deep-submergence specialists raised explicit warnings about the carbon-fibre hull, viewport rating, and lack of non-destructive testing, but OceanGate's leadership dismissed dissent and terminated or threatened whistleblowers. The company relied on an unvalidated real-time acoustic monitoring system as a primary safety barrier and kept diving after loud hull bangs on earlier expeditions.",
+  "bow": {
+   "threats": [
+    "Extreme hydrostatic pressure during repeated deep dives",
+    "Cyclic fatigue, delamination, and manufacturing defects in the carbon-fibre composite hull"
+   ],
+   "prev": [
+    [
+     "Independent classification and third-party design verification",
+     "missing"
+    ],
+    [
+     "Validated non-destructive testing and cyclic fatigue qualification",
+     "failed"
+    ],
+    [
+     "Acting on prior acoustic events and internal safety dissent",
+     "failed"
+    ],
+    [
+     "Statutory regulatory oversight in international waters",
+     "missing"
+    ]
+   ],
+   "top": "Structural failure and catastrophic implosion of the pressure hull",
+   "rec": [
+    [
+     "No recovery barrier: catastrophic implosion at deep depth is instantaneous",
+     "missing"
+    ]
+   ],
+   "cons": [
+    "Total destruction of the submersible",
+    "All five people on board killed instantly"
+   ]
+  },
+  "finds": [
+   [
+    "Inadequate engineering design, manufacturing anomalies, and progressive delamination/cyclic fatigue of the carbon-fibre hull caused the catastrophic implosion",
+    "USCG MBI, August 2025; NTSB, October 2025; TSB Canada, June 2026, exact paragraph references not confirmed"
+   ],
+   [
+    "The hull was damaged after dive 80 and again on dive 82, and deteriorated until it failed on dive 88, its final dive.",
+    "NTSB MIR-25-36"
+   ],
+   [
+    "OceanGate failed to obtain independent classification or certification and operated a workplace culture that suppressed internal safety dissent",
+    "USCG MBI / NTSB, reference to confirm"
+   ],
+   [
+    "Existing domestic and international maritime regulations contained gaps regarding experimental submersibles carrying paying customers in international waters",
+    "USCG MBI / TSB Canada, reference to confirm"
+   ]
+  ],
+  "nrec": "The NTSB made 4 recommendations to the US Coast Guard (October 2025). TSB Canada made 6 (June 2026). The Coast Guard board reported in August 2025.",
+  "changed": [
+   [
+    "OceanGate suspended all commercial and exploration operations in July 2023",
+    ""
+   ],
+   [
+    "USCG, NTSB, and TSB Canada issued safety recommendations calling for mandatory independent classification/certification of human-occupied submersibles and closure of regulatory loopholes around \"mission specialist\" designations",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-isa",
+    "Independent design review and class society approval could have blocked unvalidated carbon-fibre hull construction and under-rated viewports before crewed dives.",
+    "Concept and Demonstration"
+   ],
+   [
+    "term-fmea",
+    "Evaluating composite delamination and adhesive-joint failure modes under cyclic hydrostatic loading could have shown that failure would be sudden and catastrophic with no recovery margin.",
+    "Design"
+   ],
+   [
+    "term-hazard-log",
+    "Logging earlier loud acoustic bangs as safety-critical structural anomalies could have grounded the vessel for full non-destructive inspection.",
+    "In-Service"
+   ]
+  ],
+  "defl": "Novel technology without independent verification or a validated failure model is not innovation, it is unquantified risk. Where no recovery barrier exists, prevention barriers and independent assurance must be uncompromising.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How would you challenge a project team that argues novel technology cannot fit existing standards and wants to rely on real-time monitoring instead of independent design certification?",
+  "contested": [
+   "The three reports agree the composite hull failed. Their emphasis on manufacturing anomalies, earlier damage and inadequate testing differs slightly.",
+   "The status of civil litigation has not been checked."
+  ],
+  "essay": {
+   "q": "'The Titan implosion was enabled as much by regulatory gaps as by corporate culture.' Discuss, using the official investigation reports.",
+   "guide": [
+    "Describe the physical failure mechanism (carbon-fibre cyclic fatigue/delamination under hydrostatic pressure)",
+    "Analyse OceanGate's bypass of classification, reliance on unvalidated acoustic monitoring, and suppression of dissent",
+    "Apply Normalisation of Deviance, Just Culture, and Rasmussen's framework",
+    "Evaluate the international-waters and \"mission specialist\" loopholes",
+    "Connect to defence ISA and DMR assurance"
+   ]
+  },
+  "cx": [
+   "theory-rasmussen"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What physical mechanism did the official investigations identify as the cause of Titan's hull failure?",
+   [
+    "Progressive cyclic fatigue and delamination of the carbon-fibre composite hull",
+    "Galvanic corrosion eating through a solid titanium spherical pressure hull",
+    "Over-pressurisation of the internal oxygen tanks during surface preparation",
+    "Collision with the Titanic wreck caused by a failure of the main thrusters"
+   ],
+   "The USCG, NTSB, and TSB investigations found that progressive delamination, cyclic fatigue, and manufacturing anomalies weakened the carbon-fibre hull until it imploded.",
+   [
+    "case-titan"
+   ]
+  ],
+  [
+   "Cases",
+   "Why was OceanGate's real-time acoustic monitoring system an inadequate primary safety barrier?",
+   [
+    "It was never validated to give actionable warning before sudden composite failure",
+    "It could only record sound after the submersible returned to the support ship",
+    "It was designed solely to track marine wildlife rather than hull structure",
+    "It had been removed from the submersible prior to the June 2023 expedition"
+   ],
+   "Carbon-fibre pressure hulls fail catastrophically and abruptly; relying on an unvalidated acoustic warning system provided no reliable margin for aborting a dive.",
+   [
+    "case-titan"
+   ]
+  ],
+  [
+   "Cases",
+   "How did OceanGate attempt to operate outside standard US passenger-vessel certification rules?",
+   [
+    "By classifying paying customers as \"mission specialists\" and diving in international waters",
+    "By registering the submersible as a naval warship under the US Coast Guard",
+    "By limiting every dive to depths shallower than fifty metres off the coast",
+    "By obtaining a permanent exemption certificate from the International Maritime Organization"
+   ],
+   "Labelling paying clients as \"mission specialists\" and operating from a Canadian-flagged support vessel in international waters exploited regulatory gaps.",
+   [
+    "case-titan"
+   ]
+  ],
+  [
+   "Cases",
+   "Which three national investigation bodies published final official reports on the Titan implosion between August 2025 and June 2026?",
+   [
+    "The US Coast Guard MBI, the US NTSB, and the TSB of Canada",
+    "The UK MAIB, the French BEA, and the European Maritime Safety Agency",
+    "The US Navy Court of Inquiry, NASA, and the US Chemical Safety Board",
+    "The UK Defence Safety Authority, the HSE, and the Marine Coastguard Agency"
+   ],
+   "Final reports were published by the USCG Marine Board of Investigation (August 2025), the NTSB (October 2025), and the TSB of Canada (June 2026).",
+   [
+    "case-titan"
+   ]
+  ],
+  [
+   "Cases",
+   "What key lesson does Titan's bow-tie analysis highlight about recovery barriers?",
+   [
+    "When catastrophic failure is instantaneous, prevention barriers must carry the entire safety burden",
+    "Real-time monitoring always replaces the need for independent design certification",
+    "Recovery barriers are more cost-effective than structural design verification at depth",
+    "Paying passengers can validly waive the need for prevention barriers on experimental craft"
+   ],
+   "Because an implosion at deep depth leaves zero time for recovery, every layer of safety depends on verified prevention barriers and independent assurance.",
+   [
+    "case-titan"
+   ]
+  ]
+ ],
+ "lc": "2026-12-13"
 }

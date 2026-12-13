@@ -41,16 +41,27 @@
  "lenses": [
   [
    "theory-drift",
-   "Years of small decisions on products, testing and regulation added up to a catastrophe."
+   "Decades of deregulation, commercial cost-cutting, and incremental reliance on misleading product tests eroded fire-safety margins long before the 2016 refurbishment."
+  ],
+  [
+   "theory-stamp",
+   "The entire socio-technical control structure, from government regulation and certification bodies down to contractors and building managers, failed to enforce the constraint that external walls must resist fire spread."
   ],
   [
    "theory-rasmussen",
-   "Cost and commercial pressure shaped product choices and testing."
+   "Commercial pressure to cut refurbishment costs and government pressure to reduce regulatory burden pushed product selection and oversight across the safety boundary."
+  ],
+  [
+   "theory-normal-accidents",
+   "While the Inquiry rightly documented deliberate dishonesty by specific firms, a Normal Accidents lens highlights how tightly coupled modern facade assemblies and fragmented sub-contracting networks created systemic opacity where no single actor held a complete picture of the building's fire behaviour."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-bow-tie"
+  "term-bow-tie",
+  "term-zha",
+  "term-isa",
+  "term-eta"
  ],
  "terms": [
   "term-safety-case-report",
@@ -64,5 +75,247 @@
   "How does the accountable person compare with the defence Duty Holder?",
   "What does Grenfell teach about trusting product test results?"
  ],
- "d": "2017-06-14"
+ "d": "2017-06-14",
+ "t2": {
+  "status": "Inquiry final. Criminal investigation live",
+  "tnote": "Checked 13 December 2026 against GOV.UK (government response, February 2025, and annual report, 2026) and Metropolitan Police statements (May and September 2026).",
+  "src": [
+   [
+    "Grenfell Tower Inquiry: Phase 2 Report (7 volumes, 58 recommendations), chaired by Sir Martin Moore-Bick, 4 September 2024",
+    "2024",
+    "https://www.grenfelltowerinquiry.org.uk/phase-2-report",
+    "A"
+   ],
+   [
+    "Grenfell Tower Inquiry: Phase 1 Report, chaired by Sir Martin Moore-Bick, October 2019",
+    "2019",
+    "",
+    "A"
+   ],
+   [
+    "Grenfell Tower Inquiry Phase 2 Report: Government response, UK Government (MHCLG), 26 February 2025 (and Government progress reports up to September 2026)",
+    "2025",
+    "https://www.gov.uk/government/publications/grenfell-tower-inquiry-phase-2-report-government-response/grenfell-tower-inquiry-phase-2-report-government-response-html",
+    "B"
+   ],
+   [
+    "Independent Review of Building Regulations and Fire Safety (Building a Safer Future), Dame Judith Hackitt, 2018, Cm 9607",
+    "2018",
+    "",
+    "A"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "14 June 2017",
+    "Phase 1 Report, reference to confirm",
+    "A"
+   ],
+   [
+    "Location",
+    "North Kensington, west London, UK",
+    "Phase 1 Report, reference to confirm",
+    "A"
+   ],
+   [
+    "Operator or owner",
+    "Owned by the Royal Borough of Kensington and Chelsea (RBKC); managed by the Kensington and Chelsea Tenant Management Organisation (KCTMO)",
+    "Phase 2 Report, reference to confirm",
+    "A"
+   ],
+   [
+    "Deaths and injuries",
+    "72 people died (including one baby stillborn and one resident who died in January 2018); over 70 others were injured",
+    "Phase 1 / Phase 2 Reports, reference to confirm",
+    "A"
+   ],
+   [
+    "Main official report",
+    "Grenfell Tower Inquiry Phase 2 Report, Sir Martin Moore-Bick, 4 September 2024, 58 recommendations",
+    "Government response",
+    "B"
+   ]
+  ],
+  "tech": "A fire started in a fridge-freezer in Flat 16 on the fourth floor of Grenfell Tower, a 24-storey residential block. The fire escaped through a kitchen window into the newly refurbished external rainscreen cladding system, which consisted of aluminium composite material (ACM) panels with a combustible polyethylene core over combustible foam insulation, with defective cavity barriers. Fire spread rapidly up the exterior and around the building, breaching compartmentation and entering flats on multiple floors. Smoke filled the single staircase, and the \"stay put\" strategy was maintained far longer than the building's failed compartmentation could support.",
+  "why": "The Phase 2 Report concluded that every death was avoidable and resulted from decades of failure across central government, regulators, product manufacturers, testing bodies, and building management. Government deregulation agendas left building guidance (Approved Document B) ambiguous and delayed action despite earlier cladding fires. Manufacturers engaged in dishonest marketing of combustible products, while testing and certification bodies failed to provide independent assurance. The refurbishment team fragmented responsibility for fire safety, and the London Fire Brigade lacked adequate preparation, control-room capacity, and training for a high-rise cladding fire that defeated \"stay put\".",
+  "bow": {
+   "threats": [
+    "Domestic appliance fire inside a high-rise flat",
+    "Combustible ACM cladding and insulation installed on the exterior"
+   ],
+   "prev": [
+    [
+     "Building regulations and Approved Document B guidance",
+     "weak"
+    ],
+    [
+     "Independent product testing and certification",
+     "failed"
+    ],
+    [
+     "Competent fire-safety design and oversight during refurbishment",
+     "failed"
+    ],
+    [
+     "Cavity barriers inside the cladding system",
+     "failed"
+    ]
+   ],
+   "top": "Fire escapes flat and spreads rapidly up the external wall system, breaching compartmentation",
+   "rec": [
+    [
+     "\"Stay put\" fire strategy",
+     "failed"
+    ],
+    [
+     "Single-staircase evacuation and emergency control-room coordination",
+     "overwhelmed"
+    ],
+    [
+     "Personal Emergency Evacuation Plans for vulnerable residents",
+     "missing"
+    ]
+   ],
+   "cons": [
+    "72 residents killed, over 70 injured, and total destruction of the residential tower"
+   ]
+  },
+  "finds": [
+   [
+    "The Inquiry made 58 recommendations (37 directed at Westminster government, 21 at other bodies), including creating a single independent construction regulator",
+    "Phase 2 Report, Recommendation 1 / para 113.6"
+   ],
+   [
+    "The definition of a \"higher-risk building\" under the Building Safety Act should be reviewed urgently rather than relying solely on height",
+    "Phase 2 Report, Recommendation 2 / para 113.7"
+   ],
+   [
+    "Manufacturers should be required by law to provide copies of all test results supporting fire-performance claims",
+    "Phase 2 Report, Recommendation 14 / para 113.23"
+   ],
+   [
+    "The Phase 2 Report found systemic failures across central government, product manufacturers, certification bodies, refurbishment contractors, RBKC/KCTMO, and the London Fire Brigade",
+    "Government response, February 2025"
+   ],
+   [
+    "The government accepted all 58 recommendations on 26 February 2025: 49 in full and 9 in principle.",
+    "Government response, CP 1248, February 2025"
+   ]
+  ],
+  "nrec": "Phase 2 made 58 recommendations (37 to government, 21 to other bodies). Phase 1 made 46.",
+  "changed": [
+   [
+    "The Fire Safety Act 2021 and Building Safety Act 2022 created the Building Safety Regulator within HSE, with accountable persons and safety case reports for higher-risk residential buildings.",
+    "term-safety-case"
+   ],
+   [
+    "On 26 February 2025 the government accepted all 58 Phase 2 recommendations, 49 in full and 9 in principle, and publishes progress reports.",
+    ""
+   ],
+   [
+    "On 30 September 2026 the Metropolitan Police passed its files to the CPS for charging decisions.",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-zha",
+    "Analysing the external wall as an integrated physical system (cladding, insulation, window surrounds, and cavity barriers) rather than isolated components could have surfaced the vertical fire-spread path.",
+    "Design and Refurbishment"
+   ],
+   [
+    "term-isa",
+    "Truly independent verification of product test certificates and installation quality could have exposed misleading claims before sign-off.",
+    "Design and Construction"
+   ],
+   [
+    "term-eta",
+    "Modelling fire escalation when compartmentation fails could have shown that \"stay put\" and a single staircase left no viable recovery barrier.",
+    "Design and Emergency Planning"
+   ]
+  ],
+  "defl": "Compliance with ambiguous guidance or cherry-picked component test certificates is not evidence of system safety. Safety cases and named accountability are required wherever complex modifications can defeat fundamental barriers like compartmentation.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How does the Building Safety Act's requirement for an accountable person and a safety case report compare with the UK defence Duty Holder model?",
+  "contested": [
+   "Criminal liability is undecided. Files on 20 companies and organisations and 54 individuals went to the CPS on 30 September 2026, with decisions expected before 14 June 2027. Referral is not a charge or a finding of guilt.",
+   "Personal Emergency Evacuation Plans for disabled and vulnerable residents remained disputed between campaigners and government through 2025 and 2026."
+  ],
+  "essay": {
+   "q": "Analyse how the Grenfell Tower Inquiry Phase 2 Report exposed failures of regulatory oversight and product assurance, and evaluate whether the Building Safety Act 2022 addresses the root causes.",
+   "guide": [
+    "Explain the physical failure of the external wall system and compartmentation",
+    "Discuss the Phase 2 findings on government deregulation, misleading product testing, and fragmented contractor responsibility",
+    "Apply STAMP and drift into failure",
+    "Assess the Building Safety Act 2022 (Building Safety Regulator, accountable persons, safety case reports) alongside the Phase 2 recommendation for a single construction regulator"
+   ]
+  },
+  "cx": [
+   "theory-normal-accidents"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "When was the Grenfell Tower Inquiry's final Phase 2 Report published, and how many recommendations did it make?",
+   [
+    "September 2024, with 58 recommendations",
+    "October 2019, with 106 recommendations",
+    "May 2018, with 24 recommendations",
+    "February 2025, with 29 recommendations"
+   ],
+   "The Phase 2 Report was published on 4 September 2024 and made 58 recommendations across construction, regulation, and fire services.",
+   [
+    "case-grenfell"
+   ]
+  ],
+  [
+   "Cases",
+   "What structural reform did Recommendation 1 of the Grenfell Phase 2 Report call for?",
+   [
+    "Bringing construction industry regulatory functions under a single independent regulator",
+    "Transferring all high-rise housing inspections directly to the Defence Safety Authority",
+    "Replacing all residential fire risk assessments with voluntary industry self-certification",
+    "Banning any residential building in the UK from exceeding six storeys in height"
+   ],
+   "Recommendation 1 (para 113.6) called for a single independent construction regulator to end the fragmented oversight exposed by the disaster.",
+   [
+    "case-grenfell"
+   ]
+  ],
+  [
+   "Cases",
+   "Why did the \"stay put\" fire strategy fail catastrophically at Grenfell Tower?",
+   [
+    "Combustible cladding allowed fire to bypass flat compartmentation across multiple floors",
+    "The building had been designed without any internal walls between neighbouring flats",
+    "Residents ignored the advice and evacuated simultaneously within the first two minutes",
+    "Automatic sprinklers flooded the single staircase and blocked fire crews from entering"
+   ],
+   "\"Stay put\" relies on fire staying contained within the flat of origin; the external wall system spread fire rapidly up and around the building, defeating compartmentation.",
+   [
+    "case-grenfell"
+   ]
+  ],
+  [
+   "Cases",
+   "What was the status of the Metropolitan Police criminal investigation into Grenfell Tower as of late 2026?",
+   [
+    "Investigation files were handed to the CPS in September 2026 for charging decisions",
+    "All criminal trials concluded in 2024 with convictions against every organisation named",
+    "The police closed the investigation in 2021 without referring any files to prosecutors",
+    "Prosecutions were barred because public inquiry findings cannot be followed by criminal review"
+   ],
+   "On 30 September 2026 the Metropolitan Police passed files on 20 companies and organisations and 54 individuals to the CPS, which expects to decide on charges before 14 June 2027.",
+   [
+    "case-grenfell"
+   ]
+  ]
+ ],
+ "live": "On 30 September 2026 the Metropolitan Police passed files on 20 companies and organisations and 54 individuals to the CPS. The CPS expects to make charging decisions before 14 June 2027. A referral is not a charge or a finding of guilt.",
+ "lc": "2026-12-13"
 }

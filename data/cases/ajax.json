@@ -9,7 +9,7 @@
  "sector": "Defence",
  "track": "defence",
  "dom": "Land",
- "v": "checked",
+ "v": "to_verify",
  "source": "HS&EP Ajax Noise and Vibration Review (2021); Ajax Lessons Learned Review, Sheldon (2023)",
  "url": "https://www.gov.uk/government/publications/ajax-noise-and-vibration-review",
  "summary": "Soldiers trialling the Ajax family of armoured vehicles reported symptoms linked to noise and vibration, and some were medically downgraded or discharged. Trials were paused and two major reviews followed.",
@@ -36,28 +36,48 @@
    1
   ],
   [
-   "Late 2025",
-   "Further symptoms are reported during an exercise, prompting a second lessons learned review in 2026.",
-   1
+   "6 November 2025",
+   "The MOD declares Initial Operating Capability.",
+   1,
+   "GOV.UK press release"
+  ],
+  [
+   "Late November 2025",
+   "About 30 personnel show noise and vibration symptoms after an exercise, and all Ajax training is paused for two weeks.",
+   1,
+   "MOD statement"
+  ],
+  [
+   "30 November 2026",
+   "The Simcock review finds Initial Operating Capability was declared prematurely. The budget rises by £2.2bn.",
+   1,
+   "GOV.UK"
   ]
  ],
  "lenses": [
   [
    "theory-normalisation",
-   "Early symptoms were not treated as safety signals."
+   "Early reports of excessive noise and vibration were treated as routine trials snags rather than indicators of a fundamental health hazard."
   ],
   [
-   "theory-hro",
-   "Deference to expertise failed when shop floor voices were dismissed."
+   "theory-rasmussen",
+   "Schedule pressure, sunk-cost momentum, and optimism bias pushed trials forward while human-factors safety margins were eroded."
   ],
   [
-   "theory-drift",
-   "Programme pressure and fragmented responsibility let the problem grow."
+   "theory-stamp",
+   "Feedback loops between trials crews, medical teams, delivery teams, and senior MOD leaders failed to enforce the safety constraint protecting soldiers from occupational harm."
+  ],
+  [
+   "theory-safety-ii",
+   "Focusing solely on senior governance failure overlooks how frontline trials crews and medical staff eventually adapted, documented symptoms, and forced pauses that prevented wider fleet exposure before full deployment."
   ]
  ],
  "methods": [
   "term-hazid",
-  "term-task-analysis"
+  "term-task-analysis",
+  "term-hfi",
+  "term-hazard-log",
+  "term-isa"
  ],
  "terms": [
   "term-hfi",
@@ -70,5 +90,247 @@
   "Why are symptoms reported in trials safety evidence, not just programme issues?",
   "What does a marked failure to escalate tell you about the safety management system?",
   "How should a delivery team handle concerns raised by trials crews?"
- ]
+ ],
+ "t2": {
+  "status": "Reviews final. Programme still live",
+  "tnote": "Checked 13 December 2026 against GOV.UK and Hansard: the 2021 health and safety review, the Sheldon review and its 24 recommendations, the November 2025 pause and the Simcock review. Paragraph references inside the reports are still to confirm.",
+  "src": [
+   [
+    "Report of the Armoured Cavalry Programme (Ajax) Lessons Learned Review, Clive Sheldon KC",
+    "2023",
+    "https://www.gov.uk/government/publications/the-ajax-lessons-learned-review",
+    "A"
+   ],
+   [
+    "Ajax Noise and Vibration Review, MOD Director Health, Safety and Environmental Protection",
+    "2021",
+    "https://www.gov.uk/government/publications/ajax-noise-and-vibration-review",
+    "A"
+   ],
+   [
+    "The Second Armoured Cavalry Programme Lessons Learnt Review, Jonathan Simcock",
+    "2026",
+    "https://www.gov.uk/government/publications/the-second-armoured-cavalry-programme-lessons-learnt-review",
+    "A"
+   ],
+   [
+    "The Ajax programme, National Audit Office, HC 1105",
+    "2022",
+    "https://www.nao.org.uk/wp-content/uploads/2022/03/The-Ajax-programme.pdf",
+    "A"
+   ],
+   [
+    "Ministerial statement on the Sheldon review, Hansard, 15 June 2023",
+    "2023",
+    "https://www.gov.uk/government/speeches/ministerial-statement-on-ajax-lessons-learned-review",
+    "B"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "Trials paused November 2020 to March 2021. Initial Operating Capability declared 6 November 2025. All Ajax training paused for two weeks in late November 2025",
+    "Euro-SD 2023; GOV.UK press release 6 November 2025; MOD statement November 2025",
+    "B"
+   ],
+   [
+    "Location",
+    "UK trials and training areas, including Salisbury Plain for the November 2025 exercise",
+    "Press reports of the MOD statement, November 2025",
+    "C"
+   ],
+   [
+    "Operator or owner",
+    "Ministry of Defence / British Army; prime contractor General Dynamics Land Systems UK",
+    "NAO HC 1105, reference to confirm",
+    "A"
+   ],
+   [
+    "Deaths and injuries",
+    "No deaths. Trials personnel reported hearing loss and other symptoms in 2020 to 2021, and about 30 personnel showed noise and vibration symptoms in November 2025. No official total across all years has been found",
+    "MOD statement, November 2025; total to confirm",
+    "B"
+   ],
+   [
+    "Main official reports",
+    "Ajax Noise and Vibration Review, December 2021 (20 recommendations). Sheldon review, dated 19 May 2023, published 15 June 2023 (24 recommendations). Simcock review, 30 November 2026",
+    "GOV.UK publication pages",
+    "A"
+   ]
+  ],
+  "tech": "Ajax is a family of six tracked armoured fighting vehicles procured for the British Army. During trials, crews experienced excessive interior noise and whole-body vibration that caused nausea, tinnitus, hearing loss, and joint pain. The vehicle's hull, suspension, and propulsion transmitted high vibration levels into crew stations, while communications headsets and ear defenders did not adequately protect soldiers from the acoustic load. Trials were halted in 2020 and 2021 while acoustic and vibration mitigations were developed, including modified seating and dual-layer hearing protection. Despite subsequent remediation work, further training pauses occurred in November 2025 when troops again became ill from noise and vibration, and a late-2026 review reported continuing mechanical and ergonomic defects.",
+  "why": "Public reviews found that safety warnings about noise and vibration were known within parts of the programme well before trials were halted, but did not escalate effectively to senior decision-makers and ministers. Organisational silos between the Army, Defence Equipment and Support, and the contractor blurred ownership of safety and human factors issues. Optimism bias and schedule pressure encouraged teams to treat noise and vibration as manageable teething problems rather than show-stopping health hazards. Reporting channels failed to connect clinical findings from affected soldiers rapidly to programme-level risk acceptance.",
+  "bow": {
+   "threats": [
+    "High-energy mechanical vibration from tracked propulsion and hull design",
+    "Excessive interior noise levels during movement and firing"
+   ],
+   "prev": [
+    [
+     "Contractual noise and vibration specifications",
+     "failed"
+    ],
+    [
+     "Early Human Factors Integration and ergonomic testing",
+     "weak"
+    ],
+    [
+     "Escalation of trials safety warnings to senior leaders",
+     "failed"
+    ]
+   ],
+   "top": "Soldiers exposed to harmful noise and whole-body vibration inside Ajax vehicles",
+   "rec": [
+    [
+     "Hearing protection and communications headsets",
+     "overwhelmed"
+    ],
+    [
+     "Medical surveillance and halting trials",
+     "weak"
+    ]
+   ],
+   "cons": [
+    "Hearing damage, tinnitus, nausea, and musculoskeletal symptoms among crews",
+    "Repeated programme pauses and multi-year capability delays"
+   ]
+  },
+  "finds": [
+   [
+    "The 2021 health and safety review found warnings about noise and vibration were not acted on, and made 20 recommendations.",
+    "Ajax Noise and Vibration Review, December 2021"
+   ],
+   [
+    "Sheldon found systemic, cultural and institutional problems, including a marked failure to escalate. He did not find that Ministers or Parliament had been misled.",
+    "Sheldon review 2023; ministerial statement, 15 June 2023"
+   ],
+   [
+    "The MOD accepted 15 of Sheldon's 24 recommendations and accepted the other 9 in principle.",
+    "Ministerial statement, 15 June 2023"
+   ],
+   [
+    "Simcock found that Initial Operating Capability, declared in November 2025, was premature and that Ajax was not ready to be deployed.",
+    "Simcock review, Executive Summary"
+   ]
+  ],
+  "nrec": "Sheldon made 24 recommendations: 15 accepted and 9 accepted in principle. The 2021 health and safety review made 20.",
+  "changed": [
+   [
+    "The MOD accepted Sheldon's recommendations on escalation, reporting and accountability, 15 in full and 9 in principle.",
+    "term-duty-holder"
+   ],
+   [
+    "Seating, damping and hearing protection were changed before trials resumed.",
+    "term-hfi"
+   ],
+   [
+    "After the November 2025 illnesses, training paused, a second independent review was commissioned, and trials resumed under strict controls in April 2026.",
+    ""
+   ],
+   [
+    "On 30 November 2026 the Simcock review was published and the programme budget rose by £2.2bn.",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-hfi",
+    "Early HFI assessments of whole-body vibration, noise, and workstation ergonomics could have surfaced crew-harm limits before hull designs were locked.",
+    "Concept and Assessment"
+   ],
+   [
+    "term-hazard-log",
+    "Linking trials defect reports and medical observations directly into the hazard log could have triggered formal risk escalation much earlier.",
+    "Demonstration and Trials"
+   ],
+   [
+    "term-isa",
+    "Independent scrutiny of trials evidence could have challenged optimism bias before continuing crewed runs.",
+    "Assessment and Demonstration"
+   ]
+  ],
+  "defl": "Occupational health hazards such as noise and whole-body vibration are system safety issues, not minor ergonomic snags. When trials data contradicts programme assumptions, safety reporting must reach accountable leaders without being filtered by optimism bias.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How would you design a reporting and escalation path during equipment trials so that recurring human-factors or health symptoms cannot be filtered out before reaching the Duty Holder?",
+  "contested": [
+   "No official total has been found for personnel injured across 2020 to 2026, and media figures vary.",
+   "Responsibility for design defects versus specification and management failures has been disputed between the MOD and the contractor.",
+   "Whether Ajax can reach full operating capability as planned remains open after the Simcock review."
+  ],
+  "essay": {
+   "q": "Evaluate how optimism bias and fragmented governance contributed to the Ajax noise and vibration crisis, and assess what changes are needed in UK defence acquisition safety management.",
+   "guide": [
+    "Explain the physical noise and vibration hazard and its health effects on crews",
+    "Analyse the organisational failures identified by the NAO and Sheldon Review, including delayed escalation and blurred accountability",
+    "Apply at least two theories (such as STAMP and migration to the boundary)",
+    "Link to UK defence frameworks including JSP 815, HFI, and Duty Holder escalation"
+   ]
+  },
+  "cx": [
+   "theory-safety-ii"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "What primary physical hazards led to the halting of Ajax armoured vehicle trials in 2020 and 2021?",
+   [
+    "Excessive interior noise and whole-body vibration affecting crew health",
+    "Toxic exhaust fumes leaking into the turret during stationary idling",
+    "Electrical fires in the main battery compartment during cold starts",
+    "Structural cracking in the main gun barrel after routine firing"
+   ],
+   "Trials were halted because excessive noise and whole-body vibration caused hearing damage, nausea, and other symptoms in crews.",
+   [
+    "case-ajax"
+   ]
+  ],
+  [
+   "Cases",
+   "According to public reviews, what organisational factor most delayed senior action on Ajax safety warnings?",
+   [
+    "Fragmented reporting channels and optimism bias within the programme",
+    "A complete lack of any acoustic sensors or trials data during testing",
+    "Refusal by frontline soldiers to report physical symptoms during trials",
+    "Absence of any statutory health and safety regulations in the UK"
+   ],
+   "Warnings existed within the programme, but siloed governance and optimism bias prevented them from escalating clearly to senior leaders and ministers.",
+   [
+    "case-ajax"
+   ]
+  ],
+  [
+   "Cases",
+   "Which safety engineering discipline most directly addresses whole-body vibration, acoustic exposure, and crew workstation usability?",
+   [
+    "Human Factors Integration",
+    "Layer of Protection Analysis",
+    "Event Tree Analysis",
+    "Goal Structuring Notation"
+   ],
+   "Human Factors Integration (HFI) ensures equipment is designed around real human capabilities, limits, and health thresholds across the lifecycle.",
+   [
+    "case-ajax"
+   ]
+  ],
+  [
+   "Cases",
+   "What happened to Ajax training in November 2025 despite earlier remediation efforts?",
+   [
+    "Training was paused again after troops became unwell from noise and vibration",
+    "The programme was cancelled and all vehicles were scrapped immediately",
+    "The vehicles were transferred to the Royal Navy for amphibious trials",
+    "All acoustic limits were permanently removed from defence regulations"
+   ],
+   "In November 2025, the British Army paused Ajax training after around 30 soldiers again became unwell from noise and vibration.",
+   [
+    "case-ajax"
+   ]
+  ]
+ ],
+ "live": "The Second Armoured Cavalry Programme Lessons Learnt Review (Jonathan Simcock) was published on 30 November 2026, alongside a £2.2bn budget increase. Trials resumed under strict controls in April 2026.",
+ "lc": "2026-12-13"
 }

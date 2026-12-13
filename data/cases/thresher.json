@@ -28,7 +28,7 @@
    1
   ],
   [
-   "December 1963",
+   "June 1963",
    "The SUBSAFE programme is set up to certify submarine systems with objective quality evidence.",
    1
   ]
@@ -36,16 +36,25 @@
  "lenses": [
   [
    "theory-hro",
-   "SUBSAFE became a classic example of a high reliability programme, with no SUBSAFE certified submarine lost since."
+   "SUBSAFE became a benchmark HRO programme built on preoccupation with failure, objective evidence, and independent verification, with no SUBSAFE-certified submarine lost since its creation."
   ],
   [
    "theory-swiss-cheese",
-   "Joint quality, records, ballast system design and recovery all failed together."
+   "Defective brazed joints, incomplete shipyard records, electrical vulnerability to spray, reactor scram rules, and icing-prone air strainers lined up at test depth."
+  ],
+  [
+   "theory-normal-accidents",
+   "High-pressure seawater systems, electrical controls, nuclear propulsion, and ballast air formed a tightly coupled system where a single piping failure cascaded to total loss in minutes."
+  ],
+  [
+   "theory-drift",
+   "Viewing Thresher purely as a shipyard workmanship failure overlooks how intense Cold War production schedules gradually normalised accepting undocumented joints and unverified deep-depth recovery performance across the fleet."
   ]
  ],
  "methods": [
   "term-fmea",
-  "term-fta"
+  "term-fta",
+  "term-zha"
  ],
  "terms": [
   "term-safety-evidence",
@@ -59,5 +68,212 @@
   "How does SUBSAFE compare with the paper safety culture found on Nimrod?",
   "Which parts of SUBSAFE could you apply to an equipment safety case today?"
  ],
- "d": "1963-04-10"
+ "d": "1963-04-10",
+ "t2": {
+  "status": "Final. Court of Inquiry records released in stages from 2020",
+  "tnote": "Crew numbers, location and the date SUBSAFE began are checked against NAVSEA and the US Navy. Court of Inquiry paragraph references are still to confirm.",
+  "src": [
+   [
+    "Court of Inquiry into the Loss of USS Thresher (SSN-593), United States Navy, 1963 (declassified in stages via US Navy FOIA Reading Room)",
+    "1963",
+    "",
+    "A"
+   ],
+   [
+    "Loss of the U.S.S. Thresher: Hearings before the Joint Committee on Atomic Energy, Congress of the United States, 88th Congress, 1963–1964 (published 1965)",
+    "1963",
+    "",
+    "A"
+   ],
+   [
+    "SUBSAFE Program and USS Thresher historical summaries, Naval Sea Systems Command (NAVSEA) / Naval History and Heritage Command (NHHC)",
+    "",
+    "",
+    "B"
+   ]
+  ],
+  "kf": [
+   [
+    "Date",
+    "10 April 1963",
+    "US Navy Court of Inquiry, reference to confirm",
+    "A"
+   ],
+   [
+    "Location",
+    "North Atlantic, about 220 miles east of Cape Cod, Massachusetts, in about 8,400 feet of water",
+    "US Navy press release, 2020",
+    "B"
+   ],
+   [
+    "Operator or owner",
+    "United States Navy",
+    "US Navy Court of Inquiry",
+    "A"
+   ],
+   [
+    "Deaths and injuries",
+    "All 129 on board died: 16 officers, 96 enlisted sailors and 17 civilian technicians",
+    "NAVSEA; Naval History and Heritage Command",
+    "B"
+   ],
+   [
+    "Main official report",
+    "US Navy Court of Inquiry into the Loss of USS Thresher (SSN-593), 1963",
+    "Reference to confirm",
+    "A"
+   ]
+  ],
+  "tech": "USS Thresher (SSN-593), lead boat of a new class of nuclear attack submarines, was conducting deep diving trials after a shipyard overhaul, attended by the rescue ship USS Skylark. Approaching test depth, Thresher reported minor difficulties, a positive up-angle, and an attempt to blow main ballast tanks. The Court of Inquiry concluded the most likely initiating event was the failure of a silver-brazed seawater piping joint in the engine room. High-pressure seawater spray likely shorted electrical panels, triggering a reactor scram and loss of propulsion. Moisture in the high-pressure air system caused ice to form in strainers, throttling the emergency ballast blow. Unable to regain buoyancy or propulsion, Thresher sank below crush depth and imploded.",
+  "why": "Rapid Cold War expansion of the nuclear submarine fleet outpaced shipyard quality assurance and configuration control. During Thresher's overhaul at Portsmouth Naval Shipyard, inspection records for silver-brazed piping joints were incomplete, and ultrasonic checks of sampled joints had already revealed significant defect rates. Designers had not validated the emergency main ballast tank blow system at full test depth, leaving the icing vulnerability undiscovered. Operating procedures also prioritised reactor protection through immediate scram without a rapid restart option, leaving the crew without propulsion during an acute flooding emergency.",
+  "bow": {
+   "threats": [
+    "High external hydrostatic pressure at deep test depth",
+    "Substandard silver-brazed seawater piping joints in the engine room"
+   ],
+   "prev": [
+    [
+     "Shipyard quality assurance and non-destructive testing of brazed joints",
+     "failed"
+    ],
+    [
+     "Independent certification of hull-integrity work",
+     "missing"
+    ]
+   ],
+   "top": "Uncontrolled high-pressure seawater flooding in the engine room at deep depth",
+   "rec": [
+    [
+     "Reactor propulsion to drive the submarine to the surface",
+     "failed"
+    ],
+    [
+     "Emergency main ballast tank blow system",
+     "failed"
+    ],
+    [
+     "Hull strength below test depth",
+     "overwhelmed"
+    ]
+   ],
+   "cons": [
+    "Submarine sinks past crush depth and implodes",
+    "All 129 people on board killed"
+   ]
+  },
+  "finds": [
+   [
+    "The most probable cause of the loss was a piping failure in a saltwater system in the engine room, leading to flooding and electrical faults",
+    "US Navy Court of Inquiry, reference to confirm"
+   ],
+   [
+    "Loss of propulsion following reactor scram and degraded emergency ballast tank blow performance prevented recovery",
+    "US Navy Court of Inquiry, reference to confirm"
+   ],
+   [
+    "Shipyard quality control, inspection records, and design verification for deep-submergence recovery systems were inadequate",
+    "Joint Committee on Atomic Energy Hearings, reference to confirm"
+   ]
+  ],
+  "nrec": "The Court of Inquiry's findings led to the SUBSAFE programme, set up on 3 June 1963.",
+  "changed": [
+   [
+    "The US Navy established the SUBSAFE programme in June 1963, requiring Objective Quality Evidence (OQE) and independent audits for certified hull-integrity and recovery systems",
+    ""
+   ],
+   [
+    "Emergency main ballast tank blow systems were redesigned to prevent icing and deliver high-volume air at test depth",
+    ""
+   ],
+   [
+    "Reactor plant procedures were revised to permit faster propulsion recovery in flooding emergencies",
+    ""
+   ]
+  ],
+  "mx": [
+   [
+    "term-fmea",
+    "Analysing seawater piping joint failures and high-pressure air expansion at test depth could have surfaced flooding-induced electrical shorts and strainer icing.",
+    "Design and Overhaul"
+   ],
+   [
+    "term-zha",
+    "Inspecting the engine room zone could have surfaced the vulnerability of critical electrical panels to high-pressure spray from adjacent saltwater lines.",
+    "Design"
+   ],
+   [
+    "term-fta",
+    "Modelling loss of submarine recovery from test depth could have surfaced the dangerous combination of reactor scram and throttled emergency blow.",
+    "Design"
+   ]
+  ],
+  "defl": "Assumed quality is not safety evidence. High-hazard systems require Objective Quality Evidence verified independently, and emergency recovery systems must be tested under the actual environmental conditions in which they are needed.",
+  "spec": [
+   "A",
+   "E"
+  ],
+  "hook": "How does the US Navy's SUBSAFE requirement for Objective Quality Evidence compare with the evidence expectations in a UK defence safety case under Def Stan 00-056?",
+  "contested": [
+   "Exact initiating event: Because the wreckage lies at roughly 2,560 metres and no one survived, the initiating failure cannot be proven with certainty. While the 1963 Court of Inquiry and later Navy reviews held a seawater piping failure most probable, some independent acoustic analysts (such as Bruce Rule, Tier C) argued an electrical bus failure scrammed the reactor before any flooding began.",
+   "Declassification: Portions of the Court of Inquiry remained classified for decades; Claude should verify the latest US Navy FOIA Reading Room release status."
+  ],
+  "essay": {
+   "q": "Evaluate why the loss of USS Thresher led to the SUBSAFE programme, and assess how Objective Quality Evidence addresses the weaknesses seen in \"paper safety\" regimes.",
+   "guide": [
+    "Outline the probable physical sequence (piping failure, electrical fault, scram, ballast blow icing)",
+    "Analyse the shipyard QA and design-verification gaps",
+    "Explain SUBSAFE's core pillars (hull integrity, recovery, OQE, independent audit)",
+    "Apply HRO and Normal Accidents lenses",
+    "Compare with UK defence safety cases (Def Stan 00-056, DMR/DNSR)"
+   ]
+  },
+  "cx": [
+   "theory-drift"
+  ]
+ },
+ "questions": [
+  [
+   "Cases",
+   "Why did Thresher's emergency main ballast tank blow system fail to bring the submarine to the surface?",
+   [
+    "Moisture in the high-pressure air lines froze in strainers and throttled airflow",
+    "The high-pressure air flasks had been left empty after the shipyard overhaul",
+    "The ballast tank vents were welded shut by mistake during dry-dock work",
+    "Electrical power was required to open the manual air valves at test depth"
+   ],
+   "Rapid expansion of moist high-pressure air at deep depth caused ice to form in the strainers, severely restricting the blow rate.",
+   [
+    "case-thresher"
+   ]
+  ],
+  [
+   "Cases",
+   "What secondary system event compounded the flooding in Thresher's engine room?",
+   [
+    "Spray likely shorted electrical panels and scrammed the reactor",
+    "The rudder jammed hard to starboard, forcing the submarine into a steep dive",
+    "A fire in the torpedo room forced the crew to shut down all ventilation",
+    "The hull sonar dome detached and struck the forward diving planes"
+   ],
+   "Seawater spray likely caused electrical faults that triggered a reactor scram, depriving the crew of propulsion needed to drive to the surface.",
+   [
+    "case-thresher"
+   ]
+  ],
+  [
+   "Cases",
+   "Which UK Defence Safety Authority regulators oversee the equivalent maritime and nuclear propulsion hazards today?",
+   [
+    "The Defence Maritime Regulator and the Defence Nuclear Safety Regulator",
+    "The Military Aviation Authority and the Civil Aviation Authority",
+    "The Defence Land Safety Regulator and the Building Safety Regulator",
+    "The Rail Safety and Standards Board and the Environment Agency"
+   ],
+   "Within the DSA, DMR regulates defence maritime safety and DNSR regulates defence nuclear propulsion and weapons safety.",
+   [
+    "case-thresher"
+   ]
+  ]
+ ],
+ "lc": "2026-12-13"
 }
