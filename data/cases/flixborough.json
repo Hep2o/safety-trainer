@@ -16,36 +16,36 @@
    "March 1974",
    "A crack is found in one of six reactors. It is removed to keep the plant running.",
    1,
-   "",
-   "?"
+   "Parker Court of Inquiry Report (1975)",
+   "A"
   ],
   [
    "Shortly after",
    "A temporary bypass pipe with bellows is fitted, without full engineering design or assessment.",
    1,
-   "",
-   "?"
+   "Parker Court of Inquiry Report (1975)",
+   "A"
   ],
   [
    "1 June 1974",
    "The bypass fails and cyclohexane vapour ignites.",
    1,
-   "",
-   "?"
+   "Parker Court of Inquiry Report (1975)",
+   "A"
   ],
   [
    "1975",
    "The inquiry reports. An Advisory Committee on Major Hazards is formed.",
    1,
-   "",
-   "?"
+   "Parker Court of Inquiry Report (1975) / ACMH First Report (1976)",
+   "A"
   ],
   [
    "1984",
    "The CIMAH Regulations bring major hazard sites under control, later followed by COMAH.",
    1,
-   "",
-   "?"
+   "CIMAH Regulations 1984 / COMAH Regulations 2015",
+   "A"
   ]
  ],
  "lenses": [
@@ -196,7 +196,7 @@
     "Parker Report"
    ]
   ],
-  "nrec": "The Court of Inquiry (Parker, 1975) made narrative findings and lessons on plant modifications; (Gemini's final pass gives 8 lessons, not yet confirmed.)",
+  "nrec": "The Court of Inquiry (Parker, 1975) gave narrative lessons and conclusions, covering plant modifications, engineering staffing and control room protection, rather than numbered recommendations.",
   "changed": [
    [
     "Establishment of the Health and Safety Commission Advisory Committee on Major Hazards (ACMH) in 1974",

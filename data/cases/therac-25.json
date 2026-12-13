@@ -15,36 +15,36 @@
    "Design",
    "Hardware interlocks from earlier models are removed and safety is entrusted to software.",
    1,
-   "",
-   "?"
+   "FDA recall records (1986 to 1987); Leveson and Turner (1993)",
+   "B"
   ],
   [
    "1985",
    "The first overdoses occur. The manufacturer doubts the machine could be the cause.",
    1,
-   "",
-   "?"
+   "FDA recall records (1986 to 1987); Leveson and Turner (1993)",
+   "B"
   ],
   [
    "1986",
    "A race condition is found. Fast operator editing could set up the beam wrongly.",
    1,
-   "",
-   "?"
+   "FDA recall records (1986 to 1987); Leveson and Turner (1993)",
+   "B"
   ],
   [
    "1987",
    "After further accidents the machine is recalled for major changes.",
    1,
-   "",
-   "?"
+   "FDA recall records (1986 to 1987); Leveson and Turner (1993)",
+   "B"
   ],
   [
    "1993",
    "Leveson and Turner publish the definitive analysis.",
    1,
-   "",
-   "?"
+   "Leveson and Turner, IEEE Computer Vol. 26 No. 7 (1993)",
+   "C"
   ]
  ],
  "lenses": [

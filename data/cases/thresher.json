@@ -16,29 +16,29 @@
    "1961 to 1963",
    "Thresher undergoes a shipyard overhaul with known concerns over piping joint quality.",
    0,
-   "",
-   "?"
+   "US Navy Court of Inquiry Declassified Records (1963)",
+   "A"
   ],
   [
    "10 April 1963",
    "During deep dive trials the submarine reports problems and is lost.",
    1,
-   "",
-   "?"
+   "US Navy Court of Inquiry Declassified Records (1963)",
+   "A"
   ],
   [
    "1963",
    "The Court of Inquiry points to a probable piping failure and flooding.",
    1,
-   "",
-   "?"
+   "US Navy Court of Inquiry Declassified Records (1963)",
+   "A"
   ],
   [
    "June 1963",
    "The SUBSAFE programme is set up to certify submarine systems with objective quality evidence.",
    1,
-   "",
-   "?"
+   "NAVSEA SUBSAFE Certification Manual / Historical Records (June 1963)",
+   "A"
   ]
  ],
  "lenses": [
@@ -183,7 +183,7 @@
     "Joint Committee on Atomic Energy Hearings, reference to confirm"
    ]
   ],
-  "nrec": "The Navy Court of Inquiry made recommendations that led to SUBSAFE; (Gemini's final pass gives 166, not yet confirmed.)",
+  "nrec": "The Navy Court of Inquiry (1963) gave narrative findings, opinions and recommendations, which led to SUBSAFE. No verified count of numbered recommendations.",
   "changed": [
    [
     "The US Navy established the SUBSAFE programme in June 1963, requiring Objective Quality Evidence (OQE) and independent audits for certified hull-integrity and recovery systems",

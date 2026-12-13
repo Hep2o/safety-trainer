@@ -15,29 +15,29 @@
    "Before 1996",
    "Inertial reference system software from Ariane 4 is reused, including an alignment function not needed after lift-off.",
    1,
-   "",
-   "?"
+   "Ariane 5 Flight 501 Inquiry Board Report (July 1996)",
+   "A"
   ],
   [
    "4 June 1996, about 37 s",
    "A 64 bit floating point value for horizontal velocity overflows when converted to a 16 bit integer, and the software shuts down.",
    1,
-   "",
-   "?"
+   "Ariane 5 Flight 501 Inquiry Board Report (July 1996)",
+   "A"
   ],
   [
    "Same moment",
    "The backup inertial unit, running identical software, has already failed the same way.",
    1,
-   "",
-   "?"
+   "Ariane 5 Flight 501 Inquiry Board Report (July 1996)",
+   "A"
   ],
   [
    "Seconds later",
    "Diagnostic data is read as flight data, the nozzles swing to full deflection and the launcher self destructs.",
    1,
-   "",
-   "?"
+   "Ariane 5 Flight 501 Inquiry Board Report (July 1996)",
+   "A"
   ]
  ],
  "lenses": [

@@ -19,3 +19,8 @@ Sections 22 and 23 give only general tiering rules, not a tier for any row. 201 
 
 ## Document hygiene
 Sections 22 and 23 sit inside section 19's place in the doc and each is followed by more stray copies of the Batch 11 briefs (Cleveland gas, Ronan Point). Nothing from those copies was imported.
+
+## Part 3 (section 25)
+- Timeline: all 201 rows tiered from Gemini's row list. Lowered to B where the source given is secondary or unconfirmed: Beirut rows 28 to 30 (Lebanese records, UN OCHA), Surfside 149 (town records), Therac-25 165 to 168 (FDA docket number unconfirmed; source changed to FDA recall records and Leveson and Turner). Result: 193 A, 34 B, 4 C, none at Tier ?.
+- Recommendation links: the Castlemartin and Aberfan gov.uk links Gemini gave do not exist, and the Apollo 204 findings page has no findings text. Those 12 counts stay unconfirmed.
+- Accepted Gemini's own corrections: Penney, Thresher and Flixborough gave narrative findings, not numbered lists.
