@@ -183,6 +183,21 @@ textarea[data-trnote]{font:inherit;padding:8px;border:2px solid var(--ink);backg
 .smodal-chk{display:inline-flex;align-items:center;gap:8px;cursor:pointer;min-height:36px;font-family:var(--mono);font-size:12.5px}
 .smodal-chk input{width:18px;height:18px;margin:0;accent-color:var(--acc)}
 
+/* Collapsible mini-list for Theories tab */
+.th-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px}
+.th-list{display:flex;flex-direction:column;gap:6px;margin-top:14px}
+.th-item{background:var(--card);border:2px solid var(--ink);border-radius:2px;box-shadow:3px 3px 0 var(--ink);overflow:hidden}
+.th-sum{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:9px 12px;min-height:44px;flex-wrap:wrap}
+.th-sum::-webkit-details-marker{display:none}
+.th-sum:hover{background:var(--pop-tint)}
+.th-sum::after{content:"+";font-family:var(--mono);font-weight:700;font-size:16px;line-height:1;margin-left:6px;color:var(--ink)}
+.th-item[open]>.th-sum{background:var(--bg-subtle)}
+.th-item[open]>.th-sum::after{content:"−"}
+.th-name{font-weight:700;font-size:15.5px;color:var(--acc)}
+.th-meta{font-family:var(--mono);font-size:12px;color:var(--mut)}
+.th-cnt{margin-left:auto}
+.th-body{padding:10px 12px 12px;border-top:1.5px solid var(--line);background:var(--bg)}
+
 /* Risk Matrix: prevent mid-word breaks on Catastrophic / Critical / Marginal / Negligible on narrow screens */
 .mx-wrap{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
 .mx{display:grid;grid-template-columns:max-content repeat(4,minmax(max-content,1fr));gap:4px;font-size:13px}
@@ -294,6 +309,12 @@ textarea[data-trnote]{font:inherit;padding:8px;border:2px solid var(--ink);backg
 :root.disco-mode .mx .h{color:#00F5FF}
 :root.disco-mode .mx .cell{background:#1F1540;color:#F5F7FF;border:1.5px solid #5B3AA8}
 :root.disco-mode .mx .cell.sel{outline-color:#B8FF00}
+:root.disco-mode .th-item{background:#140E29;border-color:#00F5FF;box-shadow:3px 3px 0 #FF2EF5}
+:root.disco-mode .th-item[open]{border-color:#B8FF00}
+:root.disco-mode .th-item[open]>.th-sum{background:#1F1540}
+:root.disco-mode .th-name{color:#00F5FF}
+:root.disco-mode .th-sum::after{color:#B8FF00}
+:root.disco-mode .th-body{background:#0E0920;border-top-color:#5B3AA8;color:#F5F7FF}
 :root.disco-mode .telemetry-ticker{background:#090414;color:#B8FF00;border-color:#00F5FF;box-shadow:4px 4px 0 #FF2EF5,0 0 16px rgba(0,245,255,.45);text-shadow:0 0 8px rgba(184,255,0,.6)}
 :root.disco-mode .telemetry-banner{border-left-color:#B8FF00}
 :root.disco-mode .tele-chip{background:#1D123D;border-color:#FF2EF5;color:#00F5FF}

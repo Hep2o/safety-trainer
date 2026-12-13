@@ -466,6 +466,22 @@ def test_smoke():
             _check_compare_no_overlap(m0, "compare-3-mobile")
             m0.screenshot(path=f"{out}/compare-mobile.png")
             m0.click("[data-cmp-clear]");m0.wait_for_timeout(100)
+            # Verify collapsible Theories mini-list on 390px mobile
+            m0.click("#nav a[href='#theory']");m0.wait_for_selector(".th-item",timeout=10000);m0.wait_for_timeout(120)
+            assert m0.evaluate("document.querySelectorAll('.th-item').length")==11
+            assert m0.evaluate("document.querySelectorAll('.th-item[open]').length")==0, "Theories should start collapsed"
+            m0.click(".th-item:first-of-type .th-sum");m0.wait_for_timeout(100)
+            assert m0.evaluate("document.querySelectorAll('.th-item[open]').length")==1
+            assert m0.evaluate("document.documentElement.scrollWidth")<=391
+            m0.screenshot(path=f"{out}/theory-mobile.png",full_page=False)
+            m0.click("[data-th-all]");m0.wait_for_timeout(80)
+            assert m0.evaluate("document.querySelectorAll('.th-item[open]').length")==11
+            m0.click("[data-th-all]");m0.wait_for_timeout(80)
+            assert m0.evaluate("document.querySelectorAll('.th-item[open]').length")==0
+            m0.click(".th-item:first-of-type .th-sum");m0.wait_for_timeout(80)
+            m0.click(".th-item:first-of-type .th-body a.btn");m0.wait_for_timeout(150)
+            assert m0.evaluate("location.hash.startsWith('#theory-')") and m0.query_selector("#main h1") is not None
+            print("Mobile collapsible Theories mini-list & full-details click ok")
             # Reopen modal via [ MENU ] and launch Area 14
             m0.click("#menu-btn");m0.wait_for_timeout(100)
             assert not m0.evaluate("document.getElementById('start-modal').hidden")
