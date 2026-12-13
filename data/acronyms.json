@@ -153,5 +153,55 @@
   "Health, Safety and Welfare Act",
   "Hazardous Substances at Work Act",
   "Health and Safety at Work Agency"
+ ],
+ "term-dmr": [
+  "Defence Munitions Regulator",
+  "Defence Marine Registry",
+  "Directorate of Maritime Readiness"
+ ],
+ "term-dlsr": [
+  "Defence Logistics Safety Regulator",
+  "Defence Land Systems Review",
+  "Directorate of Land Safety and Readiness"
+ ],
+ "term-dosr": [
+  "Defence Operational Safety Regulator",
+  "Directorate of Ordnance Safety and Readiness",
+  "Defence Ordnance Standards Review"
+ ],
+ "term-dnsr": [
+  "Defence Naval Safety Regulator",
+  "Directorate of Nuclear Safety and Readiness",
+  "Defence Nuclear Standards Review"
+ ],
+ "term-dfsr": [
+  "Defence Flight Safety Regulator",
+  "Directorate of Fire Safety and Rescue",
+  "Defence Facilities Safety Regulator"
+ ],
+ "term-daib": [
+  "Defence Air Investigation Board",
+  "Defence Accident Inquiry Bureau",
+  "Directorate of Aviation Incident Branch"
+ ],
+ "term-pfd": [
+  "Probability of Fault Detection",
+  "Predicted Failure Duration",
+  "Proportion of Failures Detected"
+ ],
+ "term-puwer": [
+  "Protection and Use of Work Equipment",
+  "Prevention of Unsafe Work Equipment",
+  "Procurement and Upkeep of Work Equipment"
+ ],
+ "term-loler": [
+  "Load Operations and Lifting Equipment",
+  "Lifting Operations and Load Examination",
+  "Lifting Operators and Lifting Engineers"
+ ],
+ "term-dsear": [
+  "Dangerous Substances and Explosive Accidents",
+  "Dust, Solvents and Explosive Atmospheres",
+  "Dangerous Spills and Explosive Areas"
  ]
 }

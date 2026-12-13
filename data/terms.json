@@ -557,17 +557,22 @@
   "acronym": "DSA",
   "module": "framework",
   "src": "GOV.UK Defence Safety Authority pages",
-  "v": "to_verify",
+  "v": "checked",
   "e": {
    "plain": "The independent body that regulates safety across UK defence.",
-   "uni": "The MOD's independent safety regulator, bringing together domain regulators such as the MAA (air), the Defence Maritime Regulator, the Defence Land Safety Regulator and others, plus the Defence Accident Investigation Branch.",
+   "uni": "The MOD's independent safety regulator and investigator, launched on 1 April 2015. Its regulators are the MAA, the Defence Maritime Regulator, the Defence Land Safety Regulator, the Defence Nuclear Safety Regulator, the Defence OME Safety Regulator, the Defence Fire Safety Regulator, the Defence Environmental Protection Regulator and the Defence Medical Services Regulator, with the Defence Accident Investigation Branch.",
    "def": "The DSA sets and enforces regulation where defence activities are exempt from, or go beyond, civil law. Its regulators audit delivery teams and Duty Holders."
   },
   "civil": "The civil comparison is HSE and sector regulators such as the CAA and the Office for Nuclear Regulation.",
   "rel": [
    "term-maa",
-   "term-jsp-815",
-   "term-duty-holder"
+   "term-dmr",
+   "term-dlsr",
+   "term-dnsr",
+   "term-dosr",
+   "term-dfsr",
+   "term-daib",
+   "term-jsp-815"
   ]
  },
  {
@@ -596,11 +601,11 @@
   "acronym": null,
   "module": "framework",
   "src": "GOV.UK JSP 815",
-  "v": "to_verify",
+  "v": "checked",
   "e": {
    "plain": "The MOD rulebook for how defence manages health, safety and environmental protection.",
    "uni": "The Joint Service Publication that sets out the Defence Safety Management System, including the Secretary of State's policy statement, roles, and the elements every part of defence must apply.",
-   "def": "JSP 815 is the spine. Domain regulations, standards such as Def Stan 00-056, and acquisition guidance hang off it."
+   "def": "JSP 815 is the spine. Domain regulations, standards such as Def Stan 00-056, and acquisition policy such as JSP 376 sit alongside it. The current version is V1.3, September 2026."
   },
   "civil": "The civil comparison is an organisation's safety management system under the 1974 Act and HSE guidance.",
   "rel": [
@@ -639,13 +644,14 @@
   "e": {
    "plain": "The guidance defence acquisition teams follow to manage safety and environmental issues on the equipment they buy and support.",
    "uni": "The MOD acquisition framework of procedures and guidance for safety and environmental management through the equipment lifecycle.",
-   "def": "ASEMS turns JSP 815 and Def Stan 00-056 into practical steps for delivery teams. Check the current version and status, as acquisition guidance is revised often."
+   "def": "ASEMS turns JSP 815 and Def Stan 00-056 into practical steps for delivery teams. Check the current version and status, as acquisition guidance is revised often. Defence acquisition safety policy is also set out in JSP 376, so check which applies to your project."
   },
   "civil": "The civil comparison is a company's product safety and environmental management procedures.",
   "rel": [
    "term-jsp-815",
    "term-def-stan-00-056",
-   "term-cadmid"
+   "term-cadmid",
+   "term-jsp-376"
   ]
  },
  {

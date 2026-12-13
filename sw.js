@@ -1,13 +1,15 @@
 /* Offline cache for Safety Engineering Trainer. Bump VERSION when content changes. */
-const VERSION = "st-2026-12-11a";
+const VERSION = "st-2026-12-13a";
 const SHELL = [
   "./",
   "index.html",
   "manifest.webmanifest",
+  "data/abbr.json",
   "data/acronyms.json",
   "data/cases.json",
   "data/cases2.json",
   "data/cases3.json",
+  "data/cases4.json",
   "data/eras.json",
   "data/law-terms.json",
   "data/milestones.json",
@@ -17,7 +19,10 @@ const SHELL = [
   "data/q4.json",
   "data/q5.json",
   "data/q6.json",
+  "data/q7.json",
+  "data/refs.json",
   "data/terms.json",
+  "data/terms3.json",
   "data/theories.json",
   "fonts/OFL.txt",
   "fonts/geist-400.woff2",
@@ -27,7 +32,7 @@ const SHELL = [
   "icons/apple-touch-icon.png",
   "icons/icon-192.png",
   "icons/icon-512.png",
-  "icons/maskable-512.png",
+  "icons/maskable-512.png"
 ];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
