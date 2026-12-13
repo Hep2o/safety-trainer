@@ -1,7 +1,7 @@
 /* Quiz and Exam page: quiz rounds, flashcards, acronyms, confusion pairs, calculations, lab, mock exam. */
 Object.assign(views,{
 drill(){const seg=`<div class="seg">${[["quiz","Quiz"],["flash","Flashcards"],["acr","Acronyms"],["conf","Confusion pairs"],["calc","Calculations"],["lab","Practice lab"],["exam","Mock exam"]].map(([k,l])=>`<button data-mode="${k}" class="${k==mode?"on":""}">${l}</button>`).join("")}</div>`;
-if(mode=="flash"||mode=="acr")return seg+flashV()+(mode=="acr"?`<p class="sm mut">${acrCards().length} acronym cards, both ways round.</p>`:"");if(mode=="conf")return seg+confV();if(mode=="calc")return seg+calcV();if(mode=="lab"){if(!LB.ord)labNew("chain",0);return seg+labV()}if(mode=="exam")return seg+examV();
+if(mode=="flash"||mode=="acr")return seg+flashV()+(mode=="acr"?`<p class="sm mut">${acrCards().length} acronym cards, both ways round.</p>`:"");if(mode=="conf")return seg+confV();if(mode=="calc")return seg+calcV();if(mode=="lab")return seg+labV();if(mode=="exam")return seg+examV();
 if(!QZ)return seg+`<div class="card"><h2 style="font-size:24px">Start a round</h2><p class="mut">10 questions per round. Unseen and missed questions come first.</p><div class="seg"><button class="go" data-quick>Mixed</button><button data-scen>Applied scenarios</button><button data-weak>Weak spots</button>${ST.map(s=>`<button data-qtopic="${s[2]}">${s[1]}</button>`).join("")}</div></div>`;
 if(QZ.k>=QZ.l.length){const sc=QZ.p.filter(p=>p==0).length,wr=QZ.l.filter((_,n)=>QZ.p[n]!=0);
 return seg+`<div class="card"><div class="kick">${esc(QZ.lab)}</div><div class="read" style="margin-top:6px">${sc} of ${QZ.l.length}</div><p class="big">${sc/QZ.l.length>=.9?"Gate standard. 90 percent or better.":"Keep going. The gate is 90 percent."} Plus ${S.xp-QZ.xp0} XP.</p>
@@ -9,7 +9,6 @@ ${wr.length?`<div class="sec"><h2>Review what you missed</h2>${wr.map(w=>`<div c
 const it=QZ.l[QZ.k],q=it.q,pk=QZ.p[QZ.k],refs=q.r.filter(id=>ALL[id]),hc=qCtx(q);
 return seg+`<div class="card qcard"><div class="kick">${esc(QZ.lab)} // ${esc(q.t)} // Q ${QZ.k+1}/${QZ.l.length}</div><div class="bar" style="margin-top:8px"><i style="width:${100*QZ.k/QZ.l.length}%"></i></div><p class="big">${esc(q.q)}</p>
 ${pk==null?refresh(q):""}<div class="opts">${it.o.map((o,i)=>`<button data-m="${o}" class="${pk!=null?(o==0?"good":o==pk?"no":""):""}"><span class="key">${i+1}</span><span>${esc(q.o[o])}</span></button>`).join("")}</div>
-${pk==null&&hc?`<a class="hint" id="qhint" href="#${hc}" hidden>Need context? View ${KN[kind(hc)]}: ${esc(label(hc))} →</a>`:""}
 ${pk!=null?`<div class="verdict ${pk==0?"ok":"bad"}" role="status"><b>${pk==0?"CORRECT":"INCORRECT"}</b><span>${pk==0?"+10 XP":"Correct answer marked in green"}</span></div><p style="margin-top:12px">${L(q.x)}</p><div class="actrow">${refs.map(id=>`<a class="apill k-${kind(id)}" href="#${id}">→ Open ${KN[kind(id)]}: ${esc(label(id))}</a>`).join("")}<button class="go" data-qnext>→ ${QZ.k+1<QZ.l.length?"Next question":"See results"} <span class="key">Enter</span></button></div>`:""}
 <p class="khelp">1–4 PICK · ENTER NEXT${hc?` · C OPEN ${KN[kind(hc)].toUpperCase()}`:""}</p></div>`}
 });

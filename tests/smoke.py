@@ -75,8 +75,24 @@ with sync_playwright() as p:
     pg.screenshot(path=out+"/case-nudge.png")
     pg.click(".ndis");print("dismissed:",not pg.evaluate("!!document.querySelector('.nudge-active')"))
     pg.evaluate("__t(`startQuiz(()=>true,'Mixed round')`)");pg.wait_for_timeout(200);pg.evaluate("__t('NG.ms=1500')");pg.wait_for_timeout(2600)
-    print("quiz hint:",pg.evaluate("document.querySelector('#qhint')&&!document.querySelector('#qhint').hidden"))
+    print("quiz hint:",pg.evaluate("!!document.querySelector('#main .refr .chip.nudge-active')"))
     pg.screenshot(path=out+"/quiz-hint.png")
+    # practice lab: answer every exercise correctly and expect full marks
+    pg.evaluate("location.hash='drill'");pg.wait_for_timeout(150);pg.evaluate("__t(`mode='lab';draw()`)")
+    labs=pg.evaluate("__t('LABS.map(l=>[l.id,l.items.length,l.kind])')");bad=[]
+    for lid,n,kd in labs:
+        for i in range(n):
+            pg.evaluate(f"__t(`labNew('{lid}',{i});draw()`)")
+            for sel in pg.query_selector_all("[data-labsel]"):
+                j=sel.get_attribute("data-labsel")
+                if kd=="sort": val=pg.evaluate(f"__t(`labItem().rows[{j}][1]`)")
+                else: val="0"
+                sel.select_option(val)
+            pg.click("[data-labchk]")
+            if pg.evaluate("__t('LB.score')")!=pg.evaluate("__t('labCount()')"): bad.append((lid,i))
+    print("lab exercises full marks:",sum(n for _,n,_ in labs)-len(bad),"of",sum(n for _,n,_ in labs),bad)
+    pg.evaluate(f"__t(`labNew('bowtie',0);draw()`)");pg.screenshot(path=out+"/lab-bowtie.png")
+    nav=pg.eval_on_selector_all("#nav a","e=>e.map(x=>x.textContent)");print("tabs:",nav)
     # formula drill button
     pg.evaluate("location.hash='term-mtbf'");pg.wait_for_timeout(200)
     fb=pg.query_selector("[data-drill]");print("formula button:",fb and fb.inner_text())

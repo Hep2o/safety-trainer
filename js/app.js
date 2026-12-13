@@ -19,7 +19,6 @@ if(b.hasAttribute("data-cnext")){CZ=null;CMSG="";draw();const i=document.getElem
 if(d.mode2){mode=d.mode2;CZ=null;closeSheet();if(location.hash=="#drill")draw();else location.hash="drill";return}
 if(d.gosec){e.preventDefault();const f=()=>{const el=document.getElementById(d.gosec);el&&el.scrollIntoView({block:"start"})};if(location.hash!="#tools"){location.hash="tools";setTimeout(f,80)}else f();return}
 if(d.labex){labNew(d.labex,0);draw();return}
-if(d.ftg&&!LB.done){LB.sel.g=d.ftg;draw();return}if(d.ftc!=null&&!LB.done){LB.sel.c=+d.ftc;draw();return}
 if(b.hasAttribute("data-labchk")){labCheck();return}if(b.hasAttribute("data-labnext")){labNew(LB.ex,LB.i+1);draw();window.scrollTo(0,0);return}
 if(b.hasAttribute("data-exgo")){exStart();window.scrollTo(0,0);return}if(b.hasAttribute("data-exreset")){EX=null;draw();return}
 if(d.exm!=null&&EX&&!EX.done){exAnswer(+d.exm);return}if(b.hasAttribute("data-exrev")){EX.rv=true;draw();return}if(d.exself!=null&&EX&&!EX.done){exAnswer(d.exself=="1"?0:1);return}if(b.hasAttribute("data-exend")){exFinish();window.scrollTo(0,0);return}
@@ -80,7 +79,7 @@ if(b.id=="cp"){navigator.clipboard.writeText(JSON.stringify(S)).then(()=>msg.tex
 if(b.id=="ld"){try{const v=JSON.parse(document.getElementById("bk").value);if(typeof v!="object"||!v.qok)throw 0;S=Object.assign(S,v);save();draw();document.getElementById("msg").textContent="Backup loaded."}catch(x){msg.textContent="That text is not a valid backup."}}
 if(b.id=="rs"){if(b.dataset.sure){S=Object.assign(S,{qok:{},qbad:{},box:{},days:{},notes:{},xp:0});save();draw()}else{b.dataset.sure=1;b.textContent="Tap again to confirm reset"}}}
 document.addEventListener("click",click);
-main.addEventListener("change",e=>{const t=e.target;if(t.dataset.labsel!=null&&LB){const j=t.dataset.labsel;LB.sel[j]=LB.ex=="chain"?t.value:(t.value===""?"":+t.value);const n=Object.values(LB.sel).filter(v=>v!==""&&v!=null).length,bt=main.querySelector("[data-labchk]");if(bt)bt.disabled=n<4;return}
+main.addEventListener("change",e=>{const t=e.target;if(t.dataset.labsel!=null&&LB){const j=t.dataset.labsel;LB.sel[j]=labOf(LB.ex).kind=="sort"?t.value:(t.value===""?"":+t.value);const n=Object.values(LB.sel).filter(v=>v!==""&&v!=null).length,bt=main.querySelector("[data-labchk]");if(bt)bt.disabled=n<labCount();return}
 if(t.id=="exo"){EXO=t.checked;return}
 if(t.dataset.clf){CLF[t.dataset.clf]=t.value;draw();return}
 if(t.id=="ulb"&&t.files&&t.files[0]){const r=new FileReader();r.onload=()=>{const msg=document.getElementById("msg");try{const v=JSON.parse(r.result);if(typeof v!="object"||!v.qok)throw 0;S=Object.assign(S,v);save();applyRd();draw();const m2=document.getElementById("msg");if(m2)m2.textContent="Backup restored from file."}catch(x){if(msg)msg.textContent="That file is not a valid backup."}};r.readAsText(t.files[0])}});
@@ -96,7 +95,7 @@ main.addEventListener("input",e=>{const t=e.target;if(t.dataset.pnote!=null){con
 let dp=null;const ib=document.getElementById("inst");window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;ib.hidden=false});ib.addEventListener("click",async()=>{if(!dp)return;dp.prompt();try{await dp.userChoice}catch(x){}dp=null;ib.hidden=true});window.addEventListener("appinstalled",()=>{ib.hidden=true});
 try{if("serviceWorker" in navigator&&(location.protocol=="https:"||location.hostname=="localhost"))navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}
 /* Content files. cases.json and q-cases.json are built from data/cases/ by tools/build.py. */
-const DATA=["terms","law-terms","terms3","terms4","theories","cases","milestones","acronyms","eras","abbr","refs","q1","q2","q3","q4","q5","q6","q7","q8","q9","q-cases"];
-Promise.all(DATA.map(f=>fetch("data/"+f+".json").then(r=>{if(!r.ok)throw new Error(f);return r.json()}))).then(arr=>{const g=Object.fromEntries(DATA.map((f,i)=>[f,arr[i]]));ACR=g.acronyms;ER=g.eras;AB=g.abbr;RF=g.refs;const terms=g.terms.concat(g["law-terms"],g.terms3,g.terms4),theories=g.theories,ms=g.milestones;
+const DATA=["terms","law-terms","terms3","terms4","theories","cases","milestones","acronyms","eras","abbr","refs","q1","q2","q3","q4","q5","q6","q7","q8","q9","q-cases","labs"];
+Promise.all(DATA.map(f=>fetch("data/"+f+".json").then(r=>{if(!r.ok)throw new Error(f);return r.json()}))).then(arr=>{const g=Object.fromEntries(DATA.map((f,i)=>[f,arr[i]]));ACR=g.acronyms;LABS=g.labs;ER=g.eras;AB=g.abbr;RF=g.refs;const terms=g.terms.concat(g["law-terms"],g.terms3,g.terms4),theories=g.theories,ms=g.milestones;
 const cases=g.cases.sort((a,b)=>(a.d||"").localeCompare(b.d||""));D={terms,theories,cases,ms};terms.forEach(o=>ALL[o.id]={k:"term",o});theories.forEach(o=>ALL[o.id]={k:"theory",o});cases.forEach(o=>ALL[o.id]={k:"case",o});
 buildLinks();buildQ(DATA.filter(f=>/^q/.test(f)).flatMap(f=>g[f]));buildIdx();draw()}).catch(err=>{main.innerHTML=`<div class="card"><h2>Could not load the content</h2><p class="mut">${esc(err.message)} did not load. Refresh to try again.</p></div>`});

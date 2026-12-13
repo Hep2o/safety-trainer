@@ -1,6 +1,6 @@
 /* Shared UI: refreshers, domain filter, references, acronym and quick-look sheets, cheat sheet data, side panel, flashcards, confusion pairs. */
-function refresh(q){if(q.gen)return"";const ops=q.o.map(o=>o.toLowerCase());const ids=q.r.filter(id=>{if(!ALL[id])return false;const r=ALL[id].o,names=[label(id),r.term,r.name,r.title,r.short,r.acronym].filter(Boolean).map(x=>x.toLowerCase());return !names.some(n=>ops.some(o=>o.includes(n)||n.includes(o)))});
-return ids.length?`<div class="refr"><span class="sm mut">Need a refresher?</span>${ids.map(id=>`<button class="chip k-${kind(id)}" data-peek="${id}"><i></i>${esc(label(id))}</button>`).join("")}</div>`:""}
+function refresh(q){const ids=q.r.filter(id=>ALL[id]);
+return ids.length?`<div class="refr"><span class="sm mut">Context</span>${ids.map(id=>`<button class="chip k-${kind(id)}" data-peek="${id}"><i></i>${KN[kind(id)]}: ${esc(label(id))}</button>`).join("")}</div>`:""}
 const CDOM={"case-nimrod-xv230":"Air","case-chinook-zd576":"Air","case-r101":"Air","case-thresher":"Maritime","case-halifax":"Maritime","case-port-chicago":"Maritime","case-windscale":"Joint"};
 const domOf=o=>o.dom?(o.dom=="Civil law"?"Civil":o.dom):o.module?(o.module=="law"?"Civil":["term-maa","term-taa"].includes(o.id)?"Air":"Joint"):(CDOM[o.id]||(o.sector=="Space"?"Space":o.track=="defence"?"Joint":"Civil"));
 const DOMS=["All","Joint","Air","Land","Maritime","Civil","Space"],DL={Joint:"Tri-Service",Air:"Air (MAA)",Land:"Land (DLSR)",Maritime:"Maritime (DMR)",Civil:"UK Civil Law"};

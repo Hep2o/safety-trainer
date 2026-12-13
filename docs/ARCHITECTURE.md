@@ -19,6 +19,7 @@ A static web app with no server and no build step for the code. It works offline
 | `js/views/*.js` | One page each: home, glossary (and term pages), theory, cases, timeline, drill, tools, progress |
 | `js/ui.js`, `search.js` | Shared widgets and sheets; search palette |
 | `js/app.js` | Router, drawing, clicks, install prompt, content loading. Loads last |
+| `data/labs.json` | Practice lab: 7 areas of 10 exercises. `sort` labs put rows into categories; `fields` labs list the correct option first |
 | `data/cases/<id>.json` | **One file per case. Edit these, not `data/cases.json`** |
 | `data/*.json` | Terms, theories, questions, timeline and references. `cases.json` and `q-cases.json` are built |
 | `tools/build.py` | Checks all content, builds the case bundles, refreshes the offline file list and version |

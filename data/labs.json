@@ -1,0 +1,2103 @@
+[
+ {
+  "id": "chain",
+  "name": "Cause to harm sorter",
+  "kind": "sort",
+  "unit": "scenario",
+  "prompt": "Put each statement in the right place on the chain.",
+  "cats": [
+   "Cause",
+   "Hazard",
+   "Accident",
+   "Harm"
+  ],
+  "note": "The hazard is the dangerous state. The accident is the event. Harm is the damage done.",
+  "links": [
+   "term-hazard",
+   "term-accident",
+   "term-harm"
+  ],
+  "items": [
+   {
+    "t": "Aircraft hydraulics",
+    "rows": [
+     [
+      "A hydraulic hose chafes and frays",
+      "Cause"
+     ],
+     [
+      "Hydraulic pressure to the brakes is lost",
+      "Hazard"
+     ],
+     [
+      "The aircraft overruns the runway on landing",
+      "Accident"
+     ],
+     [
+      "A crew member breaks a leg",
+      "Harm"
+     ]
+    ]
+   },
+   {
+    "t": "Fuel storage depot",
+    "rows": [
+     [
+      "A tank level gauge sticks",
+      "Cause"
+     ],
+     [
+      "Petrol overflows from the tank roof",
+      "Hazard"
+     ],
+     [
+      "The vapour cloud ignites and explodes",
+      "Accident"
+     ],
+     [
+      "Workers are burned and buildings destroyed",
+      "Harm"
+     ]
+    ]
+   },
+   {
+    "t": "Railway signalling",
+    "rows": [
+     [
+      "A wire is left loose after signal work",
+      "Cause"
+     ],
+     [
+      "A signal shows green with a train ahead",
+      "Hazard"
+     ],
+     [
+      "Two trains collide",
+      "Accident"
+     ],
+     [
+      "Passengers are killed and injured",
+      "Harm"
+     ]
+    ]
+   },
+   {
+    "t": "Roll on roll off ferry",
+    "rows": [
+     [
+      "The bow door is left open on departure",
+      "Cause"
+     ],
+     [
+      "Sea water floods the vehicle deck",
+      "Hazard"
+     ],
+     [
+      "The ferry capsizes",
+      "Accident"
+     ],
+     [
+      "Passengers drown",
+      "Harm"
+     ]
+    ]
+   },
+   {
+    "t": "Chemical reactor cooling",
+    "rows": [
+     [
+      "A cooling water valve is closed in error",
+      "Cause"
+     ],
+     [
+      "Reactor temperature rises above its safe limit",
+      "Hazard"
+     ],
+     [
+      "A runaway reaction ruptures the vessel",
+      "Accident"
+     ],
+     [
+      "Operators are injured and toxic gas is released",
+      "Harm"
+     ]
+    ]
+   },
+   {
+    "t": "Armoured vehicle exhaust",
+    "rows": [
+     [
+      "An exhaust seal perishes and leaks",
+      "Cause"
+     ],
+     [
+      "Carbon monoxide builds up in the crew compartment",
+      "Hazard"
+     ],
+     [
+      "The driver passes out and the vehicle crashes",
+      "Accident"
+     ],
+     [
+      "Crew members are injured in the crash",
+      "Harm"
+     ]
+    ]
+   },
+   {
+    "t": "Scaffolding",
+    "rows": [
+     [
+      "A toe board is left off the working platform",
+      "Cause"
+     ],
+     [
+      "Tools can slide off the platform edge",
+      "Hazard"
+     ],
+     [
+      "A hammer falls onto the walkway below",
+      "Accident"
+     ],
+     [
+      "A passer-by suffers a head injury",
+      "Harm"
+     ]
+    ]
+   },
+   {
+    "t": "Munitions store",
+    "rows": [
+     [
+      "The store's temperature control fails",
+      "Cause"
+     ],
+     [
+      "Propellant is held above its temperature limit",
+      "Hazard"
+     ],
+     [
+      "The propellant self-ignites",
+      "Accident"
+     ],
+     [
+      "The store is destroyed and staff are burned",
+      "Harm"
+     ]
+    ]
+   },
+   {
+    "t": "Flight software",
+    "rows": [
+     [
+      "A units conversion error is coded into the fuel calculation",
+      "Cause"
+     ],
+     [
+      "The aircraft believes it has more fuel than it does",
+      "Hazard"
+     ],
+     [
+      "Both engines stop from fuel exhaustion in flight",
+      "Accident"
+     ],
+     [
+      "Passengers are hurt in the forced landing",
+      "Harm"
+     ]
+    ]
+   },
+   {
+    "t": "Ship engine room",
+    "rows": [
+     [
+      "A fuel pipe clip is not refitted after maintenance",
+      "Cause"
+     ],
+     [
+      "Fuel sprays onto a hot exhaust manifold",
+      "Hazard"
+     ],
+     [
+      "Fire breaks out in the engine room",
+      "Accident"
+     ],
+     [
+      "Crew suffer burns and smoke inhalation",
+      "Harm"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bowtie",
+  "name": "Bow-tie builder",
+  "kind": "sort",
+  "unit": "scenario",
+  "prompt": "Place each item on the bow tie.",
+  "cats": [
+   "Threat",
+   "Prevention barrier",
+   "Top event",
+   "Recovery barrier",
+   "Consequence"
+  ],
+  "note": "Prevention barriers sit between the threats and the top event. Recovery barriers sit between the top event and the consequences, and limit the damage once control is lost.",
+  "links": [
+   "term-bow-tie",
+   "term-hazard"
+  ],
+  "items": [
+   {
+    "t": "Aircraft fuel bay",
+    "rows": [
+     [
+      "A fuel coupling leaks during air to air refuelling",
+      "Threat"
+     ],
+     [
+      "Fuel pipes routed away from hot air ducts",
+      "Prevention barrier"
+     ],
+     [
+      "Leak checks after every refuelling sortie",
+      "Prevention barrier"
+     ],
+     [
+      "Fuel ignites in the dry bay",
+      "Top event"
+     ],
+     [
+      "Fire detection and suppression in the bay",
+      "Recovery barrier"
+     ],
+     [
+      "Loss of the aircraft",
+      "Consequence"
+     ]
+    ]
+   },
+   {
+    "t": "Roll on roll off ferry",
+    "rows": [
+     [
+      "The bow door is left open on departure",
+      "Threat"
+     ],
+     [
+      "A door position indicator on the bridge",
+      "Prevention barrier"
+     ],
+     [
+      "A checklist confirming the doors are shut before sailing",
+      "Prevention barrier"
+     ],
+     [
+      "Sea water floods the vehicle deck",
+      "Top event"
+     ],
+     [
+      "Lifeboats and abandon ship drills",
+      "Recovery barrier"
+     ],
+     [
+      "The ship capsizes with loss of life",
+      "Consequence"
+     ]
+    ]
+   },
+   {
+    "t": "Pressure vessel",
+    "rows": [
+     [
+      "A downstream valve fails closed",
+      "Threat"
+     ],
+     [
+      "A high pressure trip on the feed",
+      "Prevention barrier"
+     ],
+     [
+      "An operator response to the high pressure alarm",
+      "Prevention barrier"
+     ],
+     [
+      "The vessel is overpressurised",
+      "Top event"
+     ],
+     [
+      "A pressure relief valve lifts",
+      "Recovery barrier"
+     ],
+     [
+      "The vessel ruptures and injures nearby workers",
+      "Consequence"
+     ]
+    ]
+   },
+   {
+    "t": "Road tanker loading",
+    "rows": [
+     [
+      "The driver starts to drive off while still connected",
+      "Threat"
+     ],
+     [
+      "A brake interlock while the loading arm is connected",
+      "Prevention barrier"
+     ],
+     [
+      "A banksman controls the vehicle movement",
+      "Prevention barrier"
+     ],
+     [
+      "The loading arm is pulled apart and petrol is released",
+      "Top event"
+     ],
+     [
+      "An emergency shut-off valve closes the supply",
+      "Recovery barrier"
+     ],
+     [
+      "A petrol pool fire",
+      "Consequence"
+     ]
+    ]
+   },
+   {
+    "t": "Working on a roof",
+    "rows": [
+     [
+      "A worker steps back towards an unprotected edge",
+      "Threat"
+     ],
+     [
+      "Guard rails along the roof edge",
+      "Prevention barrier"
+     ],
+     [
+      "A marked exclusion zone near the edge",
+      "Prevention barrier"
+     ],
+     [
+      "A fall from height",
+      "Top event"
+     ],
+     [
+      "A safety net below the work area",
+      "Recovery barrier"
+     ],
+     [
+      "Serious injury or death",
+      "Consequence"
+     ]
+    ]
+   },
+   {
+    "t": "Crane lift",
+    "rows": [
+     [
+      "A damaged sling is used for the lift",
+      "Threat"
+     ],
+     [
+      "Pre-use inspection of lifting gear",
+      "Prevention barrier"
+     ],
+     [
+      "Slings rated for the load are selected",
+      "Prevention barrier"
+     ],
+     [
+      "The load drops",
+      "Top event"
+     ],
+     [
+      "An exclusion zone under the load",
+      "Recovery barrier"
+     ],
+     [
+      "A person is struck by the falling load",
+      "Consequence"
+     ]
+    ]
+   },
+   {
+    "t": "Railway signal",
+    "rows": [
+     [
+      "A driver misses a red signal",
+      "Threat"
+     ],
+     [
+      "An in-cab warning alerts the driver",
+      "Prevention barrier"
+     ],
+     [
+      "Train protection applies the brakes at the signal",
+      "Prevention barrier"
+     ],
+     [
+      "The train passes the signal at danger",
+      "Top event"
+     ],
+     [
+      "An overlap distance beyond the signal",
+      "Recovery barrier"
+     ],
+     [
+      "A collision with another train",
+      "Consequence"
+     ]
+    ]
+   },
+   {
+    "t": "Detonator handling",
+    "rows": [
+     [
+      "Static discharge near an electric detonator",
+      "Threat"
+     ],
+     [
+      "Antistatic flooring and wrist straps",
+      "Prevention barrier"
+     ],
+     [
+      "Shorting plugs fitted to stored detonators",
+      "Prevention barrier"
+     ],
+     [
+      "A detonator initiates unintentionally",
+      "Top event"
+     ],
+     [
+      "Blast walls and limited quantities per building",
+      "Recovery barrier"
+     ],
+     [
+      "Staff are injured by the explosion",
+      "Consequence"
+     ]
+    ]
+   },
+   {
+    "t": "Chlorine store",
+    "rows": [
+     [
+      "A flange gasket fails",
+      "Threat"
+     ],
+     [
+      "Planned inspection of flanged joints",
+      "Prevention barrier"
+     ],
+     [
+      "The correct gasket specification for chlorine",
+      "Prevention barrier"
+     ],
+     [
+      "Chlorine gas is released",
+      "Top event"
+     ],
+     [
+      "Gas detectors trigger a shelter in place alarm",
+      "Recovery barrier"
+     ],
+     [
+      "Workers are poisoned",
+      "Consequence"
+     ]
+    ]
+   },
+   {
+    "t": "Aircraft engine",
+    "rows": [
+     [
+      "A bird is ingested into an engine",
+      "Threat"
+     ],
+     [
+      "Bird control on and around the airfield",
+      "Prevention barrier"
+     ],
+     [
+      "An engine designed to withstand bird ingestion",
+      "Prevention barrier"
+     ],
+     [
+      "The engine fails in flight",
+      "Top event"
+     ],
+     [
+      "Crew trained in engine failure drills",
+      "Recovery barrier"
+     ],
+     [
+      "A forced landing",
+      "Consequence"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hoc",
+  "name": "Hierarchy of control",
+  "kind": "sort",
+  "unit": "hazard",
+  "prompt": "Place each control on the right level of the hierarchy.",
+  "cats": [
+   "Eliminate",
+   "Substitute",
+   "Engineering controls",
+   "Administrative controls",
+   "PPE"
+  ],
+  "note": "Work from the top. Removing the hazard beats reducing it, and engineered controls beat relying on people. PPE is the last line of defence.",
+  "links": [
+   "term-mitigation",
+   "term-residual-risk",
+   "term-alarp"
+  ],
+  "items": [
+   {
+    "t": "Noise from an air compressor",
+    "rows": [
+     [
+      "Change the process so compressed air is no longer needed",
+      "Eliminate"
+     ],
+     [
+      "Replace the compressor with a quieter model",
+      "Substitute"
+     ],
+     [
+      "Fit an acoustic enclosure around the compressor",
+      "Engineering controls"
+     ],
+     [
+      "Limit time spent near it and post warning signs",
+      "Administrative controls"
+     ],
+     [
+      "Issue hearing protection",
+      "PPE"
+     ]
+    ]
+   },
+   {
+    "t": "Degreasing with solvent",
+    "rows": [
+     [
+      "Buy parts delivered clean so no degreasing is needed",
+      "Eliminate"
+     ],
+     [
+      "Use a water-based cleaner instead of the solvent",
+      "Substitute"
+     ],
+     [
+      "Fit local exhaust ventilation at the cleaning bench",
+      "Engineering controls"
+     ],
+     [
+      "Permit and training for solvent use",
+      "Administrative controls"
+     ],
+     [
+      "Chemical-resistant gloves and goggles",
+      "PPE"
+     ]
+    ]
+   },
+   {
+    "t": "Manual handling of heavy boxes",
+    "rows": [
+     [
+      "Have deliveries made straight to the point of use",
+      "Eliminate"
+     ],
+     [
+      "Order supplies in smaller, lighter packs",
+      "Substitute"
+     ],
+     [
+      "Use a powered conveyor or lift table",
+      "Engineering controls"
+     ],
+     [
+      "Team lifting rule and manual handling training",
+      "Administrative controls"
+     ],
+     [
+      "Safety boots and gloves",
+      "PPE"
+     ]
+    ]
+   },
+   {
+    "t": "Hot pipework in a plant room",
+    "rows": [
+     [
+      "Remove the heating circuit that is no longer used",
+      "Eliminate"
+     ],
+     [
+      "Use a lower temperature heating system",
+      "Substitute"
+     ],
+     [
+      "Fit insulated guards over the pipework",
+      "Engineering controls"
+     ],
+     [
+      "Hot surface signs and a cool-down period before work",
+      "Administrative controls"
+     ],
+     [
+      "Heat-resistant gloves",
+      "PPE"
+     ]
+    ]
+   },
+   {
+    "t": "Electrical maintenance",
+    "rows": [
+     [
+      "Do the work with the supply isolated and proved dead",
+      "Eliminate"
+     ],
+     [
+      "Use a lower voltage supply for portable tools",
+      "Substitute"
+     ],
+     [
+      "Fit residual current devices and insulated shrouds",
+      "Engineering controls"
+     ],
+     [
+      "Permit to work and competent person checks",
+      "Administrative controls"
+     ],
+     [
+      "Insulated gloves and arc flash clothing",
+      "PPE"
+     ]
+    ]
+   },
+   {
+    "t": "Dust from cutting stone",
+    "rows": [
+     [
+      "Order components pre-cut to size",
+      "Eliminate"
+     ],
+     [
+      "Use a material that gives off less harmful dust",
+      "Substitute"
+     ],
+     [
+      "Use a saw with water suppression or extraction",
+      "Engineering controls"
+     ],
+     [
+      "Rotate staff and limit cutting time",
+      "Administrative controls"
+     ],
+     [
+      "A respirator",
+      "PPE"
+     ]
+    ]
+   },
+   {
+    "t": "Vehicles reversing on site",
+    "rows": [
+     [
+      "Lay the site out as a one-way loop so vehicles never reverse",
+      "Eliminate"
+     ],
+     [
+      "Use smaller vehicles with better all-round visibility",
+      "Substitute"
+     ],
+     [
+      "Barriers separating walkways from vehicle routes",
+      "Engineering controls"
+     ],
+     [
+      "A banksman and site traffic rules",
+      "Administrative controls"
+     ],
+     [
+      "High visibility clothing",
+      "PPE"
+     ]
+    ]
+   },
+   {
+    "t": "Spray painting",
+    "rows": [
+     [
+      "Use components supplied with a factory finish",
+      "Eliminate"
+     ],
+     [
+      "Switch to a low-solvent, water-based paint",
+      "Substitute"
+     ],
+     [
+      "Spray inside a ventilated booth",
+      "Engineering controls"
+     ],
+     [
+      "Keep others out of the area during painting",
+      "Administrative controls"
+     ],
+     [
+      "An air-fed respirator and overalls",
+      "PPE"
+     ]
+    ]
+   },
+   {
+    "t": "Fuel tank inspection",
+    "rows": [
+     [
+      "Inspect the tank with a remote camera instead of entering",
+      "Eliminate"
+     ],
+     [
+      "Clean the tank with a non-flammable agent",
+      "Substitute"
+     ],
+     [
+      "Force ventilation through the tank before and during entry",
+      "Engineering controls"
+     ],
+     [
+      "A confined space permit with gas testing and a standby person",
+      "Administrative controls"
+     ],
+     [
+      "Breathing apparatus and a harness",
+      "PPE"
+     ]
+    ]
+   },
+   {
+    "t": "Slips on a factory floor",
+    "rows": [
+     [
+      "Repair the leaking machine so the floor stays dry",
+      "Eliminate"
+     ],
+     [
+      "Use a coolant that is less slippery when spilt",
+      "Substitute"
+     ],
+     [
+      "Lay slip-resistant flooring and fit drip trays",
+      "Engineering controls"
+     ],
+     [
+      "A cleaning rota and wet floor signs",
+      "Administrative controls"
+     ],
+     [
+      "Slip-resistant footwear",
+      "PPE"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hazop",
+  "name": "HAZOP guidewords",
+  "kind": "sort",
+  "unit": "node",
+  "prompt": "Match each deviation in flow to its guideword.",
+  "cats": [
+   "No",
+   "More",
+   "Less",
+   "Reverse",
+   "Other than"
+  ],
+  "note": "HAZOP applies guidewords to a design parameter, here flow, to find deviations from the design intent. Each deviation then needs causes, consequences and safeguards.",
+  "links": [
+   "term-hazop"
+  ],
+  "items": [
+   {
+    "t": "Cooling water to a heat exchanger",
+    "rows": [
+     [
+      "The cooling water pump trips and stops",
+      "No"
+     ],
+     [
+      "The flow control valve fails fully open",
+      "More"
+     ],
+     [
+      "Debris partly blocks the strainer",
+      "Less"
+     ],
+     [
+      "A failed check valve lets hot process fluid back into the cooling line",
+      "Reverse"
+     ],
+     [
+      "River water is supplied instead of treated cooling water",
+      "Other than"
+     ]
+    ]
+   },
+   {
+    "t": "Fuel transfer between ship's tanks",
+    "rows": [
+     [
+      "The transfer pump is never started",
+      "No"
+     ],
+     [
+      "Two pumps are run together by mistake",
+      "More"
+     ],
+     [
+      "A valve is left half shut after maintenance",
+      "Less"
+     ],
+     [
+      "Fuel siphons back to the source tank when the pump stops",
+      "Reverse"
+     ],
+     [
+      "Water-contaminated fuel is pumped across",
+      "Other than"
+     ]
+    ]
+   },
+   {
+    "t": "Chlorine dosing to drinking water",
+    "rows": [
+     [
+      "The dosing pump loses power",
+      "No"
+     ],
+     [
+      "The pump speed controller fails high",
+      "More"
+     ],
+     [
+      "Gas bubbles in the pump head cut its delivery",
+      "Less"
+     ],
+     [
+      "Treated water flows back into the chlorine tank",
+      "Reverse"
+     ],
+     [
+      "Acid is connected to the dosing line in error",
+      "Other than"
+     ]
+    ]
+   },
+   {
+    "t": "Steam supply to a turbine",
+    "rows": [
+     [
+      "The main stop valve closes",
+      "No"
+     ],
+     [
+      "The governor valve sticks open as the load falls",
+      "More"
+     ],
+     [
+      "An isolation valve is left part closed",
+      "Less"
+     ],
+     [
+      "Steam flows back from a running boiler into a tripped one",
+      "Reverse"
+     ],
+     [
+      "Wet steam carrying slugs of water reaches the turbine",
+      "Other than"
+     ]
+    ]
+   },
+   {
+    "t": "Aircraft hydraulic supply",
+    "rows": [
+     [
+      "The engine driven pump shaft shears",
+      "No"
+     ],
+     [
+      "The pressure regulator fails and the pump runs at full output",
+      "More"
+     ],
+     [
+      "An internal leak in an actuator bypasses fluid",
+      "Less"
+     ],
+     [
+      "Fluid drains back from the accumulator through a failed check valve",
+      "Reverse"
+     ],
+     [
+      "The wrong grade of hydraulic fluid is used in servicing",
+      "Other than"
+     ]
+    ]
+   },
+   {
+    "t": "Ship ballast transfer",
+    "rows": [
+     [
+      "The ballast pump suction is blocked",
+      "No"
+     ],
+     [
+      "Gravity filling carries on after the tank should be full",
+      "More"
+     ],
+     [
+      "A worn pump impeller cuts delivery",
+      "Less"
+     ],
+     [
+      "Water runs from the tank back out to sea through an open valve",
+      "Reverse"
+     ],
+     [
+      "Fuel enters the ballast line through a cross-connection",
+      "Other than"
+     ]
+    ]
+   },
+   {
+    "t": "Ventilation supply to a magazine",
+    "rows": [
+     [
+      "The supply fan stops",
+      "No"
+     ],
+     [
+      "The damper fails open with the fan at full speed",
+      "More"
+     ],
+     [
+      "Clogged filters cut the airflow",
+      "Less"
+     ],
+     [
+      "Air is drawn back in through the exhaust stack when the fan stops",
+      "Reverse"
+     ],
+     [
+      "Engine exhaust is drawn into the air intake",
+      "Other than"
+     ]
+    ]
+   },
+   {
+    "t": "Fuel feed to a boiler burner",
+    "rows": [
+     [
+      "The fuel shut-off valve closes",
+      "No"
+     ],
+     [
+      "The fuel control valve fails open",
+      "More"
+     ],
+     [
+      "A part-blocked fuel filter",
+      "Less"
+     ],
+     [
+      "Fuel drains back to the tank through a leaking non-return valve",
+      "Reverse"
+     ],
+     [
+      "Heavy fuel oil is supplied instead of light fuel oil",
+      "Other than"
+     ]
+    ]
+   },
+   {
+    "t": "Drinking water to a barracks",
+    "rows": [
+     [
+      "The mains supply is cut off",
+      "No"
+     ],
+     [
+      "The pressure reducing valve fails open",
+      "More"
+     ],
+     [
+      "Scale builds up and narrows the pipe",
+      "Less"
+     ],
+     [
+      "A hose left in a contaminated tank siphons back into the supply",
+      "Reverse"
+     ],
+     [
+      "A non-drinking water supply is cross-connected",
+      "Other than"
+     ]
+    ]
+   },
+   {
+    "t": "Liquid oxygen fill line on a launch pad",
+    "rows": [
+     [
+      "The fill valve fails closed",
+      "No"
+     ],
+     [
+      "The fill valve sticks open after the tank is full",
+      "More"
+     ],
+     [
+      "The line is not fully chilled, so much of the flow boils off",
+      "Less"
+     ],
+     [
+      "Tank pressure pushes liquid back towards storage",
+      "Reverse"
+     ],
+     [
+      "Liquid nitrogen is loaded instead of oxygen",
+      "Other than"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gsn",
+  "name": "GSN argument builder",
+  "kind": "sort",
+  "unit": "argument",
+  "prompt": "Label each element of the safety argument.",
+  "cats": [
+   "Goal",
+   "Strategy",
+   "Context",
+   "Solution"
+  ],
+  "note": "Goals are claims. A strategy explains how a goal is broken down. Context sets the scope. Solutions are the evidence that supports a goal.",
+  "links": [
+   "term-gsn",
+   "term-safety-argument",
+   "term-safety-evidence"
+  ],
+  "items": [
+   {
+    "t": "Vehicle trials",
+    "rows": [
+     [
+      "The vehicle is acceptably safe to operate in trials",
+      "Goal"
+     ],
+     [
+      "Trials environment and crew as defined in the trials plan",
+      "Context"
+     ],
+     [
+      "Argument over each identified hazard",
+      "Strategy"
+     ],
+     [
+      "Crew noise exposure is reduced as low as reasonably practicable",
+      "Goal"
+     ],
+     [
+      "Noise survey results inside the crew compartment",
+      "Solution"
+     ]
+    ]
+   },
+   {
+    "t": "Flight control software",
+    "rows": [
+     [
+      "The flight control software is acceptably safe",
+      "Goal"
+     ],
+     [
+      "Software assigned DO-178C Level A",
+      "Context"
+     ],
+     [
+      "Argument over compliance with each development objective",
+      "Strategy"
+     ],
+     [
+      "Every requirement is verified by test",
+      "Goal"
+     ],
+     [
+      "Requirements-based test results and coverage report",
+      "Solution"
+     ]
+    ]
+   },
+   {
+    "t": "Aircraft fuel bay",
+    "rows": [
+     [
+      "Fuel fire risk in the bay is reduced as low as reasonably practicable",
+      "Goal"
+     ],
+     [
+      "Zone boundaries from the zonal hazard analysis",
+      "Context"
+     ],
+     [
+      "Argument over prevention and mitigation barriers",
+      "Strategy"
+     ],
+     [
+      "Fuel leaks are detected before they can ignite",
+      "Goal"
+     ],
+     [
+      "Leak detection system test report",
+      "Solution"
+     ]
+    ]
+   },
+   {
+    "t": "Ship at sea",
+    "rows": [
+     [
+      "The ship is safe to go to sea",
+      "Goal"
+     ],
+     [
+      "Defence Maritime Regulator requirements",
+      "Context"
+     ],
+     [
+      "Argument over watertight integrity, stability and fire",
+      "Strategy"
+     ],
+     [
+      "Stability meets the criteria in every loading condition",
+      "Goal"
+     ],
+     [
+      "Inclining experiment and stability calculations",
+      "Solution"
+     ]
+    ]
+   },
+   {
+    "t": "Live firing range",
+    "rows": [
+     [
+      "Live firing on the range is tolerably safe",
+      "Goal"
+     ],
+     [
+      "Range danger area template for the weapon",
+      "Context"
+     ],
+     [
+      "Argument over each danger to people inside and outside the range",
+      "Strategy"
+     ],
+     [
+      "No round can land outside the danger area",
+      "Goal"
+     ],
+     [
+      "Ballistic trajectory analysis",
+      "Solution"
+     ]
+    ]
+   },
+   {
+    "t": "Explosives storehouse",
+    "rows": [
+     [
+      "The explosives storehouse is acceptably safe",
+      "Goal"
+     ],
+     [
+      "Quantity distance rules for the site",
+      "Context"
+     ],
+     [
+      "Argument over initiation sources and the effects of an explosion",
+      "Strategy"
+     ],
+     [
+      "Separation distances to inhabited buildings are met",
+      "Goal"
+     ],
+     [
+      "Site survey and licence calculation",
+      "Solution"
+     ]
+    ]
+   },
+   {
+    "t": "New railway signalling",
+    "rows": [
+     [
+      "The new signalling system is acceptably safe",
+      "Goal"
+     ],
+     [
+      "EN 50126 lifecycle for the project",
+      "Context"
+     ],
+     [
+      "Argument over each hazard in the hazard log",
+      "Strategy"
+     ],
+     [
+      "Wrong-side failures are below the tolerable hazard rate",
+      "Goal"
+     ],
+     [
+      "Reliability prediction and FMEA",
+      "Solution"
+     ]
+    ]
+   },
+   {
+    "t": "Machine learning perception",
+    "rows": [
+     [
+      "The perception component is sufficiently safe",
+      "Goal"
+     ],
+     [
+      "Operating design domain definition",
+      "Context"
+     ],
+     [
+      "Argument over data, model and verification stages",
+      "Strategy"
+     ],
+     [
+      "Training data is relevant and complete for the domain",
+      "Goal"
+     ],
+     [
+      "Data coverage analysis report",
+      "Solution"
+     ]
+    ]
+   },
+   {
+    "t": "Aircraft modification",
+    "rows": [
+     [
+      "The modification does not reduce the aircraft's safety",
+      "Goal"
+     ],
+     [
+      "The existing aircraft safety case",
+      "Context"
+     ],
+     [
+      "Argument over changes to each affected system",
+      "Strategy"
+     ],
+     [
+      "Electrical load stays within generator capacity",
+      "Goal"
+     ],
+     [
+      "Electrical load analysis",
+      "Solution"
+     ]
+    ]
+   },
+   {
+    "t": "Higher-risk building",
+    "rows": [
+     [
+      "The building is safe to occupy",
+      "Goal"
+     ],
+     [
+      "Building Safety Act requirements for higher-risk buildings",
+      "Context"
+     ],
+     [
+      "Argument over fire spread, structure and evacuation",
+      "Strategy"
+     ],
+     [
+      "External walls resist the spread of fire",
+      "Goal"
+     ],
+     [
+      "Fire test certificates and installation inspection records",
+      "Solution"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fmeca",
+  "name": "FMECA row builder",
+  "kind": "fields",
+  "unit": "component",
+  "prompt": "Build the FMECA row. Severity uses the four class scale: Catastrophic, Critical, Marginal, Negligible.",
+  "links": [
+   "term-fmea"
+  ],
+  "items": [
+   {
+    "t": "Aircraft fuel shut-off valve",
+    "intro": [
+     [
+      "Function",
+      "Cuts fuel to an engine when the crew pull the fire handle."
+     ]
+    ],
+    "q": "In a ground fire drill the crew pull the fire handle, but fuel keeps flowing to the engine.",
+    "f": [
+     [
+      "Failure mode",
+      [
+       "Fails to close on demand",
+       "Fails to open on demand",
+       "Closes on its own in flight",
+       "Leaks from the valve body"
+      ]
+     ],
+     [
+      "Local effect",
+      [
+       "Fuel keeps flowing to the engine",
+       "The engine is starved of fuel",
+       "Fuel sprays into the nacelle",
+       "No noticeable effect"
+      ]
+     ],
+     [
+      "System effect",
+      [
+       "An engine fire cannot be isolated",
+       "The engine shuts down in flight",
+       "Fuel burn rises slightly",
+       "Cabin pressure is lost"
+      ]
+     ],
+     [
+      "Severity",
+      [
+       "Catastrophic",
+       "Critical",
+       "Marginal",
+       "Negligible"
+      ]
+     ]
+    ],
+    "w": "In a real fire an engine that cannot be isolated can lead to loss of the aircraft, so the end effect is catastrophic. The valve may sit unused for years, so this is a hidden failure that only testing reveals."
+   },
+   {
+    "t": "Helicopter tail rotor drive coupling",
+    "intro": [
+     [
+      "Function",
+      "Transmits drive from the main gearbox to the tail rotor."
+     ]
+    ],
+    "q": "Fatigue cracks are found in a tail rotor drive coupling during inspection.",
+    "f": [
+     [
+      "Failure mode",
+      [
+       "Coupling fractures in flight",
+       "Coupling squeaks under load",
+       "Coupling paint flakes off",
+       "Coupling is fitted the wrong way round"
+      ]
+     ],
+     [
+      "Local effect",
+      [
+       "The tail rotor stops turning",
+       "The tail rotor overspeeds",
+       "The main rotor slows down",
+       "Vibration falls"
+      ]
+     ],
+     [
+      "System effect",
+      [
+       "Loss of yaw control",
+       "Slightly higher fuel use",
+       "Loss of cabin heating",
+       "Radio interference"
+      ]
+     ],
+     [
+      "Severity",
+      [
+       "Catastrophic",
+       "Critical",
+       "Marginal",
+       "Negligible"
+      ]
+     ]
+    ],
+    "w": "Losing the tail rotor removes anti-torque and yaw control, which can cause loss of the aircraft. The severity drives design changes and inspection intervals."
+   },
+   {
+    "t": "Boiler high pressure switch",
+    "intro": [
+     [
+      "Function",
+      "Trips the burner if steam pressure rises too high. A relief valve is a separate final layer."
+     ]
+    ],
+    "q": "During a proof test the high pressure switch is found stuck in its normal position.",
+    "f": [
+     [
+      "Failure mode",
+      [
+       "Fails to trip at high pressure",
+       "Trips when pressure is normal",
+       "Trips slightly early",
+       "Shorts and blows a fuse"
+      ]
+     ],
+     [
+      "Local effect",
+      [
+       "No high pressure signal is sent",
+       "A false trip signal is sent",
+       "The burner flame goes out",
+       "The gauge reads zero"
+      ]
+     ],
+     [
+      "System effect",
+      [
+       "Only the relief valve now protects against overpressure",
+       "The boiler shuts down for no reason",
+       "The boiler runs at lower output",
+       "Steam quality drops"
+      ]
+     ],
+     [
+      "Severity",
+      [
+       "Critical",
+       "Catastrophic",
+       "Marginal",
+       "Negligible"
+      ]
+     ]
+    ],
+    "w": "With the relief valve still in place, this failure removes one layer of protection rather than causing an explosion by itself, so it is usually classed as critical. If the relief valve were also defeated, the combined effect would be catastrophic. That is why both are proof tested."
+   },
+   {
+    "t": "Cargo hold smoke detector",
+    "intro": [
+     [
+      "Function",
+      "Warns the crew of smoke in an aircraft cargo hold."
+     ]
+    ],
+    "q": "On a functional test, smoke is blown into the detector head and no alarm sounds.",
+    "f": [
+     [
+      "Failure mode",
+      [
+       "Fails to detect smoke",
+       "Gives a false alarm",
+       "Alarms late after a delay",
+       "Detector cover is cracked"
+      ]
+     ],
+     [
+      "Local effect",
+      [
+       "No smoke signal reaches the warning panel",
+       "A warning lights with no smoke present",
+       "The warning panel loses power",
+       "The hold heater switches off"
+      ]
+     ],
+     [
+      "System effect",
+      [
+       "A hold fire can grow unnoticed by the crew",
+       "The crew divert for no reason",
+       "Cabin temperature drops",
+       "The cargo door will not open"
+      ]
+     ],
+     [
+      "Severity",
+      [
+       "Catastrophic",
+       "Critical",
+       "Marginal",
+       "Negligible"
+      ]
+     ]
+    ],
+    "w": "An undetected hold fire can destroy the aircraft before the crew know to act, so the end effect is catastrophic. The detector does nothing visible until it is needed, which makes this a hidden failure found only by testing."
+   },
+   {
+    "t": "Steering gear hydraulic pump, duty and standby",
+    "intro": [
+     [
+      "Function",
+      "Supplies pressure to a ship's steering gear. A second pump starts automatically if the first fails."
+     ]
+    ],
+    "q": "The duty pump seizes during a passage. The standby pump starts as designed.",
+    "f": [
+     [
+      "Failure mode",
+      [
+       "Duty pump seizes",
+       "Pump runs backwards",
+       "Pump noise increases",
+       "Pump motor overheats slightly"
+      ]
+     ],
+     [
+      "Local effect",
+      [
+       "No pressure from the duty pump",
+       "Steering pressure doubles",
+       "The rudder moves on its own",
+       "The steering alarm fails"
+      ]
+     ],
+     [
+      "System effect",
+      [
+       "The standby pump takes over and steering is kept",
+       "The ship loses steering",
+       "The ship cannot leave harbour",
+       "Propulsion shuts down"
+      ]
+     ],
+     [
+      "Severity",
+      [
+       "Marginal",
+       "Catastrophic",
+       "Critical",
+       "Negligible"
+      ]
+     ]
+    ],
+    "w": "Because the standby pump starts automatically, the system effect is a loss of redundancy, not a loss of steering. The ship is now one failure away from losing steering, so the duty pump must be repaired before relying on the system again."
+   },
+   {
+    "t": "Lift overspeed governor",
+    "intro": [
+     [
+      "Function",
+      "Trips the safety gear if a lift car moves too fast. The suspension ropes and brake are separate layers."
+     ]
+    ],
+    "q": "At a periodic examination, the governor is found seized and would not trip at overspeed.",
+    "f": [
+     [
+      "Failure mode",
+      [
+       "Fails to trip on overspeed",
+       "Trips at normal speed",
+       "Trips slightly early",
+       "Governor rope is frayed"
+      ]
+     ],
+     [
+      "Local effect",
+      [
+       "The safety gear is not applied",
+       "The safety gear grabs at normal speed",
+       "The car stops between floors",
+       "The car lighting goes out"
+      ]
+     ],
+     [
+      "System effect",
+      [
+       "Only the ropes and brake now stop a runaway car",
+       "Passengers are trapped until rescue",
+       "The lift runs more slowly",
+       "The doors open between floors"
+      ]
+     ],
+     [
+      "Severity",
+      [
+       "Critical",
+       "Catastrophic",
+       "Marginal",
+       "Negligible"
+      ]
+     ]
+    ],
+    "w": "With the ropes and brake intact, a seized governor removes the last line of defence rather than causing a fall by itself, so it is classed as critical. Combined with a suspension or brake failure the outcome would be catastrophic, which is why the governor is tested."
+   },
+   {
+    "t": "Pitot probe heater",
+    "intro": [
+     [
+      "Function",
+      "Stops ice forming on the probe that measures airspeed."
+     ]
+    ],
+    "q": "In icing cloud the heater element goes open circuit.",
+    "f": [
+     [
+      "Failure mode",
+      [
+       "Fails to heat",
+       "Overheats and burns out the probe",
+       "Heats only on the ground",
+       "Draws slightly more current"
+      ]
+     ],
+     [
+      "Local effect",
+      [
+       "The probe ices over",
+       "The probe melts",
+       "The probe reads high on the ground",
+       "The heater warning light dims"
+      ]
+     ],
+     [
+      "System effect",
+      [
+       "Airspeed indications become unreliable",
+       "The autopilot gains authority",
+       "Cabin pressure falls",
+       "The engines lose thrust"
+      ]
+     ],
+     [
+      "Severity",
+      [
+       "Critical",
+       "Catastrophic",
+       "Marginal",
+       "Negligible"
+      ]
+     ]
+    ],
+    "w": "Unreliable airspeed is serious but survivable when crews recognise it and follow the drill, so it is usually classed as critical. Air France 447 shows how it can escalate to catastrophe when crews are surprised, which is why heater monitoring and training matter."
+   },
+   {
+    "t": "Level crossing barrier motor",
+    "intro": [
+     [
+      "Function",
+      "Lowers the road barriers before a train arrives. Road warning lights and alarms are a separate layer."
+     ]
+    ],
+    "q": "The barrier motor fails as a train approaches. The lights and alarm still work.",
+    "f": [
+     [
+      "Failure mode",
+      [
+       "Fails to lower the barriers",
+       "Lowers the barriers too early",
+       "Raises the barriers too slowly",
+       "Motor housing corrodes"
+      ]
+     ],
+     [
+      "Local effect",
+      [
+       "The barriers stay raised",
+       "The barriers drop onto a car",
+       "The barriers stay down after the train",
+       "The motor runs noisily"
+      ]
+     ],
+     [
+      "System effect",
+      [
+       "Road traffic is not physically stopped as the train approaches",
+       "Road traffic is delayed",
+       "The train is stopped by signals",
+       "The crossing lights fail"
+      ]
+     ],
+     [
+      "Severity",
+      [
+       "Critical",
+       "Catastrophic",
+       "Marginal",
+       "Negligible"
+      ]
+     ]
+    ],
+    "w": "The lights and alarm still warn road users, so the barrier failure removes a physical layer rather than causing a collision by itself. It is critical because a driver who ignores the lights now meets no barrier, and the signaller must be told."
+   },
+   {
+    "t": "Crew compartment ventilation fan",
+    "intro": [
+     [
+      "Function",
+      "Circulates fresh air in an armoured vehicle crew compartment. Hatches can be opened."
+     ]
+    ],
+    "q": "During a long road move the ventilation fan stops.",
+    "f": [
+     [
+      "Failure mode",
+      [
+       "Fan stops running",
+       "Fan runs at double speed",
+       "Fan runs backwards",
+       "Fan blade is chipped"
+      ]
+     ],
+     [
+      "Local effect",
+      [
+       "No forced air reaches the crew",
+       "Air flow is very loud",
+       "Exhaust is drawn in",
+       "Air flow is slightly uneven"
+      ]
+     ],
+     [
+      "System effect",
+      [
+       "Cabin temperature and carbon dioxide rise slowly",
+       "The engine overheats",
+       "The vehicle loses power",
+       "The radios fail"
+      ]
+     ],
+     [
+      "Severity",
+      [
+       "Marginal",
+       "Catastrophic",
+       "Critical",
+       "Negligible"
+      ]
+     ]
+    ],
+    "w": "The crew can stop and open hatches, so the effect is discomfort and reduced performance rather than injury, which makes it marginal. On a closed down move in a contaminated area the same failure could be critical, so the severity depends on the operating context."
+   },
+   {
+    "t": "Instrument panel lighting dimmer",
+    "intro": [
+     [
+      "Function",
+      "Lets the crew adjust instrument lighting at night."
+     ]
+    ],
+    "q": "The dimmer fails and the panel lights stay at full brightness.",
+    "f": [
+     [
+      "Failure mode",
+      [
+       "Fails stuck at full brightness",
+       "Fails with lights off",
+       "Flickers at random",
+       "Knob falls off"
+      ]
+     ],
+     [
+      "Local effect",
+      [
+       "Panel lights run at full brightness",
+       "The panel goes dark",
+       "Displays flash on and off",
+       "The knob cannot be turned"
+      ]
+     ],
+     [
+      "System effect",
+      [
+       "Slight glare at night, all displays still readable",
+       "Instruments cannot be read at night",
+       "The crew lose all displays",
+       "Electrical bus overloads"
+      ]
+     ],
+     [
+      "Severity",
+      [
+       "Negligible",
+       "Catastrophic",
+       "Critical",
+       "Marginal"
+      ]
+     ]
+    ],
+    "w": "All instruments remain readable and the crew can work around the glare, so the effect is negligible. The dimmer failing with the lights off would be a different failure mode with a higher severity, which is why each mode gets its own row."
+   }
+  ]
+ },
+ {
+  "id": "fta",
+  "name": "Fault tree and cut sets",
+  "kind": "fields",
+  "unit": "system",
+  "prompt": "Find the top gate and the minimal cut sets.",
+  "links": [
+   "term-fta",
+   "term-ccf",
+   "term-spf"
+  ],
+  "items": [
+   {
+    "t": "Two pumps, two power supplies",
+    "q": "A cooling loop has pumps A and B. Either pump alone gives enough flow. Pump A runs from power supply PA and pump B from power supply PB. Top event. No cooling flow.",
+    "f": [
+     [
+      "Gate directly under the top event",
+      [
+       "AND",
+       "OR"
+      ]
+     ],
+     [
+      "Minimal cut sets",
+      [
+       "{A, B}, {A, PB}, {PA, B}, {PA, PB}",
+       "{A, B} only",
+       "{A}, {B}, {PA}, {PB}",
+       "{A, PA}, {B, PB}"
+      ]
+     ]
+    ],
+    "w": "Flow stops only if both channels fail, so the top gate is AND. Each channel fails if its pump OR its supply fails. Expanding (A or PA) AND (B or PB) gives four pairs, and no single failure stops the flow."
+   },
+   {
+    "t": "Two pumps, one shared bus",
+    "q": "A cooling loop has pumps A and B. Either pump alone gives enough flow. Both pumps take power from the same electrical bus P. Top event. No cooling flow.",
+    "f": [
+     [
+      "Gate directly under the top event",
+      [
+       "AND",
+       "OR"
+      ]
+     ],
+     [
+      "Minimal cut sets",
+      [
+       "{P} and {A, B}",
+       "{A, B} only",
+       "{A, P} and {B, P}",
+       "{A}, {B} and {P}"
+      ]
+     ]
+    ],
+    "w": "The top gate is still AND across the two channels, but P appears in both. (A or P) AND (B or P) reduces to P OR (A AND B). The bus is a single point that defeats the redundancy. This is the common cause trap."
+   },
+   {
+    "t": "Filter and valve in one line",
+    "q": "Fuel reaches an engine through one line with a filter F and a shut-off valve V in series. Top event. No fuel flow if either is blocked or stuck shut.",
+    "f": [
+     [
+      "Gate directly under the top event",
+      [
+       "OR",
+       "AND"
+      ]
+     ],
+     [
+      "Minimal cut sets",
+      [
+       "{F} and {V}",
+       "{F, V}",
+       "{F, V} and {F}",
+       "None, the line is redundant"
+      ]
+     ]
+    ],
+    "w": "Either item alone stops the flow, so the gate is OR and each item is its own minimal cut set."
+   },
+   {
+    "t": "Two actuators, one hydraulic system",
+    "q": "Two elevator actuators, X and Y, can each move the elevator alone. Both are powered by hydraulic system H1. Top event. The elevator cannot move.",
+    "f": [
+     [
+      "Gate directly under the top event",
+      [
+       "AND",
+       "OR"
+      ]
+     ],
+     [
+      "Minimal cut sets",
+      [
+       "{H1} and {X, Y}",
+       "{X, Y} only",
+       "{X, H1} and {Y, H1}",
+       "{X}, {Y} and {H1}"
+      ]
+     ]
+    ],
+    "w": "Redundant actuators sit under an AND gate, but the shared hydraulic system appears under both. Losing H1 alone loses the elevator, so it is a first order cut set. Separate hydraulic systems would remove it."
+   },
+   {
+    "t": "Two out of three sensors",
+    "q": "A trip system has pressure sensors A, B and C and trips when any two agree. Top event. The system fails to trip on high pressure, which needs two sensors to fail.",
+    "f": [
+     [
+      "Gate directly under the top event",
+      [
+       "OR",
+       "AND"
+      ]
+     ],
+     [
+      "Minimal cut sets",
+      [
+       "{A, B}, {A, C}, {B, C}",
+       "{A, B, C}",
+       "{A}, {B}, {C}",
+       "{A, B} only"
+      ]
+     ]
+    ],
+    "w": "With two out of three voting, any two failed sensors defeat the trip. The top gate is OR across the three possible pairs, each pair under an AND. No single sensor failure stops the trip."
+   },
+   {
+    "t": "Pump with backup power",
+    "q": "A single pump P is powered from the mains M, with a standby generator G that starts if the mains fails. Top event. No flow.",
+    "f": [
+     [
+      "Gate directly under the top event",
+      [
+       "OR",
+       "AND"
+      ]
+     ],
+     [
+      "Minimal cut sets",
+      [
+       "{P} and {M, G}",
+       "{P, M, G}",
+       "{P}, {M} and {G}",
+       "{M, G} only"
+      ]
+     ]
+    ],
+    "w": "Flow stops if the pump fails OR all power is lost. Power is lost only if the mains AND the generator fail. So the pump is a single point of failure and the power supply needs a pair."
+   },
+   {
+    "t": "Two independent shutdown systems",
+    "q": "A reactor can be shut down by control rods C or by boron injection B. Either one alone is enough. Top event. Failure to shut down.",
+    "f": [
+     [
+      "Gate directly under the top event",
+      [
+       "AND",
+       "OR"
+      ]
+     ],
+     [
+      "Minimal cut sets",
+      [
+       "{C, B}",
+       "{C} and {B}",
+       "{C, B} and {C}",
+       "None, it cannot fail"
+      ]
+     ]
+    ],
+    "w": "Both diverse systems must fail, so the top gate is AND and the only minimal cut set is the pair. Diversity matters because a shared cause would add a single point back in."
+   },
+   {
+    "t": "Detector, panel and sprinkler valve",
+    "q": "A detector D signals a fire panel P, which opens sprinkler valve V. All three are needed. Top event. No water on the fire.",
+    "f": [
+     [
+      "Gate directly under the top event",
+      [
+       "OR",
+       "AND"
+      ]
+     ],
+     [
+      "Minimal cut sets",
+      [
+       "{D}, {P} and {V}",
+       "{D, P, V}",
+       "{D, P} and {V}",
+       "{P} only"
+      ]
+     ]
+    ],
+    "w": "The items are in series, so failure of any one stops the system. The gate is OR and each item is its own first order cut set. Testing the whole chain end to end matters for this reason."
+   },
+   {
+    "t": "Two computers, one software build",
+    "q": "Flight control computers C1 and C2 can each fly the aircraft alone, but both run the same software S. A software fault fails both. Top event. Loss of flight control computing.",
+    "f": [
+     [
+      "Gate directly under the top event",
+      [
+       "AND",
+       "OR"
+      ]
+     ],
+     [
+      "Minimal cut sets",
+      [
+       "{S} and {C1, C2}",
+       "{C1, C2} only",
+       "{C1}, {C2} and {S}",
+       "{C1, S} and {C2, S}"
+      ]
+     ]
+    ],
+    "w": "(C1 or S) AND (C2 or S) reduces to S OR (C1 AND C2). Identical software is a common cause that defeats hardware redundancy. Dissimilar software is one way to remove the single point."
+   },
+   {
+    "t": "Level control backed by an alarm",
+    "q": "A tank's level controller LC normally prevents overfilling. If it fails, a high level alarm L warns an operator O, who stops the fill. Top event. The tank overflows.",
+    "f": [
+     [
+      "Gate directly under the top event",
+      [
+       "AND",
+       "OR"
+      ]
+     ],
+     [
+      "Minimal cut sets",
+      [
+       "{LC, L} and {LC, O}",
+       "{LC}, {L} and {O}",
+       "{LC, L, O}",
+       "{L, O} only"
+      ]
+     ]
+    ],
+    "w": "Overflow needs the controller to fail AND the alarm layer to fail. The alarm layer fails if the alarm OR the operator fails. Expanding gives two pairs, each including the controller. This is the logic LOPA uses for independent layers."
+   }
+  ]
+ }
+]

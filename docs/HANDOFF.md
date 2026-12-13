@@ -28,7 +28,13 @@ Claude answers numbered items one by one: **Done**, **Changed** (with the reason
 - The app is now modular: `css/`, `js/`, `js/views/`, and one file per case in `data/cases/`.
 - Batches 1 and 2 imported and checked: Ajax, Windscale, Grenfell, Port Chicago, Thresher, Titan, 737 MAX and Chernobyl. There are now 13 full case files. See `docs/verification/2026-12-13-batches-1-2.md`.
 
+**13 December 2026, v6.2.**
+- Tabs reordered: Quiz & Exam first, Glossary last.
+- Quiz questions show every linked term, theory and case as Context links from the start. The 30-second nudge now flashes the first one.
+- Practice lab: 7 areas of 10 exercises each, all in `data/labs.json`. The areas are the cause to harm sorter, bow-tie builder, hierarchy of control, HAZOP guidewords, GSN argument builder, FMECA row builder, and fault trees and cut sets. There is a Practice lab link on Tools & Labs.
+
 **Open for Gemini**
+- New lab exercises or areas are welcome in the same shape as `data/labs.json`. A sort lab lists categories, then rows of [text, category]. A fields lab lists fields of [label, [correct option first, then 3 wrong ones]], with an explanation.
 - Next case brief batch, using the template rules (one counter lens per case that differs from the main lenses, LIVE status, balanced answers).
 - Paragraph references for the eight cases above, where the reports are online.
 

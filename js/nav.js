@@ -12,7 +12,7 @@ const nudgeEl=()=>!NG.sel?null:typeof NG.sel=="function"?NG.sel():document.query
 const caseQ=()=>matchMedia("(min-width:900px)").matches?document.querySelector("#main .qbtn"):(document.querySelector(".dock.show .dockq")||document.querySelector(".chead .hbtns .go"));
 let DOBS=null;function dockWatch(){if(DOBS){DOBS.disconnect();DOBS=null}const dk=document.querySelector(".dock");if(!dk||!window.IntersectionObserver)return;const seen=new Set();DOBS=new IntersectionObserver(es=>{es.forEach(x=>x.isIntersecting?seen.add(x.target):seen.delete(x.target));const sh=!seen.size;if(sh!=dk.classList.contains("show")){dk.classList.toggle("show",sh);if(NG.on&&!NG.dis)nudgeApply()}});document.querySelectorAll(".chead .hbtns,.actbar").forEach(el=>DOBS.observe(el))}
 function nudgeClear(){document.querySelectorAll(".nudge-active").forEach(el=>{el.classList.remove("nudge-active");const g=el.querySelector(".ntag");g&&g.remove()});document.querySelectorAll(".ndis").forEach(x=>x.remove())}
-function nudgeApply(){const el=nudgeEl();if(!el)return;nudgeClear();if(el.id=="qhint")el.hidden=false;el.classList.add("nudge-active");
+function nudgeApply(){const el=nudgeEl();if(!el)return;nudgeClear();el.classList.add("nudge-active");
 if(!el.querySelector(".ntag"))el.insertAdjacentHTML("beforeend",`<span class="ntag" aria-hidden="true">${NG.tag}</span>`);
 if(!(el.nextElementSibling&&el.nextElementSibling.matches(".ndis")))el.insertAdjacentHTML("afterend",'<button class="ndis" data-ndis aria-label="Stop the highlight">×</button>');
 ["mouseenter","focus","click"].forEach(t=>el.addEventListener(t,nudgeStop,{once:true}))}
@@ -21,7 +21,7 @@ function startNudgeTimer(sel,ms,key,o={}){if(NG.key!==key){NG.key=key;NG.t=0;NG.
 function nudgeSync(r,k){
 if(k=="case"){dockWatch();return startNudgeTimer(caseQ,30000,"case:"+r,{tag:"[READY]",cond:()=>window.innerHeight+window.scrollY<document.documentElement.scrollHeight-120})}
 if(k=="term"||k=="theory")return startNudgeTimer("#main [data-nudge]:not([disabled])",30000,"pg:"+r);
-if(r=="drill"&&mode=="quiz"&&QZ&&QZ.k<QZ.l.length&&QZ.p[QZ.k]==null)return startNudgeTimer("#qhint",30000,"q:"+QZ.k+":"+QZ.l[QZ.k].q.id,{tag:"[HINT]"});
+if(r=="drill"&&mode=="quiz"&&QZ&&QZ.k<QZ.l.length&&QZ.p[QZ.k]==null)return startNudgeTimer("#main .refr .chip",30000,"q:"+QZ.k+":"+QZ.l[QZ.k].q.id,{tag:"[HINT]"});
 NG.key="none";NG.sel=null}
 setInterval(()=>{if(!NG.sel||NG.on||NG.dis||document.visibilityState!="visible"||document.querySelector(".pal.open,.sheet.open"))return;NG.t+=1000;if(NG.t<NG.ms||(NG.cond&&!NG.cond())||!nudgeEl())return;NG.on=true;nudgeApply()},1000);
 /* Keyboard: 1 to 4 pick, Enter next, C opens the linked case, Space flips a flashcard */

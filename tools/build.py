@@ -118,6 +118,26 @@ for p, c in cases:
         if cid not in q[4]: err(f"{w} question {i+1}", f"must link to its own case '{cid}'")
         case_qs.append(q)
 
+# Practice lab exercises (data/labs.json)
+LAB_IDS = set()
+for L in load("data/labs.json"):
+    w = f"data/labs.json {L.get('id')}"
+    if L.get("id") in LAB_IDS: err(w, "duplicate lab id")
+    LAB_IDS.add(L.get("id"))
+    for k in ("name", "unit", "prompt"): s(L, k, w)
+    if L.get("kind") not in ("sort", "fields"): err(w, "kind must be 'sort' or 'fields'")
+    for i in L.get("links", []): ref(i, w)
+    for n, it in enumerate(lst(L, "items", w)):
+        wi = f"{w} item {n+1}"
+        s(it, "t", wi)
+        if L.get("kind") == "sort":
+            cats = L.get("cats", [])
+            for r in lst(it, "rows", wi):
+                if len(r) != 2 or r[1] not in cats: err(wi, f"row must be [text, one of {cats}]: {r}")
+        else:
+            for f in lst(it, "f", wi):
+                if len(f) != 2 or len(f[1]) < 2 or len(set(f[1])) != len(f[1]): err(wi, f"field must be [label, [correct first, then other distinct options]]: {f[0] if f else f}")
+
 qfiles = sorted(glob.glob("data/q[0-9].json"))
 for f in qfiles:
     for i, q in enumerate(load(f)): check_q(q, f"{f} item {i+1}")
@@ -153,4 +173,5 @@ sw = re.sub(r'const VERSION = "[^"]*";', f'const VERSION = "{ver}";', sw)
 sw = re.sub(r"const SHELL = \[[^\]]*\];", "const SHELL = [\n" + ",\n".join(f'  "{x}"' for x in shell) + "\n];", sw, flags=re.S)
 open("sw.js", "w", encoding="utf-8").write(sw)
 full = sum(1 for _, c in cases if "t2" in c)
-print(f"OK. {len(cases)} cases ({full} full case files), {len(allq)} questions, {len(terms)} terms, {len(theories)} theories. Offline cache {ver}, {len(shell)} files.")
+labs = load("data/labs.json")
+print(f"OK. {len(cases)} cases ({full} full case files), {len(allq)} questions, {sum(len(l['items']) for l in labs)} lab exercises in {len(labs)} areas, {len(terms)} terms, {len(theories)} theories. Offline cache {ver}, {len(shell)} files.")
