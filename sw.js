@@ -1,5 +1,5 @@
 /* Offline cache for Safety Engineering Trainer. Bump VERSION when content changes. */
-const VERSION = "st-2026-12-13f";
+const VERSION = "st-2026-12-13-v6a";
 const SHELL = [
   "./",
   "index.html",
@@ -28,10 +28,11 @@ const SHELL = [
   "data/terms4.json",
   "data/theories.json",
   "fonts/OFL.txt",
-  "fonts/geist-400.woff2",
-  "fonts/geist-500.woff2",
-  "fonts/geist-600.woff2",
-  "fonts/geist-700.woff2",
+  "fonts/inter-400.woff2",
+  "fonts/inter-600.woff2",
+  "fonts/inter-700.woff2",
+  "fonts/jbmono-400.woff2",
+  "fonts/jbmono-700.woff2",
   "icons/apple-touch-icon.png",
   "icons/icon-192.png",
   "icons/icon-512.png",
