@@ -96,19 +96,18 @@ return`<p class="mut">The commercial, schedule and cultural forces behind the ac
 
 Object.assign(views,{
 tracks(){if(!TR)return'<p class="mut">The study tracks did not load.</p>';const f={ethics:trEthics,sectors:trSectors,hf:trHF,ram:trRAM,life:trLife,mgmt:trMgmt}[TRS.tab]||trEthics,curTab=(TRTABS.find(([k])=>k==TRS.tab)||TRTABS[0])[1];
-return`<div class="seg ftabs subtabs" role="tablist" aria-label="Study tracks">${TRTABS.map(([k,n])=>`<button role="tab" data-trtab="${k}" aria-selected="${k==TRS.tab}" class="${k==TRS.tab?"on":""}">${n}</button>`).join("")}</div>
-<h1 style="font-size:clamp(28px,4vw,40px)">Study</h1>
+return`<details class="nav-accordion ftabs" data-acc="study"${NAV_ACC_OPEN.study?" open":""}><summary class="nav-acc-sum"><span>Track: <b>${esc(curTab)}${TRS.tab=="ethics"&&TRS.e?` (UK-SPEC ${esc(TRS.e)})`:""}</b></span><span class="nav-acc-btn">[ Change ▾ ]</span></summary><div class="nav-acc-body"><div class="seg" role="tablist" aria-label="Study tracks" style="margin:0">${TRTABS.map(([k,n])=>`<button role="tab" data-trtab="${k}" aria-selected="${k==TRS.tab}" class="${k==TRS.tab?"on":""}">${n}</button>`).join("")}</div></div></details>
+<div id="active-panel"><h1 style="font-size:clamp(28px,4vw,40px)">Study</h1>
 <h2 class="tr-subhead" style="font-size:22px;margin:8px 0 6px">${esc(curTab)}${TRS.tab=="ethics"&&TRS.e?` — UK-SPEC ${esc(TRS.e)}`:""}</h2>
-<p class="mut" style="margin-top:0">Six ways through the same ${D.cases.length} cases: for chartership, for your sector, and for human factors, reliability, lifecycle assurance and management.</p>${f()}`}
+<p class="mut" style="margin-top:0">Six ways through the same ${D.cases.length} cases: for chartership, for your sector, and for human factors, reliability, lifecycle assurance and management.</p>${f()}</div>`}
 });
 
 document.addEventListener("click",e=>{const b=e.target.closest("button,a");if(!b||!TR)return;const d=b.dataset;
-if(d.trtab){TRS.tab=d.trtab;TRS.open="";TRS.show=false;draw();return}
+if(d.trtab){navigateTo("tracks",null,{trTab:d.trtab});return}
 if(d.trf){TRS[d.trf]=TRS[d.trf]==d.v?"":d.v;draw();return}
 if(d.trside){TRS.side=d.trside;draw();return}
-if(d.tropen!=null){TRS.open=d.tropen;TRS.show=false;draw();const p=document.getElementById(TRS.tab=="mgmt"?"trbrief":"trprac");if(p)p.scrollIntoView({block:"start"});return}
+if(d.tropen!=null){TRS.open=d.tropen;TRS.show=false;draw();const p=document.getElementById(TRS.tab=="mgmt"?"trbrief":"trprac");if(p)p.scrollIntoView({behavior:"instant",block:"start"});return}
 if(b.hasAttribute("data-trshow")){TRS.show=!TRS.show;draw();return}
 if(b.hasAttribute("data-trq")){const ids=new Set(trCases(t=>t.sectors.includes(TRS.sec)).map(c=>c.id));startQuiz(q=>q.r.some(r=>ids.has(r)),TRS.sec+" cases");return}
-if(d.labgo){labNew(d.labgo,0);mode="lab";if(location.hash=="#drill")draw();else location.hash="drill";return}
 });
 document.addEventListener("input",e=>{const t=e.target;if(t.dataset&&t.dataset.trnote)TRS.notes[t.dataset.trnote]=t.value});

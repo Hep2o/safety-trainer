@@ -156,7 +156,7 @@ else:
 if len(LAB_DATA) < 14 or sum(len(L.get("items", [])) for L in LAB_DATA) < 140:
     err("data/labs.json", f"expected at least 14 areas and 140 lab exercises, found {len(LAB_DATA)} areas / {sum(len(L.get('items', [])) for L in LAB_DATA)} exercises")
 skin_css = open("css/skin.css", encoding="utf-8").read()
-for needle in (".cmp-table", "@media(max-width:680px)", "@media print", ".rev-print-sheet", ".disco-mode", ".telemetry-ticker", ".smodal", ".smodal-dlg", ".mx-wrap", ".whats-new"):
+for needle in (".cmp-table", "@media(max-width:680px)", "@media print", ".rev-print-sheet", ".disco-mode", ".telemetry-ticker", ".smodal", ".smodal-dlg", ".mx-wrap", ".nav-accordion", ".whats-new"):
     if needle not in skin_css:
         err("css/skin.css", f"missing Phase 2/v6.3 stylesheet rule '{needle}'")
 

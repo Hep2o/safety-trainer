@@ -1,10 +1,20 @@
-/* Status bar, Back to Quiz bar, 30 second nudge and keyboard shortcuts. */
+/* Status bar, sticky Return-to-Test bar, 30 second nudge and keyboard shortcuts. */
 function statusDraw(r,k){const el=document.getElementById("status");if(!el)return;
-const md=r=="drill"?({quiz:"QUIZ",flash:"FLASHCARDS",acr:"ACRONYMS",conf:"CONFUSION PAIRS",calc:"CALC DRILL",lab:"PRACTICE LAB",exam:EX&&!EX.done?"MOCK EXAM, TIMED":"MOCK EXAM"}[mode]||"QUIZ"):k=="case"?"CASE FILE":r=="home"?"HOME":"DESK REF";
+const md=r=="tools"&&typeof TLS!=="undefined"&&TLS.tab=="lab"?"PRACTICE LAB":r=="drill"?({quiz:"QUIZ",flash:"FLASHCARDS",acr:"ACRONYMS",conf:"CONFUSION PAIRS",calc:"CALC DRILL",exam:EX&&!EX.done?"MOCK EXAM, TIMED":"MOCK EXAM"}[mode]||"QUIZ"):k=="case"?"CASE FILE":r=="home"?"HOME":"DESK REF";
 el.innerHTML=`<span>DOMAIN: ${esc((DL[DOM]||DOM).toUpperCase())}</span><span>PROGRESS: ${Q.filter(q=>S.qok[q.id]).length}/${Q.length}</span><span>XP: ${S.xp}</span><span>STREAK: ${streak()}D</span><span>MODE: ${md}</span><button data-pal>[CTRL+K SEARCH]</button>`}
-function retDraw(r){const el=document.getElementById("retbar");if(!el)return;let h="";
-if(EX&&!EX.done&&!(r=="drill"&&mode=="exam"))h=`<a href="#drill" data-retmode="exam">← Back to Mock Exam (Question ${EX.k+1}/${EX.l.length})</a><span>The clock is still running.</span>`;
-else if(QZ&&QZ.k<QZ.l.length&&!(r=="drill"&&mode=="quiz"))h=`<a href="#drill" data-retmode="quiz">← Back to Quiz (Question ${QZ.k+1}/${QZ.l.length})</a><span>${esc(QZ.lab)}</span>`;
+function retDraw(r){const el=document.getElementById("retbar");if(!el)return;
+const inLab=r=="tools"&&typeof TLS!=="undefined"&&TLS.tab=="lab";
+const labBar=()=>{const L=labOf(LB.ex),u=L.unit[0].toUpperCase()+L.unit.slice(1),nSel=Object.values(LB.sel).filter(v=>v!==""&&v!=null).length;
+  return`<a href="#tools" data-return-test="lab">← Return to ${esc(L.name)} (${esc(u)} ${LB.i+1}/${L.items.length})</a><span>${LB.done?`${LB.score}/${labCount()} checked`:`${nSel}/${labCount()} answered`}</span>`};
+const quizBar=()=>`<a href="#drill" data-return-test="quiz" data-retmode="quiz">← Return to Quiz (Question ${QZ.k+1}/${QZ.l.length})</a><span>${esc(QZ.lab)}</span>`;
+const examBar=()=>`<a href="#drill" data-return-test="exam" data-retmode="exam">← Return to Mock Exam (Question ${EX.k+1}/${EX.l.length})</a><span>The clock is still running.</span>`;
+const hasExam=EX&&!EX.done&&!(r=="drill"&&mode=="exam"),hasQuiz=QZ&&QZ.k<QZ.l.length&&!(r=="drill"&&mode=="quiz"),hasLab=LB&&!inLab;
+let h="";
+if(hasExam)h=examBar();
+else if(LAST_TEST=="lab"&&hasLab)h=labBar();
+else if(LAST_TEST=="quiz"&&hasQuiz)h=quizBar();
+else if(hasQuiz)h=quizBar();
+else if(hasLab)h=labBar();
 el.innerHTML=h;el.classList.toggle("on",!!h)}
 /* 30 second nudge. Counts only while the tab is visible, fires once per page or question, stops on hover, focus, click or dismiss. */
 const NG={key:"none",t:0,on:false,dis:false,sel:null,ms:30000,cond:null,tag:"[NEXT →]"};
@@ -30,6 +40,6 @@ document.addEventListener("keydown",e=>{const t=e.target;if(e.ctrlKey||e.metaKey
 if(mode=="quiz"&&QZ&&QZ.k<QZ.l.length){const pk=QZ.p[QZ.k];
 if(pk==null&&/^[1-4]$/.test(e.key)){const b=main.querySelectorAll(".opts [data-m]")[+e.key-1];if(b){e.preventDefault();b.click()}return}
 if(pk!=null&&e.key=="Enter"&&!onB){const b=main.querySelector("[data-qnext]");if(b){e.preventDefault();b.click()}return}
-if(e.key=="c"||e.key=="C"){const h=qCtx(QZ.l[QZ.k].q);if(h){e.preventDefault();location.hash=h}}return}
+if(e.key=="c"||e.key=="C"){const h=qCtx(QZ.l[QZ.k].q);if(h){e.preventDefault();if(typeof navigateTo==="function")navigateTo(h);else location.hash=h}}return}
 if((mode=="flash"||mode=="acr")&&e.key==" "&&!onB){const b=main.querySelector("[data-show]");if(b){e.preventDefault();b.click()}return}
 if(mode=="exam"&&EX&&!EX.done&&/^[1-4]$/.test(e.key)){const b=main.querySelectorAll("[data-exm]")[+e.key-1];if(b){e.preventDefault();b.click()}}});
