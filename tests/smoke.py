@@ -185,7 +185,9 @@ def test_smoke():
             pg.click("#menu-btn");pg.wait_for_timeout(100)
             pg.click("#start-modal [data-labgo='area-14-bowtie-sandbox']");pg.wait_for_timeout(150)
             assert pg.evaluate("document.getElementById('start-modal').hidden")
-            assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('mode')")=="lab" and pg.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
+            assert pg.evaluate("location.hash")=="#tools" and pg.evaluate("__t('TLS.tab')")=="lab" and pg.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
+            assert not pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"labs\"]').open"), "Labs accordion should auto-collapse after loading Area 14"
+            assert "Lab: Bow-tie barrier sandbox" in pg.inner_text("details.nav-accordion[data-acc='labs'] summary")
             # Switch back to Clean Mode and verify all 5 What's New quick-launch buttons on Home
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(120)
             pg.click("#ui-mode-btn");pg.wait_for_timeout(100)
@@ -200,7 +202,7 @@ def test_smoke():
             assert pg.evaluate("location.hash")=="#tracks" and pg.evaluate("__t('TRS.tab')")=="ram"
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
             pg.click("#whats-new [data-labgo='area-14-bowtie-sandbox']");pg.wait_for_timeout(120)
-            assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
+            assert pg.evaluate("location.hash")=="#tools" and pg.evaluate("__t('TLS.tab')")=="lab" and pg.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
             pg.click("#whats-new [data-go-compare]");pg.wait_for_timeout(150)
             assert pg.evaluate("location.hash")=="#compare" and pg.query_selector("#compare-matrix table.cmp-table") is not None
@@ -262,8 +264,8 @@ def test_smoke():
             pg.evaluate("__t(`startQuiz(()=>true,'Mixed round')`)");pg.wait_for_timeout(200);pg.evaluate("__t('NG.ms=1500')");pg.wait_for_timeout(2600)
             print("quiz hint:",pg.evaluate("!!document.querySelector('#main .refr .chip.nudge-active')"))
             pg.screenshot(path=out+"/quiz-hint.png")
-            # practice lab: verify Area 14 present with 10 exercises & answer every exercise correctly for full marks
-            pg.evaluate("location.hash='drill'");pg.wait_for_timeout(150);pg.evaluate("__t(`mode='lab';draw()`)")
+            # Practice Lab under Labs (#tools, TLS.tab='lab'): verify 14 areas / 140 exercises & full marks
+            pg.evaluate("__t(`navigateTo('tools',null,{labId:'chain',labIdx:0})`)");pg.wait_for_timeout(150)
             labs=pg.evaluate("__t('LABS.map(l=>[l.id,l.items.length,l.kind])')");bad=[]
             assert len(labs)>=14, f"expected >=14 lab areas, got {len(labs)}"
             assert ["area-14-bowtie-sandbox",10,"fields"] in labs, f"Area 14 missing or wrong count: {labs}"
@@ -280,7 +282,31 @@ def test_smoke():
                     if pg.evaluate("__t('LB.score')")!=pg.evaluate("__t('labCount()')"): bad.append((lid,i))
             print("lab exercises full marks:",sum(n for _,n,_ in labs)-len(bad),"of",sum(n for _,n,_ in labs),bad)
             assert not bad, f"lab exercises did not score full marks: {bad}"
-            pg.evaluate("__t(`labNew('area-14-bowtie-sandbox',0);draw()`)");pg.screenshot(path=out+"/lab-area14.png")
+            pg.evaluate("__t(`navigateTo('tools',null,{labId:'area-14-bowtie-sandbox',labIdx:0})`)");pg.wait_for_timeout(120)
+            pg.screenshot(path=out+"/lab-area14.png")
+
+            # Return-to-Test State Preservation (Desktop): Lab -> Case/Term -> Return without losing partial selections
+            sels=pg.query_selector_all("[data-labsel]")
+            assert len(sels)>=2
+            sels[0].select_option("0");sels[1].select_option("0");pg.wait_for_timeout(60)
+            pg.click(".lab-refs a.apill");pg.wait_for_timeout(150)
+            assert pg.evaluate("location.hash")!="#tools" and pg.query_selector("#retbar.on a[data-return-test='lab']") is not None, "Missing sticky return bar after jumping from Lab"
+            ret_txt=pg.inner_text("#retbar")
+            assert "Return to Bow-tie barrier sandbox (Case 1/10)" in ret_txt, f"Unexpected lab return bar text: {ret_txt}"
+            pg.click("#retbar a[data-return-test='lab']");pg.wait_for_timeout(150)
+            assert pg.evaluate("location.hash")=="#tools" and pg.evaluate("__t('TLS.tab')")=="lab" and pg.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox" and pg.evaluate("__t('LB.i')")==0
+            assert pg.evaluate("__t('LB.sel[0]===0 && LB.sel[1]===0')"), "Lab partial answers were lost on return!"
+            print("Desktop Lab -> Case/Term -> Return-to-Lab state preservation ok")
+
+            # Verify Quiz tab has 6 drill modes (no duplicate Practice Lab) inside nav-accordion
+            pg.click("#nav a[href='#drill']");pg.wait_for_timeout(120)
+            assert pg.evaluate("document.querySelectorAll('details.nav-accordion[data-acc=\"quiz\"] [data-mode]').length")==6
+            assert pg.query_selector("details.nav-accordion[data-acc='quiz'] [data-mode='lab']") is None, "Duplicate Practice Lab mode still in Quiz tab!"
+            pg.click("details.nav-accordion[data-acc='quiz'] summary");pg.wait_for_timeout(80)
+            assert pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"quiz\"]').open")
+            pg.click("[data-mode='calc']");pg.wait_for_timeout(120)
+            assert not pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"quiz\"]').open"), "Quiz mode accordion did not auto-collapse"
+            assert "Mode: Calculations" in pg.inner_text("details.nav-accordion[data-acc='quiz'] summary")
 
             # Phase 2: RevisionStore (st_weak_mcqs, st_weak_labs, st_flagged_cases), Review Weak Areas, Flag for Review, Reset Progress
             pg.click("#reset-progress");pg.wait_for_timeout(100)
@@ -295,23 +321,23 @@ def test_smoke():
             weak_mcqs=pg.evaluate("JSON.parse(localStorage.getItem('st_weak_mcqs')||'[]')")
             assert len(weak_mcqs)==1, f"expected 1 weak mcq, got {weak_mcqs}"
             # Miss one lab row in Area 14 and verify st_weak_labs
-            pg.evaluate("__t(`mode='lab';labNew('area-14-bowtie-sandbox',0);draw()`)");pg.wait_for_timeout(100)
+            pg.evaluate("__t(`navigateTo('tools',null,{labId:'area-14-bowtie-sandbox',labIdx:0})`)");pg.wait_for_timeout(120)
             for idx_s, sel in enumerate(pg.query_selector_all("[data-labsel]")):
                 sel.select_option("1" if idx_s==0 else "0")
             pg.click("[data-labchk]");pg.wait_for_timeout(100)
             weak_labs=pg.evaluate("JSON.parse(localStorage.getItem('st_weak_labs')||'[]')")
             assert "area-14-bowtie-sandbox:0:0" in weak_labs, f"expected missed Area 14 row in st_weak_labs, got {weak_labs}"
-            # Flag a case card on Cases view and test Flagged filter
-            pg.evaluate("location.hash='cases'");pg.wait_for_timeout(150)
+            # Flag a case card on Cases view and test Flagged filter inside Filters & Compare accordion
+            pg.click("#nav a[href='#cases']");pg.wait_for_timeout(150)
             pg.click("[data-flag-case='case-piper-alpha']");pg.wait_for_timeout(100)
             flagged=pg.evaluate("JSON.parse(localStorage.getItem('st_flagged_cases')||'[]')")
             assert "case-piper-alpha" in flagged, f"expected case-piper-alpha in st_flagged_cases, got {flagged}"
+            pg.click("details.nav-accordion[data-acc='cases'] summary");pg.wait_for_timeout(80)
             pg.click("[data-clf-flagged]");pg.wait_for_timeout(100)
             assert pg.evaluate("document.querySelectorAll('.case-card').length")==1
             pg.click("[data-clf-flagged]");pg.wait_for_timeout(100)
             # Review Weak Areas quiz filter
-            pg.evaluate("location.hash='drill'");pg.wait_for_timeout(100)
-            pg.evaluate("__t(`mode='quiz';QZ=null;draw()`)");pg.wait_for_timeout(100)
+            pg.evaluate("__t(`QZ=null;navigateTo('drill',null,{mode:'quiz'})`)");pg.wait_for_timeout(120)
             pg.click("[data-weak]");pg.wait_for_timeout(150)
             assert pg.evaluate("__t('QZ && QZ.lab')")=="Review Weak Areas"
             assert pg.evaluate("__t('QZ.l.length')")>=1
@@ -322,23 +348,24 @@ def test_smoke():
             assert pg.evaluate("localStorage.getItem('st_flagged_cases')") is None
             print("RevisionStore & Reset Progress ok")
 
-            # Dedicated Compare Cases page wired under Labs sub-tabs; verify #cases and #tracks stay clean (no inline .cmp-bar)
-            pg.evaluate("location.hash='cases'");pg.wait_for_timeout(150)
+            # Dedicated Compare Cases page wired under Labs accordion; verify #cases and #tracks stay clean (no inline .cmp-bar)
+            pg.click("#nav a[href='#cases']");pg.wait_for_timeout(150)
             assert pg.query_selector(".cmp-bar") is None, "Compare bar should no longer clutter top of #cases"
-            pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(150)
+            pg.click("#nav a[href='#tracks']");pg.wait_for_timeout(150)
             assert pg.query_selector(".cmp-bar") is None, "Compare bar should no longer clutter top of #tracks"
-            assert pg.evaluate("document.querySelector('.subtabs').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2"), "Study sub-tabs should sit above Study h1"
-            pg.evaluate("location.hash='timeline'");pg.wait_for_timeout(150)
+            assert pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"study\"]').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2")
+            pg.click("#nav a[href='#timeline']");pg.wait_for_timeout(150)
             assert pg.query_selector("#nav a[href='#timeline'].on") is not None, "Timeline tab should be highlighted on #timeline"
-            pg.evaluate("location.hash='tools'");pg.wait_for_timeout(150)
-            assert pg.evaluate("document.querySelector('.subtabs').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2"), "Labs sub-tabs should sit above Labs h1"
-            for tlt in ("lab","methods","refs","life","risk"):
-                pg.click(f"[data-tltab='{tlt}']");pg.wait_for_timeout(80)
-                assert pg.query_selector(f"[data-tltab='{tlt}'].on") is not None
+            pg.click("#nav a[href='#tools']");pg.wait_for_timeout(150)
+            assert pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"labs\"]').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2")
+            # Verify 3 grouped Practice Lab categories inside Labs accordion
+            pg.click("details.nav-accordion[data-acc='labs'] summary");pg.wait_for_timeout(80)
+            grp_hdrs=pg.eval_on_selector_all(".lab-group-h","els=>els.map(e=>e.textContent.trim())")
+            assert any("Core Methods" in g for g in grp_hdrs) and any("Ethics & Human Factors" in g for g in grp_hdrs) and any("RAM & Bow-Tie" in g for g in grp_hdrs), f"Missing lab groups: {grp_hdrs}"
             pg.click("[data-tltab='compare']");pg.wait_for_timeout(150)
             assert pg.evaluate("location.hash")=="#compare"
-            assert pg.query_selector("#nav a[href='#tools'].on") is not None and pg.query_selector("[data-tltab='compare'].on") is not None
-            assert pg.evaluate("document.querySelector('.subtabs').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2"), "Labs sub-tabs should sit above Compare h1"
+            assert not pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"labs\"]').open")
+            assert pg.query_selector("#nav a[href='#tools'].on") is not None and "Labs: Compare cases" in pg.inner_text("details.nav-accordion[data-acc='labs'] summary")
             pg.click("[data-cmp-preset='case-piper-alpha,case-buncefield']");pg.wait_for_timeout(150)
             _check_compare_no_overlap(pg, "compare-2-desktop")
             pg.click("[data-cmp-preset='case-challenger,case-columbia,case-titan']");pg.wait_for_timeout(150)
@@ -354,21 +381,24 @@ def test_smoke():
             for v in ["home","glossary","drill","tools"]:
                 pg.evaluate(f"location.hash='{v}'");pg.wait_for_timeout(250);pg.screenshot(path=f"{out}/{v}-desktop.png")
             # flashcards space
-            pg.evaluate("location.hash='drill'");pg.wait_for_timeout(150);pg.evaluate("__t(`mode='flash';fc=null;draw()`)");pg.keyboard.press("Space");pg.wait_for_timeout(100);print("flash flipped:",pg.evaluate("__t('shown')"))
-            # study tracks: every tab renders, filters work, practice opens, print revision sheet works, sector quiz and lab links work
-            pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(250)
+            pg.evaluate("__t(`navigateTo('drill',null,{mode:'flash'})`)");pg.wait_for_timeout(150);pg.keyboard.press("Space");pg.wait_for_timeout(100);print("flash flipped:",pg.evaluate("__t('shown')"))
+            # study tracks: every tab renders via Study accordion (auto-collapses on selection), filters work, practice opens, print revision sheet works, sector quiz and lab links work
+            pg.click("#nav a[href='#tracks']");pg.wait_for_timeout(200)
             print("tracks nav on:",pg.inner_text("#nav a.on"))
             for tab in ["ethics","sectors","hf","ram","life","mgmt"]:
+                pg.click("details.nav-accordion[data-acc='study'] summary");pg.wait_for_timeout(60)
                 pg.click(f"[data-trtab='{tab}']");pg.wait_for_timeout(120)
+                assert not pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"study\"]').open"), f"Study accordion did not auto-collapse on {tab}"
                 f=pg.query_selector("[data-trf][data-v]:not([data-v=''])")
                 if f: f.click();pg.wait_for_timeout(120)
                 n=pg.evaluate("document.querySelectorAll('#main .tile,#main .trm tbody tr,#main .grid2 .card,#main .stack tbody tr').length")
                 if not n: errs.append(f"tracks {tab}: nothing rendered after filter")
                 pg.screenshot(path=f"{out}/tracks-{tab}.png",full_page=False);print("track",tab,"items",n)
+            pg.click("details.nav-accordion[data-acc='study'] summary");pg.wait_for_timeout(60)
             pg.click("[data-trtab='ethics']");pg.wait_for_timeout(100);pg.click("[data-tropen]");pg.wait_for_timeout(120);pg.click("[data-trshow]");pg.wait_for_timeout(120)
             if not pg.query_selector("#trprac .sec"): errs.append("tracks: marking guide did not open")
             assert pg.query_selector("#trprac [data-print='trprac']") is not None, "missing Print Revision Sheet button on Chartership Prep"
-            # Verify @media print hides nav/tabs/buttons and reveals printable revision sheet on Chartership Prep
+            # Verify @media print hides nav/tabs/accordions and reveals printable revision sheet on Chartership Prep
             pg.emulate_media(media="print");pg.wait_for_timeout(100)
             assert pg.evaluate("getComputedStyle(document.querySelector('header.top')).display")=="none"
             assert pg.evaluate("getComputedStyle(document.querySelector('.ftabs')).display")=="none"
@@ -377,6 +407,7 @@ def test_smoke():
             for heading in ("Key Facts","Bow-Tie Barrier Summary","Theories","Interview Hook","Essay Rubric","Key Lesson"):
                 assert heading.lower() in sheet_txt.lower(), f"missing '{heading}' in print revision sheet"
             pg.emulate_media(media="screen");pg.wait_for_timeout(80)
+            pg.click("details.nav-accordion[data-acc='study'] summary");pg.wait_for_timeout(60)
             pg.click("[data-trtab='mgmt']");pg.wait_for_timeout(100);pg.click(".trm [data-tropen]");pg.wait_for_timeout(120)
             if not pg.query_selector("#trbrief"): errs.append("tracks: executive brief did not open")
             assert pg.query_selector("#trbrief [data-print='trbrief']") is not None, "missing Print Revision Sheet button on Executive Brief"
@@ -385,10 +416,12 @@ def test_smoke():
             pg.emulate_media(media="screen");pg.wait_for_timeout(80)
             print("Print Revision Sheet (@media print) ok on Chartership Prep & Executive Brief")
 
+            pg.click("details.nav-accordion[data-acc='study'] summary");pg.wait_for_timeout(60)
             pg.click("[data-trtab='sectors']");pg.wait_for_timeout(100);pg.evaluate("__t(`TRS.sec='Defence';draw()`)");pg.wait_for_timeout(100);pg.click("[data-trq]");pg.wait_for_timeout(250)
             print("sector quiz:",pg.evaluate("location.hash"),pg.evaluate("__t('QZ&&QZ.lab')"))
-            pg.evaluate("location.hash='tracks'");pg.wait_for_timeout(150);pg.click("#main [data-labgo]");pg.wait_for_timeout(250)
-            print("lab link:",pg.evaluate("location.hash"),pg.evaluate("__t('mode+\\' \\'+LB.ex')"))
+            pg.click("#nav a[href='#tracks']");pg.wait_for_timeout(150);pg.click("#main [data-labgo]");pg.wait_for_timeout(250)
+            assert pg.evaluate("location.hash")=="#tools" and pg.evaluate("__t('TLS.tab')")=="lab"
+            print("lab link:",pg.evaluate("location.hash"),pg.evaluate("__t('TLS.tab+\\' \\'+LB.ex')"))
 
             # Mobile phone checks: Centered start modal (Clean & Disco), single-row 6 tabs, Risk Matrix headers, Home, Tracks, Compare Cases, dark/light
             m0=page(390,844);m0.goto(BASE+"#home");m0.wait_for_selector("#start-modal-dlg .smodal-grid",timeout=15000)
@@ -421,24 +454,27 @@ def test_smoke():
             for t in nav_info["tabs"]:
                 assert t["l"]>=-0.5 and t["r"]<=390.5, f"Mobile tab clipped: {t}"
             print("Mobile single-row 7-tab bar ok:", [t["t"] for t in nav_info["tabs"]])
-            # Verify Study Tracks menu clicks & tab switches visibly update heading, sub-tabs sit above h1, and highlight active tab in Disco Mode
+            # Verify Study accordion auto-collapses & switches cleanly in Disco Mode on 390px mobile
             m0.click("#menu-btn");m0.wait_for_timeout(100)
             m0.click("#start-modal [data-go-track='ram']");m0.wait_for_timeout(150)
             assert m0.evaluate("location.hash")=="#tracks" and m0.inner_text(".tr-subhead").strip()=="Barriers"
-            assert m0.evaluate("document.querySelector('.subtabs').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2")
-            assert m0.evaluate("getComputedStyle(document.querySelector('.ftabs button.on')).backgroundColor")=="rgb(184, 255, 0)", "Active Study Track tab not highlighted in Disco Mode"
+            assert not m0.evaluate("document.querySelector('details.nav-accordion[data-acc=\"study\"]').open")
+            assert "Track: Barriers" in m0.inner_text("details.nav-accordion[data-acc='study'] summary")
+            m0.click("details.nav-accordion[data-acc='study'] summary");m0.wait_for_timeout(80)
+            assert m0.evaluate("getComputedStyle(document.querySelector('details.nav-accordion[data-acc=\"study\"] button.on')).backgroundColor")=="rgb(184, 255, 0)", "Active Study Track button not highlighted in Disco Mode"
             m0.click("[data-trtab='sectors']");m0.wait_for_timeout(120)
             assert m0.inner_text(".tr-subhead").strip()=="Sectors"
+            assert not m0.evaluate("document.querySelector('details.nav-accordion[data-acc=\"study\"]').open")
             m0.screenshot(path=f"{out}/tracks-disco-mobile.png",full_page=False)
-            print("Mobile Study sub-tabs above title & Disco highlight ok")
-            # Switch to Clean Mode, capture home-clean-mobile, then verify Labs sub-tabs & Risk Matrix headers on #tools at 390px
+            print("Mobile Study nav-accordion auto-collapse & Disco highlight ok")
+            # Switch to Clean Mode, capture home-clean-mobile, then verify Labs nav-accordion & Risk Matrix headers on #tools at 390px
             m0.evaluate("location.hash='home'");m0.wait_for_timeout(120)
             m0.click("#ui-mode-btn");m0.wait_for_timeout(120)
             assert not m0.evaluate("document.documentElement.classList.contains('disco-mode')")
             _check_home_no_overlap(m0, "home-clean-mobile")
             m0.screenshot(path=f"{out}/home-clean-mobile.png",full_page=False)
             m0.click("#nav a[href='#tools']");m0.wait_for_selector(".mx .h-col",timeout=10000);m0.wait_for_timeout(150)
-            assert m0.evaluate("document.querySelector('.subtabs').getBoundingClientRect().bottom <= document.querySelector('#main h1').getBoundingClientRect().top + 2")
+            assert not m0.evaluate("document.querySelector('details.nav-accordion[data-acc=\"labs\"]').open")
             m0.screenshot(path=f"{out}/labs-clean-mobile.png",full_page=False)
             mx_info=m0.evaluate("""()=>{
                 const cols=[...document.querySelectorAll('.mx .h-col')].map(el=>{
@@ -457,16 +493,17 @@ def test_smoke():
             assert mx_info["sw"]<=391, f"Risk Matrix caused page overflow on 390px: {mx_info['sw']}"
             m0.locator("#sec-rm").scroll_into_view_if_needed();m0.wait_for_timeout(100)
             m0.screenshot(path=f"{out}/tools-risk-matrix-mobile.png",full_page=False)
-            print("Mobile Labs sub-tabs & Risk Matrix non-breaking headers ok")
-            # Switch to Compare cases via Labs sub-tab and verify dedicated #compare page on 390px mobile
+            print("Mobile Labs nav-accordion & Risk Matrix non-breaking headers ok")
+            # Switch to Compare cases via Labs nav-accordion and verify dedicated #compare page on 390px mobile
             m0.evaluate("window.scrollTo(0,0)");m0.wait_for_timeout(60)
+            m0.click("details.nav-accordion[data-acc='labs'] summary");m0.wait_for_timeout(80)
             m0.click("[data-tltab='compare']");m0.wait_for_timeout(150)
-            assert m0.evaluate("location.hash")=="#compare" and m0.query_selector("[data-tltab='compare'].on") is not None
+            assert m0.evaluate("location.hash")=="#compare" and not m0.evaluate("document.querySelector('details.nav-accordion[data-acc=\"labs\"]').open")
             m0.click("[data-cmp-preset='case-challenger,case-columbia,case-titan']");m0.wait_for_timeout(150)
             _check_compare_no_overlap(m0, "compare-3-mobile")
             m0.screenshot(path=f"{out}/compare-mobile.png")
             m0.click("[data-cmp-clear]");m0.wait_for_timeout(100)
-            # Verify collapsible Theories mini-list on 390px mobile
+            # Verify collapsible Theories mini-list & 11-theory picker auto-collapse on 390px mobile
             m0.click("#nav a[href='#theory']");m0.wait_for_selector(".th-item",timeout=10000);m0.wait_for_timeout(120)
             assert m0.evaluate("document.querySelectorAll('.th-item').length")==11
             assert m0.evaluate("document.querySelectorAll('.th-item[open]').length")==0, "Theories should start collapsed"
@@ -478,17 +515,29 @@ def test_smoke():
             assert m0.evaluate("document.querySelectorAll('.th-item[open]').length")==11
             m0.click("[data-th-all]");m0.wait_for_timeout(80)
             assert m0.evaluate("document.querySelectorAll('.th-item[open]').length")==0
-            m0.click(".th-item:first-of-type .th-sum");m0.wait_for_timeout(80)
-            m0.click(".th-item:first-of-type .th-body a.btn");m0.wait_for_timeout(150)
-            assert m0.evaluate("location.hash.startsWith('#theory-')") and m0.query_selector("#main h1") is not None
-            print("Mobile collapsible Theories mini-list & full-details click ok")
-            # Reopen modal via [ MENU ] and launch Area 14
+            m0.click("details.nav-accordion[data-acc='theory'] summary");m0.wait_for_timeout(80)
+            m0.click("[data-th-go='theory-just-culture']");m0.wait_for_timeout(150)
+            assert m0.evaluate("location.hash")=="#theory-just-culture" and not m0.evaluate("document.querySelector('details.nav-accordion[data-acc=\"theory\"]').open")
+            print("Mobile collapsible Theories mini-list & 11-theory picker auto-collapse ok")
+            # Reopen modal via [ MENU ], launch Area 14 under Labs, and test mobile Lab -> Case/Term -> Return-to-Lab preservation
             m0.click("#menu-btn");m0.wait_for_timeout(100)
             assert not m0.evaluate("document.getElementById('start-modal').hidden")
             m0.click("#start-modal [data-labgo='area-14-bowtie-sandbox']");m0.wait_for_timeout(150)
             assert m0.evaluate("document.getElementById('start-modal').hidden")
-            assert m0.evaluate("location.hash")=="#drill" and m0.evaluate("__t('mode')")=="lab" and m0.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
-            m0.evaluate("location.hash='tracks'");m0.wait_for_selector("[data-trtab]")
+            assert m0.evaluate("location.hash")=="#tools" and m0.evaluate("__t('TLS.tab')")=="lab" and m0.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
+            assert not m0.evaluate("document.querySelector('details.nav-accordion[data-acc=\"labs\"]').open")
+            assert "Lab: Bow-tie barrier sandbox" in m0.inner_text("details.nav-accordion[data-acc='labs'] summary")
+            m0.screenshot(path=f"{out}/lab-mobile.png",full_page=False)
+            m0.query_selector("[data-labsel='0']").select_option("0");m0.wait_for_timeout(60)
+            m0.click(".lab-refs a.apill");m0.wait_for_timeout(150)
+            assert m0.query_selector("#retbar.on a[data-return-test='lab']") is not None
+            assert m0.evaluate("document.documentElement.scrollWidth")<=391
+            m0.screenshot(path=f"{out}/retbar-lab-mobile.png",full_page=False)
+            m0.click("#retbar a[data-return-test='lab']");m0.wait_for_timeout(150)
+            assert m0.evaluate("location.hash")=="#tools" and m0.evaluate("__t('TLS.tab')")=="lab" and m0.evaluate("__t('LB.sel[0]===0')")
+            print("Mobile Lab -> Case/Term -> Return-to-Lab state preservation ok")
+            m0.click("#nav a[href='#tracks']");m0.wait_for_timeout(120)
+            m0.click("details.nav-accordion[data-acc='study'] summary");m0.wait_for_timeout(60)
             m0.click("[data-trtab='mgmt']");m0.wait_for_timeout(200)
             print("tracks phone scrollWidth",m0.evaluate("document.documentElement.scrollWidth"));m0.screenshot(path=f"{out}/tracks-phone.png")
             assert m0.evaluate("document.documentElement.scrollWidth")<=391

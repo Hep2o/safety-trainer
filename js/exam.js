@@ -3,7 +3,7 @@ const BP=[["Foundations and UK law",[["Foundations",4],["Law",4]]],["Defence fra
 const TSTOP={Foundations:"Foundations",Law:"Law",Framework:"Framework","Safety case":"Safety case",Methods:"Methods",Reliability:"Reliability",Theory:"Theory",Cases:"Cases"};
 let EX=null,EXO=false,EXT=null;
 function exStart(){const l=[];BP.forEach(([grp_,parts])=>parts.forEach(([tp,n])=>{if(tp=="calc"){for(let i=0;i<n;i++){const q=calcMCQ();if(q)l.push({q,o:shuf([0,1,2,3]),g:grp_})}}else shuf(Q.filter(q=>q.t==tp)).slice(0,n).forEach(q=>l.push({q,o:shuf([0,1,2,3]),g:grp_}))}));
-EX={l:shuf(l),k:0,p:[],t0:Date.now(),lim:60*60e3,oral:EXO,rv:false,done:false};draw()}
+EX={l:shuf(l),k:0,p:[],t0:Date.now(),lim:60*60e3,oral:EXO,rv:false,done:false};LAST_TEST="exam";NAV_ACC_OPEN.quiz=false;draw()}
 function exFinish(){if(!EX||EX.done)return;EX.done=true;EX.t1=Date.now();const sc=EX.p.filter(x=>x===0).length;S.ex.push({d:isoDay(),s:sc,n:EX.l.length,o:EX.oral?1:0});save();cpdDay().exam++;save();draw()}
 const mmss=ms=>{ms=Math.max(0,ms);const m=Math.floor(ms/60e3),s=Math.floor(ms%60e3/1e3);return`${m}:${String(s).padStart(2,"0")}`};
 function examV(){if(!EX)return`<div class="card"><h2 style="font-size:24px">Mock exam</h2><p>40 questions in 60 minutes, drawn to a fixed blueprint rather than at random. No feedback until the end, like a real exam.</p>

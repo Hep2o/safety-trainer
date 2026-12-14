@@ -34,13 +34,14 @@ const RevisionStore={
   resetAll(){
     Object.values(this.KEYS).forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
     S=Object.assign(S,{qok:{},qbad:{},box:{},days:{},notes:{},xp:0,calc:{n:0,c:0},lab:{n:0,c:0},ex:[]});
-    QZ=null;LB=null;fc=null;cf=null;save();
+    QZ=null;LB=null;EX=null;LAST_TEST="";fc=null;cf=null;save();
   }
 };
 window.RevisionStore=RevisionStore;
 
 let AB=[],RF=[],DOM="All",IDX=[],PSEL=0,PRES=[],D,ALL={},Q=[],RX,MAP={},ACR={},ER={eras:[],firsts:[]},PX=30,HSY=null,HZD=false,HZH=false,HL={era:1,first:1,acc:1,law:1};
-let gway="plain",gmod="all",gq="",mode="quiz",QZ=null,fc=null,shown=false,cf=null,cfa=null;
+let gway="plain",gmod="all",gq="",mode="quiz",QZ=null,fc=null,shown=false,cf=null,cfa=null,LAST_TEST="";
+const NAV_ACC_OPEN={quiz:false,labs:false,study:false,cases:false,theory:false};
 
 const kind=id=>ALL[id]?.k;
 const label=id=>{const r=ALL[id];if(!r)return id.replace(/^\w+-/,"").replace(/-/g," ");const o=r.o;return r.k=="term"?(o.acronym&&o.acronym!=o.term?o.acronym:o.term):r.k=="theory"?o.name:o.short};
@@ -74,8 +75,8 @@ const streak=()=>{let n=0;const d=new Date();if(!S.days[today()])d.setDate(d.get
 const dayIdx=()=>Math.floor(Date.now()/864e5);
 
 function startQuiz(filter,lab,ret){const pool=Q.filter(filter);const un=shuf(pool.filter(q=>!S.qok[q.id]&&!S.qbad[q.id])),bad=shuf(pool.filter(q=>S.qbad[q.id])),ok=shuf(pool.filter(q=>S.qok[q.id]&&!S.qbad[q.id]));
-QZ={l:[...bad.slice(0,3),...un,...bad.slice(3),...ok].slice(0,ret?40:10).map(q=>({q,o:shuf([0,1,2,3])})),k:0,p:[],lab,xp0:S.xp,ret:ret&&ALL[ret]?ret:null};QZ.l=shuf(QZ.l);mode="quiz";
-if(location.hash!="#drill")location.hash="drill";else draw()}
+QZ={l:[...bad.slice(0,3),...un,...bad.slice(3),...ok].slice(0,ret?40:10).map(q=>({q,o:shuf([0,1,2,3])})),k:0,p:[],lab,xp0:S.xp,ret:ret&&ALL[ret]?ret:null};QZ.l=shuf(QZ.l);mode="quiz";LAST_TEST="quiz";NAV_ACC_OPEN.quiz=false;
+if(typeof navigateTo==="function")navigateTo("drill",null,{mode:"quiz",preserveTest:true});else if(location.hash!="#drill")location.hash="drill";else draw()}
 
 const SC={"Defence":"#ff4f00","Space":"#4a68b8","Aviation":"#2a9d8f","Maritime":"#2d6aa3","Nuclear":"#9b59b6","Process and chemical":"#c98a1e","Offshore":"#6b7b8c","Rail":"#c0392b","Mining":"#8d6e63","Buildings":"#7f8c8d","Medical":"#16a085","Manufacturing":"#b39b2e","Civil engineering":"#c2557d"};
 const SORD=["Defence","Space","Aviation","Maritime","Rail","Nuclear","Process and chemical","Offshore","Mining","Manufacturing","Civil engineering","Buildings","Medical"];

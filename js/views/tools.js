@@ -1,9 +1,17 @@
-/* Labs and tools page (#tools): risk matrix, compare cases, practice lab, methods & SIL, standards & refs, lifecycle. */
+/* Labs & Tools page (#tools): single home for 14 grouped Practice Lab areas, Risk Matrix, Compare Cases, and Cheat Sheets. */
 const TLS={tab:"risk"};
 const TLTABS=[["risk","Risk & matrix"],["compare","Compare cases"],["lab","Practice lab"],["methods","Methods & SIL"],["refs","Standards & refs"],["life","Lifecycle"]];
 const TL_SEC_TAB={"sec-rm":"risk","sec-tol":"risk","sec-hoc":"risk","sec-ms":"methods","sec-sil":"methods","sec-dg":"methods","sec-std":"refs","sec-ref":"refs","sec-lc":"life","sec-cmp":"compare"};
-function labsSubTabs(active){
-  return`<div class="seg ftabs subtabs" role="tablist" aria-label="Labs sections">${TLTABS.map(([k,n])=>`<button role="tab" data-tltab="${k}" aria-selected="${k==active}" class="${k==active?"on":""}">${n}</button>`).join("")}</div>`;
+function labsNavAccordion(active){
+  const activeLab=active=="lab"&&LB&&LABS.length?labOf(LB.ex):null;
+  const activeSec=(TLTABS.find(([k])=>k==active)||TLTABS[0])[1];
+  const sumLabel=activeLab?`Lab: <b>${esc(activeLab.name)}</b>`:`Labs: <b>${esc(activeSec)}</b>`;
+  const toolBtns=[["risk","Risk & matrix"],["compare","Compare cases"],["methods","Methods & SIL"],["refs","Standards & refs"],["life","Lifecycle"]].map(([k,n])=>`<button role="tab" data-tltab="${k}" aria-selected="${k==active}" class="${k==active?"on":""}">${n}</button>`).join("");
+  const groupsHtml=LABS.length?LAB_GROUPS.map(([gName,ids])=>{
+    const items=ids.map(id=>LABS.find(l=>l.id==id)).filter(Boolean);
+    return`<div class="lab-group"><div class="lab-group-h">${esc(gName)} <span class="mono sm">(${items.length})</span></div><div class="seg" style="margin:4px 0 0">${items.map(l=>`<button data-labgo="${esc(l.id)}" class="${active=="lab"&&LB&&LB.ex==l.id?"on":""}">${esc(l.name)} <span class="mono sm">(${l.items.length})</span></button>`).join("")}</div></div>`;
+  }).join(""):"";
+  return`<details class="nav-accordion ftabs" data-acc="labs"${NAV_ACC_OPEN.labs?" open":""}><summary class="nav-acc-sum"><span>${sumLabel}</span><span class="nav-acc-btn">[ Change ▾ ]</span></summary><div class="nav-acc-body"><div class="lab-group"><div class="lab-group-h">Tools &amp; Cheat Sheets</div><div class="seg" role="tablist" aria-label="Labs sections" style="margin:4px 0 0">${toolBtns}</div></div>${groupsHtml}</div></details>`;
 }
 function tlRisk(){
   const c=MX[S.lk][S.sv],d=CL[c];
@@ -14,10 +22,8 @@ function tlRisk(){
 <div class="sec card" id="sec-hoc"><button class="prt" data-print="sec-hoc">Print or save as PDF</button><h2>Hierarchy of control</h2>${DG.html("hoc")}<ul class="pts">${HOC.map(h=>`<li>${esc(h[0])}. ${L(h[1])}</li>`).join("")}</ul><div style="margin-top:8px">${["term-mitigation","term-residual-risk","term-hfi"].map(chip).join("")}</div></div>`;
 }
 function tlLab(){
-  const tot=LABS.reduce((a,l)=>a+l.items.length,0);
-  return`<p class="mut" style="margin-top:0">${tot} hands-on exercises across ${LABS.length} practice areas, including Area 14: Bow-Tie Barrier Sandbox.</p>
-<div class="seg" style="margin:8px 0 12px"><button class="go" data-labgo="area-14-bowtie-sandbox">Launch Area 14: Bow-Tie Sandbox →</button><button data-mode2="lab">Open Practice Lab workspace</button><button data-mode2="calc">Calculations drill</button></div>
-<div class="grid3">${LABS.map((l,idx)=>`<div class="card"><div class="kick">Area ${idx+1} // ${l.items.length} exercises</div><h3 style="font-size:18px;margin:6px 0">${esc(l.title||l.name||l.id)}</h3><p class="sm mut" style="margin:0 0 10px">${esc(l.intro||l.desc||"")}</p><button class="sm-btn${l.id=="area-14-bowtie-sandbox"?" go":""}" data-labgo="${esc(l.id)}">Start area →</button></div>`).join("")}</div>`;
+  if(LABS.length&&!LB)labNew(LABS[0].id,0);
+  return labV();
 }
 function tlMethods(){
   return`<div class="sec card" id="sec-ms" style="margin-top:10px"><button class="prt" data-print="sec-ms">Print or save as PDF</button><h2>Method selector</h2><table class="stack"><thead><tr><th>What do you need to know?</th><th>Methods</th></tr></thead><tbody>${MSEL.map(r=>`<tr><td>${esc(r[0])}</td><td>${r[1].map(chip).join("")}</td></tr>`).join("")}</tbody></table></div>
@@ -35,11 +41,9 @@ function tlLife(){
 }
 Object.assign(views,{
 tools(){
-  const cur=(TLTABS.find(([k])=>k==TLS.tab)||TLTABS[0])[1];
+  if(TLS.tab=="lab"&&LABS.length&&!LB)labNew(LABS[0].id,0);
+  const cur=TLS.tab=="lab"&&LB&&LABS.length?labOf(LB.ex).name:(TLTABS.find(([k])=>k==TLS.tab)||TLTABS[0])[1];
   const f={risk:tlRisk,lab:tlLab,methods:tlMethods,refs:tlRefs,life:tlLife}[TLS.tab]||tlRisk;
-  return`${labsSubTabs(TLS.tab)}<h1 style="font-size:clamp(28px,4vw,40px)">Labs</h1><h2 class="tl-subhead" style="font-size:22px;margin:8px 0 6px">${esc(cur)}</h2>${f()}`;
+  return`${labsNavAccordion(TLS.tab)}<div id="active-panel"><h1 style="font-size:clamp(28px,4vw,40px)">Labs</h1><h2 class="tl-subhead" style="font-size:22px;margin:8px 0 6px">${esc(cur)}</h2>${f()}</div>`;
 }
-});
-document.addEventListener("click",e=>{const b=e.target.closest("button,a");if(!b)return;const d=b.dataset;
-if(d.tltab){if(d.tltab=="compare"){if(location.hash=="#compare")draw();else location.hash="compare";window.scrollTo(0,0);return}TLS.tab=d.tltab;if(location.hash=="#tools")draw();else location.hash="tools";window.scrollTo(0,0);return}
 });
