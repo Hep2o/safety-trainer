@@ -66,7 +66,7 @@ function navigateTo(tab,targetId,opts={}){
     if(opts.trTab){TRS.tab=opts.trTab;TRS.e=opts.trE||"";TRS.open="";TRS.show=false}
   }
   if(opts.collapse!==false){
-    const accMap={drill:"quiz",tools:"labs",compare:"labs",tracks:"study",cases:"cases",theory:"theory"};
+    const accMap={drill:"quiz",tools:"labs",compare:"labs",tracks:"study",cases:"cases",theory:"theory",regs:"regs"};
     const k=ALL[h]?.k,accKey=k=="case"?"cases":k=="theory"?"theory":accMap[h];
     if(accKey&&accKey in NAV_ACC_OPEN)NAV_ACC_OPEN[accKey]=false;
   }
@@ -83,7 +83,7 @@ window.addEventListener("hashchange",()=>{
   _navLastHash="";
   closeStartModal();closeSheet();gway="plain";
   const r=route();if(r!=LASTR){CTAB=0;CEXP=false}LASTR=r;
-  const accMap={drill:"quiz",tools:"labs",compare:"labs",tracks:"study",cases:"cases",theory:"theory"};
+  const accMap={drill:"quiz",tools:"labs",compare:"labs",tracks:"study",cases:"cases",theory:"theory",regs:"regs"};
   const k=ALL[r]?.k,accKey=k=="case"?"cases":k=="theory"?"theory":accMap[r];
   if(accKey&&accKey in NAV_ACC_OPEN)NAV_ACC_OPEN[accKey]=false;
   draw();
@@ -104,6 +104,14 @@ if(b.hasAttribute("data-go-compare")){if(CMP.length<2)CMP=["case-piper-alpha","c
 if(d.tltab){if(d.tltab=="compare")navigateTo("compare");else navigateTo("tools",null,{tlTab:d.tltab});return}
 if(d.labgo){navigateTo("tools",null,{labId:d.labgo,labIdx:0});return}
 if(d.thGo!=null){navigateTo("theory",d.thGo||null);return}
+if(d.regPack){RegsKnowledgeCheck.setPack(d.regPack);draw();return}
+if(d.regMode){RegsKnowledgeCheck.setMode(d.regMode);draw();return}
+if(b.hasAttribute("data-reg-weak")){RegsKnowledgeCheck.toggleWeak(d.regWeak==="1"?true:undefined);draw();return}
+if(d.regPick!=null){RegsKnowledgeCheck.pick(+d.regPick);draw();return}
+if(b.hasAttribute("data-reg-next")){RegsKnowledgeCheck.next();draw();scrollActivePanel(null);return}
+if(b.hasAttribute("data-reg-drawer")){RegsKnowledgeCheck.toggleDrawer();draw();return}
+if(b.hasAttribute("data-reg-restart")){RegsKnowledgeCheck.buildDeck(false);draw();scrollActivePanel(null);return}
+if(b.hasAttribute("data-reg-reset")){RegsKnowledgeCheck.resetActivePack();draw();return}
 if(b.hasAttribute("data-rd")){const p=document.getElementById("rdp");const o=!p.classList.contains("open");p.classList.toggle("open",o);b.setAttribute("aria-expanded",o);if(o)rdDraw();return}
 if(d.rfs!=null){S.rd.fs=+d.rfs;save();applyRd();rdDraw();return}if(d.rls!=null){S.rd.ls=+d.rls;save();applyRd();rdDraw();return}if(b.hasAttribute("data-rdx")){S.rd.dx=S.rd.dx?0:1;save();applyRd();rdDraw();return}if(b.hasAttribute("data-rdclose")){document.getElementById("rdp").classList.remove("open");return}
 if(d.ct){CT=d.ct;CZ=null;CMSG="";draw();return}
@@ -202,6 +210,8 @@ let dp=null;const ib=document.getElementById("inst");window.addEventListener("be
 try{if("serviceWorker" in navigator&&(location.protocol=="https:"||location.hostname=="localhost"))navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}
 /* Content files. cases.json and q-cases.json are built from data/cases/ by tools/build.py. */
 const DATA=["terms","law-terms","terms3","terms4","theories","cases","milestones","acronyms","eras","abbr","refs","q1","q2","q3","q4","q5","q6","q7","q8","q9","q-cases","labs","tracks"];
-Promise.all(DATA.map(f=>fetch("data/"+f+".json").then(r=>{if(!r.ok)throw new Error(f);return r.json()}))).then(arr=>{const g=Object.fromEntries(DATA.map((f,i)=>[f,arr[i]]));ACR=g.acronyms;LABS=g.labs;TR=g.tracks;ER=g.eras;AB=g.abbr;RF=g.refs;const terms=g.terms.concat(g["law-terms"],g.terms3,g.terms4),theories=g.theories,ms=g.milestones;
+const REG_PACK_FILES=["regs_dmr_2027"];
+Promise.all([...DATA,...REG_PACK_FILES].map(f=>fetch("data/"+f+".json").then(r=>{if(!r.ok)throw new Error(f);return r.json()}))).then(arr=>{const allFiles=[...DATA,...REG_PACK_FILES],g=Object.fromEntries(allFiles.map((f,i)=>[f,arr[i]]));ACR=g.acronyms;LABS=g.labs;TR=g.tracks;ER=g.eras;AB=g.abbr;RF=g.refs;const terms=g.terms.concat(g["law-terms"],g.terms3,g.terms4),theories=g.theories,ms=g.milestones;
 const cases=g.cases.sort((a,b)=>(a.d||"").localeCompare(b.d||""));D={terms,theories,cases,ms};terms.forEach(o=>ALL[o.id]={k:"term",o});theories.forEach(o=>ALL[o.id]={k:"theory",o});cases.forEach(o=>ALL[o.id]={k:"case",o});
+if(typeof RegsKnowledgeCheck!=="undefined")RegsKnowledgeCheck.init(REG_PACK_FILES.map(f=>g[f]));
 buildLinks();buildQ(DATA.filter(f=>/^q/.test(f)).flatMap(f=>g[f]));buildIdx();draw();if(!isStartModalHidden()&&(!location.hash||location.hash=="#home"))openStartModal()}).catch(err=>{main.innerHTML=`<div class="card"><h2>Could not load the content</h2><p class="mut">${esc(err.message)} did not load. Refresh to try again.</p></div>`});

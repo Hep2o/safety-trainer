@@ -33,15 +33,17 @@ const RevisionStore={
   counts(){const mcqs=new Set([...this.getWeakMcqs(),...Object.keys(S.qbad||{})]).size,labs=this.getWeakLabs().length,cases=this.getFlaggedCases().length;return{mcqs,labs,cases,total:mcqs+labs+cases}},
   resetAll(){
     Object.values(this.KEYS).forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
+    if(typeof RegsStore!=="undefined")RegsStore.resetAll();
     S=Object.assign(S,{qok:{},qbad:{},box:{},days:{},notes:{},xp:0,calc:{n:0,c:0},lab:{n:0,c:0},ex:[]});
     QZ=null;LB=null;EX=null;LAST_TEST="";fc=null;cf=null;save();
+    if(typeof RegsKnowledgeCheck!=="undefined")RegsKnowledgeCheck.buildDeck(false);
   }
 };
 window.RevisionStore=RevisionStore;
 
 let AB=[],RF=[],DOM="All",IDX=[],PSEL=0,PRES=[],D,ALL={},Q=[],RX,MAP={},ACR={},ER={eras:[],firsts:[]},PX=30,HSY=null,HZD=false,HZH=false,HL={era:1,first:1,acc:1,law:1};
 let gway="plain",gmod="all",gq="",mode="quiz",QZ=null,fc=null,shown=false,cf=null,cfa=null,LAST_TEST="";
-const NAV_ACC_OPEN={quiz:false,labs:false,study:false,cases:false,theory:false};
+const NAV_ACC_OPEN={quiz:false,labs:false,study:false,cases:false,theory:false,regs:false};
 
 const kind=id=>ALL[id]?.k;
 const label=id=>{const r=ALL[id];if(!r)return id.replace(/^\w+-/,"").replace(/-/g," ");const o=r.o;return r.k=="term"?(o.acronym&&o.acronym!=o.term?o.acronym:o.term):r.k=="theory"?o.name:o.short};
@@ -83,7 +85,7 @@ const SORD=["Defence","Space","Aviation","Maritime","Rail","Nuclear","Process an
 let tsec="All",TK={acc:1,law:1,rep:1,the:1},ukOnly=0;const MK={law:"law",report:"rep",theory:"the",standard:"the",defence:"the"};const MLAB=m=>m.k=="law"?m.j+" law":{report:"Report",theory:"Theory",standard:"Standard",defence:"Defence"}[m.k];
 const first=s=>(s.match(/^.*?\.(?=\s|$)/)||[s])[0];
 const similar=c=>D.cases.filter(x=>x.id!=c.id).map(x=>({x,s:x.lenses.filter(l=>c.lenses.some(m=>m[0]==l[0])).length*2+x.terms.filter(t=>c.terms.includes(t)).length+(x.sector==c.sector?1:0)})).filter(o=>o.s>1).sort((a,b)=>b.s-a.s).slice(0,4).map(o=>o.x.id);
-const V=[["drill","Quiz<span class=\"nx\">&nbsp;&amp; Exam</span>"],["cases","Cases"],["theory","Theories"],["timeline","Timeline"],["tracks","Study"],["tools","Labs"],["glossary","Glossary"]];
+const V=[["drill","Quiz<span class=\"nx\">&nbsp;&amp; Exam</span>"],["cases","Cases"],["theory","Theories"],["timeline","Timeline"],["tracks","Study"],["tools","Labs"],["glossary","Glossary"],["regs","Regs<span class=\"nx\">&nbsp;&amp; Check</span>"]];
 const NAVOF={compare:"tools",confusion:"glossary"};
 const APP_VER="v6.3.0",APP_DATE="13 Dec 2026";
 function getUiMode(){try{return localStorage.getItem("st_ui_mode")==="disco"?"disco":"clean"}catch(e){return"clean"}}
