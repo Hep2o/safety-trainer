@@ -156,9 +156,45 @@ else:
 if len(LAB_DATA) < 14 or sum(len(L.get("items", [])) for L in LAB_DATA) < 140:
     err("data/labs.json", f"expected at least 14 areas and 140 lab exercises, found {len(LAB_DATA)} areas / {sum(len(L.get('items', [])) for L in LAB_DATA)} exercises")
 skin_css = open("css/skin.css", encoding="utf-8").read()
-for needle in (".cmp-table", "@media(max-width:680px)", "@media print", ".rev-print-sheet", ".disco-mode", ".telemetry-ticker", ".smodal", ".smodal-dlg", ".mx-wrap", ".nav-accordion", ".whats-new"):
+for needle in (".cmp-table", "@media(max-width:680px)", "@media print", ".rev-print-sheet", ".disco-mode", ".telemetry-ticker", ".smodal", ".smodal-dlg", ".mx-wrap", ".nav-accordion", ".whats-new", ".reg-drawer"):
     if needle not in skin_css:
         err("css/skin.css", f"missing Phase 2/v6.3 stylesheet rule '{needle}'")
+
+# Optional Regulatory Reference & Knowledge Check data packs (data/regs_*.json)
+REG_CATS = {"definition", "regulation", "compliance"}
+reg_files = sorted(glob.glob("data/regs_*.json"))
+if "data/regs_dmr_2027.json" not in reg_files:
+    err("data/regs_dmr_2027.json", "missing required DMR 2027 regulatory pack")
+reg_item_total = 0
+for rf in reg_files:
+    try:
+        rp = load(rf)
+    except Exception as e:
+        err(rf, f"not valid JSON ({e})")
+        continue
+    for k in ("pack_id", "version", "title", "edition"):
+        s(rp, k, rf)
+    r_items = lst(rp, "items", rf)
+    if len(r_items) < 10:
+        err(rf, f"expected at least 10 regulatory items, found {len(r_items)}")
+    seen_rids = set()
+    for idx_r, it in enumerate(r_items):
+        wr = f"{rf} item {idx_r+1}"
+        if s(it, "id", wr):
+            if it["id"] in seen_rids:
+                err(wr, f"duplicate item id '{it['id']}'")
+            seen_rids.add(it["id"])
+        for k in ("source", "ref_code", "prompt", "explanation", "source_excerpt"):
+            s(it, k, wr)
+        if it.get("category") not in REG_CATS:
+            err(wr, f"category must be one of {sorted(REG_CATS)}")
+        opts = lst(it, "options", wr)
+        if len(opts) != 4 or len(set(opts)) != 4 or any(not isinstance(x, str) or not x.strip() for x in opts):
+            err(wr, "options must be 4 distinct non-empty strings")
+        ci = it.get("correct_index")
+        if not isinstance(ci, int) or isinstance(ci, bool) or not (0 <= ci < len(opts)):
+            err(wr, f"correct_index must be integer 0..{len(opts)-1}")
+    reg_item_total += len(r_items)
 
 # Study tracks (data/tracks.json): every case tagged, every tag valid
 TRK = load("data/tracks.json")
@@ -219,4 +255,4 @@ sw = re.sub(r"const SHELL = \[[^\]]*\];", "const SHELL = [\n" + ",\n".join(f'  "
 open("sw.js", "w", encoding="utf-8").write(sw)
 full = sum(1 for _, c in cases if "t2" in c)
 labs = load("data/labs.json")
-print(f"OK. {len(cases)} cases ({full} full case files), {len(allq)} questions, {sum(len(l['items']) for l in labs)} lab exercises in {len(labs)} areas, {len(terms)} terms, {len(theories)} theories. Offline cache {ver}, {len(shell)} files.")
+print(f"OK. {len(cases)} cases ({full} full case files), {len(allq)} questions, {sum(len(l['items']) for l in labs)} lab exercises in {len(labs)} areas, {len(terms)} terms, {len(theories)} theories, {reg_item_total} reg items in {len(reg_files)} pack(s). Offline cache {ver}, {len(shell)} files.")

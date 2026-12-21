@@ -1,6 +1,6 @@
 /* Status bar, sticky Return-to-Test bar, 30 second nudge and keyboard shortcuts. */
 function statusDraw(r,k){const el=document.getElementById("status");if(!el)return;
-const md=r=="tools"&&typeof TLS!=="undefined"&&TLS.tab=="lab"?"PRACTICE LAB":r=="drill"?({quiz:"QUIZ",flash:"FLASHCARDS",acr:"ACRONYMS",conf:"CONFUSION PAIRS",calc:"CALC DRILL",exam:EX&&!EX.done?"MOCK EXAM, TIMED":"MOCK EXAM"}[mode]||"QUIZ"):k=="case"?"CASE FILE":r=="home"?"HOME":"DESK REF";
+const md=r=="regs"?"REGS CHECK":r=="tools"&&typeof TLS!=="undefined"&&TLS.tab=="lab"?"PRACTICE LAB":r=="drill"?({quiz:"QUIZ",flash:"FLASHCARDS",acr:"ACRONYMS",conf:"CONFUSION PAIRS",calc:"CALC DRILL",exam:EX&&!EX.done?"MOCK EXAM, TIMED":"MOCK EXAM"}[mode]||"QUIZ"):k=="case"?"CASE FILE":r=="home"?"HOME":"DESK REF";
 el.innerHTML=`<span>DOMAIN: ${esc((DL[DOM]||DOM).toUpperCase())}</span><span>PROGRESS: ${Q.filter(q=>S.qok[q.id]).length}/${Q.length}</span><span>XP: ${S.xp}</span><span>STREAK: ${streak()}D</span><span>MODE: ${md}</span><button data-pal>[CTRL+K SEARCH]</button>`}
 function retDraw(r){const el=document.getElementById("retbar");if(!el)return;
 const inLab=r=="tools"&&typeof TLS!=="undefined"&&TLS.tab=="lab";
@@ -34,9 +34,13 @@ if(k=="term"||k=="theory")return startNudgeTimer("#main [data-nudge]:not([disabl
 if(r=="drill"&&mode=="quiz"&&QZ&&QZ.k<QZ.l.length&&QZ.p[QZ.k]==null)return startNudgeTimer("#main .refr .chip",30000,"q:"+QZ.k+":"+QZ.l[QZ.k].q.id,{tag:"[HINT]"});
 NG.key="none";NG.sel=null}
 setInterval(()=>{if(!NG.sel||NG.on||NG.dis||document.visibilityState!="visible"||document.querySelector(".pal.open,.sheet.open"))return;NG.t+=1000;if(NG.t<NG.ms||(NG.cond&&!NG.cond())||!nudgeEl())return;NG.on=true;nudgeApply()},1000);
-/* Keyboard: 1 to 4 pick, Enter next, C opens the linked case, Space flips a flashcard */
+/* Keyboard: 1 to 4 pick, Enter next, C opens the linked case, Space flips a flashcard, R toggles Regs Reference Drawer */
 const qCtx=q=>{const r=q.r.filter(id=>ALL[id]);return r.find(id=>kind(id)=="case")||r[0]};
-document.addEventListener("keydown",e=>{const t=e.target;if(e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)||t.isContentEditable))return;if(document.querySelector(".pal.open,.sheet.open,#rdp.open")||route()!="drill")return;const onB=t&&/^(BUTTON|A)$/.test(t.tagName);
+document.addEventListener("keydown",e=>{const t=e.target;if(e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)||t.isContentEditable))return;if(document.querySelector(".pal.open,.sheet.open,#rdp.open"))return;const cur=route(),onB=t&&/^(BUTTON|A)$/.test(t.tagName);
+if(cur=="regs"){if(/^[1-4]$/.test(e.key)){const b=main.querySelectorAll(".opts [data-reg-pick]")[+e.key-1];if(b&&b.getAttribute("aria-disabled")!="true"){e.preventDefault();b.click()}return}
+if(e.key=="Enter"&&!onB){const b=main.querySelector("[data-reg-next]");if(b){e.preventDefault();b.click()}return}
+if((e.key=="r"||e.key=="R")&&!onB){const b=main.querySelector("[data-reg-drawer]");if(b){e.preventDefault();b.click()}}return}
+if(cur!="drill")return;
 if(mode=="quiz"&&QZ&&QZ.k<QZ.l.length){const pk=QZ.p[QZ.k];
 if(pk==null&&/^[1-4]$/.test(e.key)){const b=main.querySelectorAll(".opts [data-m]")[+e.key-1];if(b){e.preventDefault();b.click()}return}
 if(pk!=null&&e.key=="Enter"&&!onB){const b=main.querySelector("[data-qnext]");if(b){e.preventDefault();b.click()}return}

@@ -423,7 +423,51 @@ def test_smoke():
             assert pg.evaluate("location.hash")=="#tools" and pg.evaluate("__t('TLS.tab')")=="lab"
             print("lab link:",pg.evaluate("location.hash"),pg.evaluate("__t('TLS.tab+\\' \\'+LB.ex')"))
 
-            # Mobile phone checks: Centered start modal (Clean & Disco), single-row 6 tabs, Risk Matrix headers, Home, Tracks, Compare Cases, dark/light
+            # Optional Regulatory Reference & Knowledge Check module (#regs): modes, Reference Drawer, Crown Copyright, localStorage persistence & Retry Missed
+            pg.click("#nav a[href='#regs']");pg.wait_for_selector(".reg-qcard",timeout=10000);pg.wait_for_timeout(120)
+            assert pg.evaluate("location.hash")=="#regs" and pg.query_selector("#nav a[href='#regs'].on") is not None
+            assert pg.evaluate("__t('REG_PACKS.length')")==1 and pg.evaluate("__t('REG_PACKS[0].items.length')")==15
+            assert pg.query_selector("#reg-ref-drawer") is None, "Reference drawer should stay hidden before answer submission"
+            # Miss one Definitions & Roles item and verify Reference Drawer + localStorage missed tracking
+            wrong_reg=pg.evaluate("""()=>{
+              const entry=__t('REG_STATE.deck[REG_STATE.idx]');
+              return entry.order.find(idx=>idx!==entry.item.correct_index);
+            }""")
+            missed_id=pg.evaluate("__t('REG_STATE.deck[REG_STATE.idx].item.id')")
+            pg.click(f"[data-reg-pick='{wrong_reg}']");pg.wait_for_timeout(120)
+            assert pg.query_selector("#reg-ref-drawer") is not None, "Reference drawer did not open after answer submission"
+            drawer_txt=pg.inner_text("#reg-ref-drawer")
+            assert "Crown Copyright" in drawer_txt and "Uncontrolled copy" in drawer_txt and "2027 Edition" in drawer_txt, f"Missing citation/Crown note in drawer: {drawer_txt}"
+            assert pg.evaluate("document.documentElement.scrollWidth")<=1281
+            pg.screenshot(path=out+"/regs-desktop.png",full_page=False)
+            # Collapse and re-open Reference Drawer
+            pg.click("#reg-ref-drawer [data-reg-drawer]");pg.wait_for_timeout(80)
+            assert pg.query_selector("#reg-ref-drawer") is None and pg.query_selector(".reg-drawer-collapsed [data-reg-drawer]") is not None
+            pg.click(".reg-drawer-collapsed [data-reg-drawer]");pg.wait_for_timeout(80)
+            assert pg.query_selector("#reg-ref-drawer") is not None
+            reg_prog=pg.evaluate("JSON.parse(localStorage.getItem('st_regs_progress_v1')||'{}')")
+            assert missed_id in reg_prog["regs_dmr_2027"]["missed"] and reg_prog["regs_dmr_2027"]["attempted"]==1 and reg_prog["regs_dmr_2027"]["correct"]==0
+            # Switch to Scenario-to-Regulation mode and answer correctly
+            pg.click("[data-reg-mode='scen']");pg.wait_for_timeout(120)
+            assert pg.evaluate("__t('REG_STATE.mode')")=="scen" and pg.evaluate("__t('REG_STATE.deck.length')")==8
+            right_reg=pg.evaluate("__t('REG_STATE.deck[REG_STATE.idx].item.correct_index')")
+            pg.click(f"[data-reg-pick='{right_reg}']");pg.wait_for_timeout(120)
+            assert "CORRECT" in pg.inner_text(".verdict.ok")
+            # Reload to verify localStorage persistence, then filter Weak Areas / Retry Missed and clear missed item
+            pg.reload();pg.wait_for_selector(".reg-qcard",timeout=15000);pg.wait_for_timeout(120)
+            assert "ACCURACY: 50%" in pg.inner_text(".reg-stats") and "MISSED: 1" in pg.inner_text(".reg-stats")
+            pg.click("[data-reg-weak]");pg.wait_for_timeout(120)
+            assert pg.evaluate("__t('REG_STATE.weakOnly')") is True and pg.evaluate("__t('REG_STATE.deck.length')")==1
+            assert pg.evaluate("__t('REG_STATE.deck[0].item.id')")==missed_id
+            retry_right=pg.evaluate("__t('REG_STATE.deck[0].item.correct_index')")
+            pg.click(f"[data-reg-pick='{retry_right}']");pg.wait_for_timeout(120)
+            reg_prog2=pg.evaluate("JSON.parse(localStorage.getItem('st_regs_progress_v1')||'{}')")
+            assert reg_prog2["regs_dmr_2027"]["missed"]==[] and reg_prog2["regs_dmr_2027"]["correct"]==2
+            pg.click("[data-reg-reset]");pg.wait_for_timeout(100)
+            assert pg.evaluate("JSON.parse(localStorage.getItem('st_regs_progress_v1')||'{}').regs_dmr_2027") is None
+            print("Desktop Regs & Knowledge Check (modes, Reference Drawer, Crown note, localStorage & Retry Missed) ok")
+
+            # Mobile phone checks: Centered start modal (Clean & Disco), single-row 8 tabs, Risk Matrix headers, Home, Tracks, Compare Cases, Regs, dark/light
             m0=page(390,844);m0.goto(BASE+"#home");m0.wait_for_selector("#start-modal-dlg .smodal-grid",timeout=15000)
             _check_modal(m0, "modal-clean-mobile")
             m0.screenshot(path=f"{out}/modal-clean-mobile.png",full_page=False)
@@ -437,7 +481,7 @@ def test_smoke():
             assert m0.evaluate("document.getElementById('start-modal').hidden"), "[ X ] did not close mobile modal"
             _check_home_no_overlap(m0, "home-disco-mobile")
             m0.screenshot(path=f"{out}/home-disco-mobile.png",full_page=False)
-            # Verify 6 top tabs stay on ONE non-wrapping single row on 390px mobile
+            # Verify 8 top tabs stay on ONE non-wrapping single row on 390px mobile
             nav_info=m0.evaluate("""()=>{
                 const nav=document.getElementById('nav');
                 const tabs=[...nav.querySelectorAll(':scope > a')].map(a=>{
@@ -446,14 +490,21 @@ def test_smoke():
                 });
                 return {tabs,navSw:nav.scrollWidth,navCw:nav.clientWidth,sw:document.documentElement.scrollWidth};
             }""")
-            assert [t["t"] for t in nav_info["tabs"]]==["Quiz","Cases","Theories","Timeline","Study","Labs","Glossary"], f"Unexpected mobile tabs: {nav_info}"
+            assert [t["t"] for t in nav_info["tabs"]]==["Quiz","Cases","Theories","Timeline","Study","Labs","Glossary","Regs"], f"Unexpected mobile tabs: {nav_info}"
             bots=[t["bot"] for t in nav_info["tabs"]]
             tops=[t["top"] for t in nav_info["tabs"]]
             assert max(bots)-min(bots)<=2 and max(tops)-min(tops)<=10, f"Mobile top tabs wrapped onto multiple rows: {nav_info}"
             assert nav_info["navSw"]<=nav_info["navCw"]+1 and nav_info["sw"]<=391, f"Mobile top tabs overflowed: {nav_info}"
             for t in nav_info["tabs"]:
                 assert t["l"]>=-0.5 and t["r"]<=390.5, f"Mobile tab clipped: {t}"
-            print("Mobile single-row 7-tab bar ok:", [t["t"] for t in nav_info["tabs"]])
+            print("Mobile single-row 8-tab bar ok:", [t["t"] for t in nav_info["tabs"]])
+            # Mobile Regs & Knowledge Check in Disco Mode + Reference Drawer zero overflow
+            m0.click("#nav a[href='#regs']");m0.wait_for_selector(".reg-qcard",timeout=10000);m0.wait_for_timeout(120)
+            m0.click("[data-reg-pick='0']");m0.wait_for_timeout(120)
+            assert m0.query_selector("#reg-ref-drawer") is not None
+            assert m0.evaluate("document.documentElement.scrollWidth")<=391, "Mobile Regs caused horizontal overflow"
+            m0.screenshot(path=f"{out}/regs-disco-mobile.png",full_page=False)
+            print("Mobile Regs & Reference Drawer (Disco Mode, 390px) ok")
             # Verify Study accordion auto-collapses & switches cleanly in Disco Mode on 390px mobile
             m0.click("#menu-btn");m0.wait_for_timeout(100)
             m0.click("#start-modal [data-go-track='ram']");m0.wait_for_timeout(150)
