@@ -16,10 +16,34 @@
 },
 {
 "id": "ref-dlsr",
-"t": "Defence Land Safety Regulator",
+"t": "Defence Land Safety Regulator (DLSR)",
 "d": "Land",
 "u": "https://www.gov.uk/government/groups/defence-land-safety-regulator-dlsr",
 "m": "DLSR"
+},
+{
+"id": "ref-dlsr-regs",
+"t": "Defence Land Safety and Environmental Regulations (v3.0, April 2026)",
+"d": "Land",
+"u": "https://www.gov.uk/government/publications/defence-land-safety-and-environmental-regulations",
+"m": "DLSR|Land Systems|DSEAR|Adventurous Training|Movement and Transport",
+"n": "281 pages, 100–600 Series (53 active regulations); supersedes legacy ATSR/FGSR/LSSR/MTSR DSA02/03 docs"
+},
+{
+"id": "ref-dsa01-1",
+"t": "DSA Standard 01.1: Regulations (v1.2, January 2026)",
+"d": "Joint",
+"u": "https://www.gov.uk/government/publications/defence-safety-authority-011-regulations",
+"m": "DSA 01.1|AAMC|Regulatory Schedule",
+"n": "How DSA sets regulations, AAMC burden of proof, commonality & record retention"
+},
+{
+"id": "ref-dmr-2027",
+"t": "DSA02-DMR, DSA03-DMR & DMR Regulation Compliance Matrix (2027 Edition)",
+"d": "Maritime",
+"u": "https://www.gov.uk/government/publications/defence-maritime-regulations",
+"m": "DMR|DSA02-DMR|DSA03-DMR",
+"n": "Effective 1 January 2027 (62 active regulations across 100–900 Series)"
 },
 {
 "id": "ref-dnsr",

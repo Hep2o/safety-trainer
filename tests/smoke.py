@@ -86,9 +86,9 @@ def _check_home_no_overlap(pg, label):
     assert not res["secOv"], (label, "section overlap", res["secOv"])
     assert not res["btnOv"], (label, "launch button overlap", res["btnOv"])
     assert not res["hdrOv"], (label, "header tool overlap", res["hdrOv"])
-    for tok in ("53 CASE STUDIES", "788 EXAM QUESTIONS", "140 PRACTICE LABS", "6 STUDY TRACKS", "ZERO TIER-? CITATIONS"):
+    for tok in ("53 CASE STUDIES", "788 EXAM QUESTIONS", "140 PRACTICE LABS", "6 STUDY TRACKS", "105 REG CHECKS (115 DSA REGS)", "ZERO TIER-? CITATIONS"):
         assert tok in res["ticker"], (label, f"missing '{tok}' in telemetry ticker")
-    assert "v6.3.0 (13 Dec 2026)" in res["mainTxt"], (label, "missing v6.3.0 (13 Dec 2026) on start screen")
+    assert "v6.4.0 (22 Dec 2026)" in res["mainTxt"], (label, "missing v6.4.0 (22 Dec 2026) on start screen")
     print(f"home ok ({label}): scrollWidth {res['sw']}/{res['vw']}, 0 overlaps")
 
 def test_smoke():
@@ -142,14 +142,15 @@ def test_smoke():
                 assert info["left"]>=10 and info["right"]<=info["iw"]-10 and info["width"]<=541, f"{label}: modal clipped or too wide: {info}"
                 assert abs((info["left"]+(info["iw"]-info["right"]))/2 - info["left"])<=3, f"{label}: modal not centered: {info}"
                 assert info["sw"]<=info["iw"]+1, f"{label}: horizontal overflow {info['sw']}/{info['iw']}"
-                assert "SAFETY_TRAINER // v6.3.0 (13 Dec 2026)" in info["title"], f"{label}: bad title {info['title']}"
-                assert "53 CASE STUDIES" in info["ticker"] and "788 EXAM QUESTIONS" in info["ticker"] and "140 PRACTICE LABS" in info["ticker"] and "6 STUDY TRACKS" in info["ticker"], f"{label}: bad ticker {info['ticker']}"
-                assert info["note"] and len(info["btns"])==8 and info["cols"]==2 and not info["overlaps"], f"{label}: modal grid/buttons bad: {info}"
+                assert "SAFETY_TRAINER // v6.4.0 (22 Dec 2026)" in info["title"], f"{label}: bad title {info['title']}"
+                assert "53 CASE STUDIES" in info["ticker"] and "788 EXAM QUESTIONS" in info["ticker"] and "140 PRACTICE LABS" in info["ticker"] and "105 REG CHECKS (115 DSA REGS)" in info["ticker"], f"{label}: bad ticker {info['ticker']}"
+                assert info["note"] and len(info["btns"])==10 and info["cols"]==2 and not info["overlaps"], f"{label}: modal grid/buttons bad: {info}"
                 for bt in info["btns"]:
                     assert bt["h"]>=43.5 and bt["l"]>=info["left"]-1 and bt["r"]<=info["right"]+1, f"{label}: modal button clipped or <44px: {bt}"
 
-            # v6.3.0: Auto-open centered start modal, Clean vs Disco Mode toggle (st_ui_mode), telemetry ticker, What's New launchpad
+            # v6.4.0: Auto-open centered start modal, Clean vs Disco Mode toggle (st_ui_mode), telemetry ticker, What's New launchpad
             assert pg.evaluate("document.documentElement.dataset.uiMode")=="clean"
+            assert "v6.4.0" in pg.inner_text(".brand")
             _check_modal(pg, "modal-clean-desktop")
             pg.screenshot(path=out+"/modal-clean-desktop.png",full_page=False)
             # Toggle Disco Mode directly inside modal (modal stays open & updates)
@@ -177,7 +178,11 @@ def test_smoke():
             pg.reload();pg.wait_for_selector(".hero",timeout=15000)
             assert pg.evaluate("document.getElementById('start-modal').hidden"), "Modal should stay hidden on startup when st_hide_start_modal=1"
             assert pg.evaluate("document.documentElement.classList.contains('disco-mode')"), "Disco mode did not persist across reload"
-            # Reopen via [ MENU ] and test quick-launch buttons close modal automatically
+            # Reopen via [ MENU ] and test quick-launch buttons close modal automatically (including DLSR v3.0 shortcut)
+            pg.click("#menu-btn");pg.wait_for_timeout(100)
+            pg.click("#start-modal [data-go-regs='regs_dlsr_2026']");pg.wait_for_timeout(150)
+            assert pg.evaluate("document.getElementById('start-modal').hidden")
+            assert pg.evaluate("location.hash")=="#regs" and pg.evaluate("__t('REG_STATE.packId')")=="regs_dlsr_2026"
             pg.click("#menu-btn");pg.wait_for_timeout(100)
             pg.click("#start-modal [data-go-track='ethics'][data-go-e='E5']");pg.wait_for_timeout(150)
             assert pg.evaluate("document.getElementById('start-modal').hidden")
@@ -188,13 +193,19 @@ def test_smoke():
             assert pg.evaluate("location.hash")=="#tools" and pg.evaluate("__t('TLS.tab')")=="lab" and pg.evaluate("__t('LB.ex')")=="area-14-bowtie-sandbox"
             assert not pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"labs\"]').open"), "Labs accordion should auto-collapse after loading Area 14"
             assert "Lab: Bow-tie barrier sandbox" in pg.inner_text("details.nav-accordion[data-acc='labs'] summary")
-            # Switch back to Clean Mode and verify all 5 What's New quick-launch buttons on Home
+            # Switch back to Clean Mode and verify all What's New quick-launch buttons on Home
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(120)
             pg.click("#ui-mode-btn");pg.wait_for_timeout(100)
             assert pg.evaluate("localStorage.getItem('st_ui_mode')")=="clean"
             assert not pg.evaluate("document.documentElement.classList.contains('disco-mode')")
             _check_home_no_overlap(pg, "home-clean-desktop")
             pg.screenshot(path=out+"/home-clean-desktop.png",full_page=True)
+            pg.click("#whats-new [data-go-regs='regs_dlsr_2026']");pg.wait_for_timeout(120)
+            assert pg.evaluate("location.hash")=="#regs" and pg.evaluate("__t('REG_STATE.packId')")=="regs_dlsr_2026"
+            pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
+            pg.click("#whats-new [data-go-regs='regs_dmr_2027']");pg.wait_for_timeout(120)
+            assert pg.evaluate("location.hash")=="#regs" and pg.evaluate("__t('REG_STATE.packId')")=="regs_dmr_2027"
+            pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
             pg.click("#whats-new [data-go-track='ethics'][data-go-e='E5']");pg.wait_for_timeout(120)
             assert pg.evaluate("location.hash")=="#tracks" and pg.evaluate("__t('TRS.e')")=="E5"
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
@@ -212,7 +223,7 @@ def test_smoke():
             pg.click("#whats-new [data-weak]");pg.wait_for_timeout(120)
             assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('QZ && QZ.lab')")=="Review Weak Areas"
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
-            print("v6.3.0 Centered Start Modal, Clean/Disco Mode, telemetry ticker & What's New launchpad ok")
+            print("v6.4.0 Centered Start Modal, Clean/Disco Mode, telemetry ticker & What's New launchpad ok")
 
             ids=pg.evaluate("__t('Object.keys(ALL)')")
             views=["home","glossary","cases","theory","timeline","tracks","tools","compare","drill","progress","cpd","saved","confusion"]
@@ -423,11 +434,12 @@ def test_smoke():
             assert pg.evaluate("location.hash")=="#tools" and pg.evaluate("__t('TLS.tab')")=="lab"
             print("lab link:",pg.evaluate("location.hash"),pg.evaluate("__t('TLS.tab+\\' \\'+LB.ex')"))
 
-            # Optional Regulatory Reference & Knowledge Check module (#regs): 2 GOV.UK packs (DMR 2027: 45 items, DLSR v3.0: 20 items), modes, Reference Drawer, Crown Copyright, localStorage persistence & Retry Missed
+            # Optional Regulatory Reference & Knowledge Check module (#regs): 2 GOV.UK packs (DMR 2027: 45 items / 62 regs, DLSR v3.0: 60 items / 53 regs), Series Filter, Full Regs Index, Reference Drawer, Crown Copyright, localStorage persistence & Retry Missed
             pg.click("#nav a[href='#regs']");pg.wait_for_selector(".reg-qcard",timeout=10000);pg.wait_for_timeout(120)
             assert pg.evaluate("location.hash")=="#regs" and pg.query_selector("#nav a[href='#regs'].on") is not None
             assert pg.evaluate("__t('REG_PACKS.length')")==2
-            assert pg.evaluate("__t('REG_PACKS[0].items.length')")==45 and pg.evaluate("__t('REG_PACKS[1].items.length')")==20
+            assert pg.evaluate("__t('REG_PACKS[0].items.length')")==45 and pg.evaluate("__t('REG_PACKS[0].regulations_index.length')")==62
+            assert pg.evaluate("__t('REG_PACKS[1].items.length')")==60 and pg.evaluate("__t('REG_PACKS[1].regulations_index.length')")==53
             assert pg.query_selector("#reg-ref-drawer") is None, "Reference drawer should stay hidden before answer submission"
             # Miss one Definitions & Roles item and verify Reference Drawer + localStorage missed tracking
             wrong_reg=pg.evaluate("""()=>{
@@ -469,6 +481,16 @@ def test_smoke():
             pg.click("[data-reg-pack='regs_dlsr_2026']");pg.wait_for_timeout(120)
             assert pg.evaluate("__t('REG_STATE.packId')")=="regs_dlsr_2026" and not pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"regs\"]').open")
             assert "version 3.0" in pg.inner_text(".reg-head").lower()
+            # Test Full Regs Index (53 active DLSR regs), live search ("DSEAR"), and Drill Series jump
+            pg.click("[data-reg-mode='index']");pg.wait_for_timeout(120)
+            assert pg.evaluate("document.querySelectorAll('.reg-idx-item').length")==53, "Expected all 53 DLSR regulations in Full Regs Index"
+            pg.fill("#reg-idx-q","DSEAR");pg.wait_for_timeout(100)
+            assert pg.evaluate("document.querySelectorAll('.reg-idx-item').length")>=1 and "303" in pg.inner_text(".reg-index-card")
+            pg.click(".reg-idx-item:first-of-type summary");pg.wait_for_timeout(80)
+            pg.click(".reg-idx-item:first-of-type [data-reg-drill-series]");pg.wait_for_timeout(120)
+            assert pg.evaluate("__t('REG_STATE.mode')")=="scen" and pg.evaluate("__t('REG_STATE.series')")=="300"
+            assert pg.evaluate("__t('REG_STATE.deck.every(e=>e.item.series===\"300\")')")
+            pg.screenshot(path=out+"/regs-dlsr-series-desktop.png",full_page=False)
             dlsr_right=pg.evaluate("__t('REG_STATE.deck[REG_STATE.idx].item.correct_index')")
             pg.click(f"[data-reg-pick='{dlsr_right}']");pg.wait_for_timeout(120)
             assert "Version 3.0" in pg.inner_text("#reg-ref-drawer")
@@ -477,7 +499,7 @@ def test_smoke():
             pg.click("[data-reg-pack='regs_dmr_2027']");pg.wait_for_timeout(80)
             pg.click("[data-reg-reset]");pg.wait_for_timeout(80)
             assert pg.evaluate("JSON.parse(localStorage.getItem('st_regs_progress_v1')||'{}').regs_dmr_2027") is None
-            print("Desktop Regs & Knowledge Check (DMR 2027: 45 items + DLSR v3.0: 20 items, drawer, Crown note, localStorage & Retry Missed) ok")
+            print("Desktop Regs & Knowledge Check (DMR 2027: 45 Qs / 62 regs + DLSR v3.0: 60 Qs / 53 regs, Series Filter, Full Regs Index, drawer & Retry Missed) ok")
 
             # Mobile phone checks: Centered start modal (Clean & Disco), single-row 8 tabs, Risk Matrix headers, Home, Tracks, Compare Cases, Regs, dark/light
             m0=page(390,844);m0.goto(BASE+"#home");m0.wait_for_selector("#start-modal-dlg .smodal-grid",timeout=15000)

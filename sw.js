@@ -1,5 +1,5 @@
 /* Offline cache for Safety Engineering Trainer. Bump VERSION when content changes. */
-const VERSION = "st-ab1d99eb69";
+const VERSION = "st-d807aa476b";
 const SHELL = [
   "./",
   "index.html",

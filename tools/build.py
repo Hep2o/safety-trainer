@@ -163,9 +163,11 @@ for needle in (".cmp-table", "@media(max-width:680px)", "@media print", ".rev-pr
 # Optional Regulatory Reference & Knowledge Check data packs (data/regs_*.json)
 REG_CATS = {"definition", "regulation", "compliance"}
 reg_files = sorted(glob.glob("data/regs_*.json"))
-if "data/regs_dmr_2027.json" not in reg_files:
-    err("data/regs_dmr_2027.json", "missing required DMR 2027 regulatory pack")
+for req_rf in ("data/regs_dmr_2027.json", "data/regs_dlsr_2026.json"):
+    if req_rf not in reg_files:
+        err(req_rf, "missing required regulatory pack")
 reg_item_total = 0
+reg_idx_total = 0
 for rf in reg_files:
     try:
         rp = load(rf)
@@ -195,6 +197,20 @@ for rf in reg_files:
         if not isinstance(ci, int) or isinstance(ci, bool) or not (0 <= ci < len(opts)):
             err(wr, f"correct_index must be integer 0..{len(opts)-1}")
     reg_item_total += len(r_items)
+    r_index = rp.get("regulations_index")
+    if r_index is not None:
+        if not isinstance(r_index, list):
+            err(rf, "'regulations_index' must be a list")
+        else:
+            seen_codes = set()
+            for idx_i, ri in enumerate(r_index):
+                wi = f"{rf} regulations_index {idx_i+1}"
+                for k in ("series", "code", "title", "summary"):
+                    s(ri, k, wi)
+                if ri.get("code") in seen_codes:
+                    err(wi, f"duplicate regulation code '{ri['code']}'")
+                seen_codes.add(ri.get("code"))
+            reg_idx_total += len(r_index)
 
 # Study tracks (data/tracks.json): every case tagged, every tag valid
 TRK = load("data/tracks.json")
@@ -255,4 +271,4 @@ sw = re.sub(r"const SHELL = \[[^\]]*\];", "const SHELL = [\n" + ",\n".join(f'  "
 open("sw.js", "w", encoding="utf-8").write(sw)
 full = sum(1 for _, c in cases if "t2" in c)
 labs = load("data/labs.json")
-print(f"OK. {len(cases)} cases ({full} full case files), {len(allq)} questions, {sum(len(l['items']) for l in labs)} lab exercises in {len(labs)} areas, {len(terms)} terms, {len(theories)} theories, {reg_item_total} reg items in {len(reg_files)} pack(s). Offline cache {ver}, {len(shell)} files.")
+print(f"OK. {len(cases)} cases ({full} full case files), {len(allq)} questions, {sum(len(l['items']) for l in labs)} lab exercises in {len(labs)} areas, {len(terms)} terms, {len(theories)} theories, {reg_item_total} reg items / {reg_idx_total} indexed regs in {len(reg_files)} pack(s). Offline cache {ver}, {len(shell)} files.")

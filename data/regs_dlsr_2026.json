@@ -1,6 +1,6 @@
 {
   "pack_id": "regs_dlsr_2026",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "Defence Land Safety and Environmental Regulations (DLSR) — v3.0 (April 2026)",
   "short_title": "DSA Land / DLSR (v3.0)",
   "edition": "Version 3.0 (Effective 1 April 2026)",
@@ -10,11 +10,31 @@
   "sources": [
     {
       "code": "DLSR Regulations (v3.0, Apr 2026)",
-      "title": "Defence Land Safety and Environmental Regulations (Version 3.0, April 2026)",
+      "title": "Defence Land Safety and Environmental Regulations (Version 3.0, April 2026 — 281 pages; supersedes legacy ATSR, FGSR, LSSR & MTSR DSA02/03 docs)",
       "edition_date": "Version 3.0 (1 April 2026)",
       "url": "https://assets.publishing.service.gov.uk/media/69cb8796b111d64c49bb3dbe/DLSR_Regulations_2025-2026_Final-O.pdf"
+    },
+    {
+      "code": "DSA 01.1 Regulations (v1.2, Jan 2026)",
+      "title": "DSA Standard 01.1: Regulations (Version 1.2, January 2026 — DSA-wide regulation setting, AAMC & commonality)",
+      "edition_date": "Version 1.2 (21 January 2026)",
+      "url": "https://assets.publishing.service.gov.uk/media/6983247420fe1bb69ac243c4/20260121_DSA_Standards_01_Regulations_O_v1.2.pdf"
+    },
+    {
+      "code": "DLSR GOV.UK Group",
+      "title": "Defence Land Safety Regulator (DLSR) — Official GOV.UK Regulator Hub",
+      "edition_date": "Live GOV.UK Page",
+      "url": "https://www.gov.uk/government/groups/defence-land-safety-regulator-dlsr"
     }
   ],
+  "series_labels": {
+    "100": "Overarching Defence Land",
+    "200": "Adventurous Training & Sport",
+    "300": "Fuel & Gas (F&GS / DSEAR)",
+    "400": "Land Systems Safety",
+    "500": "Movement & Transport",
+    "600": "Land System Certification"
+  },
   "items": [
     {
       "id": "dlsr-def-001",
@@ -153,6 +173,176 @@
       "source_excerpt": "These Defence regulations apply to all those employed by Defence (military or civilian) as well as those working on behalf of Defence (for example, contractors). It applies to all Defence activities carried out in any location (UK or overseas)."
     },
     {
+      "id": "dlsr-def-009",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "Glossary Table 2 · Head of Establishment (HoE)",
+      "category": "definition",
+      "prompt": "How does DLSR v3.0 Glossary Table 2 define the 'Head of Establishment (HoE)'?",
+      "options": [
+        "An appointed Accountable Person who nominally controls access and egress for a specified MOD establishment and holds authority over the 'safe place' as their Area of Responsibility, agreeing operating rules and boundaries with activity holders",
+        "A civilian facilities contractor who manages site catering and utilities only",
+        "An external DLSR auditor who visits military barracks annually",
+        "Any vehicle mechanic conducting Mandatory Equipment Inspections"
+      ],
+      "correct_index": 0,
+      "explanation": "DLSR v3.0 Glossary Table 2 defines HoE (including Station Commanders and platform COs) as the appointed Accountable Person controlling site access/egress and holding authority over the 'safe place', supporting activity holders by agreeing operating rules and boundaries.",
+      "source_excerpt": "Appointed Accountable Person who nominally has control of access and egress for a specified MOD establishment/s and the authority over the 'safe place' as their Area of Responsibility. They support those holding responsibility for the activities within that MOD establishment/s, agreeing operating rules and boundaries (incl. station commanders, platform Commanding Officers)."
+    },
+    {
+      "id": "dlsr-def-010",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "Glossary Table 2 · Land Domain & Land System",
+      "category": "definition",
+      "prompt": "Under DLSR v3.0 Glossary Table 2, what defines a 'Land System' and the scope of the 'Land Domain'?",
+      "options": [
+        "Any system operated and maintained in the Land Domain where output and activity do not primarily impact air or sea worthiness; Land Domain encompasses all AT&S, M&T, Land Systems, and Fuel & Gas activity wherever it may occur",
+        "Tracked armoured fighting vehicles exclusively while operating on Salisbury Plain",
+        "Any Defence equipment weighing over 3.5 tonnes regardless of whether it flies or sails",
+        "Permanent barracks buildings only, excluding mobile equipment and fuel installations"
+      ],
+      "correct_index": 0,
+      "explanation": "DLSR v3.0 defines Land System as any system designed to be operated and maintained in the Land Domain whose output/activity does not primarily affect air or sea worthiness, while Land Domain covers AT&S, M&T, Land Systems, and Fuel & Gas wherever they occur.",
+      "source_excerpt": "Land Domain: For the purposes of these regulations, the Defence Land Domain encompasses all Adventurous Training and Sport, Movement and Transport, Land Systems and Fuel and Gas activity, wherever it may occur. Land System: A Land System can be defined as any system designed to be operated and maintained in the Land Domain, where the output and the activity does not primarily impact on air or sea worthiness."
+    },
+    {
+      "id": "dlsr-def-011",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "Glossary Table 2 · Person in Charge (PIC) & SSM Fallback",
+      "category": "definition",
+      "prompt": "In DLSR v3.0 Movement & Transport operations, what happens when a Site Safety Manager (SSM) is not readily identifiable at a location where a Person in Charge (PIC) is overseeing movement activities?",
+      "options": [
+        "Movement operations proceed without any site safety briefing or risk assessment",
+        "The SSM responsibilities fall to the Person in Charge (PIC), who holds overall responsibility for safe conduct, risk assessments, safety briefs, access control, and authorising operations to commence",
+        "The responsibilities automatically transfer to the commercial haulage driver",
+        "Operations must be permanently cancelled and referred to Head Office"
+      ],
+      "correct_index": 1,
+      "explanation": "DLSR v3.0 Glossary Table 2 explicitly states that where an activity is conducted and the Site Safety Manager (SSM) is not readily identifiable, the SSM responsibilities fall to the Person in Charge (PIC).",
+      "source_excerpt": "The PIC is the person nominated as overseeing all operations... Overall responsibility for the safe conduct of all operations... Completing Risk and Dynamic Risk Assessments... Controlling access to the site. (Note: Where an activity is being conducted and the SSM is not readily identifiable, the SSM responsibilities will fall to the PIC)."
+    },
+    {
+      "id": "dlsr-def-012",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "Glossary Table 2 · Operational Military Vehicle (OMV) & Oversize Vehicle",
+      "category": "definition",
+      "prompt": "How does DLSR v3.0 distinguish an 'Operational Military Vehicle (OMV)' from an 'Oversize vehicle'?",
+      "options": [
+        "An OMV is a military vehicle with unique characteristics that may exceed national standards in construction, weight, or lighting; an Oversize vehicle is any vehicle where any part exceeds dimensions (wider, longer, heavier, or higher) stipulated in national or international legislation",
+        "An OMV is any white-fleet hire car, whereas an Oversize vehicle is any tracked tank",
+        "Both terms apply only to commercial buses hired for adventurous training",
+        "An Oversize vehicle is automatically exempt from all UK Road Traffic Act requirements"
+      ],
+      "correct_index": 0,
+      "explanation": "DLSR v3.0 Glossary Table 2 defines OMV by unique military characteristics potentially exceeding national construction, weight, or lighting standards (governed under Reg 513 and LEC exemptions), whereas Oversize refers to exceeding statutory width, length, weight, or height limits.",
+      "source_excerpt": "Operational Military Vehicle (OMV): A military vehicle with unique characteristics which may exceed national standards in respect of its construction, weight, or lighting. Oversize vehicle: A vehicle will be classified oversize if any part of it causes it to be wider than, longer than, heavier than or higher than the dimensions stipulated in National or International legislation."
+    },
+    {
+      "id": "dlsr-def-013",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "Glossary Table 2 · Ex-Rated Equipment & Hazardous Stores Information System (HSIS)",
+      "category": "definition",
+      "prompt": "In DLSR v3.0 Glossary Table 2, what do 'EX' equipment classification and 'HSIS' refer to?",
+      "options": [
+        "EX denotes expired equipment awaiting disposal; HSIS denotes a driver-hours logbook",
+        "EX refers to equipment classified as safe for use in hazardous/explosive areas ('Ex areas'); HSIS is the system providing readily accessible hazardous stores and safety data information across Defence",
+        "EX refers exclusively to overseas military exercises; HSIS refers to High-Risk Sport insurance",
+        "Both terms apply solely to naval shipboard ammunition lockers"
+      ],
+      "correct_index": 1,
+      "explanation": "DLSR v3.0 Glossary Table 2 defines EX as equipment classified safe for hazardous/explosive ('Ex') areas (critical to 300 Series Fuel & Gas / DSEAR) and HSIS as the Defence-wide system providing hazardous stores safety information (supporting Reg 508).",
+      "source_excerpt": "EX: Ex rated equipment refers to equipment that has been classified as safe for use in hazardous areas, which are often referred to as 'Ex areas.' Hazardous Stores Information System (HSIS): A system which provides readily accessible hazardous stores and safety information across Defence for all products that are designated as, or contain, hazardous substances, mixtures, and articles."
+    },
+    {
+      "id": "dlsr-def-014",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "Glossary Table 2 · Hazard Log & Residual Risk",
+      "category": "definition",
+      "prompt": "How does DLSR v3.0 define a 'Hazard Log' and 'Residual Risk'?",
+      "options": [
+        "A Hazard Log is a one-off checklist archived after concept design; Residual Risk is the risk before any controls are applied",
+        "A Hazard Log is the continually updated record of hazards, accident sequences, accidents, and risk management for a system; Residual Risk is the level of risk remaining after control measures have been applied",
+        "A Hazard Log records only fatal accidents under RIDDOR; Residual Risk is zero once a vehicle passes an MEI",
+        "A Hazard Log is maintained exclusively by DLSR inspectors rather than delivery teams"
+      ],
+      "correct_index": 1,
+      "explanation": "DLSR v3.0 Glossary Table 2 defines the Hazard Log as a continually updated living record documenting hazards, accident sequences, and risk management, and Residual Risk as the risk remaining after control measures are applied.",
+      "source_excerpt": "Hazard log: The continually updated record of the hazards, accident sequences and accidents associated with a system. It includes information documenting risk management for each hazard and accident. Residual risk: The level of risk remaining after control measures have been applied."
+    },
+    {
+      "id": "dlsr-def-015",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "Glossary Table 2 · Accident, Incident, and Near Miss",
+      "category": "definition",
+      "prompt": "In DLSR v3.0 Glossary Table 2 (aligned with JSP 375 Master Glossary), how are 'Accident', 'Incident', and 'Near Miss' distinguished?",
+      "options": [
+        "An Accident results in injury, ill health, or death to a person; an Incident causes loss or damage to property, plant, or equipment; a Near Miss had the potential to cause injury, ill health, death, or property damage, but no actual harm or damage occurred",
+        "An Accident applies only to public roads, an Incident only to fuel depots, and a Near Miss only to sport",
+        "Near misses and property-damage incidents are excluded from DLSR reporting rules",
+        "Accident and Incident are synonymous and require a fatality to be recorded"
+      ],
+      "correct_index": 0,
+      "explanation": "DLSR v3.0 Glossary Table 2 adopts the JSP 375 Master Glossary distinction: Accident = harm to people; Incident = property/plant/equipment loss or damage; Near Miss = potential for either without actual harm or damage.",
+      "source_excerpt": "Accident: An unintended event that results in injury, ill health or death to a person(s). Incident: An event which causes loss or damage to property, plant or equipment. Near miss: An event that had the potential to cause injury, ill health or death to a person(s) or damage to property, plant or equipment, but no actual harm or damage occurred."
+    },
+    {
+      "id": "dlsr-def-016",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "Glossary Table 2 · Active Systems & Assurance",
+      "category": "definition",
+      "prompt": "Under DLSR v3.0 Glossary Table 2, what are 'Active systems' and when does 'Assurance' confidence diminish?",
+      "options": [
+        "Active systems monitor performance to reduce the probability of undesirable events; Assurance confidence derives from objective examination of information and diminishes when there are uncertainties around the integrity of information or underlying processes",
+        "Active systems are live weapon fire-control computers only; Assurance is solely a verbal declaration from a contractor",
+        "Active systems operate only after an accident occurs; Assurance never examines internal controls",
+        "Assurance confidence increases whenever underlying process records are missing"
+      ],
+      "correct_index": 0,
+      "explanation": "DLSR v3.0 Glossary Table 2 defines Active systems as proactive performance-monitoring management systems and notes that Assurance confidence depends on objective examination and diminishes whenever information or process integrity is uncertain.",
+      "source_excerpt": "Active systems: These management systems monitor performance to reduce the probability of undesirable events occurring. Assurance: A general term for the confidence that can be derived from objective examination of information... Confidence diminishes when there are uncertainties around the integrity of information or of underlying processes."
+    },
+    {
+      "id": "dlsr-def-017",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "Glossary Table 2 · Normal Operating Standards (NOS) & Multi-modal Movement",
+      "category": "definition",
+      "prompt": "In DLSR v3.0 Movement & Transport terminology, what do 'Normal Operating Standards (NOS)' and 'Multi-modal' mean?",
+      "options": [
+        "NOS is MOD policy to comply with the spirit of relevant legislation (e.g. EU/statutory driver-hours and transport standards); Multi-modal refers to using at least two different modes of transport for a single movement",
+        "NOS means minimum vehicle tyre pressure; Multi-modal means driving on both motorways and country lanes",
+        "NOS applies only during warfighting operations; Multi-modal applies only to rail freight",
+        "NOS permits ignoring statutory speed limits during routine training moves"
+      ],
+      "correct_index": 0,
+      "explanation": "DLSR v3.0 Glossary Table 2 defines NOS as MOD policy to comply with the spirit of relevant transport legislation and Multi-modal as using at least two different transport modes (road, rail, air, sea) for a single movement.",
+      "source_excerpt": "Normal Operating Standards (NOS): MOD policy to comply with the spirit of the relevant EU legislation and this is referred to as Normal Operating Standards. Multi-modal: ...refers to the use of at least two different modes of transport for a single movement."
+    },
+    {
+      "id": "dlsr-def-018",
+      "source": "DSA 01.1 Regulations (v1.2, Jan 2026)",
+      "edition_date": "Version 1.2 (21 January 2026)",
+      "ref_code": "DSA 01.1 · Alternative Acceptable Means of Compliance (AAMC) & Burden of Proof",
+      "category": "definition",
+      "prompt": "Under overarching DSA 01.1 Regulations (v1.2, Jan 2026), if a regulated entity proposes an Alternative Acceptable Means of Compliance (AAMC) instead of published AMC, where does the burden of proof rest and what record rule applies?",
+      "options": [
+        "The burden of proof rests with the Defence Regulator to prove the alternative is unsafe; no retention of records is required",
+        "The burden of proof that the regulation is satisfied rests ENTIRELY with the regulated entity, approved AAMCs/waivers/exemptions are periodically reviewed by the regulator, and records must be kept per JSP 375 Chapter 39",
+        "AAMCs cannot be used under any DSA regulator, including DLSR and DMR",
+        "Once proposed verbally, an AAMC is automatically approved without regulator review"
+      ],
+      "correct_index": 1,
+      "explanation": "DSA 01.1 (v1.2, Jan 2026) sets the DSA-wide rule: AMC is permissive, allowing an entity to apply for an AAMC, but the burden of proof rests ENTIRELY on the regulated entity, approvals are periodically reviewed, and records must be retained per JSP 375 Chapter 39.",
+      "source_excerpt": "Where the regulated entity believes there is a more effective way of showing compliance and satisfying the intent of the regulation, it may utilise an Alternative Acceptable Means of Compliance (AAMC) process to apply to the regulator for approval. However, AMC are strongly recommended practices; regardless of whether published AMC are used, or alternatives are proposed to the regulator, the burden of proof that the regulation is satisfied rests entirely with the regulated entity. ... Records of exemptions, waivers, concessions and AAMC must be kept in accordance with JSP 375, Chapter 39 Retention of Records."
+    },
+    {
       "id": "dlsr-reg-001",
       "source": "DLSR Regulations (v3.0, Apr 2026)",
       "edition_date": "Version 3.0 (1 April 2026)",
@@ -167,7 +357,8 @@
       ],
       "correct_index": 1,
       "explanation": "DLSR Reg 103 explicitly requires Accountable Persons to maintain suitable and sufficient assurance arrangements demonstrating compliance with DLSR requirements, including contracted solutions.",
-      "source_excerpt": "103 – Assurance: Accountable Persons shall make sure that suitable and sufficient assurance arrangements are in place to demonstrate compliance with DLSR regulatory requirements including contracted solutions."
+      "source_excerpt": "103 – Assurance: Accountable Persons shall make sure that suitable and sufficient assurance arrangements are in place to demonstrate compliance with DLSR regulatory requirements including contracted solutions.",
+      "series": "100"
     },
     {
       "id": "dlsr-reg-002",
@@ -184,7 +375,8 @@
       ],
       "correct_index": 0,
       "explanation": "Version 3.0 (April 2026) split former Reg 104 (Environmental Protection) into three distinct regulations: Reg 104 Environmental Damage, Reg 105 Environmental Nuisance (smoke, noise, artificial light), and Reg 106 Biosecurity.",
-      "source_excerpt": "105 – Environmental Nuisance: Accountable Persons shall put management systems in place to minimise statutory environmental nuisances (smoke, noise and artificial light) caused by Defence Land Domain activity. 106 – Biosecurity: Accountable Persons shall put management systems in place to comply with local authority, national and international legislative requirements to prevent a biosecurity risk, damage or polluting to the environment."
+      "source_excerpt": "105 – Environmental Nuisance: Accountable Persons shall put management systems in place to minimise statutory environmental nuisances (smoke, noise and artificial light) caused by Defence Land Domain activity. 106 – Biosecurity: Accountable Persons shall put management systems in place to comply with local authority, national and international legislative requirements to prevent a biosecurity risk, damage or polluting to the environment.",
+      "series": "100"
     },
     {
       "id": "dlsr-reg-003",
@@ -201,7 +393,8 @@
       ],
       "correct_index": 1,
       "explanation": "Reg 107 (renumbered from 105 in April 2026 v3.0) mandates that APs make sure personnel possess appropriate AND current knowledge, skills, experience, and behaviours—including currency to perform or supervise the defined task.",
-      "source_excerpt": "107 – Competence and Currency: Accountable Persons shall make sure that all personnel possess the combination of appropriate and current: knowledge, skills, experience and behaviours, that allow them to make informed decisions and carry out a defined task (perform or supervise), along with the currency of that knowledge, skills, experience and ability to apply it."
+      "source_excerpt": "107 – Competence and Currency: Accountable Persons shall make sure that all personnel possess the combination of appropriate and current: knowledge, skills, experience and behaviours, that allow them to make informed decisions and carry out a defined task (perform or supervise), along with the currency of that knowledge, skills, experience and ability to apply it.",
+      "series": "100"
     },
     {
       "id": "dlsr-reg-004",
@@ -218,7 +411,8 @@
       ],
       "correct_index": 0,
       "explanation": "Reg 204 requires AT Centres to hold a valid licence issued by ATSR / DLSR (filling the disapplication of AALA 2004), and Reg 206 (swapped with 207 and updated to include Sport Shooting in v3.0) requires suitable and sufficient safety arrangements for on-duty High-Risk Sport.",
-      "source_excerpt": "204 – Adventurous Training Centre Licencing: Accountable Persons shall make sure that their Centre(s) hold a valid licence issued by the ATSR, or from 1 April 2025, one issued by the DLSR. 206 – High Risk Sport Regulations: Accountable Persons shall make sure that suitable and sufficient arrangements are in place for the safety of people taking part in Sport when conducted on duty."
+      "source_excerpt": "204 – Adventurous Training Centre Licencing: Accountable Persons shall make sure that their Centre(s) hold a valid licence issued by the ATSR, or from 1 April 2025, one issued by the DLSR. 206 – High Risk Sport Regulations: Accountable Persons shall make sure that suitable and sufficient arrangements are in place for the safety of people taking part in Sport when conducted on duty.",
+      "series": "200"
     },
     {
       "id": "dlsr-reg-005",
@@ -235,7 +429,8 @@
       ],
       "correct_index": 0,
       "explanation": "Reg 301 uses the statutory verb 'must' requiring suitable, sufficient, regularly reviewed risk assessments whose findings MUST be acted upon; Reg 303 requires a DSEAR 2002 risk assessment for each Fuel & Gas facility.",
-      "source_excerpt": "301 – Fuel and Gas Risk Assessments: Accountable Persons must make sure that F&GS facilities have suitable and sufficient risk assessments for all processes and activities involving gases, fuel and lubricants which are reviewed on a regular basis. Where a risk assessment identifies a requirement, the finding must be acted upon. 303 – DSEAR 2002: Accountable Persons shall make sure that a risk assessment in line with DSEAR is completed for each F&GS facility."
+      "source_excerpt": "301 – Fuel and Gas Risk Assessments: Accountable Persons must make sure that F&GS facilities have suitable and sufficient risk assessments for all processes and activities involving gases, fuel and lubricants which are reviewed on a regular basis. Where a risk assessment identifies a requirement, the finding must be acted upon. 303 – DSEAR 2002: Accountable Persons shall make sure that a risk assessment in line with DSEAR is completed for each F&GS facility.",
+      "series": "300"
     },
     {
       "id": "dlsr-reg-006",
@@ -252,7 +447,8 @@
       ],
       "correct_index": 1,
       "explanation": "Regulation 304 explicitly spans the full infrastructure lifecycle: siting, design, construction, maintenance, operation, decommissioning, and disposal in a safe, environmentally sound, and fit-for-purpose manner.",
-      "source_excerpt": "304 – Bulk Fuel and Gases Infrastructure: Accountable Persons shall make sure that their F&GS facility infrastructure is sited, designed, constructed, maintained, operated, decommissioned (taken out of service) and disposed of in a way that is safe, environmentally sound and fit for purpose."
+      "source_excerpt": "304 – Bulk Fuel and Gases Infrastructure: Accountable Persons shall make sure that their F&GS facility infrastructure is sited, designed, constructed, maintained, operated, decommissioned (taken out of service) and disposed of in a way that is safe, environmentally sound and fit for purpose.",
+      "series": "300"
     },
     {
       "id": "dlsr-reg-007",
@@ -269,7 +465,8 @@
       ],
       "correct_index": 0,
       "explanation": "Reg 401 mandates establishing, maintaining, and operating within a valid proportionate SEC for the life of the Land System; Reg 403 requires a formal risk-assessment and appropriate-level authorisation process whenever an operational imperative demands operating outside the SEC scope.",
-      "source_excerpt": "401 – Safety and Environmental Cases: The Accountable Person shall make sure that a valid and proportionate Safety and Environmental Case (SEC) is established, used, and maintained for the life of that Land System or capability. ... 403 – Operating Outside the Scope of the SEC: When an operational imperative arises to operate outside the scope of the SEC, the Accountable Person shall have a process to adequately assess the increased risk and authorise the continued use at the appropriate level."
+      "source_excerpt": "401 – Safety and Environmental Cases: The Accountable Person shall make sure that a valid and proportionate Safety and Environmental Case (SEC) is established, used, and maintained for the life of that Land System or capability. ... 403 – Operating Outside the Scope of the SEC: When an operational imperative arises to operate outside the scope of the SEC, the Accountable Person shall have a process to adequately assess the increased risk and authorise the continued use at the appropriate level.",
+      "series": "400"
     },
     {
       "id": "dlsr-reg-008",
@@ -286,7 +483,8 @@
       ],
       "correct_index": 1,
       "explanation": "Regulation 405 strictly requires presenting a formal exemption case submission to DLSR PRIOR TO USE for each Land System where a legal exemption is necessary and permitted, following DLSR SOP 3.",
-      "source_excerpt": "405 – Exemption Cases: Accountable Persons shall make sure that a formal exemption case submission is presented to the DLSR where a legal exemption is necessary and permitted, prior to use, for each Land System in line with DLSR Standard Operating Procedure 3 – Legislative DEDs Process."
+      "source_excerpt": "405 – Exemption Cases: Accountable Persons shall make sure that a formal exemption case submission is presented to the DLSR where a legal exemption is necessary and permitted, prior to use, for each Land System in line with DLSR Standard Operating Procedure 3 – Legislative DEDs Process.",
+      "series": "400"
     },
     {
       "id": "dlsr-reg-009",
@@ -303,7 +501,8 @@
       ],
       "correct_index": 1,
       "explanation": "Moved into the 400 Series as Reg 414, this regulation requires those responsible for procurement and through-life management to ensure equipment is designed and manufactured to meet load restraint, recovery, and safe multi-modal transportation requirements.",
-      "source_excerpt": "414 – Design Requirements for Transportability: Those responsible for the procurement and through life management of Defence equipment shall make sure that arrangements are in place to make sure that equipment is designed and manufactured to meet the requirements for load restraint, recovery, and its safe transportation by any mode."
+      "source_excerpt": "414 – Design Requirements for Transportability: Those responsible for the procurement and through life management of Defence equipment shall make sure that arrangements are in place to make sure that equipment is designed and manufactured to meet the requirements for load restraint, recovery, and its safe transportation by any mode.",
+      "series": "400"
     },
     {
       "id": "dlsr-reg-010",
@@ -320,7 +519,8 @@
       ],
       "correct_index": 0,
       "explanation": "Reg 506 requires arrangements for safe preparation, consignment, and carriage of Dangerous Goods per Schedule 1, while Reg 510 requires safe loading, restraint, transportation, and unloading per its modal Schedules.",
-      "source_excerpt": "506 – Specific requirements for the carriage of dangerous goods: Those planning, managing, supporting, or undertaking M&T activities shall make sure that arrangements are in place for the safe preparation, consignment and carriage of articles, equipment or substances classified as Dangerous Goods (DG) in line with Schedule 1. 510 – Load safety and load restraint: ...shall make sure that arrangements are in place for the safe loading, restraint, transportation and unloading."
+      "source_excerpt": "506 – Specific requirements for the carriage of dangerous goods: Those planning, managing, supporting, or undertaking M&T activities shall make sure that arrangements are in place for the safe preparation, consignment and carriage of articles, equipment or substances classified as Dangerous Goods (DG) in line with Schedule 1. 510 – Load safety and load restraint: ...shall make sure that arrangements are in place for the safe loading, restraint, transportation and unloading.",
+      "series": "500"
     },
     {
       "id": "dlsr-reg-011",
@@ -337,7 +537,8 @@
       ],
       "correct_index": 1,
       "explanation": "Regulation 507 mandates that those managing, supporting, or conducting M&T activities ensure all accidents, incidents, and non-compliances are reported, recorded, and appropriately investigated.",
-      "source_excerpt": "507 – M&T activity incident, accident and non-compliance reporting: Those responsible for the management, support and conduct of M&T activity shall make sure that all accidents, incidents, and non-compliances are reported, recorded, and appropriately investigated in line with the Sub-clauses and Schedule 1 of this regulation."
+      "source_excerpt": "507 – M&T activity incident, accident and non-compliance reporting: Those responsible for the management, support and conduct of M&T activity shall make sure that all accidents, incidents, and non-compliances are reported, recorded, and appropriately investigated in line with the Sub-clauses and Schedule 1 of this regulation.",
+      "series": "500"
     },
     {
       "id": "dlsr-reg-012",
@@ -354,7 +555,921 @@
       ],
       "correct_index": 1,
       "explanation": "While Reg 601 and Reg 602 govern assessing certification requirements and completing initial certification, Reg 603 specifically requires sufficient Post Certification Activity to maintain a current Land Systems Certification Case and valid LVC / Restricted LVC throughout the system's service life.",
-      "source_excerpt": "603 – Post Certification Activity: The Accountable Person shall make sure that Post Certification Activity is sufficiently undertaken, as to maintain a current Land Systems Certification Case and a valid Land System Variant Certificate (LVC) / Restricted LVC for the service life of the Land System."
+      "source_excerpt": "603 – Post Certification Activity: The Accountable Person shall make sure that Post Certification Activity is sufficiently undertaken, as to maintain a current Land Systems Certification Case and a valid Land System Variant Certificate (LVC) / Restricted LVC for the service life of the Land System.",
+      "series": "600"
+    },
+    {
+      "id": "dlsr-reg-013",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "100 Series · Reg 101 & Reg 102 (Authority, Accountability & SEMS)",
+      "series": "100",
+      "category": "regulation",
+      "prompt": "Scenario: A newly formed joint land capability unit begins trials without naming an Accountable Person or establishing a Safety and Environmental Management System (SEMS) for its area of responsibility. Which pair of 100 Series regulations is breached?",
+      "options": [
+        "Reg 101 (Authority and Accountability) and Reg 102 (Safety and Environmental Management Systems)",
+        "Reg 201 (AT Advice) and Reg 202 (AT Equipment)",
+        "Reg 407 (Vehicle MEIs) and Reg 408 (Vehicle Maintenance)",
+        "Reg 601 (Land System Certification) and Reg 602 (Certifying a Land System)"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 101 requires every organisation engaged in or contributing to Defence Land Domain activities to identify its Accountable Person(s), and Reg 102 requires APs to produce, maintain, and follow a suitable and sufficient SEMS.",
+      "source_excerpt": "101 – Authority and Accountability: Each organisation engaged in (or contributing to) Defence Land Domain activities shall identify the Accountable Person(s) who sets down and implements the HS&EP management arrangements for activities in their specified area of responsibility. 102 – SEMS: Accountable Persons shall make sure that a suitable and sufficient Safety and Environmental Management Systems (SEMS) is produced, maintained, and followed."
+    },
+    {
+      "id": "dlsr-reg-014",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "100 Series · Reg 104 (Updated Apr 2026: Environmental Damage)",
+      "series": "100",
+      "category": "regulation",
+      "prompt": "Scenario: Fuel runoff from a temporary field maintenance site contaminates a watercourse on a training estate, and the unit asks whether remediation is mandated alongside prevention under updated v3.0 Reg 104. What does Reg 104 require?",
+      "options": [
+        "Prevention only; remediation is handled strictly by civilian landowners",
+        "Accountable Persons shall take all practicable steps to ensure that environmental damage caused by Defence Land Domain activity is BOTH prevented and remedied",
+        "Environmental damage applies only to permanent UK depots, not field exercises",
+        "Remediation is optional if the spill occurs during weekend training"
+      ],
+      "correct_index": 1,
+      "explanation": "Refocused in April 2026 v3.0 as 'Environmental Damage' (alongside new Reg 105 Nuisance and Reg 106 Biosecurity), Reg 104 requires APs to take all practicable steps to both prevent AND remedy environmental damage.",
+      "source_excerpt": "104 – Environmental Damage: Accountable Persons shall take all practicable steps to ensure that environmental damage caused by Defence Land Domain activity is prevented and remedied."
+    },
+    {
+      "id": "dlsr-reg-015",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "100 Series · Reg 108 (Renumbered Apr 2026: Duly Authorised Organisations)",
+      "series": "100",
+      "category": "compliance",
+      "prompt": "Scenario: An internal MOD body authorised by DLSR to perform specialist inspection and certification tasks expands its scope beyond its formal Charter without approval. Which 100 Series regulation (renumbered from 106 in v3.0) governs DAO compliance?",
+      "options": [
+        "Reg 103 — Assurance",
+        "Reg 108 — Duly Authorised Organisations (DAO)",
+        "Reg 304 — Bulk Fuel and Gases Infrastructure",
+        "Reg 501 — M&T Safety Management"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 108 (renumbered in April 2026 v3.0, referencing DSA 01.1 and DSA 01.2) mandates that Duly Authorised Organisations authorised by DLSR demonstrate compliance with their respective Charter (overseen by the Land Authority Council).",
+      "source_excerpt": "108 – Duly Authorised Organisations: Duly Authorised Organisations (DAO) authorised by DLSR to conduct specific activities shall demonstrate compliance with their respective Charter."
+    },
+    {
+      "id": "dlsr-reg-016",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "200 Series · Reg 201 (Updated Apr 2026: AT Safety & Environment Advice)",
+      "series": "200",
+      "category": "regulation",
+      "prompt": "Scenario: A commanding officer plans to authorise an overseas mountain expedition without access to competent safety and environmental advice for the planned activities. Which 200 Series regulation (updated to include Environment in v3.0) is breached?",
+      "options": [
+        "Reg 201 — Adventurous Training Safety and Environment Advice",
+        "Reg 204 — Adventurous Training Centre Licensing",
+        "Reg 306 — Fuel and Gas Operations",
+        "Reg 406 — System Management"
+      ],
+      "correct_index": 0,
+      "explanation": "Updated in April 2026 v3.0 to explicitly add Environment, Reg 201 requires Accountable Persons to ensure they can access safety and environmental advice from competent people for the AT activities they plan to authorise.",
+      "source_excerpt": "201 – Adventurous Training Safety and Environment Advice: Accountable Persons shall make sure they can access safety and environmental advice from competent people for the activities they plan to authorise."
+    },
+    {
+      "id": "dlsr-reg-017",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "200 Series · Reg 202 (AT Equipment)",
+      "series": "200",
+      "category": "compliance",
+      "prompt": "Scenario: Frayed climbing ropes and expired buoyancy aids remain stored alongside serviceable Adventurous Training kit with no routine competent-person inspection records. Which 200 Series regulation governs AT equipment lifecycle and disposal?",
+      "options": [
+        "Reg 202 — Equipment (fit for purpose, maintained, user training, routine competent-person inspection, servicing, and appropriate disposal of damaged/outdated kit)",
+        "Reg 206 — High-Risk Sport Regulations",
+        "Reg 408 — Vehicle Maintenance",
+        "Reg 510 — Load Safety and Load Restraint"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 202 mandates that all AT equipment is fit for purpose, properly maintained, users trained, routinely inspected by a competent person, serviced when needed, and damaged/outdated kit disposed of appropriately.",
+      "source_excerpt": "202 – Equipment: Accountable Persons shall make sure that all AT equipment is fit for purpose, properly maintained, users are trained in its use, it is routinely inspected by a competent person, and serviced when necessary. Damaged or outdated equipment shall be disposed of appropriately."
+    },
+    {
+      "id": "dlsr-reg-018",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "200 Series · Reg 203 & Reg 205 (Emergency Action Planning, First Aid & Risk Assessments)",
+      "series": "200",
+      "category": "compliance",
+      "prompt": "Scenario: An AT kayak instructor's required first-aid certificate has lapsed and support staff have not been briefed on emergency action roles, while no activity-specific risk assessment exists. Which two 200 Series regulations are breached?",
+      "options": [
+        "Reg 203 (Emergency Action Planning and First Aid) and Reg 205 (Risk Assessments)",
+        "Reg 204 (AT Centre Licensing) and Reg 207 (Accident Reporting)",
+        "Reg 302 (Fuel Emergency Arrangements) and Reg 303 (DSEAR)",
+        "Reg 503 (Safe System of Work) and Reg 514 (Driver Management)"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 203 mandates emergency and first-aid plans with briefed staff and current first-aid certificates where required by instructor qualifications; Reg 205 requires suitable and sufficient risk assessments for activities.",
+      "source_excerpt": "203 – Emergency Action Planning and First Aid: Accountable Persons shall make sure there are plans for emergency, and first aid, situations in place with all staff briefed on their roles and responsibilities. All instructors shall, if required by their qualification, have a current and relevant first-aid certificate. 205 – Risk Assessments: Accountable Persons shall make sure they have suitable and sufficient risk assessments for activities."
+    },
+    {
+      "id": "dlsr-reg-019",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "200 Series · Reg 207 (Accident & Incident Reporting and Investigation for AT & Sport)",
+      "series": "200",
+      "category": "compliance",
+      "prompt": "Scenario: A service member suffers a serious concussion during an on-duty High-Risk Sport match; the team coach treats it informally without recording, reporting, or investigating the event. Which 200 Series regulation (swapped to 207 in v3.0) is breached?",
+      "options": [
+        "Reg 201 — AT Safety and Environment Advice",
+        "Reg 207 — Accident and Incident Reporting and Investigation",
+        "Reg 507 — M&T Activity Incident, Accident and Non-Compliance Reporting",
+        "Reg 105 — Environmental Nuisance"
+      ],
+      "correct_index": 1,
+      "explanation": "Swapped with High-Risk Sport (206) in April 2026 v3.0, Reg 207 mandates that APs ensure all accidents and incidents relating to Adventurous Training OR Sport are recorded, reported, and appropriately investigated.",
+      "source_excerpt": "207 – Accident and Incident Reporting and Investigation: Accountable Persons shall make sure that all accidents and incidents relating to AT or Sport are recorded, reported, and appropriately investigated."
+    },
+    {
+      "id": "dlsr-reg-020",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "300 Series · Reg 302 (Fuel and Gas Emergency Arrangements)",
+      "series": "300",
+      "category": "compliance",
+      "prompt": "Scenario: An oil fuel depot relies on a generic barracks fire notice rather than facility-specific spill, vapour-cloud, and fuel-fire emergency arrangements. Note the mandatory statutory verb used in Reg 302—what does it require?",
+      "options": [
+        "Accountable Persons 'must' make sure that F&GS facilities have suitable and sufficient emergency arrangements",
+        "Emergency arrangements are optional ('should') for bulk fuel installations",
+        "Only local civilian fire brigades hold responsibility for military fuel depot emergency plans",
+        "Reg 302 applies solely to domestic kitchen gas boilers"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 302 uses the legal statutory verb 'must' (descending from UK legislation), mandating suitable and sufficient emergency arrangements for Fuel and Gas Safety facilities.",
+      "source_excerpt": "302 – Fuel and Gas Emergency Arrangements: Accountable Persons must make sure that F&GS facilities have suitable and sufficient emergency arrangements."
+    },
+    {
+      "id": "dlsr-reg-021",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "300 Series · Reg 305 (Fuel & Gas Maintenance, Inspection and Certification)",
+      "series": "300",
+      "category": "compliance",
+      "prompt": "Scenario: A bulk fuel storage tank's statutory inspection certificate lapses while waiting for refurbishment funds; the site continues pumping fuel from it. Under Reg 305, what are the only two compliant states for F&GS infrastructure?",
+      "options": [
+        "Properly maintained, inspected and either certified fit for continued use OR decommissioned (taken out of service)",
+        "Operated at 50% capacity indefinitely without inspection",
+        "Left in service provided operators sign a daily disclaimer",
+        "Reclassified under 200 Series Adventurous Training equipment"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 305 mandates that F&GS facility infrastructure is properly maintained, inspected, and where necessary either certified to guarantee fitness for continued use OR decommissioned (taken out of service).",
+      "source_excerpt": "305 – Fuel and Gas Maintenance Inspection and Certification: Accountable Persons shall make sure that their F&GS facility infrastructure is properly maintained, inspected and, where necessary, either: • certified to guarantee that they are fit for continued use, or • decommissioned (taken out of service)."
+    },
+    {
+      "id": "dlsr-reg-022",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "300 Series · Reg 306 (Fuel and Gas Operations)",
+      "series": "300",
+      "category": "regulation",
+      "prompt": "Scenario: A military refuelling bay has written procedures for routine dispensing, but no current operating procedures covering abnormal conditions (such as overfill alarm trips) or emergency shutdowns. Which 300 Series regulation is breached?",
+      "options": [
+        "Reg 301 — Fuel and Gas Risk Assessments",
+        "Reg 304 — Bulk Fuel and Gases Infrastructure",
+        "Reg 306 — Fuel and Gas Operations (must have current, concise procedures detailing normal, abnormal, and emergency activities)",
+        "Reg 508 — Hazardous Stores Information"
+      ],
+      "correct_index": 2,
+      "explanation": "Reg 306 uses the statutory verb 'must' requiring appropriate, current, and concise procedures detailing ALL three operating states—normal, abnormal, and emergency activities—for F&GS facilities.",
+      "source_excerpt": "306 – Fuel and Gas Operations: Accountable Persons must make sure that they have appropriate, current and concise procedures that detail normal, abnormal and emergency activities for their F&GS facilities."
+    },
+    {
+      "id": "dlsr-reg-023",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "400 Series · Reg 402 (Safety and Environmental Case Strategy)",
+      "series": "400",
+      "category": "regulation",
+      "prompt": "Scenario: A new armoured reconnaissance programme starts design work without a documented strategy explaining how its Safety and Environmental Case (SEC) will be developed, matured, and maintained through CADMID. Which regulation requires this strategy?",
+      "options": [
+        "Reg 402 — Safety and Environmental Case Strategy",
+        "Reg 405 — Exemption Cases",
+        "Reg 412 — Land System Sale",
+        "Reg 603 — Post Certification Activity"
+      ],
+      "correct_index": 0,
+      "explanation": "Alongside Reg 401 (maintaining the SEC itself), Reg 402 requires the Accountable Person for a Land System or capability to ensure a strategy is in place for the development and ongoing management of the SEC.",
+      "source_excerpt": "402 – Safety and Environmental Case Strategy: The Accountable Person for a Land System or capability shall make sure that there is a strategy in place for the development and ongoing management of SEC."
+    },
+    {
+      "id": "dlsr-reg-024",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "400 Series · Reg 404 (Updated Apr 2026: Compliance with Legislation and Standards)",
+      "series": "400",
+      "category": "compliance",
+      "prompt": "Scenario: A Land System delivery team relies on informal knowledge of UK safety statutes without identifying, managing, and recording all applicable legal requirements for the platform. Which 400 Series regulation (updated in v3.0 to align with DLSR SOP 3) is breached?",
+      "options": [
+        "Reg 403 — Operating Outside the Scope of the SEC",
+        "Reg 404 — Compliance with Legislation and Standards",
+        "Reg 409 — Mandatory Equipment Inspection Facilities",
+        "Reg 513 — Use of Operational Military Vehicles"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 404 (updated in April 2026 v3.0 to add SofS H&S/Environmental policy provenance and align with DLSR SOP 3) mandates that all legal requirements for a Land System are identified, managed, and recorded.",
+      "source_excerpt": "404 – Compliance with Legislation and Standards: The Accountable Person shall make sure that all legal requirements for their Land System have been identified, managed and recorded."
+    },
+    {
+      "id": "dlsr-reg-025",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "400 Series · Reg 406 (System Management)",
+      "series": "400",
+      "category": "regulation",
+      "prompt": "Scenario: A Land System enters service without documented Configuration Management (CM), equipment care, asset management, or record-keeping arrangements in place prior to use. Which 400 Series regulation mandates these minimum system management pillars?",
+      "options": [
+        "Reg 401 — Safety and Environmental Cases",
+        "Reg 406 — System Management (documented arrangements prior to use including equipment care, SECR, CM, asset management, and record keeping)",
+        "Reg 413 — Land System Disposal",
+        "Reg 504 — Movements Processing"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 406 requires documented management arrangements, processes, and procedures prior to use covering as a minimum: equipment care, Safety and Environmental Case Report, Configuration Management (CM), asset management, and record keeping.",
+      "source_excerpt": "406 – System Management: The Accountable Person shall make sure that documented management arrangements, processes and procedures are in place for their specific Land System or capability prior to use and as a minimum includes: a. equipment care; b. Safety and Environmental Case Report; c. Configuration Management (CM); d. asset management; e. record keeping."
+    },
+    {
+      "id": "dlsr-reg-026",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "400 Series · Reg 407 & Reg 408 (Vehicle MEIs & Vehicle Maintenance)",
+      "series": "400",
+      "category": "compliance",
+      "prompt": "Scenario: A military engineering unit operates Non-Road-going Mobile Machinery (earthmovers and cranes) alongside road trucks and assumes Mandatory Equipment Inspections (MEIs) and ESRS maintenance apply only to highway vehicles. What do Reg 407 and Reg 408 state?",
+      "options": [
+        "Both Reg 407 (MEIs) and Reg 408 (Vehicle Maintenance) explicitly cover BOTH road-going vehicles AND Non-Road-going Mobile Machinery in line with the ESRS",
+        "Non-Road-going Mobile Machinery is exempt from MEIs and ESRS maintenance",
+        "Only armoured tanks require MEIs under Reg 407",
+        "Vehicle maintenance is regulated under 200 Series Adventurous Training"
+      ],
+      "correct_index": 0,
+      "explanation": "Both Reg 407 and Reg 408 explicitly require road-going vehicles AND Non-Road-going Mobile Machinery to undergo Mandatory Equipment Inspections and maintenance in line with the Equipment Support Regulations / ESRS.",
+      "source_excerpt": "407 – Vehicle Mandatory Equipment Inspections: Accountable Persons shall make sure that Mandatory Equipment Inspections (MEIs) are conducted on road-going vehicles and Non-Road going Mobile Machinery in line with the ESRS. 408 – Vehicle Maintenance: Accountable Persons shall make sure that military road-going vehicles and Non-Road going Mobile Machinery are maintained in line with the ESRS."
+    },
+    {
+      "id": "dlsr-reg-027",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "400 Series · Reg 409 & Reg 410 (MEI Facilities & Authorisation of Contractor Test Facilities)",
+      "series": "400",
+      "category": "compliance",
+      "prompt": "Scenario: A unit outsources military vehicle Mandatory Equipment Inspections to a local civilian commercial garage that has never been authorised in line with the ESRS. Which pair of 400 Series regulations is breached?",
+      "options": [
+        "Reg 409 (MEI Facilities meet ESRS) and Reg 410 (Authorisation of MEI Facilities — explicitly including test facilities carried out by approved civilian contractors)",
+        "Reg 401 (SEC) and Reg 402 (SEC Strategy)",
+        "Reg 412 (Land System Sale) and Reg 413 (Land System Disposal)",
+        "Reg 505 (Defence Driving Licence) and Reg 515 (Driver's Hours)"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 409 requires MEI facilities to meet ESRS standards and Reg 410 requires test facilities—explicitly including those operated by approved civilian contractors—to be authorised in line with the ESRS.",
+      "source_excerpt": "409 – Mandatory Equipment Inspection Facilities: Accountable Persons shall make sure that MEI facilities meet the requirements of the ESRS. 410 – Authorisation of Mandatory Equipment Inspection Facilities: Accountable Persons shall make sure that test facilities (including those carried out by approved civilian contractors) are authorised in-line with the ESRS."
+    },
+    {
+      "id": "dlsr-reg-028",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "400 Series · Reg 411 (Certification of Vehicles Transporting Hazardous Materials)",
+      "series": "400",
+      "category": "compliance",
+      "prompt": "Scenario: A military bulk fuel tanker carrying Dangerous Goods by road (and occasionally on roll-on/roll-off ferries) misses its periodic ADR / IMDG examination and certification. Which 400 Series regulation directly governs this?",
+      "options": [
+        "Reg 405 — Exemption Cases",
+        "Reg 411 — Certification of Vehicles Transporting Hazardous Materials (periodic examination/certification per ADR and, when applicable, IMDG)",
+        "Reg 304 — Bulk Fuel Infrastructure",
+        "Reg 509 — Control and Use of MOD Emergency Vehicles"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 411 mandates that all vehicle types required for Carriage of Dangerous Goods (CDG) by road complete periodic examination and certification in accordance with ADR (and IMDG when applicable).",
+      "source_excerpt": "411 – Certification of Vehicles Transporting Hazardous Materials: Accountable Persons shall make sure that all vehicle types that are required for the Carriage of Dangerous Goods (CDG) by road shall have their periodic examination / certification completed in accordance with the Agreement Concerning the International Carriage of Dangerous Goods by Road (ADR) (and when applicable International Maritime Dangerous Goods Code)."
+    },
+    {
+      "id": "dlsr-reg-029",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "400 Series · Reg 412 & Reg 413 (Land System Sale & Land System Disposal)",
+      "series": "400",
+      "category": "regulation",
+      "prompt": "Scenario: Surplus military generators containing hazardous substances are sold via a disposal agency without formally notifying buyers of risks, mitigations, and hazardous materials, and no disposal plan was included in the SEC. Which two regulations are breached?",
+      "options": [
+        "Reg 412 (Land System Sale — formal notification of legal, safety, environmental risks, mitigations, and hazardous materials) and Reg 413 (Land System Disposal — disposal plan developed and included within the SEC)",
+        "Reg 407 (MEIs) and Reg 414 (Transportability)",
+        "Reg 105 (Environmental Nuisance) and Reg 106 (Biosecurity)",
+        "Reg 508 (Hazardous Stores Information) and Reg 511 (Defence Rail)"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 412 requires formal notification upon sale of legal, safety, and environmental issues (including relevant risks/mitigations and hazardous materials), while Reg 413 requires a disposal plan for the Land System, components, and consumables to be included within the SEC.",
+      "source_excerpt": "412 – Land System Sale: The Accountable Person for a Land System shall make sure that upon sale, the designated MOD disposal agency or receiving persons are formally notified of the legal, safety and environmental issues... including relevant risks and mitigations and identification of Hazardous materials. 413 – Land System Disposal: Accountable Persons shall make sure that a disposal plan for the Land System, or capability, its component parts and associated consumable items is developed and included within the SEC."
+    },
+    {
+      "id": "dlsr-reg-030",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "500 Series · Reg 502 & Reg 503 (Workplace Transport Safety & Safe Systems of Work)",
+      "series": "500",
+      "category": "regulation",
+      "prompt": "Scenario: Forklifts and heavy trucks share an unmarked depot yard with pedestrian technicians, and no documented Safe System of Work (SSoW) exists to drive residual movement risks to ALARP. Which two 500 Series regulations are breached?",
+      "options": [
+        "Reg 502 (Workplace Transport Safety — safe system of work reducing residual risk to ALARP on Defence estate or elsewhere) and Reg 503 (Establishing a Safe System of Work — document, implement, and maintain SSoW)",
+        "Reg 509 (Emergency Vehicles) and Reg 515 (Driver's Hours)",
+        "Reg 203 (AT Emergency Planning) and Reg 205 (AT Risk Assessments)",
+        "Reg 601 (Land System Certification) and Reg 603 (Post Certification)"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 502 requires applying a Safe System of Work for workplace transport on the Defence estate or elsewhere to reduce residual risk to ALARP; Reg 503 mandates documenting, implementing, and maintaining SSoW for all M&T activities.",
+      "source_excerpt": "502 – Workplace transport safety: Those providing, managing, supporting or undertaking any M&T activity on the Defence estate, or elsewhere, shall make sure that a safe system of work is applied so that any residual risk is reduced to a level that is ALARP. 503 – Establishing a safe system of work: ...shall make sure they document, implement, and maintain safe systems of work so that the residual risks posed have been reduced to a level that is ALARP."
+    },
+    {
+      "id": "dlsr-reg-031",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "500 Series · Reg 504 (Movements Processing — Unauthorised Dangerous Goods)",
+      "series": "500",
+      "category": "compliance",
+      "prompt": "Scenario: Undeclared aerosols, loose lithium batteries, and prohibited items are discovered inside freight pallets during air/sea embarkation because the dispatching unit skipped freight screening. Which 500 Series regulation directly targets preventing unauthorised Dangerous Goods or prohibited items on transport platforms?",
+      "options": [
+        "Reg 504 — Movements Processing",
+        "Reg 505 — Defence Driving Licence Acquisition",
+        "Reg 511 — Defence Rail Operating",
+        "Reg 514 — Driver Management"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 504 mandates robust systems during Defence movement and transport processing so that the risk of carriage of unauthorised Dangerous Goods (DG) or prohibited items on transport platforms is ALARP.",
+      "source_excerpt": "504 – Movement processing: Those responsible for the management, control or supervision of Defence movement and transport activities shall have robust systems in place to make sure that the risk of carriage of unauthorised Dangerous Goods (DG) or prohibited items on transport platforms is ALARP."
+    },
+    {
+      "id": "dlsr-reg-032",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "500 Series · Reg 505 & Reg 514 (Defence Driving Licence Acquisition & Driver Management)",
+      "series": "500",
+      "category": "compliance",
+      "prompt": "Scenario: A unit assigns a newly posted driver to operate a heavy troop-carrying vehicle without verifying Defence licence acquisition schedules or ongoing driver management checks. Which two 500 Series regulations govern licence acquisition and driver management?",
+      "options": [
+        "Reg 505 (Defence Driving Licence Acquisition and Associated Training) and Reg 514 (Driver Management — appropriately trained, licensed, and managed)",
+        "Reg 506 (Carriage of Dangerous Goods) and Reg 508 (Hazardous Stores Information)",
+        "Reg 407 (Vehicle MEIs) and Reg 410 (MEI Facility Authorisation)",
+        "Reg 301 (Fuel Risk Assessments) and Reg 305 (Fuel Maintenance Certification)"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 505 governs management, control, and supervision of Defence driving licence acquisition and training (Schedules 1–9), while Reg 514 requires ongoing arrangements ensuring drivers of MOD-provided vehicles are appropriately trained, licensed, and managed.",
+      "source_excerpt": "505 – Defence driving licence acquisition and associated training: Those responsible for the management, effective control and supervision of the Defence driving licence acquisition processes and associated training, shall make sure that all activity is conducted in line with Sub-Clause 1 and Schedules 1 to 9. 514 – Driver management: ...shall put in place suitable arrangements to make sure that drivers are appropriately trained, licenced, and managed."
+    },
+    {
+      "id": "dlsr-reg-033",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "500 Series · Reg 508 (Hazardous Stores Information)",
+      "series": "500",
+      "category": "regulation",
+      "prompt": "Scenario: A procurement team introduces a new specialist hydraulic fluid and composite repair kit into service without making current Safety Data Sheets (SDS) or hazardous substance information accessible to maintenance users. Which 500 Series regulation is breached?",
+      "options": [
+        "Reg 502 — Workplace Transport Safety",
+        "Reg 508 — Hazardous Stores Information",
+        "Reg 512 — Control, Management and Use of MOD Provided Vehicles",
+        "Reg 303 — DSEAR 2002"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 508 requires those procuring hazardous substances (or equipment containing hazardous substances, mixtures, or articles) to ensure sufficient, current, and appropriate hazardous information and safety data is made available to the user community (e.g. via HSIS).",
+      "source_excerpt": "508 – Hazardous stores information: Those responsible for the procurement of hazardous substances (or equipment containing hazardous substances, mixtures, or articles) shall make sure that suitable arrangements are in place so that sufficient, current, and appropriate hazardous information and safety data is made available to the user community."
+    },
+    {
+      "id": "dlsr-reg-034",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "500 Series · Reg 509 (Control and Use of MOD Emergency Vehicles)",
+      "series": "500",
+      "category": "compliance",
+      "prompt": "Scenario: A unit fits a removable blue beacon onto a standard utility van to rush spare parts across public roads during an exercise. What does DLSR Reg 509 mandate regarding emergency (blue light) operation?",
+      "options": [
+        "Any MOD vehicle may use blue lights whenever authorised verbally by an exercise director",
+        "Only vehicles formally classified as emergency vehicles are permitted to be operated under emergency (blue light) conditions, in line with Schedule 1 of Reg 509",
+        "Blue-light exemptions apply automatically to all vehicles carrying Defence stores",
+        "Reg 509 applies solely to airfield fire tenders inside RAF stations"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 509 strictly limits emergency (blue light) operation to vehicles formally classified as emergency vehicles, controlled in line with Schedule 1 (DLSR Regulation 509 Manual).",
+      "source_excerpt": "509 – Control and use of MOD emergency vehicles: Those responsible for the operational control, tasking, allocation, and use of MOD provided vehicles shall make sure that only those classified as emergency vehicles are permitted to be operated under emergency (blue light) conditions in line with Schedule 1 of this regulation."
+    },
+    {
+      "id": "dlsr-reg-035",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "500 Series · Reg 511 (Defence Rail Operating)",
+      "series": "500",
+      "category": "regulation",
+      "prompt": "Scenario: A Defence munitions and logistics depot operates an internal rail siding and shunting locomotive connecting to the national rail network. Which 500 Series regulation specifically mandates documented rail safety and environmental management arrangements?",
+      "options": [
+        "Reg 504 — Movements Processing",
+        "Reg 510 — Load Safety and Load Restraint",
+        "Reg 511 — Defence Rail Operating",
+        "Reg 414 — Design Requirements for Transportability"
+      ],
+      "correct_index": 2,
+      "explanation": "Reg 511 governs Defence rail operating activities, requiring those planning, managing, supporting, or undertaking rail operations to document, maintain, and employ suitable and sufficient safety and environmental management arrangements.",
+      "source_excerpt": "511 – Defence rail operating: Those planning, managing, supporting, or undertaking rail operating activities shall make sure that arrangements are in place to document, maintain and employ suitable and sufficient safety and environmental management arrangements."
+    },
+    {
+      "id": "dlsr-reg-036",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "500 Series · Reg 512 & Reg 513 (MOD Provided Vehicles & OMVs on Public Roads)",
+      "series": "500",
+      "category": "regulation",
+      "prompt": "Scenario: A convoy of tracked Operational Military Vehicles (OMVs) moves along UK public roads alongside standard MOD white-fleet support vehicles without formal safe-use arrangements for public highways. Which two 500 Series regulations govern these?",
+      "options": [
+        "Reg 512 (Control, Management and Use of MOD Provided Vehicles) and Reg 513 (Use of Operational Military Vehicles — arrangements to facilitate safe use on public roads)",
+        "Reg 408 (Vehicle Maintenance) and Reg 411 (Hazardous Materials Vehicle Certification)",
+        "Reg 506 (Carriage of Dangerous Goods) and Reg 507 (M&T Reporting)",
+        "Reg 601 (Land System Certification) and Reg 602 (Certifying a Land System)"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 512 covers safe control, management, and use of all MOD-provided vehicles (updated in v3.0), while Reg 513 specifically mandates arrangements facilitating the safe use of Operational Military Vehicles (OMVs) on public roads.",
+      "source_excerpt": "512 – Control, management and use of MOD provided vehicles: ...shall make sure that arrangements are in place so that all vehicles are controlled, managed, and used or operated safely. 513 – Use of operational military vehicles: Those planning, managing, supporting, or operating Operational Military Vehicles (OMV) shall make sure that arrangements are in place to facilitate the safe use of the vehicle on public roads."
+    },
+    {
+      "id": "dlsr-reg-037",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "500 Series · Reg 515 (Management of Driver's Hours)",
+      "series": "500",
+      "category": "compliance",
+      "prompt": "Scenario: After an overnight field exercise, exhausted military drivers are immediately tasked to drive 250 miles back to barracks on public motorways without tracking rest periods or cumulative driving time. Which 500 Series regulation is breached?",
+      "options": [
+        "Reg 505 — Defence Driving Licence Acquisition",
+        "Reg 512 — Control, Management and Use of MOD Provided Vehicles",
+        "Reg 515 — Management of Driver's Hours (driver's hours controlled and managed in line with Schedule 1)",
+        "Reg 203 — Emergency Action Planning"
+      ],
+      "correct_index": 2,
+      "explanation": "Reg 515 requires those planning, managing, supporting, or operating MOD-provided vehicles to ensure appropriate arrangements control and manage driver's hours in line with Schedule 1 (preventing fatigue-related collisions).",
+      "source_excerpt": "515 – Management of driver's hours: Those planning, managing, supporting, or operating MOD provided vehicles shall make sure that appropriate arrangements are in place so that a driver's hours are controlled and managed in line with Schedule 1 of this regulation."
+    },
+    {
+      "id": "dlsr-reg-038",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "600 Series · Reg 601 & Reg 602 (Land System Certification & Certifying a Land System)",
+      "series": "600",
+      "category": "compliance",
+      "prompt": "Scenario: A project team acquires an off-the-shelf tactical utility vehicle and assumes commercial type-approval removes any obligation to assess DLSR Land System Certification requirements or follow the Certification Process. What do Reg 601 and Reg 602 mandate?",
+      "options": [
+        "Commercial off-the-shelf vehicles are automatically exempt from 600 Series assessment",
+        "Reg 601 mandates that Certification Standard requirements be assessed for ALL Land Systems (and certified where applicable), and Reg 602 mandates compliance with the Certification Process and outputs for all Land Systems agreed to be subject to Certification",
+        "Only main battle tanks require assessment under Reg 601",
+        "Certification is performed only after a Land System enters disposal"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 601 requires assessing Certification Standard requirements for ALL Land Systems (and certifying where applicable), while Reg 602 mandates complying with the Certification Process and outputs for every Land System subject to Certification (read alongside 100, 400, and 500 Series).",
+      "source_excerpt": "601 – Land System Certification: The Accountable Person shall make sure that Certification Standard requirements are assessed for all Land Systems and where applicable be certified. 602 – Certifying a Land System: The Accountable Person shall make sure that the Certification Process and associated outputs are complied with for all Land Systems that are agreed to be subject to Certification."
+    },
+    {
+      "id": "dlsr-reg-039",
+      "source": "DSA 01.1 Regulations (v1.2, Jan 2026)",
+      "edition_date": "Version 1.2 (21 January 2026)",
+      "ref_code": "DSA 01.1 · Regulation Commonality & Regulatory Schedules",
+      "series": "100",
+      "category": "compliance",
+      "prompt": "Scenario: A Defence Land facility handles both bulk fuel and environmental discharges where DLSR and DEPR regulations touch the same UK environmental law. Under DSA 01.1 (v1.2, Jan 2026), what is the purpose of 'Regulation commonality' and 'Regulatory Schedules'?",
+      "options": [
+        "Commonality allows units to ignore both regulators whenever an overlap exists",
+        "Commonality aligns outcomes across DSA regulators so meeting one regulation supports satisfying the other (reducing burden); a Regulatory Schedule details mandated single-standard procedures for cross-cutting activities",
+        "Regulatory Schedules are purely optional suggestions that cannot be audited",
+        "DEPR operates independently of DSA and never collaborates with DLSR"
+      ],
+      "correct_index": 1,
+      "explanation": "DSA 01.1 (v1.2, Jan 2026, updated specifically for environmental commonality) explains that DSA regulators align overlapping requirements so compliance with one supports the other, while Regulatory Schedules mandate a single standard for cross-cutting activities (like DLSR 500 Series Schedules).",
+      "source_excerpt": "Regulation commonality: Within the scope of the DSA, there are times when different regulators address the same topics or laws in their regulation sets... the DSA aims to ensure that the outcomes required by these regulations are consistent. This approach helps reduce the regulatory burden, as meeting one such regulation supports the satisfying of the requirements of other DSA regulators. ... Where the cross-cutting nature of Defence activities mean that there may be some standards and/or procedures where compliance has been mandated, a Regulatory Schedule is used to detail the requirements to ensure a single standard for an activity."
+    },
+    {
+      "id": "dlsr-reg-040",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "100 & 400 Series · Reg 107 & Reg 406 (Competence/Currency & Configuration Management)",
+      "series": "400",
+      "category": "compliance",
+      "prompt": "Scenario: Field engineers install a local electrical modification on a Land System without updating Configuration Management (CM) records or verifying technician currency on the modified subsystem. Which two regulations work together to catch this?",
+      "options": [
+        "Reg 406 (System Management — Configuration Management, equipment care, SECR, asset management, record keeping) and Reg 107 (Competence and Currency)",
+        "Reg 204 (AT Centre Licensing) and Reg 206 (High-Risk Sport)",
+        "Reg 302 (Fuel Emergency Arrangements) and Reg 303 (DSEAR)",
+        "Reg 509 (Emergency Vehicles) and Reg 511 (Defence Rail)"
+      ],
+      "correct_index": 0,
+      "explanation": "Uncontrolled modifications violate Reg 406's Configuration Management and record-keeping mandate, while unverified personnel currency violates Reg 107 (Competence and Currency).",
+      "source_excerpt": "406 – System Management: ...documented management arrangements, processes and procedures are in place for their specific Land System or capability prior to use and as a minimum includes: a. equipment care; b. Safety and Environmental Case Report; c. Configuration Management (CM); d. asset management; e. record keeping. 107 – Competence and Currency: ...possess the combination of appropriate and current: knowledge, skills, experience and behaviours."
+    },
+    {
+      "id": "dlsr-reg-041",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "500 Series · Reg 501 & Reg 510 (M&T Legal Compliance & 7 Modal Load-Restraint Schedules)",
+      "series": "500",
+      "category": "regulation",
+      "prompt": "Scenario: A recovery team prepares to winch and load a battle-damaged armoured vehicle onto a heavy equipment transporter for road and rail transit. Under Reg 510 and Reg 501, what governs safe restraint and recovery?",
+      "options": [
+        "Driver personal judgement without written schedules",
+        "Reg 501 (M&T safety management aligned with national/international legislation, Defence regulation and HS&EP policy) and Reg 510 Schedules (covering Road, Rail, Air, Sea, Container, Damaged Vehicles/Equipment, and Lifting/Winching/Recovery Operations)",
+        "Reg 202 (AT Equipment) only",
+        "Reg 412 (Land System Sale) only"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 501 establishes overarching M&T safety management compliance, while Reg 510 governs load safety and load restraint across its 7 dedicated Schedules—explicitly including Schedule 6 (Movement of Damaged Vehicles, Aircraft and Equipment) and Schedule 7 (Lifting, Winching and Recovery Operations).",
+      "source_excerpt": "510 – Load safety and load restraint: Those planning, managing, supporting, or undertaking the loading of materiel shall make sure that arrangements are in place for the safe loading, restraint, transportation and unloading is conducted in line with the appropriate Schedules [Schedule 1 Road; 2 Rail; 3 Air; 4 Sea; 5 Container; 6 Movement of Damaged Vehicles, Aircraft and Equipment; 7 Lifting, Winching and Recovery Operations]."
+    },
+    {
+      "id": "dlsr-reg-042",
+      "source": "DLSR Regulations (v3.0, Apr 2026)",
+      "edition_date": "Version 3.0 (1 April 2026)",
+      "ref_code": "400 & 600 Series · Reg 403 & Reg 603 (Out-of-Scope SEC Use vs Restricted LVC)",
+      "series": "600",
+      "category": "compliance",
+      "prompt": "Scenario: An urgent operational modification alters a certified Land System's operating envelope before full recertification is complete. How do Reg 403 and Reg 603 interact to maintain regulatory control?",
+      "options": [
+        "Both regulations are waived permanently during urgent capability deployments",
+        "Reg 403 requires assessing the increased risk and authorising out-of-scope use at the appropriate level for an operational imperative, while Reg 603 requires Post Certification Activity to keep the Certification Case current and maintain a valid LVC or Restricted LVC through life",
+        "Only Reg 105 (Environmental Nuisance) needs to be checked",
+        "The Land System automatically loses its status as a Land System under DLSR"
+      ],
+      "correct_index": 1,
+      "explanation": "Operating outside the SEC requires Reg 403's formal risk-assessment and appropriate-level authorisation process, and maintaining certification validity across modifications requires Reg 603's Post Certification Activity to keep the Certification Case current and hold a valid LVC or Restricted LVC.",
+      "source_excerpt": "403 – Operating Outside the Scope of the SEC: When an operational imperative arises to operate outside the scope of the SEC, the Accountable Person shall have a process to adequately assess the increased risk and authorise the continued use at the appropriate level. 603 – Post Certification Activity: ...maintain a current Land Systems Certification Case and a valid Land System Variant Certificate (LVC) / Restricted LVC for the service life of the Land System."
+    }
+  ],
+  "regulations_index": [
+    {
+      "series": "100",
+      "code": "Reg 101",
+      "title": "Authority and Accountability",
+      "summary": "Each organisation engaged in (or contributing to) Defence Land Domain activities shall identify the Accountable Person(s) who sets down and implements the HS&EP management arrangements for activities in their specified area of responsibility.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "100",
+      "code": "Reg 102",
+      "title": "Safety and Environmental Management Systems",
+      "summary": "Accountable Persons shall make sure that a suitable and sufficient Safety and Environmental Management Systems (SEMS) is produced, maintained, and followed by all organisations within their area of responsibility.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "100",
+      "code": "Reg 103",
+      "title": "Assurance",
+      "summary": "Accountable Persons shall make sure that suitable and sufficient assurance arrangements are in place to demonstrate compliance with DLSR regulatory requirements including contracted solutions.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "100",
+      "code": "Reg 104",
+      "title": "Environmental Damage",
+      "summary": "Accountable Persons shall take all practicable steps to ensure that environmental damage caused by Defence Land Domain activity is prevented and remedied.",
+      "status": "Updated Apr 2026 (Environmental Damage)"
+    },
+    {
+      "series": "100",
+      "code": "Reg 105",
+      "title": "Environmental Nuisance",
+      "summary": "Accountable Persons shall put management systems in place to minimise statutory environmental nuisances (smoke, noise and artificial light) caused by Defence Land Domain activity.",
+      "status": "New Apr 2026 (Environmental Nuisance)"
+    },
+    {
+      "series": "100",
+      "code": "Reg 106",
+      "title": "Biosecurity",
+      "summary": "Accountable Persons shall put management systems in place to comply with local authority, national and international legislative requirements to prevent a biosecurity risk, damage or polluting to the environment caused by Defence Land Domain activity.",
+      "status": "New Apr 2026 (Biosecurity)"
+    },
+    {
+      "series": "100",
+      "code": "Reg 107",
+      "title": "Competence and Currency",
+      "summary": "Accountable Persons shall make sure that all personnel possess the combination of appropriate and current: knowledge, skills, experience and behaviours, that allow them to make informed decisions and carry out a defined task (perform or supervise), along with the currency of that knowledge, skills, experience and ability to apply it in a given work situation.",
+      "status": "Renumbered Apr 2026 (formerly 105)"
+    },
+    {
+      "series": "100",
+      "code": "Reg 108",
+      "title": "Duly Authorised Organisations",
+      "summary": "Duly Authorised Organisations (DAO) authorised by DLSR to conduct specific activities shall demonstrate compliance with their respective Charter.",
+      "status": "Renumbered Apr 2026 (formerly 106)"
+    },
+    {
+      "series": "200",
+      "code": "Reg 201",
+      "title": "Adventurous Training Safety and Environment Advice",
+      "summary": "Accountable Persons shall make sure they can access safety and environmental advice from competent people for the activities they plan to authorise.",
+      "status": "Updated Apr 2026 (added Environment)"
+    },
+    {
+      "series": "200",
+      "code": "Reg 202",
+      "title": "Equipment",
+      "summary": "Accountable Persons shall make sure that all AT equipment is fit for purpose, properly maintained, users are trained in its use, it is routinely inspected by a competent person, and serviced when necessary. Damaged or outdated equipment shall be disposed of appropriately.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "200",
+      "code": "Reg 203",
+      "title": "Emergency Action Planning and First Aid",
+      "summary": "Accountable Persons shall make sure there are plans for emergency, and first aid, situations in place with all staff briefed on their roles and responsibilities. All instructors shall, if required by their qualification, have a current and relevant first-aid certificate.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "200",
+      "code": "Reg 204",
+      "title": "Adventurous Training Centre Licencing",
+      "summary": "Accountable Persons shall make sure that their Centre(s) hold a valid licence issued by the ATSR, or from 1 April 2025, one issued by the DLSR.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "200",
+      "code": "Reg 205",
+      "title": "Risk Assessments",
+      "summary": "Accountable Persons shall make sure they have suitable and sufficient risk assessments for activities.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "200",
+      "code": "Reg 206",
+      "title": "High Risk Sport Regulations",
+      "summary": "Accountable Persons shall make sure that suitable and sufficient arrangements are in place for the safety of people taking part in Sport when conducted on duty.",
+      "status": "Updated Apr 2026 (Sport Shooting added)"
+    },
+    {
+      "series": "200",
+      "code": "Reg 207",
+      "title": "Accident and Incident Reporting and Investigation",
+      "summary": "Accountable Persons shall make sure that all accidents and incidents relating to AT or Sport are recorded, reported, and appropriately investigated.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "300",
+      "code": "Reg 301",
+      "title": "Fuel and Gas Risk Assessments",
+      "summary": "Accountable Persons must make sure that F&GS facilities have suitable and sufficient risk assessments for all processes and activities involving gases, fuel and lubricants which are reviewed on a regular basis. Where a risk assessment identifies a requirement, the finding must be acted upon.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "300",
+      "code": "Reg 302",
+      "title": "Fuel and Gas Emergency Arrangements",
+      "summary": "Accountable Persons must make sure that F&GS facilities have suitable and sufficient emergency arrangements.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "300",
+      "code": "Reg 303",
+      "title": "The Dangerous Substances and Explosive Atmospheres Regulations 2002",
+      "summary": "Accountable Persons shall make sure that a risk assessment in line with DSEAR is completed for each F&GS facility.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "300",
+      "code": "Reg 304",
+      "title": "Bulk Fuel and Gases Infrastructure",
+      "summary": "Accountable Persons shall make sure that their F&GS facility infrastructure is sited, designed, constructed, maintained, operated, decommissioned (taken out of service) and disposed of in a way that is safe, environmentally sound and fit for purpose.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "300",
+      "code": "Reg 305",
+      "title": "Fuel and Gas Maintenance Inspection and Certification",
+      "summary": "Accountable Persons shall make sure that their F&GS facility infrastructure is properly maintained, inspected and, where necessary, either: • certified to guarantee that they are fit for continued use, or • decommissioned (taken out of service).",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "300",
+      "code": "Reg 306",
+      "title": "Fuel and Gas Operations",
+      "summary": "Accountable Persons must make sure that they have appropriate, current and concise procedures that detail normal, abnormal and emergency activities for their F&GS facilities.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 401",
+      "title": "Safety and Environmental Cases",
+      "summary": "The Accountable Person shall make sure that a valid and proportionate Safety and Environmental Case (SEC) is established, used, and maintained for the life of that Land System or capability. The Accountable Person shall make sure that their Land System or capability is used within the scope of the SEC.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 402",
+      "title": "Safety and Environmental Case Strategy",
+      "summary": "The Accountable Person for a Land System or capability shall make sure that there is a strategy in place for the development and ongoing management of SEC.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 403",
+      "title": "Operating Outside the Scope of the Safety and Environmental Case",
+      "summary": "When an operational imperative arises to operate outside the scope of the SEC, the Accountable Person shall have a process to adequately assess the increased risk and authorise the continued use at the appropriate level (within or outside the organisation). The Accountable Person shall be responsible for obtaining an Operational Dispensation if the Land System or capability is to be used outside the scope of its SEC due to an operational imperative.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 404",
+      "title": "Compliance with Legislation and Standards",
+      "summary": "The Accountable Person shall make sure that all legal requirements for their Land System have been identified, managed and recorded.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 405",
+      "title": "Exemption Cases",
+      "summary": "Accountable Persons shall make sure that a formal exemption case submission is presented to the DLSR where a legal exemption is necessary and permitted, prior to use, for each Land System in line with DLSR Standard Operating Procedure 3 – Legislative DEDs Process. (Internal MOD access only).",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 406",
+      "title": "System Management",
+      "summary": "The Accountable Person shall make sure that documented management arrangements, processes and procedures are in place for their specific Land System or capability prior to use and as a minimum includes: a. equipment care; b. Safety and Environmental Case Report; c. Configuration Management (CM); d. asset management; e. record keeping; f. safety and engineering notices; g. mandatory Inspection, Testing and Calibration Standards. The Accountable Person shall make sure the above management arrangements are maintained, reviewed, and updated at regular intervals throughout the life of the Land System or capability.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 407",
+      "title": "Vehicle Mandatory Equipment Inspections",
+      "summary": "Accountable Persons shall make sure that Mandatory Equipment Inspections (MEIs) are conducted on road-going vehicles and Non-Road going Mobile Machinery in line with the ESRS.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 408",
+      "title": "Vehicle Maintenance",
+      "summary": "Accountable Persons shall make sure that military road-going vehicles and Non-Road going Mobile Machinery are maintained in line with the ESRS.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 409",
+      "title": "Mandatory Equipment Inspection Facilities",
+      "summary": "Accountable Persons shall make sure that MEI facilities meet the requirements of the ESRS.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 410",
+      "title": "Authorisation of Mandatory Equipment Inspection Facilities",
+      "summary": "Accountable Persons shall make sure that test facilities (including those carried out by approved civilian contractors) are authorised in-line with the ESRS.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 411",
+      "title": "Certification of Vehicles Transporting Hazardous Materials",
+      "summary": "Accountable Persons shall make sure that all vehicle types that are required for the Carriage of Dangerous Goods (CDG) by road shall have their periodic examination / certification completed in accordance with the Agreement Concerning the International Carriage of Dangerous Goods by Road (ADR) (and when applicable International Maritime Dangerous Goods (IMDG) / International Carriage of Dangerous Goods by Rail / International Air Transport Association Dangerous Goods Regulations) legislation and ESRS. Accountable Persons shall also make sure that road going tanker vehicles and trailers which are ADR / IMDG certified shall be tank certified in accordance with the ESRS.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 412",
+      "title": "Land System Sale",
+      "summary": "The Accountable Person for a Land System shall make sure that upon sale, the designated MOD disposal agency or receiving persons are formally notified of the legal, safety and environmental issues associated with that Land System or its component parts. The formal notification shall include, as a minimum: a. relevant risks and mitigations; b. the identification of Hazardous materials; c. relevant DEDs from legislation; d. that DEDs from legislation apply solely for UK Defence purposes and when granted for a Land System cannot be transferred when systems are sold.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 413",
+      "title": "Land System Disposal",
+      "summary": "Accountable Persons shall make sure that a disposal plan for the Land System, or capability, its component parts and associated consumable items is developed and included within the SEC.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "400",
+      "code": "Reg 414",
+      "title": "Design Requirements for Transportability",
+      "summary": "Those responsible for the procurement and through life management of Defence equipment shall make sure that arrangements are in place to make sure that equipment is designed and manufactured to meet the requirements for load restraint, recovery, and its safe transportation by any mode2.",
+      "status": "Moved from 500 Series (v2.0/v3.0)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 501",
+      "title": "M&T safety management",
+      "summary": "Those planning, managing, supporting, or undertaking M&T activity shall have arrangements in place to make sure that all activity is conducted safely and in line with national and international legislation, Defence regulation and HS&EP policy.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 502",
+      "title": "Workplace transport safety",
+      "summary": "Those providing, managing, supporting or undertaking any M&T activity on the Defence estate, or elsewhere, shall make sure that a safe system of work is applied so that any residual risk is reduced to a level that is ALARP.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 503",
+      "title": "Establishing a safe system of work",
+      "summary": "Those planning, managing, supporting, or undertaking M&T activity shall make sure they document, implement, and maintain safe systems of work so that the residual risks posed have been reduced to a level that is ALARP.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 504",
+      "title": "Movement processing",
+      "summary": "Those responsible for the management, control or supervision of Defence movement and transport activities shall have robust systems in place to make sure that the risk of carriage of unauthorised Dangerous Goods (DG) or prohibited items on transport platforms is ALARP.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 505",
+      "title": "Defence driving licence acquisition and associated training",
+      "summary": "Those responsible for the management, effective control and supervision of the Defence driving licence acquisition processes and associated training, shall make sure that all activity is conducted in line with Sub-Clause 1 and Schedules 1 to 9 of this regulation.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 506",
+      "title": "Specific requirements for the carriage of dangerous goods",
+      "summary": "Those planning, managing, supporting, or undertaking M&T activities shall make sure that arrangements are in place for the safe preparation, consignment and carriage of articles, equipment or substances classified as Dangerous Goods (DG) in line with Schedule 1 of this regulation.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 507",
+      "title": "M&T activity incident, accident and non-compliance reporting",
+      "summary": "Those responsible for the management, support and conduct of M&T activity shall make sure that all accidents, incidents, and non-compliances are reported, recorded, and appropriately investigated in line with the Sub-clauses and Schedule 1 of this regulation.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 508",
+      "title": "Hazardous stores information",
+      "summary": "Those responsible for the procurement of hazardous substances (or equipment containing hazardous substances, mixtures, or articles) shall make sure that suitable arrangements are in place so that sufficient, current, and appropriate hazardous information and safety data is made available to the user community.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 509",
+      "title": "Control and use of MOD emergency vehicles",
+      "summary": "Those responsible for the operational control, tasking, allocation, and use of MOD provided vehicles shall make sure that only those classified as emergency vehicles are permitted to be operated under emergency (blue light) conditions in line with Schedule 1 of this regulation.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 510",
+      "title": "Load safety and load restraint",
+      "summary": "Those planning, managing, supporting, or undertaking the loading of materiel shall make sure that arrangements are in place for the safe loading, restraint, transportation and unloading is conducted in line with the appropriate Schedules to this regulation.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 511",
+      "title": "Defence rail operating",
+      "summary": "Those planning, managing, supporting, or undertaking rail operating activities shall make sure that arrangements are in place to document, maintain and employ suitable and sufficient safety and environmental management arrangements.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 512",
+      "title": "Control, management and use of MOD provided vehicles",
+      "summary": "Those planning, managing, supporting, or controlling the use of MOD provided vehicles shall make sure that arrangements are in place so that all vehicles are controlled, managed, and used or operated safely.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 513",
+      "title": "Use of operational military vehicles",
+      "summary": "Those planning, managing, supporting, or operating Operational Military Vehicles (OMV) shall make sure that arrangements are in place to facilitate the safe use of the vehicle on public roads.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 514",
+      "title": "Driver management",
+      "summary": "Those planning, managing, supporting, or operating MOD provided vehicles shall put in place suitable arrangements to make sure that drivers are appropriately trained, licenced, and managed.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "500",
+      "code": "Reg 515",
+      "title": "Management of driver’s hours",
+      "summary": "Those planning, managing, supporting, or operating MOD provided vehicles shall make sure that appropriate arrangements are in place so that a driver’s hours are controlled and managed in line with Schedule 1 of this regulation.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "600",
+      "code": "Reg 601",
+      "title": "Land System Certification",
+      "summary": "The Accountable Person shall make sure that Certification Standard requirements are assessed for all Land Systems and where applicable be certified.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "600",
+      "code": "Reg 602",
+      "title": "Certifying a Land System",
+      "summary": "The Accountable Person shall make sure that the Certification Process and associated outputs are complied with for all Land Systems that are agreed to be subject to Certification.",
+      "status": "Extant (v3.0, Apr 2026)"
+    },
+    {
+      "series": "600",
+      "code": "Reg 603",
+      "title": "Post Certification Activity",
+      "summary": "The Accountable Person shall make sure that Post Certification Activity is sufficiently undertaken, as to maintain a current Land Systems Certification Case and a valid Land System Variant Certificate (LVC) / Restricted LVC for the service life of the Land System.",
+      "status": "Extant (v3.0, Apr 2026)"
     }
   ]
 }
