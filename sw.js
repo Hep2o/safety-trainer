@@ -1,5 +1,5 @@
 /* Offline cache for Safety Engineering Trainer. Bump VERSION when content changes. */
-const VERSION = "st-9f4366d6f8";
+const VERSION = "st-ab1d99eb69";
 const SHELL = [
   "./",
   "index.html",
@@ -47,6 +47,7 @@ const SHELL = [
   "data/q8.json",
   "data/q9.json",
   "data/refs.json",
+  "data/regs_dlsr_2026.json",
   "data/regs_dmr_2027.json",
   "data/terms.json",
   "data/terms3.json",
