@@ -354,7 +354,9 @@ textarea[data-trnote]{font:inherit;padding:8px;border:2px solid var(--ink);backg
 /* Regulatory Reference & Knowledge Check module (#regs) */
 .reg-head{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between;margin-bottom:12px}
 .reg-stats{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.reg-modes{margin:0 0 14px}
+.reg-modes{margin:0 0 12px}
+.reg-series-bar{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin:0 0 12px;padding:8px 10px;background:var(--bg-subtle);border:1.5px solid var(--ink)}
+.reg-series-bar .seg button{min-height:32px;padding:4px 9px;font-size:12px}
 .reg-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}
 .reg-layout.has-drawer{grid-template-columns:minmax(0,1.25fr) minmax(0,.95fr)}
 @media(max-width:920px){.reg-layout.has-drawer{grid-template-columns:minmax(0,1fr)}}
@@ -371,6 +373,7 @@ textarea[data-trnote]{font:inherit;padding:8px;border:2px solid var(--ink);backg
 :root.disco-mode .opts button.good{background:var(--ok-tint);border-color:var(--ok);box-shadow:3px 3px 0 var(--ok)}
 :root.disco-mode .opts button.no{background:var(--bad-tint);border-color:var(--bad);box-shadow:3px 3px 0 var(--bad)}
 :root.disco-mode .reg-drawer{border-left-color:#B8FF00}
+:root.disco-mode .reg-series-bar{background:#1F1540;border-color:#00F5FF}
 :root.disco-mode .reg-meta-grid{background:#1F1540;border-color:#00F5FF}
 :root.disco-mode .reg-excerpt{background:#1E1340;border-color:#00F5FF;border-left-color:#B8FF00;color:#F5F7FF}
 :root.disco-mode .reg-crown{border-top-color:#5B3AA8;color:#C8C4F0}

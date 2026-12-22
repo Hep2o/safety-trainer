@@ -6,11 +6,15 @@ function navHtml(nk){return V.map(([v,l])=>`<a href="#${v}" class="${v==nk?"on":
 function renderStartModal(){
   if(!smodalDlg||!D||!D.cases)return;
   const examQ=Q.filter(q=>!q.gen).length,labsN=LABS.reduce((a,l)=>a+l.items.length,0),rc=RevisionStore.counts(),wq=rc.mcqs+rc.cases,isDisco=getUiMode()==="disco";
-  const tickerText=`${D.cases.length} CASE STUDIES • ${examQ} EXAM QUESTIONS • ${labsN} PRACTICE LABS • 6 STUDY TRACKS`;
+  const regQ=typeof RegsKnowledgeCheck!=="undefined"?RegsKnowledgeCheck.totalItemsAllPacks():0;
+  const regIdx=typeof RegsKnowledgeCheck!=="undefined"?RegsKnowledgeCheck.totalIndexedRegsAllPacks():0;
+  const tickerText=`${D.cases.length} CASE STUDIES • ${examQ} EXAM QUESTIONS • ${labsN} PRACTICE LABS • 6 STUDY TRACKS • ${regQ} REG CHECKS (${regIdx} DSA REGS)`;
   smodalDlg.innerHTML=`<div class="smodal-head"><span id="smodal-title" class="smodal-title">SAFETY_TRAINER // ${APP_VER} (${APP_DATE})</span><div class="smodal-acts"><button id="smodal-mode-btn" data-ui-mode class="hbtn mode-toggle${isDisco?" on":""}" aria-pressed="${isDisco}" title="Switch between Clean Mode and Disco Neon Mode">${isDisco?"[ DISCO ]":"[ CLEAN ]"}</button><button id="smodal-close" data-menu-close class="hbtn smodal-x" aria-label="Close menu">[ X ]</button></div></div>
   <div class="telemetry-ticker smodal-ticker" role="region" aria-label="Live application telemetry"><div class="ticker-track"><span class="ticker-item">${esc(tickerText)}</span><span class="ticker-item" aria-hidden="true">${esc(tickerText)}</span></div></div>
   <div class="smodal-grid" role="navigation" aria-label="Quick launch navigation">
-    <button class="smodal-btn go" data-go-track="ethics" data-go-e="E5">Chartership &amp; Ethics (UK-SPEC E5)</button>
+    <button class="smodal-btn go" data-go-regs="regs_dlsr_2026">DSA Land / DLSR (v3.0 · 53 Regs)</button>
+    <button class="smodal-btn" data-go-regs="regs_dmr_2027">DSA Maritime / DMR (2027 · 62 Regs)</button>
+    <button class="smodal-btn" data-go-track="ethics" data-go-e="E5">Chartership &amp; Ethics (UK-SPEC E5)</button>
     <button class="smodal-btn" data-go-track="ram">Barriers &amp; RAM (Bow-Tie / RCM)</button>
     <button class="smodal-btn" data-labgo="area-14-bowtie-sandbox">Area 14: Bow-Tie Sandbox</button>
     <button class="smodal-btn" data-go-compare>Compare Cases Matrix</button>
@@ -19,7 +23,7 @@ function renderStartModal(){
     <button class="smodal-btn" data-go-track="hf">Human Factors (HFI / CRM)</button>
     <button class="smodal-btn" data-go-track="mgmt">Management &amp; Drift Briefs</button>
   </div>
-  <div class="smodal-note"><b>What's New (${APP_VER}):</b> Area 14 Bow-Tie Sandbox (10 flagship cases / ${labsN} labs), side-by-side Compare Cases Matrix, persistent Weak-Area Queue, A4 Revision Printouts &amp; Clean / Disco Neon console mode.</div>
+  <div class="smodal-note"><b>What's New (${APP_VER}):</b> Maximised DLSR v3.0 (60 checks + all 53 Land regs) &amp; DMR 2027 (45 checks + all 62 Maritime regs) with Full Regs Index, Series Filter, Reference Drawer, Area 14 Bow-Tie Sandbox (${labsN} labs) &amp; Clean / Disco Mode.</div>
   <div class="smodal-foot"><label class="smodal-chk"><input type="checkbox" id="smodal-nostart"${isStartModalHidden()?" checked":""}><span>Don't show on startup</span></label></div>`;
 }
 function openStartModal(){if(!smodal)return;renderStartModal();smodal.hidden=false;syncUiMode()}
@@ -64,6 +68,10 @@ function navigateTo(tab,targetId,opts={}){
     else if(TLS.tab=="lab"&&LB)LAST_TEST="lab";
   }else if(h=="tracks"){
     if(opts.trTab){TRS.tab=opts.trTab;TRS.e=opts.trE||"";TRS.open="";TRS.show=false}
+  }else if(h=="regs"&&typeof RegsKnowledgeCheck!=="undefined"){
+    if(opts.regPack)RegsKnowledgeCheck.setPack(opts.regPack);
+    if(opts.regMode)RegsKnowledgeCheck.setMode(opts.regMode);
+    if(opts.regSeries)RegsKnowledgeCheck.setSeries(opts.regSeries);
   }
   if(opts.collapse!==false){
     const accMap={drill:"quiz",tools:"labs",compare:"labs",tracks:"study",cases:"cases",theory:"theory",regs:"regs"};
@@ -104,8 +112,11 @@ if(b.hasAttribute("data-go-compare")){if(CMP.length<2)CMP=["case-piper-alpha","c
 if(d.tltab){if(d.tltab=="compare")navigateTo("compare");else navigateTo("tools",null,{tlTab:d.tltab});return}
 if(d.labgo){navigateTo("tools",null,{labId:d.labgo,labIdx:0});return}
 if(d.thGo!=null){navigateTo("theory",d.thGo||null);return}
+if(d.goRegs!=null){navigateTo("regs",null,{regPack:d.goRegs||undefined,regMode:d.goRegsMode||undefined});return}
 if(d.regPack){RegsKnowledgeCheck.setPack(d.regPack);draw();return}
 if(d.regMode){RegsKnowledgeCheck.setMode(d.regMode);draw();return}
+if(d.regSeries!=null){RegsKnowledgeCheck.setSeries(d.regSeries);draw();return}
+if(d.regDrillSeries){REG_STATE.mode="scen";REG_STATE.weakOnly=false;RegsKnowledgeCheck.setSeries(d.regDrillSeries);draw();scrollActivePanel(null);return}
 if(b.hasAttribute("data-reg-weak")){RegsKnowledgeCheck.toggleWeak(d.regWeak==="1"?true:undefined);draw();return}
 if(d.regPick!=null){RegsKnowledgeCheck.pick(+d.regPick);draw();return}
 if(b.hasAttribute("data-reg-next")){RegsKnowledgeCheck.next();draw();scrollActivePanel(null);return}
@@ -204,7 +215,7 @@ document.addEventListener("keydown",e=>{const t=e.target,typing=t&&(t.tagName=="
 sheet.addEventListener("click",e=>{if(e.target==sheet)closeSheet()});
 if(smodal){smodal.addEventListener("click",e=>{if(e.target==smodal)closeStartModal()});smodal.addEventListener("change",e=>{if(e.target&&e.target.id=="smodal-nostart")setStartModalHidden(e.target.checked)})}
 document.addEventListener("keydown",e=>{if(e.key=="Escape"){closeSheet();closeStartModal()}});
-main.addEventListener("input",e=>{const t=e.target;if(t.dataset.pnote!=null){const k=t.dataset.pnote,v=t.value;if(v.trim())S.pn[k]=v;else delete S.pn[k];save()}if(t.dataset.refl){cpdDay();(S.cpd[t.dataset.refl]||{}).r=t.value;save()}if(t.id=="gq"){gq=t.value;draw()}if(t.dataset.note){S.notes[t.dataset.note]=t.value;save()}});
+main.addEventListener("input",e=>{const t=e.target;if(t.dataset.pnote!=null){const k=t.dataset.pnote,v=t.value;if(v.trim())S.pn[k]=v;else delete S.pn[k];save()}if(t.dataset.refl){cpdDay();(S.cpd[t.dataset.refl]||{}).r=t.value;save()}if(t.id=="gq"){gq=t.value;draw()}if(t.id=="reg-idx-q"&&typeof REG_STATE!=="undefined"){REG_STATE.query=t.value;draw();const ri=document.getElementById("reg-idx-q");if(ri){ri.focus();ri.setSelectionRange(REG_STATE.query.length,REG_STATE.query.length)}}if(t.dataset.note){S.notes[t.dataset.note]=t.value;save()}});
 
 let dp=null;const ib=document.getElementById("inst");window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;ib.hidden=false});ib.addEventListener("click",async()=>{if(!dp)return;dp.prompt();try{await dp.userChoice}catch(x){}dp=null;ib.hidden=true});window.addEventListener("appinstalled",()=>{ib.hidden=true});
 try{if("serviceWorker" in navigator&&(location.protocol=="https:"||location.hostname=="localhost"))navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}
