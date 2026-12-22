@@ -210,7 +210,7 @@ let dp=null;const ib=document.getElementById("inst");window.addEventListener("be
 try{if("serviceWorker" in navigator&&(location.protocol=="https:"||location.hostname=="localhost"))navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}
 /* Content files. cases.json and q-cases.json are built from data/cases/ by tools/build.py. */
 const DATA=["terms","law-terms","terms3","terms4","theories","cases","milestones","acronyms","eras","abbr","refs","q1","q2","q3","q4","q5","q6","q7","q8","q9","q-cases","labs","tracks"];
-const REG_PACK_FILES=["regs_dmr_2027"];
+const REG_PACK_FILES=["regs_dmr_2027","regs_dlsr_2026"];
 Promise.all([...DATA,...REG_PACK_FILES].map(f=>fetch("data/"+f+".json").then(r=>{if(!r.ok)throw new Error(f);return r.json()}))).then(arr=>{const allFiles=[...DATA,...REG_PACK_FILES],g=Object.fromEntries(allFiles.map((f,i)=>[f,arr[i]]));ACR=g.acronyms;LABS=g.labs;TR=g.tracks;ER=g.eras;AB=g.abbr;RF=g.refs;const terms=g.terms.concat(g["law-terms"],g.terms3,g.terms4),theories=g.theories,ms=g.milestones;
 const cases=g.cases.sort((a,b)=>(a.d||"").localeCompare(b.d||""));D={terms,theories,cases,ms};terms.forEach(o=>ALL[o.id]={k:"term",o});theories.forEach(o=>ALL[o.id]={k:"theory",o});cases.forEach(o=>ALL[o.id]={k:"case",o});
 if(typeof RegsKnowledgeCheck!=="undefined")RegsKnowledgeCheck.init(REG_PACK_FILES.map(f=>g[f]));

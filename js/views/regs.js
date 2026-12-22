@@ -111,7 +111,8 @@ const RegsKnowledgeCheck = {
       return;
     }
     if (preserveIfActive && REG_STATE.deck.length && REG_STATE.idx < REG_STATE.deck.length) return;
-    const missedSet = new Set(RegsStore.getMissed(pack.pack_id));
+    const pData = RegsStore.getPack(pack.pack_id);
+    const missedSet = new Set(pData.missed);
     let pool = [];
     if (REG_STATE.weakOnly) {
       const modeMissed = this.itemsForMode(pack, REG_STATE.mode).filter(it => missedSet.has(it.id));
@@ -119,8 +120,9 @@ const RegsKnowledgeCheck = {
     } else {
       const base = this.itemsForMode(pack, REG_STATE.mode);
       const missedFirst = shuf(base.filter(it => missedSet.has(it.id)));
-      const rest = shuf(base.filter(it => !missedSet.has(it.id)));
-      pool = [...missedFirst, ...rest];
+      const unseen = shuf(base.filter(it => !missedSet.has(it.id) && pData.answered[it.id] == null));
+      const mastered = shuf(base.filter(it => !missedSet.has(it.id) && pData.answered[it.id] === true));
+      pool = [...missedFirst, ...unseen, ...mastered].slice(0, 10);
     }
     REG_STATE.deck = pool.map(item => ({
       item,
@@ -262,8 +264,8 @@ const RegsKnowledgeCheck = {
     const defCount = this.itemsForMode(pack, "def").length;
     const scenCount = this.itemsForMode(pack, "scen").length;
     const modeLabel = REG_STATE.weakOnly
-      ? "Weak Areas / Retry Missed"
-      : REG_STATE.mode === "def" ? "Definitions & Roles (DSA03-DMR)" : "Scenario-to-Regulation (DSA02-DMR & Matrix)";
+      ? `${pack.short_title} // Weak Areas / Retry Missed`
+      : REG_STATE.mode === "def" ? `${pack.short_title} // Definitions & Roles` : `${pack.short_title} // Scenario-to-Regulation`;
 
     const headerBar = `<div class="reg-head">
       <div>
@@ -333,7 +335,7 @@ const RegsKnowledgeCheck = {
       body = `<div class="reg-layout${answered && REG_STATE.drawerOpen ? " has-drawer" : ""}">${qCard}${drawer}</div>`;
     }
 
-    const crownBar = `<div class="reg-footer-note sm mut">Regulatory reference source: <a class="lk" href="${esc(pack.source_url)}" target="_blank" rel="noopener">GOV.UK — Defence Maritime Regulations (${esc(pack.edition)})</a> · © Crown copyright (MOD / DSA). Uncontrolled copy for personal study.</div>`;
+    const crownBar = `<div class="reg-footer-note sm mut">Regulatory reference source: <a class="lk" href="${esc(pack.source_url)}" target="_blank" rel="noopener">GOV.UK — ${esc(pack.title)}</a> · © Crown copyright (MOD / DSA). Uncontrolled copy for personal study.</div>`;
 
     return `${this.renderPackAccordion(pack)}<div id="active-panel">${headerBar}${modeBar}${body}${crownBar}</div>`;
   }

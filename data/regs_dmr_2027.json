@@ -1,6 +1,6 @@
 {
   "pack_id": "regs_dmr_2027",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "Defence Maritime Regulations (DMR) — 2027 Edition",
   "short_title": "DSA DMR (2027)",
   "edition": "2027 Edition (Effective 1 Jan 2027)",
@@ -16,14 +16,14 @@
     },
     {
       "code": "DSA03-DMR (2027)",
-      "title": "DSA03-DMR: Regulatory Terms and Definitions (2027 Edition)",
-      "edition_date": "2027 Edition (Published 11 Nov 2026)",
+      "title": "DSA03-DMR: Regulatory Terms and Definitions (2027 Edition, Issue 2.0)",
+      "edition_date": "2027 Edition (Published 1 Nov 2026)",
       "url": "https://assets.publishing.service.gov.uk/media/6af33af204988992d226eb3b/DSA03-DMR_Regulatory_Terms_and_Definitions_2027_Edition.pdf"
     },
     {
       "code": "DMR Compliance Matrix (2027)",
-      "title": "DMR Regulation Compliance Matrix (2027 Edition)",
-      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "title": "DMR Regulation Compliance Matrix (2027 Edition, Version 3.0)",
+      "edition_date": "2027 Edition (Version 3.0, 2 Sept 2026)",
       "url": "https://assets.publishing.service.gov.uk/media/6af2f0ef2735f127c73b290b/DMR_Regulation_Compliance_Matrix_2027_Edition.pdf"
     }
   ],
@@ -32,256 +32,766 @@
       "id": "dmr-def-001",
       "source": "DSA03-DMR (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
-      "ref_code": "Term: Accountable Person (AP) · Reg 204",
+      "ref_code": "Term: Accountable Person (AP) · Reg 101 & Reg 204",
       "category": "definition",
-      "prompt": "Under DSA03-DMR (as cited in DSA02-DMR Scope), what defines an Accountable Person (AP)?",
+      "prompt": "How do DSA03-DMR (2027) and DSA02-DMR Scope define an Accountable Person (AP)?",
       "options": [
-        "The individual held accountable by a Statutory or Defence Regulator for reducing risk of harm, with authority, responsibility and competence to conduct or stop an activity and carry out improvement",
-        "An external accredited auditor appointed by the DMR to issue Naval Authority Certificates on behalf of a delivery team",
+        "A person holding Accountability for the activity who is empowered to make safety-related executive decisions, with authority, responsibility and competence to conduct or stop an activity and carry out improvement",
+        "An external accredited auditor appointed by DMR to issue Naval Authority Certificates on behalf of a delivery team",
         "Any contractor site supervisor who signs a permit-to-work during refit or harbour maintenance",
         "A Head Office committee member responsible solely for drafting MOD environmental policy statements"
       ],
       "correct_index": 0,
-      "explanation": "DSA03-DMR defines the Accountable Person (AP) as the individual held accountable by a Statutory or Defence Regulator who possesses the authority, responsibility and competence to conduct or stop an activity and carry out improvement (DSA02-DMR Scope para 18; Reg 204). Contracting out work never diminishes Crown accountability (para 19).",
-      "source_excerpt": "The individual held accountable by a Statutory or Defence Regulator for reducing risk of harm. The person who is in a position of authority, responsibility and competence to conduct or stop an activity and to carry out improvement within an organisation."
+      "explanation": "DSA03-DMR (p.6) defines the Accountable Person as holding accountability for the activity and empowered to make safety-related executive decisions, expanded in DSA02-DMR Scope para 18 as having the authority, responsibility and competence to conduct or stop an activity and carry out improvement.",
+      "source_excerpt": "Accountable Person (AP), is a person holding Accountability for the activity who is empowered to make safety-related executive decisions. [DSA02 Scope para 18: The person who is in a position of authority, responsibility and competence to conduct or stop an activity and to carry out improvement within an organisation.]"
     },
     {
       "id": "dmr-def-002",
       "source": "DSA03-DMR (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
-      "ref_code": "Term: ALARP (As Low As Reasonably Practicable)",
+      "ref_code": "Term: Duty Holders (DHs) · Reg 306 & JSP 815",
       "category": "definition",
-      "prompt": "In DSA03-DMR (2027), which factor is explicitly included alongside financial or resource costs when demonstrating that a risk is ALARP?",
+      "prompt": "Under DSA03-DMR (2027), who do Duty Holders (DHs) owe a legal duty of care to, and what standard of risk must they ensure?",
       "options": [
-        "Only direct procurement expenditure within the current financial year",
-        "The loss of defence capability as well as financial or other resource costs",
-        "Public media sentiment measured over the vessel's previous deployment",
-        "Whether a civilian commercial ship of similar tonnage has adopted the measure"
+        "Only uniformed Royal Navy personnel on board, ensuring zero residual risk at all times",
+        "Personnel under their command, temporary participants within their Area of Responsibility, and the wider public affected by operations—ensuring Risks to Life are ALARP and Tolerable",
+        "Only civilian contractors working inside UK dockyard ports, ensuring compliance with commercial insurance terms",
+        "Only the Defence Maritime Regulator during scheduled 3rd Line of Defence inspections"
       ],
       "correct_index": 1,
-      "explanation": "DSA03-DMR defines ALARP in a defence context: a risk is ALARP when the cost of further risk reduction—explicitly including loss of defence capability as well as financial or other resource costs—is shown to be disproportionate to the risk-reduction benefit gained.",
-      "source_excerpt": "A risk is ALARP when it has been demonstrated that the cost of any further Risk Reduction, where the cost includes the loss of defence capability as well as financial or other resource costs, is disproportionate to the benefit obtained from the risk reduction."
+      "explanation": "DSA03-DMR (p.13) defines Duty Holders as individuals holding a legal duty of care for personnel under command, temporary participants within their AoR, and the wider public affected by their operations, legally accountable for safe operation and ensuring Risks to Life are ALARP and Tolerable (per JSP 815).",
+      "source_excerpt": "Duty Holders (DHs) are individuals who have a duty of care for the personnel under their command; those who, by virtue of their temporary involvement in activities, come within an DH's Area of Responsibility (AoR); and the wider public who may be affected by their operations. They are thus legally accountable for the safe operation of systems in their AoR and for ensuring that Risks to Life are As Low As Reasonably Practicable and Tolerable."
     },
     {
       "id": "dmr-def-003",
       "source": "DSA03-DMR (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
-      "ref_code": "Term: Assurance · Reg 901",
+      "ref_code": "Term: Designated Person Ashore (DPA) · Reg 207",
       "category": "definition",
-      "prompt": "How does DSA03-DMR (2027) define 'Assurance' in the Defence Maritime regulatory domain?",
+      "prompt": "According to DSA03-DMR (2027) (adapted from the ISM Code), what is the core function of a Designated Person Ashore?",
       "options": [
-        "The act of transferring operational risk ownership from the Duty Holder to the Defence Maritime Regulator",
-        "A one-off design sign-off conducted prior to a ship's initial sea trials",
-        "The process of providing confidence to the Accountable Person that activities, systems, and controls are operating effectively, safely, and in compliance with MOD policies, regulations, and risk management requirements",
-        "An informal peer review carried out exclusively after a reportable incident occurs"
+        "An external classification surveyor who issues certificates only during dry-docking",
+        "A harbour pilot responsible for berthing warships in UK dockyard ports",
+        "A competent engineer or operator within the organisation who has direct access to the highest levels of management, providing a link between a Duty Holder and those on-board",
+        "A commercial procurement officer who negotiates contractor liability waivers"
       ],
       "correct_index": 2,
-      "explanation": "DSA03-DMR defines Assurance as the process of providing confidence to the Accountable Person that activities, systems, and controls operate effectively, safely, and in compliance with MOD policies, regulations, and risk management requirements (supporting 1st, 2nd, and 3rd Line of Defence checks under Reg 901).",
-      "source_excerpt": "Assurance is the process of providing confidence to the Accountable Person that activities, systems, and controls are operating effectively, safely, and in compliance with MOD policies, regulations, and risk management requirements."
+      "explanation": "DSA03-DMR (p.12, first used at Reg 207) defines the Designated Person Ashore as a competent engineer or operator with direct access to the highest levels of management, bridging the Duty Holder and personnel on-board (adapted from the ISM Code).",
+      "source_excerpt": "A competent engineer or operator within the organisation who has direct access to the highest levels of management, providing a link between a Duty Holder and those on-board. [Adapted from the ISM Code]"
     },
     {
       "id": "dmr-def-004",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "Term: Authority / Authorities · 200 Series",
+      "category": "definition",
+      "prompt": "In DSA03-DMR (2027), what distinguishes an 'Authority' (supporting/technical authority in the 200 Series) from a general adviser?",
+      "options": [
+        "They are charged with Duty Holder-facing responsibility to systematically ensure fitness for purpose of specified activities, systems or arrangements through life, can approve changes, and are accountable for their advice",
+        "They hold no accountability for advice and operate strictly outside the Duty Holding chain",
+        "They are external statutory inspectors employed by the Maritime and Coastguard Agency",
+        "They only review documentation after a vessel enters the Disposal phase"
+      ],
+      "correct_index": 0,
+      "explanation": "DSA03-DMR (p.8) defines Authority/Authorities (200 Series) as competent individuals or leaders charged with Duty Holder-facing responsibility to ensure through-life fitness for purpose, make decisions or approve changes, and remain accountable for their advice.",
+      "source_excerpt": "A Person, themselves competent individually or leading an organisation who is charged with Duty Holder facing responsibility to systematically ensure the fitness for purpose of a specified group of activities, systems or management arrangements through life and to make decisions or approve changes. They may authorise, endorse, and recommend good practice and is accountable for their advice."
+    },
+    {
+      "id": "dmr-def-005",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "Term: Platform Authority (PA) vs Equipment Authority (EA) · Reg 208 & Reg 209",
+      "category": "definition",
+      "prompt": "How does DSA03-DMR (2027) distinguish between a Platform Authority (PA) and an Equipment Authority (EA)?",
+      "options": [
+        "The PA manages ports and harbours only, while the EA manages military diving teams",
+        "The PA delivers a platform's HS&EP artefacts, arrangements and Design Authority function on behalf of the AP; the EA manages the procurement, development and Management Regime for specific equipment or a ship subsystem",
+        "The PA is always a civilian contractor, while the EA is always the Ship's Commanding Officer",
+        "The EA has sole accountability for whole-ship Sea Clearance, while the PA writes the Safety Management Certificate"
+      ],
+      "correct_index": 1,
+      "explanation": "DSA03-DMR (p.14 & p.19) distinguishes the Platform Authority (delivering platform HS&EP artefacts/arrangements and Design Authority function for the AP) from the Equipment Authority (procuring, developing and maintaining the Management Regime for equipment or a ship subsystem).",
+      "source_excerpt": "Platform Authority: The competent person granted the authority to deliver a platform's HS&EP artifacts & arrangements, and to ensure delivery of the Design Authority function on behalf of the Accountable Person. Equipment Authority: The Organisation charged with the procurement, development and maintenance of the Management Regime (which may include the design authority) for equipment or a subsystem of a ship or maritime equipment."
+    },
+    {
+      "id": "dmr-def-006",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "Term: Design Authority (DA) · Reg 208",
+      "category": "definition",
+      "prompt": "Under DSA03-DMR (2027), what are the core responsibilities of a Design Authority (DA)?",
+      "options": [
+        "Granting statutory exemptions on behalf of the Secretary of State for Defence",
+        "Conducting 3rd Line of Defence enforcement audits across MOD shipping",
+        "Developing and maintaining the ship/system/equipment design to support the Platform Authority, including configuration management and reliable operation/maintenance information",
+        "Issuing Defence Diving Safety Certificates to commercial diving contractors"
+      ],
+      "correct_index": 2,
+      "explanation": "DSA03-DMR (p.12, first used at Reg 208) defines the Design Authority as responsible for developing and maintaining the design in support of the Platform Authority, including configuration management and reliable operational and maintenance information.",
+      "source_excerpt": "The DA is responsible for developing and maintaining the ship/system/equipment design to support the delivery of the Platform Authority role. Provide configuration management of the design, including reliable information relating to the operation and maintenance of the ship/system or equipment."
+    },
+    {
+      "id": "dmr-def-007",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "Term: Duly Authorised Person (DAP) / Organisation (DAO) · Reg 202 & Reg 903",
+      "category": "definition",
+      "prompt": "How does DSA03-DMR (2027) define a Duly Authorised Person (DAP) or Duly Authorised Organisation (DAO)?",
+      "options": [
+        "An internal MOD person or organisation demonstrating competence, accredited to provide second-party assurance (e.g. audit, overseeing trials, certification surveys) beyond normal line duties",
+        "Any ship's crew member authorised to operate deck winches during harbour berthing",
+        "An external commercial shipyard granted automatic exemption from DSA02-DMR",
+        "A parliamentary body that drafts UK maritime primary legislation"
+      ],
+      "correct_index": 0,
+      "explanation": "DSA03-DMR (p.13) defines DAP/DAO as an accredited, competent internal MOD person or organisation providing second-party assurance (audit, trials oversight, surveys and certification inspections) that goes beyond normal line management duties, governed by a Charter under Reg 903.",
+      "source_excerpt": "A person or organisation, internal to the Ministry of Defence that demonstrates competence, accredited to provide second party assurance of the conduct of an activity to a Duty Holder and considered by the Regulator to significantly affect the safety or environmental protection of MOD Shipping activities, as responsibilities go beyond their normal managerial duties or across line responsibilities (e.g. being charged with audit, overseeing, accepting test and trials, conducting surveys and inspections to certify)."
+    },
+    {
+      "id": "dmr-def-008",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "Term: Naval Authority (NA) · Reg 208 & Reg 605",
+      "category": "definition",
+      "prompt": "What is the role and independence status of the Naval Authority under DSA03-DMR (2027)?",
+      "options": [
+        "It reports directly to each ship's Commanding Officer to approve operational tasking",
+        "It is a DMR Duly Authorised Organisation, independent of Duty Holders, accredited to provide certification and develop standards, Rules and good-practice guidance for key hazard areas",
+        "It is a civilian trade association representing commercial shipbuilders",
+        "It is the Head Office committee that sets the MOD's annual defence budget"
+      ],
+      "correct_index": 1,
+      "explanation": "DSA03-DMR (p.17) defines the Naval Authority as a DMR Duly Authorised Organisation, independent of Duty Holders, accredited to certify specified hazard areas and maintain Naval Authority Rules and guidance.",
+      "source_excerpt": "A DMR Duly Authorised Organisation, independent of Duty Holders and which is accredited to provide certification for specified hazard areas. The Naval Authority identifies and develops standards and Rules as well as providing advice and guidance on good practice relating to the Key hazard areas it covers."
+    },
+    {
+      "id": "dmr-def-009",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "Term: Approval to Authorise MOD Shipping (AtAMS) · Reg 202 & Reg 607",
+      "category": "definition",
+      "prompt": "What does an Approval to Authorise MOD Shipping (AtAMS) issued by DMR signify under DSA03-DMR (2027)?",
+      "options": [
+        "A waiver permitting a ship to sail indefinitely without Naval Authority Certification",
+        "A temporary harbour berthing permit issued by the local Port Authority",
+        "Evidence issued by DMR that the holding organisation is capable of complying with the requirements of DSA02-DMR Regulations",
+        "A commercial charter contract transferring vessel ownership to a private operator"
+      ],
+      "correct_index": 2,
+      "explanation": "DSA03-DMR (p.6) defines AtAMS as a document issued by DMR accepted as evidence that the holding organisation is capable of complying with DSA02-DMR Regulations; under Reg 607, MOD shipping shall only be authorised to operate by an AP holding a DMR AtAMS.",
+      "source_excerpt": "A document issued by DMR that should be accepted as evidence that the holding organisation is capable of complying with the requirements of DSA02-DMR Regulations."
+    },
+    {
+      "id": "dmr-def-010",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "Term: Operating Envelope · Reg 208 & Reg 306",
+      "category": "definition",
+      "prompt": "How does DSA03-DMR (2027) define a platform's 'Operating Envelope'?",
+      "options": [
+        "A set of formally calculated limits defining system behaviour and uncertainty within which risks are ALARP for reasonably foreseeable normal operation, plus certified margins for abnormal operations documented in the Safety Case",
+        "The geographical boundary of UK territorial waters within 12 nautical miles of the coast",
+        "The maximum annual fuel consumption allowed for a naval vessel class",
+        "A verbal agreement between the Commanding Officer and Harbour Master before leaving port"
+      ],
+      "correct_index": 0,
+      "explanation": "DSA03-DMR (p.18) defines the Operating Envelope as formally calculated limits within which risks are ALARP during normal running, including safety and environmental margins documented in the authorised platform Safety Case.",
+      "source_excerpt": "A set of limits calculated by formal and structured methods to define the nature of a system, and levels of uncertainty inside which risks are ALARP for a group of 'reasonably foreseeable' activities, during 'normal' running operation. Where it becomes desirable to operate outside the envelope (on either an occasional or enduring basis), it includes the calculation of safety and environmental margins."
+    },
+    {
+      "id": "dmr-def-011",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "Term: Operational Imperative · Reg 307",
+      "category": "definition",
+      "prompt": "Under DSA03-DMR (2027), what is an 'Operational Imperative', and what is required regarding the resulting military risk hazards?",
+      "options": [
+        "Any routine training exercise that runs behind schedule; no additional risk communication is needed",
+        "Circumstances tolerated by an Operating Authority that take system use outside the SEC/CSES operating envelope as essential to achieve an operational objective—hazards must be disseminated to users and agreed by the Operating Duty Holder (ODH)",
+        "A statutory disapplication automatically granted whenever a ship leaves UK waters",
+        "A permanent change to the platform's Design Description without Platform Authority review"
+      ],
+      "correct_index": 1,
+      "explanation": "DSA03-DMR (p.18, first used at Reg 307) defines Operational Imperative as circumstances essential to achieve a Defence Task outside the SEC/CSES operating envelope, requiring hazards from military risk to be disseminated to users and agreed by the Operating Duty Holder (ODH).",
+      "source_excerpt": "A set of circumstances tolerated by an Operating Authority that would take the use of the system outside the scope of an operating envelope from a Safety and/or Environmental Case and summarised CSES, that deem it essential to achieve an operational objective or Defence Task. Hazards arising from military risk must be disseminated to users and agreed by the operational duty holder (ODH)."
+    },
+    {
+      "id": "dmr-def-012",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "Terms: Safe to Operate vs Operate Safely · Reg 208 & Reg 906",
+      "category": "definition",
+      "prompt": "What is the distinction in DSA03-DMR (2027) between 'Safe to Operate' and 'Operate Safely'?",
+      "options": [
+        "'Safe to Operate' applies only to submarines, while 'Operate Safely' applies only to surface boats",
+        "Both terms mean the exact same equipment maintenance check performed by a contractor",
+        "'Safe to Operate' declares a platform is safe within its operating envelope; 'Operate Safely' is the Accountable Person's (usually DDH) collective assessment across all Risk Control Systems and DLODs for a specific operational context",
+        "'Operate Safely' is declared by the Design Authority at manufacture, while 'Safe to Operate' is declared by the Harbour Master"
+      ],
+      "correct_index": 2,
+      "explanation": "DSA03-DMR (p.18 & p.20) separates platform material readiness ('Safe to Operate' within the operating envelope) from whole-capability operational readiness ('Operate Safely': collective assessment across each RCS and DLODs by the AP/DDH for a specific operational context).",
+      "source_excerpt": "Safe to Operate: A declaration that a platform is safe to be operated within the confines of its operating envelope. Operate Safely: The collective assessment of each RCS by the accountable person (usually the Delivery Duty Holder) that a shipping activity is collectively safe across DLOD's, given a specific operational context and awareness."
+    },
+    {
+      "id": "dmr-def-013",
       "source": "DSA03-DMR (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
       "ref_code": "Term: Command Safety and Environmental Summary (CSES) · Reg 306 & Reg 608",
       "category": "definition",
       "prompt": "What is the purpose of a Command Safety and Environmental Summary (CSES) under DSA03-DMR (2027), and what certificate depends on it?",
       "options": [
-        "It replaces the vessel's full Safety Case Report once a ship enters disposal, and is a prerequisite for ship recycling",
-        "It summarises the Safety Case Report to baseline Sea Clearance and inform the Ship's Commanding Officer of the safe and environmentally sound operating envelope, and is a prerequisite for a Safety Management Certificate (SMC)",
-        "It records commercial diving contractor qualifications and is a prerequisite for a Defence Diving Safety Certificate (DDSC)",
-        "It logs port explosive limits and is a prerequisite for an Exemption Certificate from the Secretary of State"
+        "It replaces the full Safety Case Report once a ship enters disposal, and is a prerequisite for ship recycling",
+        "It summarises the Safety Case Report to baseline Sea Clearance and inform a Ship's Commanding Officer of the safe and environmentally sound operating envelope, and is a prerequisite for a Safety Management Certificate (SMC)",
+        "It logs commercial diving contractor qualifications and is a prerequisite for a DDSC",
+        "It replaces the vessel's Legislation Compliance Register for overseas port visits"
       ],
       "correct_index": 1,
-      "explanation": "Under DSA03-DMR (first used at DSA02 Reg 306 and detailed in Reg 608), the CSES distils the Safety Case Report to baseline Sea Clearance and brief the Commanding Officer on operating envelope limitations from design, Naval Authority Certification, risk assessment, and combat safety. A CSES is required before an SMC can be awarded.",
+      "explanation": "DSA03-DMR (p.9, first used at Reg 306 and mandated at Reg 608) defines the CSES as distilling the Safety Case Report to baseline Sea Clearance and inform the Commanding Officer of key limitations from design, Naval Authority Certification, risk assessment, and combat safety; it is a prerequisite for an SMC.",
       "source_excerpt": "A summary of the Safety Case Report produced to baseline Sea Clearance and inform a Ship's Commanding Officer of the safe and environmentally sound operating envelope of a ship by identifying the key limitations imposed by design parameters, Naval Authority Certification, risk assessment and combat safety. The CSES is a prerequisite of a Safety Management Certificate (SMC) being awarded."
     },
     {
-      "id": "dmr-def-005",
+      "id": "dmr-def-014",
       "source": "DSA03-DMR (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
       "ref_code": "Term: Certificates of Clearance for Use (CCU) · Reg 308",
       "category": "definition",
-      "prompt": "When is a Certificate of Clearance for Use (CCU) required according to DSA03-DMR (2027), and what does it promulgate?",
+      "prompt": "According to DSA03-DMR (2027), when is a Certificate of Clearance for Use (CCU) required and what does it provide?",
       "options": [
-        "Only for commercial off-the-shelf catering appliances; it promulgates manufacturer warranty dates",
-        "Only when a vessel requests a waiver from DMR regulations; it promulgates the DRWC appeal timeline",
+        "Only for commercial catering equipment; it lists supplier warranty dates",
+        "Only when requesting a DMR regulatory waiver; it records DRWC appeal dates",
         "For all new equipment in service; it gives a Ship authorisation to use the equipment within stated constraints and promulgates any limitations necessary for safe operation",
-        "Only during harbour refits; it authorises contractors to bypass shipboard lockout-tagout controls"
+        "Only during dry-dock refits; it authorises contractors to override ship safety interlocks"
       ],
       "correct_index": 2,
-      "explanation": "DSA03-DMR (first referenced at DSA02 Reg 308) states that CCUs are required for all new equipment in service, giving a Ship authorisation to operate the equipment within specified constraints and promulgating any safety limitations.",
+      "explanation": "DSA03-DMR (p.8, first used at Reg 308) explains that CCUs are required for all new in-service equipment, authorising ship use within defined constraints and promulgating necessary safety limitations.",
       "source_excerpt": "Certificates of Clearance for Use (CCUs) are required for all new equipment that are in service. The CCU gives a Ship authorisation to use a given equipment within the constraints it details. Any limitations necessary to ensure safe operation of the equipment are specified and promulgated in the CCU."
     },
     {
-      "id": "dmr-def-006",
-      "source": "DSA02-DMR (2027)",
-      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
-      "ref_code": "Introduction para 12–13 · DEDs (Reg 403)",
+      "id": "dmr-def-015",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Issue 2.0, Oct 2026)",
+      "ref_code": "Terms: Assure vs Ensure (Added in 2027 Issue 2.0) · Reg 201 & Reg 204",
       "category": "definition",
-      "prompt": "In DSA02-DMR (2027), how do Disapplications, Exemptions, and Derogations (DEDs) differ from one another?",
+      "prompt": "Added in DSA03-DMR Issue 2.0 (2027 Edition), how does 'Ensure' differ from 'Assure'?",
       "options": [
-        "All three are granted informally by a Ship's Commanding Officer whenever operational tempo increases",
-        "Disapplications are written directly into statute; exemptions are statutory provisions granted by the Secretary of State for a Defence imperative; derogations are a lessening of a statutory requirement for justifiable practical or operational reasons",
-        "Disapplications apply only overseas; exemptions apply only to diving; derogations apply only to environmental law",
-        "Disapplications and exemptions permanently remove the duty to follow the original intent of legislation"
+        "'Ensure' refers to operational actions taken to make certain activities are carried out as planned and risks are controlled; 'Assure' is the process of providing confidence to the Accountable Person that systems and controls are operating effectively and compliantly",
+        "'Assure' is performed exclusively by equipment operators, while 'Ensure' is performed solely by external regulators",
+        "Both words are deprecated in 2027 and replaced by 'Endorse'",
+        "'Ensure' applies only to environmental protection, while 'Assure' applies only to occupational health"
       ],
-      "correct_index": 1,
-      "explanation": "DSA02-DMR Introduction paras 12–13 distinguish the three DED mechanisms and emphasise that Defence must still follow the original intent of legislation so far as reasonably practicable, with exemptions applied for case-by-case to the appropriate minister (supported by a DMR recommendation) and copied to DMR.",
-      "source_excerpt": "a. disapplications from all or specific parts of legislation are written into the statutory requirement (e.g. Environmental Protection Act 1990, Explosive Regulations 2014); b. exemptions are provisions within legislation to be granted by the SofS from specific requirements in recognition of a Defence imperative; c. derogations are a lessening of a statutory requirement for justifiable practical or operational reasons."
+      "correct_index": 0,
+      "explanation": "DSA03-DMR Issue 2.0 (Edition Record p.3; definitions p.7 & p.14) newly defined Assure vs Ensure to prevent confusion: Ensurance is taking the operational actions to deliver controlled outcomes, while Assurance provides confidence to the Accountable Person that controls work effectively and compliantly.",
+      "source_excerpt": "Assure: Assurance is the process of providing confidence to the Accountable Person that activities, systems, and controls are operating effectively, safely, and in compliance with MOD policies, regulations, and risk management requirements. Ensure: Ensurance (or 'to ensure') refers to the operational actions taken to make certain that activities are carried out as planned, risks are controlled, and required outcomes (e.g. safe and timely delivery) are achieved."
     },
     {
-      "id": "dmr-def-007",
-      "source": "DSA02-DMR (2027)",
-      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
-      "ref_code": "The Regulations para 20–21 · 'Shall' vs 'Should' & AMC",
+      "id": "dmr-def-016",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Issue 2.0, Oct 2026)",
+      "ref_code": "Terms: Marine Casualty vs Marine Incident (Added in 2027 Issue 2.0) · Reg 407",
       "category": "definition",
-      "prompt": "Within DSA02-DMR (2027), what is the regulatory distinction between the words 'shall' and 'should'?",
+      "prompt": "Newly added in DSA03-DMR Issue 2.0 (2027 Edition), how is a 'Marine Incident' distinguished from a 'Marine Casualty'?",
       "options": [
-        "'Shall' denotes advisory guidance, while 'should' denotes a statutory offence",
-        "'Shall' applies only to Royal Navy ships, while 'should' applies to contracted port facilities",
-        "'Shall' describes an activity that is mandatory under regulation; 'should' describes an activity that, if demonstrated, is an Acceptable Means of Compliance (AMC)",
-        "Both words carry identical legal force and prohibit any alternative compliance strategy"
+        "A Marine Incident involves fatalities or ship loss, whereas a Marine Casualty is any minor near miss",
+        "A Marine Casualty results in death, serious injury, loss of a person/ship, material damage, stranding, collision, or severe environmental damage; a Marine Incident is another ship-operation event that endangered—or if uncorrected would endanger—safety or the environment",
+        "A Marine Casualty applies only to merchant vessels, while Marine Incident applies only to submarines",
+        "Only Marine Casualties need to be reported under Reg 407; Marine Incidents are exempt"
       ],
-      "correct_index": 2,
-      "explanation": "DSA02-DMR para 20–21 specifies that 'shall' marks a mandatory regulatory requirement, whereas 'should' identifies an Acceptable Means of Compliance (AMC). Alternative approaches to an AMC may be used, though early engagement with DMR is advised to agree novel strategies.",
-      "source_excerpt": "a. shall - Describes an activity that is mandatory under regulation; b. should - Describes an activity that if demonstrated, is an acceptable means of compliance."
+      "correct_index": 1,
+      "explanation": "DSA03-DMR Issue 2.0 (p.16, Reg 407) added explicit definitions distinguishing Marine Casualty (actual death/serious injury, loss/abandonment, material damage, stranding/collision, or severe environmental damage) from Marine Incident (an event other than a casualty that endangered or would endanger ship, occupants, others, or the environment).",
+      "source_excerpt": "Marine Incident: An event, or a sequence of events, other than a marine casualty, that has occurred directly in connection with the operation of a ship and has endangered or, if not corrected, would endanger the safety of a ship, its occupants or any other person or the environment."
+    },
+    {
+      "id": "dmr-def-017",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "Term: ALARP & DEDs · Reg 402, Reg 403 & Reg 703",
+      "category": "definition",
+      "prompt": "In DSA03-DMR (2027), what cost factor is explicitly included when demonstrating ALARP, and how are DEDs defined?",
+      "options": [
+        "ALARP considers financial cost only; DEDs permanently exempt Defence from all UK safety intent",
+        "ALARP includes loss of defence capability alongside financial/resource costs when weighing disproportion; DEDs comprise Derogations (relaxation for practical/operational reasons), Exemptions (formal written authorisation), and Disapplications (where statute does not apply to Defence)",
+        "ALARP applies only in peacetime; DEDs are issued verbally by a Ship's Commanding Officer",
+        "ALARP and DEDs are interchangeable terms for regulatory waivers under Reg 102"
+      ],
+      "correct_index": 1,
+      "explanation": "DSA03-DMR (p.7 & p.11) explicitly includes loss of defence capability in the ALARP disproportion test and defines DEDs (Derogation, Exemption, or Disapplication) per DSA01.1.",
+      "source_excerpt": "A risk is ALARP when it has been demonstrated that the cost of any further Risk Reduction, where the cost includes the loss of defence capability as well as financial or other resource costs, is disproportionate to the benefit obtained from the risk reduction. ... Derogation (a relaxation of a statutory requirement), Exemption (a formal written authorisation for all or a part of specific legislation or Defence regulation to not apply), or Disapplication (where all or part of specific legislation does not apply to Defence)."
+    },
+    {
+      "id": "dmr-def-018",
+      "source": "DSA03-DMR (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "Important Note p.4 · 'Must', 'Shall', and 'Should' (AMC)",
+      "category": "definition",
+      "prompt": "In DSA02-DMR and DSA03-DMR (2027), what is the exact regulatory hierarchy of the verbs 'must', 'shall', and 'should'?",
+      "options": [
+        "'Must' indicates a legal requirement (with legal provenance); 'shall' indicates a mandatory Defence Regulation; 'should' indicates an Acceptable Means of Compliance (AMC) where equivalent alternatives may be agreed",
+        "'Should' indicates UK statutory law, 'shall' indicates optional best practice, and 'must' applies only to contractors",
+        "All three verbs are purely advisory guidance with no compliance obligation",
+        "'Shall' and 'should' are identical mandatory rules that forbid alternative compliance approaches"
+      ],
+      "correct_index": 0,
+      "explanation": "DSA03-DMR (Important Note p.4 & p.17/21) defines 'must' (legal requirement with statutory provenance), 'shall' (mandatory Defence Regulation), and 'should' (good-practice Risk Control Option / AMC where alternative approaches achieving an equally good outcome may be agreed between Duty Holder and Regulator).",
+      "source_excerpt": "The term must indicates a legal requirement and will have the legal provenance referenced. The term shall indicates a Defence Regulation where compliance is mandatory and the source of the regulation will be referenced in the provenance section. The term should indicates one or more Risk Control Option (RCO) considered to be good practice and sufficient to demonstrate acceptable means of compliance with the regulation it is beneath."
     },
     {
       "id": "dmr-reg-001",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "100 Series · Reg 101 (Applicability of DMR for HS&EP)",
+      "category": "regulation",
+      "prompt": "Scenario: A commercial marine contractor operating a chartered support vessel on a Defence maritime task claims DSA02-DMR applies only to uniformed Royal Navy Crown servants. Which regulation settles the scope?",
+      "options": [
+        "100 Series · Reg 101 (Applicability of Defence Maritime Regulations for HS&EP)",
+        "500 Series · Reg 503 (Underwater Cultural Heritage)",
+        "700 Series · Reg 704 (Explosives in MOD Ports and Harbours)",
+        "800 Series · Reg 804 (Assurance of JSAT Diving Expeditions)"
+      ],
+      "correct_index": 0,
+      "explanation": "Regulation 101 establishes that the Defence Maritime Regulations apply to ALL Crown servants AND other persons (including contractors) carrying out Defence maritime activities.",
+      "source_excerpt": "101 Applicability of Defence Maritime Regulations for HS&EP: These DMR regulations shall apply to all Crown servants and other persons carrying out Defence maritime activities."
+    },
+    {
+      "id": "dmr-reg-002",
       "source": "DSA02-DMR (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
       "ref_code": "100 Series · Reg 102 (New in 2027: Waiver from DMR Regulation)",
       "category": "regulation",
-      "prompt": "Scenario: An overriding operational requirement prevents a ship class from meeting a specific DMR regulation before deployment. The team applies for a DMR waiver under the new 2027 Regulation 102. If DMR grants the waiver, who accepts the residual HS&EP risk?",
+      "prompt": "Scenario: An overriding operational requirement prevents a ship class from meeting a specific DMR regulation before deployment. Under the new 2027 Regulation 102, if DMR grants a waiver via the DRWC, who accepts the residual HS&EP risk?",
       "options": [
-        "The Defence Maritime Regulator (DMR) assumes full legal acceptance of the residual risk for the waiver period",
-        "The DMR Regulation Waiver Committee (DRWC) transfers risk ownership to the Defence Safety Authority",
-        "The Accountable Person(s) remain responsible for accepting the residual ALARP safety and environmental risks within the safety and environmental case",
-        "No risk acceptance is required once a waiver is approved by the Regulator"
+        "The Defence Maritime Regulator assumes legal acceptance of the residual risk for the waiver period",
+        "The DMR Regulation Waiver Committee transfers risk ownership to the Secretary of State",
+        "The Accountable Person(s) remain responsible for accepting the mitigated ALARP safety and environmental risks within the safety and environmental case",
+        "No risk acceptance is required once a waiver is issued"
       ],
       "correct_index": 2,
-      "explanation": "Added in the 2027 Edition as Regulation 102 (and detailed in Introduction paras 22–31), a DMR waiver is a last-resort authorisation to deviate for an overriding operational requirement where compliance is not reasonably practicable. Crucially, waiver approval does NOT constitute DMR acceptance of HS&EP risk—the APs must still accept the mitigated ALARP risk in the safety and environmental case.",
-      "source_excerpt": "A DMR waiver is an authorisation granted by the DMR for the AP to deviate from the requirement of a DMR regulation. Waivers will only be granted to satisfy an overriding operational requirement, and where it is demonstrated that compliance is not reasonably practicable. ... Approval of waivers does not constitute DMR acceptance of the HS&EP risk."
-    },
-    {
-      "id": "dmr-reg-002",
-      "source": "DMR Compliance Matrix (2027)",
-      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
-      "ref_code": "200 Series · Reg 201 (Authority and Accountability)",
-      "category": "regulation",
-      "prompt": "Scenario: A maritime trials organisation combining Crown servants and contracted technical staff has no documented identification of its Accountable Person(s), Duty Holders, and supporting authorities for HS&EP management. Which regulation series and regulation is directly breached?",
-      "options": [
-        "100 Series · Reg 102 (Waiver from Defence Maritime Regulation)",
-        "200 Series · Reg 201 (Authority and Accountability)",
-        "500 Series · Reg 502 (Pollution Prevention, Response and Cooperation)",
-        "800 Series · Reg 804 (Assurance of JSAT Diving Expeditions)"
-      ],
-      "correct_index": 1,
-      "explanation": "Regulation 201 (200 Series — Accountability for Application of the DMR) requires every organisation engaged in or contributing to Defence maritime activities to identify its APs, Duty Holders, and supporting authorities who set down and implement HS&EP management arrangements in their area of responsibility.",
-      "source_excerpt": "Each organisation engaged in (or contributing to) Defence maritime activities shall have identified the Accountable Person(s) (APs), Duty Holders (DHs) and supporting authorities, who set down and implement the HS&EP management arrangements for activities in their specified area of responsibility."
+      "explanation": "Created in Jan 2027 as Reg 102 (and DSA02-DMR Intro paras 22–31), a waiver is a last-resort temporary authorisation for an overriding operational requirement where compliance is not reasonably practicable. Approval of a waiver NEVER constitutes DMR acceptance of the HS&EP risk—the APs must accept it in the SEC.",
+      "source_excerpt": "102 Waiver from Defence Maritime Regulation (Regulation created Jan 2027): The AP shall apply for a waiver where there is a justifiable reason for non-compliance. [DSA02 Intro para 22: Approval of waivers does not constitute DMR acceptance of the HS&EP risk.]"
     },
     {
       "id": "dmr-reg-003",
       "source": "DMR Compliance Matrix (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
-      "ref_code": "300 Series · Reg 301 (Risk Control Systems)",
+      "ref_code": "200 Series · Reg 201 (Authority and Accountability)",
       "category": "regulation",
-      "prompt": "Scenario: During pre-audit readiness checks, a delivery team holds separate hazard logs, maintenance schedules, and emergency plans that do not link together, and cannot demonstrate that the controls work effectively across their area of responsibility. Which regulation directly governs this requirement?",
+      "prompt": "Scenario: A joint maritime trials organisation combining Crown servants and contracted technical staff has no documented identification of its Accountable Person(s), Duty Holders, and supporting authorities for HS&EP arrangements. Which regulation is directly breached?",
       "options": [
-        "300 Series · Reg 301 (Risk Control Systems)",
-        "600 Series · Reg 601 (UK Defence Shipping Register)",
-        "700 Series · Reg 704 (Explosives in MOD Ports and Harbours)",
-        "900 Series · Reg 903 (Duly Authorised Organisations)"
+        "100 Series · Reg 102 (Waiver from Defence Maritime Regulation)",
+        "200 Series · Reg 201 (Authority and Accountability)",
+        "400 Series · Reg 406 (Emergency Preparedness)",
+        "600 Series · Reg 617 (Dangerous Goods Reporting)"
       ],
-      "correct_index": 0,
-      "explanation": "Regulation 301 (300 Series — Management Tools) mandates that Accountable Persons provide evidence that appropriate Risk Control Systems (RCS) have been implemented, are integrated, and are effective for their area of responsibility.",
-      "source_excerpt": "Accountable Persons shall provide evidence that, for their area of responsibility, appropriate Risk Control Systems have been implemented, are integrated and are effective."
+      "correct_index": 1,
+      "explanation": "Regulation 201 requires every organisation engaged in or contributing to Defence maritime activities to identify its APs, Duty Holders, and supporting authorities who set down and implement HS&EP management arrangements in their AoR.",
+      "source_excerpt": "201 Authority and Accountability: Each organisation engaged in (or contributing to) Defence maritime activities shall have identified the Accountable Person(s) (APs), Duty Holders (DHs) and supporting authorities, who set down and implement the HS&EP management arrangements for activities in their specified area of responsibility."
     },
     {
       "id": "dmr-reg-004",
       "source": "DMR Compliance Matrix (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
-      "ref_code": "600 Series · Reg 606 (Requirements, Design and Construction)",
-      "category": "regulation",
-      "prompt": "Scenario: A MOD auxiliary vessel undergoes a mid-life propulsion upgrade, but the engineering team installs and integrates the replacement control module without through-life assurance evidence showing the ship and equipment maintain their intended purpose. Which 600 Series regulation applies?",
+      "ref_code": "200 Series · Reg 202 (Amended Jan 2027: Accountability for Management Arrangements)",
+      "category": "compliance",
+      "prompt": "Scenario: An operating organisation seeks a DMR Approval to Authorise MOD Shipping (AtAMS) for a new vessel fleet. Under amended 2027 Regulation 202, what must its APs, Duty Holders, and Supporting Authorities do prior to AtAMS issue?",
       "options": [
-        "Reg 601 — UK Defence Shipping Register (UKDSR)",
-        "Reg 606 — Requirements, Design and Construction",
-        "Reg 615 — Ballast Water Management",
-        "Reg 619 — Ship Recycling"
+        "Demonstrate their management arrangements are suitable and sufficient, operate in accordance with them, and make them available for DMR scrutiny prior to AtAMS issue",
+        "Self-certify compliance internally without submitting management arrangements for DMR scrutiny",
+        "Wait until 12 months after sea trials before documenting management arrangements",
+        "Delegate accountability exclusively to the ship's commercial classification society"
       ],
-      "correct_index": 1,
-      "explanation": "Regulation 606 (Requirements, Design and Construction) requires the Accountable Person to ensure MOD shipping, systems, and equipment are specified, designed, constructed, integrated, operated, supported, and assured so they achieve and maintain their intended purpose through life.",
-      "source_excerpt": "The Accountable Person shall ensure that MOD shipping, systems, and equipment are specified, designed, constructed, integrated, operated, supported, and assured so that they achieve and maintain their intended purpose through life."
+      "correct_index": 0,
+      "explanation": "Amended in Jan 2027, Regulation 202 mandates that APs, Duty Holders, and Supporting Authorities demonstrate suitable and sufficient management arrangements, operate in accordance with them, and make them available for DMR scrutiny prior to AtAMS issue.",
+      "source_excerpt": "202 Accountability for Management Arrangements (Regulation amended Jan 2027): All Accountable Persons (AP), Duty Holders and Supporting Authorities shall demonstrate that their management arrangements are suitable and sufficient for their responsibilities, that they are operating in accordance with them and that they are made available for DMR scrutiny prior to issue of DMR Approval to Authorise MOD Shipping (AtAMS)."
     },
     {
       "id": "dmr-reg-005",
-      "source": "DSA02-DMR (2027)",
+      "source": "DMR Compliance Matrix (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
-      "ref_code": "700 Series · Reg 701 (Port and Marine Facilities Safety Code)",
+      "ref_code": "200 Series · Reg 203 & Reg 204 (Senior Accountable Person & Accountable Person)",
       "category": "regulation",
-      "prompt": "Scenario: An Accountable Person managing an overseas MOD naval jetty asks whether UK Port and Marine Facilities Safety Code principles apply outside UK waters. What does DSA02-DMR Regulation 701 require?",
+      "prompt": "Scenario: An audit finds that while a Senior Accountable Person (SAP) is named on the organisation chart, nobody formally assures the SAP that the Safety and Environmental Management System (SEMS) is fit for purpose. Which two regulations govern this chain?",
       "options": [
-        "It applies strictly to UK mainland dockyard ports only; overseas facilities follow local contractor rules alone",
-        "Accountable Persons for each MOD port, harbour or marine facility both in the UK and overseas shall develop and maintain management arrangements following the principles of the Port and Marine Facilities Safety Code",
-        "It applies only to commercial cruise terminals leased by the MOD",
-        "Compliance is voluntary unless an environmental damage incident has already occurred"
+        "Reg 203 (Senior Accountable Person) and Reg 204 (Accountable Person)",
+        "Reg 308 (Certified Equipment) and Reg 309 (Legislation Compliance Registers)",
+        "Reg 601 (UKDSR) and Reg 602 (Transfer of MOD Shipping)",
+        "Reg 801 (Defence Diving CoP) and Reg 802 (DDSC)"
       ],
-      "correct_index": 1,
-      "explanation": "Regulation 701 (700 Series — MOD Ports, Harbours and Marine Facilities Regulations, updated in 2026/2027 wording) explicitly covers each MOD port, harbour or marine facility both in the UK and overseas, requiring management arrangements aligned with the Port and Marine Facilities Safety Code.",
-      "source_excerpt": "Accountable Persons for each MOD port, harbour or marine facility both in the UK and overseas shall develop and maintain management arrangements that follow the principles of the Port and Marine Facilities Safety Code."
+      "correct_index": 0,
+      "explanation": "Reg 203 places ultimate organisational accountability for maritime HS&EP and DMR compliance on the Senior Accountable Person, while Reg 204 requires the Accountable Person to assure the SAP that the SEMS is fit for purpose.",
+      "source_excerpt": "203 Senior Accountable Person: The Senior Accountable Person in each organisation shall have ultimate accountability for safety and environmental protection of their organisation's Defence maritime activities, and compliance with these Defence maritime regulations. 204 Accountable Person: The Accountable Person shall assure the Senior Accountable Person that the Safety and Environmental Management System for Defence maritime activities are fit for purpose."
     },
     {
-      "id": "dmr-cmp-001",
+      "id": "dmr-reg-006",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "200 Series · Reg 207 (Amended Jan 2027: Designated Persons)",
+      "category": "regulation",
+      "prompt": "Scenario: An AP operating a squadron of MOD vessels removes the post responsible for monitoring the safe and efficient operation of MOD shipping and linking on-board teams to top management. Which 200 Series regulation is breached?",
+      "options": [
+        "Reg 206 — Ships Commanding Officer",
+        "Reg 207 — Designated Persons (amended Jan 2027)",
+        "Reg 210 — Diving Officer",
+        "Reg 211 — Port Duty Holders"
+      ],
+      "correct_index": 1,
+      "explanation": "Regulation 207 (amended Jan 2027, removing the narrow 'ashore' limitation in the title) requires the Accountable Person to have a Designated Person responsible for monitoring the safe and efficient operation of MOD shipping.",
+      "source_excerpt": "207 Designated Persons (Regulation amended Jan 2027): The Accountable Person shall have a Designated Person responsible for monitoring the safe and efficient operation of MOD shipping."
+    },
+    {
+      "id": "dmr-reg-007",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "200 Series · Reg 210 (Diving Officer)",
+      "category": "regulation",
+      "prompt": "Scenario: Two military diving teams conduct simultaneous hull-clearance tasks under one diving project, but command is split informally between two supervisors with no single accountable Diving Officer appointed. Which regulation is breached?",
+      "options": [
+        "Reg 208 — Platform Authorities",
+        "Reg 210 — Diving Officer",
+        "Reg 609 — Maintenance of Ship and Equipment",
+        "Reg 903 — Duly Authorised Organisations"
+      ],
+      "correct_index": 1,
+      "explanation": "Regulation 210 mandates that a SINGLE Diving Officer be appointed accountable for each diving project to ensure it is planned, managed, and conducted so far as reasonably practicable to protect everyone taking part.",
+      "source_excerpt": "210 Diving Officer: A single Diving Officer shall be appointed to be accountable for each diving project, and for ensuring that, so far as is reasonably practicable, the diving project is planned, managed and conducted in a manner that protects the health and safety of all persons taking part in that project."
+    },
+    {
+      "id": "dmr-reg-008",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "300 Series · Reg 301 (Risk Control Systems)",
+      "category": "regulation",
+      "prompt": "Scenario: Before a 3rd Line of Defence DMR audit, a delivery team holds fragmented hazard logs, maintenance schedules, and environmental plans that are not integrated and cannot be shown to work effectively across their AoR. Which regulation directly governs this?",
+      "options": [
+        "300 Series · Reg 301 (Risk Control Systems)",
+        "400 Series · Reg 403 (Exemptions)",
+        "600 Series · Reg 603 (Registration on UKDSR)",
+        "700 Series · Reg 703 (Ports Safety and Environmental Compliance)"
+      ],
+      "correct_index": 0,
+      "explanation": "Regulation 301 requires Accountable Persons to provide evidence that appropriate Risk Control Systems (RCS) are implemented, integrated, and effective for their Area of Responsibility.",
+      "source_excerpt": "301 Risk Control Systems: Accountable Persons shall provide evidence that, for their area of responsibility, appropriate Risk Control Systems have been implemented, are integrated and are effective."
+    },
+    {
+      "id": "dmr-reg-009",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "300 Series · Reg 302 & Reg 303 (SEMS & SEMP)",
+      "category": "compliance",
+      "prompt": "Scenario: A maritime project has a high-level Safety and Environmental Management System (SEMS) policy, but no Safety and Environmental Management Plan (SEMP) specifying when SEMS objectives will be implemented or who verifies and authorises each approval point. Which regulation addresses the missing plan?",
+      "options": [
+        "Reg 303 — Safety and Environmental Management Plan (SEMP)",
+        "Reg 309 — Legislation Compliance Registers",
+        "Reg 501 — Environmental Damage",
+        "Reg 613 — Energy Efficiency of MOD Shipping"
+      ],
+      "correct_index": 0,
+      "explanation": "While Reg 302 covers maintaining a proportionate SEMS, Reg 303 specifically requires a MOD maritime SEMP specifying (1) how and when SEMS objectives/requirements are implemented, and (2) how each approval point is verified and authorised, and by whom.",
+      "source_excerpt": "303 Safety and Environmental Management Plan: Accountable Persons shall develop, implement and maintain a MOD maritime Safety and Environmental Management Plan specifying: 1. How and when the objectives and requirements contained in the SEMS are to be implemented. 2. How each approval point will be verified and authorised, and by whom."
+    },
+    {
+      "id": "dmr-reg-010",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "300 Series · Reg 304 (Safety and/or Environmental Cases)",
+      "category": "regulation",
+      "prompt": "Scenario: A vessel combat-management software upgrade introduces networked bridge controls, and the engineering team argues that software safety and cyber security fall outside the vessel's Safety and Environmental Case (SEC). What does Reg 304 require?",
+      "options": [
+        "Software and cyber risks are excluded from the SEC and handled solely by IT helpdesks",
+        "Accountable Persons shall develop and maintain a SEC demonstrating that platforms, products, and activities—explicitly including software safety and cyber security—meet and maintain HS&EP requirements",
+        "Only mechanical hull hazards need to be included in a maritime SEC",
+        "A SEC is only required for submarines, never surface warships or boats"
+      ],
+      "correct_index": 1,
+      "explanation": "Regulation 304 explicitly requires the SEC to cover platforms, products, and activities INCLUDING software safety and cyber security.",
+      "source_excerpt": "304 Safety and/or Environmental Case(s): Accountable Persons shall develop and maintain a SEC to demonstrate that platforms, products, and activities (including software safety and cyber security) meet and maintain HS&EP requirements."
+    },
+    {
+      "id": "dmr-reg-011",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "300 Series · Reg 306 & Reg 307 (Operating Envelope & Exceptional Circumstances)",
+      "category": "compliance",
+      "prompt": "Scenario: Under Reg 306 and Reg 307, a ship must operate within its established safe and environmentally sound operating envelope. When alone may maritime activities be conducted outside that established envelope?",
+      "options": [
+        "Whenever a routine port transit would otherwise be delayed by more than 24 hours",
+        "Only when exceptional circumstances require operation outside that envelope in order to deliver a Defence task (supported by AP risk assessment per Military Context)",
+        "Whenever the equipment manufacturer issues a commercial warranty extension",
+        "Never under any operational or combat circumstances"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 307 requires Defence maritime activities to be conducted only within the established operating envelope unless exceptional circumstances require operating outside it to deliver a Defence task (with AP risk assessment under DSA02 Intro para 35 Military Context).",
+      "source_excerpt": "307 Operate Within the Envelope: The Accountable Person (AP) shall ensure that Defence maritime activities are conducted only within the established safe and environmentally sound operating envelope, unless exceptional circumstances require operation outside that envelope in order to deliver a Defence task."
+    },
+    {
+      "id": "dmr-reg-012",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "300 Series · Reg 308 & Reg 309 (Certified Equipment & Legislation Compliance Registers)",
+      "category": "compliance",
+      "prompt": "Scenario: During an assurance visit, a facility holds equipment certificates under Reg 308 but cannot produce an up-to-date register tracking the statutory legislation applicable to its platforms, activities, and facilities. Which regulation is breached?",
+      "options": [
+        "Reg 305 — Safety and/or Environmental Case Reports",
+        "Reg 309 — Legislation Compliance Registers",
+        "Reg 612 — Air Emissions from Ships",
+        "Reg 902 — Audit Access"
+      ],
+      "correct_index": 1,
+      "explanation": "Regulation 309 requires Accountable Persons to maintain a Legislation Compliance Register for the platforms, activities, equipment, and/or facilities for which they are responsible.",
+      "source_excerpt": "309 Legislation Compliance Registers: Accountable Persons shall maintain a legislation compliance register for the platforms, activities, equipment and/or facilities for which they are responsible."
+    },
+    {
+      "id": "dmr-reg-013",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "400 Series · Reg 403 (Exemptions)",
+      "category": "compliance",
+      "prompt": "Scenario: A capability sponsor concludes that a statutory UK regulation would severely compromise a warship mission and wishes to invoke the Secretary of State's statutory exemption power. How must that request be routed under Reg 403?",
+      "options": [
+        "Signed locally by the Ship's Commanding Officer and filed on board",
+        "Submitted directly to the contractor without informing DSA or DMR",
+        "Made by the Defence sponsor through DSA, DMR, or their Duly Authorised Persons as laid down for that statute",
+        "Automatically assumed whenever a platform is registered on the UKDSR"
+      ],
+      "correct_index": 2,
+      "explanation": "Regulation 403 mandates that any request to invoke a Secretary of State statutory exemption power be made by the Defence sponsor through DSA, DMR, or their Duly Authorised Persons (and any resulting Exemption certificate copied to DMR per Intro para 13).",
+      "source_excerpt": "403 Exemptions: Where the Secretary of State for Defence is enabled to grant 'exemption' from statute, a request to invoke this power shall be made by the Defence sponsor through DSA, DMR or their Duly Authorised Persons, as laid down for that statute."
+    },
+    {
+      "id": "dmr-reg-014",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "400 Series · Reg 404 & Reg 405 (Resources, Crewing & Training)",
+      "category": "regulation",
+      "prompt": "Scenario: An acquisition team responsible for a new naval vessel class lacks qualified safety engineers, arguing that Reg 405 competence assurance applies only to sea-going sailors, not shore-support or acquisition staff. Is this correct?",
+      "options": [
+        "Yes—Reg 405 covers only uniformed bridge watchkeepers at sea",
+        "No—Reg 405 explicitly requires the AP to assure that sea-going, shore-support, AND acquisition personnel are trained to a recognised professional standard and competent to discharge their role",
+        "Yes—acquisition teams are governed solely by commercial contract law",
+        "No—only contracted dockyard workers are covered by Reg 405"
+      ],
+      "correct_index": 1,
+      "explanation": "Regulation 405 explicitly encompasses sea-going, shore-support, AND acquisition personnel within the AP's AoR, requiring assurance of recognised professional training and role competence.",
+      "source_excerpt": "405 Training: The Accountable Person shall provide assurance that sea-going, shore-support, and acquisition personnel within their area of responsibility are appropriately trained to a recognised professional standard and developed to have the right competencies to discharge their role."
+    },
+    {
+      "id": "dmr-reg-015",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "400 Series · Reg 407 (Amended Jan 2027: Accident & Incident Reporting via MySafety)",
+      "category": "compliance",
+      "prompt": "Scenario: A near miss involving a parted mooring line occurs alongside a naval jetty; no one is injured, so the unit logs it only in a local spreadsheet rather than the approved reporting system. What does amended 2027 Reg 407 mandate?",
+      "options": [
+        "Near misses with no injury are exempt from formal reporting",
+        "Accidents and incidents—explicitly including near misses and dangerous occurrences—shall be reported using the approved MySafety reporting tool and investigated so hazards are identified and lessons learned",
+        "Reporting is required only if property damage exceeds £100,000",
+        "Near misses are reported once per year inside the Energy Efficiency plan"
+      ],
+      "correct_index": 1,
+      "explanation": "Amended in Jan 2027, Regulation 407 mandates reporting accidents and incidents—explicitly including near misses and dangerous occurrences—using the approved MySafety reporting tool and investigating them to learn lessons.",
+      "source_excerpt": "407 Accident and Incident Reporting, Investigation and Analysis (Regulation amended Jan 2027): The Accountable Person (AP) shall ensure that accidents and incidents (including near misses and dangerous occurrences) shall be reported (using the approved MySafety reporting tool) and investigated so that hazards and impacts are identified in a timely manner, and lessons are learned from the experience."
+    },
+    {
+      "id": "dmr-reg-016",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "500 Series · Reg 502 (Amended Jan 2027: Pollution Prevention, Response & Cooperation)",
+      "category": "regulation",
+      "prompt": "Scenario: A naval base reviews its marine oil-spill readiness plans and interagency coordination procedures ahead of major refuelling operations. Which renamed 2027 regulation in the 500 Series specifically governs this?",
+      "options": [
+        "Reg 501 — Environmental Damage",
+        "Reg 502 — Pollution Prevention, Response and Cooperation (amended Jan 2027)",
+        "Reg 503 — Underwater Cultural Heritage",
+        "Reg 618 — Environmental Nuisance Management"
+      ],
+      "correct_index": 1,
+      "explanation": "In the 2027 Edition, Reg 502 was retitled 'Pollution Prevention, Response and Cooperation' and requires APs to take all practicable steps to minimise threats of serious marine pollution damage via preparedness, effective response capabilities, and agency cooperation.",
+      "source_excerpt": "502 Pollution Prevention, Response and Cooperation (Regulation amended Jan 2027): The Accountable Person shall take all practicable steps to ensure that the threat of serious damage posed to the marine environment from pollution incidents is minimised by ensuring preparedness, effective response capabilities and cooperation with appropriate agencies."
+    },
+    {
+      "id": "dmr-reg-017",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "600 Series · Reg 601 & Reg 602 (UKDSR Submission & Transfer of MOD Shipping)",
+      "category": "compliance",
+      "prompt": "Scenario: A defence research team procures a novel uncrewed surface vessel and assumes it does not count as 'MOD shipping', so they skip submitting it to DMR; later they transfer it to another command with no formal handover record. Which two regulations are breached?",
+      "options": [
+        "Reg 601 (UK Defence Shipping Register) and Reg 602 (Transfer of MOD Shipping)",
+        "Reg 611 (Water & Land Pollution) and Reg 612 (Air Emissions)",
+        "Reg 701 (Port & Marine Facilities Safety Code) and Reg 703 (Ports Compliance)",
+        "Reg 901 (Assurance) and Reg 904 (Enforcement Action Reporting)"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 601 requires ALL platforms—regardless of assumed status as MOD shipping—to be submitted to DMR for registration consideration, and Reg 602 requires a formal documented handover of accountability recorded in the register whenever MOD shipping transfers.",
+      "source_excerpt": "601 UK Defence Shipping Register: The Accountable Person shall ensure that all platforms, regardless of assumed status as MOD shipping, shall be submitted to DMR for consideration for Registration. 602 Transfer of MOD Shipping: The Accountable Person shall ensure a formal documented handover of accountability and responsibility of all MOD shipping which is recorded in the register."
+    },
+    {
+      "id": "dmr-reg-018",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "600 Series · Reg 604 (Platform Certification — Renamed in 2027)",
+      "category": "regulation",
+      "prompt": "Scenario: A MOD vessel's Naval Authority stability certificate expires while awaiting dry-dock, yet the unit plans to proceed on a short coastal sea passage anyway. Which renamed 2027 regulation prohibits operating without extant applicable certification?",
+      "options": [
+        "Reg 604 — Platform Certification",
+        "Reg 613 — Energy Efficiency of MOD Shipping",
+        "Reg 616 — Anti-fouling System",
+        "Reg 619 — Ship Recycling"
+      ],
+      "correct_index": 0,
+      "explanation": "Retitled 'Platform Certification' in the 2027 Edition, Regulation 604 states that MOD shipping shall not be operated without extant certification relevant to the operation as defined on the UKDSR and required by the certification strategy.",
+      "source_excerpt": "604 Platform Certification: MOD shipping shall not be operated without extant certification relevant to the operation to be undertaken, that is defined as applicable on the UKDSR and is required in accordance with the certification strategy."
+    },
+    {
+      "id": "dmr-reg-019",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "600 Series · Reg 606 (Requirements, Design & Construction)",
+      "category": "regulation",
+      "prompt": "Scenario: During a mid-life upgrade of a MOD auxiliary vessel, a replacement propulsion control module is installed without through-life assurance evidence showing the integrated ship and equipment maintain their intended safe purpose. Which 600 Series regulation applies?",
+      "options": [
+        "Reg 601 — UK Defence Shipping Register",
+        "Reg 606 — Requirements, Design & Construction",
+        "Reg 615 — Ballast Water Management",
+        "Reg 620 — Wrecks"
+      ],
+      "correct_index": 1,
+      "explanation": "Regulation 606 requires the Accountable Person to ensure MOD shipping, systems, and equipment are specified, designed, constructed, integrated, operated, supported, and assured so they achieve and maintain their intended purpose through life.",
+      "source_excerpt": "606 Requirements, Design & Construction: The Accountable Person shall ensure that MOD shipping, systems, and equipment are specified, designed, constructed, integrated, operated, supported, and assured so that they achieve and maintain their intended purpose through life."
+    },
+    {
+      "id": "dmr-reg-020",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "600 Series · Reg 607 & Reg 608 (AtAMS & CSES Prerequisites)",
+      "category": "compliance",
+      "prompt": "Scenario: Before authorising a new MOD vessel to go to sea, what two mandatory prerequisites are imposed by Regulations 607 and 608?",
+      "options": [
+        "Only a commercial hull insurance policy and a port pilot booking",
+        "Operating authorisation must be given by an AP holding a DMR AtAMS (Reg 607), and a Command Safety and Environmental Summary (CSES) must inform sea clearance as a prerequisite for going to sea (Reg 608)",
+        "A Ship Recycling plan (Reg 619) and a Polar Waters Operating Manual (Reg 621)",
+        "An Exemption Certificate from Parliament and a Defence Diving Safety Certificate"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 607 (amended Jan 2027) stipulates MOD shipping shall only be authorised to operate by an AP holding a DMR AtAMS, and Reg 608 requires a CSES to inform sea clearance as a prerequisite for a ship going to sea.",
+      "source_excerpt": "607 Approval to Authorise MOD Shipping (AtAMS): MOD shipping shall only be authorised to operate by an Accountable Person (AP) who holds a DMR AtAMS. 608 Command Safety and Environmental Summary: The Accountable Person shall ensure that a Command Safety and Environmental Summary informs sea clearance as a prerequisite for a ship going to sea."
+    },
+    {
+      "id": "dmr-reg-021",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "600 Series · Reg 615 & Reg 616 (Ballast Water & Anti-fouling Systems)",
+      "category": "regulation",
+      "prompt": "Scenario: A warship returning from an overseas deployment prepares to discharge ballast water and repaint its hull with an organotin-based coating. Which pair of amended 2027 regulations in the 600 Series govern aquatic organism transfer and harmful anti-fouling substances?",
+      "options": [
+        "Reg 605 (Naval Authority Certification Rules) and Reg 609 (Maintenance)",
+        "Reg 615 (Ballast Water Management) and Reg 616 (Anti-fouling System)",
+        "Reg 617 (Dangerous Goods Reporting) and Reg 618 (Environmental Nuisance)",
+        "Reg 703 (Ports Compliance) and Reg 704 (Explosives in MOD Ports)"
+      ],
+      "correct_index": 1,
+      "explanation": "Both amended in Jan 2027, Reg 615 governs minimising and eliminating adverse impacts from harmful aquatic organisms/pathogens in ballast water, while Reg 616 governs prohibiting and reducing harmful substances in anti-fouling systems.",
+      "source_excerpt": "615 Ballast Water Management: The Accountable Person shall take all practicable steps to ensure that adverse impacts to the environment, human health, property, and resources arising from the transportation of harmful aquatic organisms and pathogens from ballast water, are minimised and ultimately eliminated. 616 Anti-fouling System: The Accountable Person shall take all practical steps to prohibit and reduce the use of harmful substances within anti-fouling systems."
+    },
+    {
+      "id": "dmr-reg-022",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "600 Series · Reg 620 & Reg 621 (Wrecks & Polar Waters / Marine Protected Areas)",
+      "category": "regulation",
+      "prompt": "Scenario: A registered MOD autonomous survey craft sinks inside a Marine Protected Area (MPA) during a high-latitude deployment. Which two amended 2027 regulations directly cover managing MOD wreck hazards and operations in Polar Waters or MPAs?",
+      "options": [
+        "Reg 620 (Wrecks) and Reg 621 (Operations in Polar Waters or Marine Protected Environments)",
+        "Reg 503 (Underwater Cultural Heritage) and Reg 612 (Air Emissions)",
+        "Reg 801 (Defence Diving CoP) and Reg 802 (DDSC)",
+        "Reg 203 (Senior Accountable Person) and Reg 206 (Commanding Officer)"
+      ],
+      "correct_index": 0,
+      "explanation": "Reg 620 (amended Jan 2027) requires safety hazards and environmental impacts from any lost MOD shipping or registered equipment leading to a MOD wreck to be reported and managed; Reg 621 covers specific requirements for Polar Waters and Marine Protected Areas.",
+      "source_excerpt": "620 Wrecks (Regulation amended Jan 2027): The Accountable Person shall ensure that where the loss of any MOD shipping or registered equipment leads to a MOD wreck, any safety hazards or environmental impacts are reported and managed. 621 Operations in Polar Waters or Marine Protected Environments: The Accountable Persons shall take all practicable steps to ensure that MOD shipping meets the specific safety and/or environmental requirements for operations in Polar Waters or any Marine Protected Areas."
+    },
+    {
+      "id": "dmr-reg-023",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "700 Series · Reg 701 & Reg 704 (Port & Marine Facilities Safety Code & Explosives at Berth)",
+      "category": "regulation",
+      "prompt": "Scenario: An overseas MOD naval harbour facility berths a warship carrying embarked munitions and asks whether UK port safety code principles and berth explosives rules apply overseas. What do Reg 701 and Reg 704 require?",
+      "options": [
+        "Neither applies overseas; only UK mainland ports follow DMR 700 Series",
+        "Reg 701 (amended Jan 2027) applies to each MOD port, harbour or marine facility BOTH in the UK and overseas following the Port and Marine Facilities Safety Code; Reg 704 mandates compliance with DSA03 DMR Naval Authority Rules for Explosives Risk at Berth",
+        "Only Reg 704 applies overseas, while Reg 701 is optional for naval bases",
+        "Both regulations are superseded by commercial stevedoring guidelines"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 701 explicitly covers every MOD port, harbour or marine facility both in the UK and overseas under Port and Marine Facilities Safety Code principles, and Reg 704 enforces compliance with DSA03 DMR Naval Authority Rules for Control of Explosives Risk from MOD Shipping at Berth.",
+      "source_excerpt": "701 Port and Marine Facilities Safety Code (Regulation amended Jan 2027): The Accountable Person (AP) for each MOD port, harbour or marine facility, both in the UK and overseas, shall ensure that management arrangements are developed, implemented and maintained in accordance with the principles of the Port and Marine Facilities Safety Code. 704 Explosives in MOD Ports and Harbours: ...shall ensure compliance with the DSA03 DMR - Naval Authority Rules for the Control of the Explosives Risk from MOD Shipping at Berth."
+    },
+    {
+      "id": "dmr-reg-024",
+      "source": "DMR Compliance Matrix (2027)",
+      "edition_date": "2027 Edition (Effective 1 Jan 2027)",
+      "ref_code": "800 Series · Reg 801 & Reg 802 (Defence Diving CoP & DDSC)",
+      "category": "compliance",
+      "prompt": "Scenario: A military diving unit plans a Defence diving task before receiving its Defence Diving Safety Certificate (DDSC), arguing that the AP's verbal authorisation is sufficient. What do Reg 801 and Reg 802 mandate?",
+      "options": [
+        "Verbal AP authorisation overrides the need for a DDSC",
+        "Defence diving shall comply with JSP 286 Part 1 (Reg 801) AND shall only be authorised by an AP and conducted by a diving team/unit issued with a Defence Diving Safety Certificate by the Superintendent of Defence Diving (Reg 802)",
+        "A DDSC is issued only by commercial diving contractors under Reg 803",
+        "Only Joint Service Adventurous Training expeditions require a DDSC"
+      ],
+      "correct_index": 1,
+      "explanation": "Reg 801 mandates compliance with JSP 286 Part 1 (Defence Diving Manual) and Reg 802 prohibits Defence diving unless authorised by an AP AND conducted by a team/unit holding a DDSC issued by the Superintendent of Defence Diving (SoDD).",
+      "source_excerpt": "801 Defence Diving Code of Practice: The Accountable Person shall ensure compliance with the Defence Diving Code of Practice (JSP 286 Part 1 - Defence Diving Manual). 802 Defence Diving Safety Certificate: Defence diving shall only be authorised by an Accountable Person and conducted by a diving team/unit that has been issued with a Defence Diving Safety Certificate by the Superintendent of Defence Diving."
+    },
+    {
+      "id": "dmr-reg-025",
       "source": "DMR Compliance Matrix (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
       "ref_code": "800 Series · Reg 803 (Diving Safety Verification — Commercial Diving Acquisition)",
       "category": "compliance",
-      "prompt": "Scenario: A Defence base contracts a civilian commercial diving company to conduct underwater jetty inspections. Under the 2027 DMR Compliance Matrix, what must the Accountable Person demonstrate for Regulation 803?",
+      "prompt": "Scenario: A Defence base contracts a civilian commercial diving company to inspect an underwater jetty structure. Under Reg 803 in the 2027 Compliance Matrix, what must the Accountable Person ensure?",
       "options": [
-        "That the contractor holds a military Defence Diving Safety Certificate (DDSC) issued for combat divers",
+        "That the contractor obtains a military DDSC issued for Royal Navy clearance divers",
         "That commercial diving is exempt from statutory UK diving law whenever contracted by the MOD",
         "That a process is in place to ensure the contracted commercial diving services are compliant with the Diving at Work Regulations 1997 (DWR97)",
-        "That only Joint Service Adventurous Training (JSAT) rules in JSP 286 are applied"
+        "That only JSP 286 adventurous training guidance is applied"
       ],
       "correct_index": 2,
-      "explanation": "Regulation 803 (800 Series — Defence Diving Regulations) requires the Accountable Person to ensure that whenever commercial diving services are contracted by or on behalf of a Defence organisation, a verification process is in place to ensure compliance with the Diving at Work Regulations 1997 (DWR97).",
-      "source_excerpt": "The Accountable Person shall ensure that where commercial diving services are contracted by or on behalf of a Defence organisation that there is a process in place to ensure that the diving is compliant with DWR97."
+      "explanation": "Regulation 803 requires the AP to ensure that whenever commercial diving services are contracted by or on behalf of a Defence organisation, a verification process is in place to ensure compliance with DWR97.",
+      "source_excerpt": "803 Diving Safety Verification – Commercial Diving Acquisition: The Accountable Person shall ensure that where commercial diving services are contracted by or on behalf of a Defence organisation that there is a process in place to ensure that the diving is compliant with DWR97."
     },
     {
-      "id": "dmr-cmp-002",
+      "id": "dmr-reg-026",
       "source": "DSA02-DMR (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
-      "ref_code": "900 Series · Reg 901 & Reg 902 (Assurance, 3rd LoD & Audit Access)",
+      "ref_code": "900 Series · Reg 901, Reg 902 & Reg 903 (Assurance, Audit Access & DAO Charters)",
       "category": "compliance",
-      "prompt": "Scenario: During a DMR 3rd Line of Defence inspection, a Platform Authority argues that because an accredited Duly Authorised Organisation (DAO) has not raised any audit findings, the team does not need to produce compliance evidence to DMR. How do DSA02-DMR para 10 and Regs 901–902 address this?",
+      "prompt": "Scenario: During a DMR 3rd Line of Defence inspection, a Platform Authority argues that because an accredited Duly Authorised Organisation (DAO) has not raised findings, they need not produce compliance evidence. How do DSA02-DMR para 10 and Regs 901–903 apply?",
       "options": [
-        "Absence of findings by a DAO temporarily suspends DMR audit access until the next annual cycle",
-        "Absence of assurance by DMR, a DAO, or a Recognised Organisation never absolves an AP, DH, PA, or EA of their duty to supply suitable and sufficient compliance evidence when challenged and to assist DMR audits",
-        "Only 1st Line of Defence self-checks may be sampled by DMR; 2nd Line of Defence evidence is restricted to internal management",
-        "Only the Secretary of State may request compliance evidence from a Platform Authority"
+        "Absence of DAO findings suspends DMR audit access until the next annual cycle",
+        "Absence of assurance by DMR, a DAO, or a Recognised Organisation never absolves an AP, DH, PA, or EA of supplying suitable and sufficient compliance evidence when challenged (Reg 901) or assisting DMR audits (Reg 902); DAOs must also demonstrate compliance with their Charter (Reg 903)",
+        "DMR may only review 1st Line of Defence checklists, never 2nd Line of Defence evidence",
+        "Only the Secretary of State may request audit access under Reg 902"
       ],
       "correct_index": 1,
-      "explanation": "DSA02-DMR para 10, para 15–16, and Regs 901–902 make clear that neither MOD holding-to-account nor absence of assurance by DMR or a DAO absolves APs, DHs, PAs, or EAs of providing suitable and sufficient evidence of compliance and supporting DMR's 3rd LoD sampling and audit access.",
+      "explanation": "DSA02-DMR para 10 and Regs 901–903 make clear that absence of assurance never absolves APs/DHs/PAs/EAs from producing compliance evidence and supporting DMR audit/investigation access, while DAOs must demonstrate Charter compliance.",
       "source_excerpt": "Neither MOD holding to account, nor any absence of assurance by the DMR, by its accredited Duly Authorised Organisations (DAO) or Recognised Organisations, absolves any Accountable Person (AP), Duty Holder (DH), Platform Authority (PA) or Equipment Authority (EA), of their duties to supply suitable and sufficient evidence of compliance, when challenged, that they comply with these Defence maritime regulations."
     },
     {
-      "id": "dmr-cmp-003",
+      "id": "dmr-reg-027",
       "source": "DMR Compliance Matrix (2027)",
       "edition_date": "2027 Edition (Effective 1 Jan 2027)",
       "ref_code": "900 Series · Reg 904 (New in 2027: Enforcement Action Reporting)",
       "category": "compliance",
-      "prompt": "Scenario: A MOD-operated support vessel receives a formal notice of non-compliance and formal recommendations from a civilian statutory regulator following a port inspection. What is mandatory under the new 2027 Regulation 904?",
+      "prompt": "Scenario: A MOD-operated support vessel receives a formal notice of non-compliance and formal recommendations from a civilian statutory maritime regulator following a port state inspection. What is mandatory under the new 2027 Regulation 904?",
       "options": [
-        "Wait until the next scheduled annual DMR Compliance Matrix review to summarise the notice",
-        "Report the notice only if a criminal prosecution has already commenced in a UK court",
-        "The Accountable Person shall inform the Defence Maritime Regulator as soon as practicable whenever vessels or maritime activities under their accountability receive formal non-compliance notices, enforcement action, or formal recommendations from another regulator",
-        "Delegate reporting solely to the civilian regulator and close the internal hazard log entry"
+        "Wait until the next scheduled annual Compliance Matrix review to mention the notice",
+        "Notify DMR only if criminal prosecution commences in court",
+        "The Accountable Person shall inform the Defence Maritime Regulator as soon as practicable whenever vessels or maritime activities under their accountability receive formal non-compliance notices, enforcement action, or formal recommendations from another defence or civilian regulator",
+        "Ask the civilian regulator to correspond directly with DMR and close the internal log"
       ],
       "correct_index": 2,
-      "explanation": "Introduced in the 2027 Edition as Regulation 904 (Enforcement Action Reporting, DMR/RN/2026/09), the Accountable Person must notify the DMR as soon as practicable whenever accountable vessels or maritime activities are subject to or affected by formal non-compliance, non-conformance, enforcement action, or formal recommendations from another defence or civilian regulator.",
-      "source_excerpt": "The Accountable Person (AP) shall inform the Defence Maritime Regulator, as soon as practicable, if any of the vessels or maritime activities for which they are accountable is the subject of, or is affected by, any formal notice of non-compliance, non-conformance, enforcement action or formal recommendations by another regulator (defence or civilian) or other appropriate authority."
+      "explanation": "Created in Jan 2027 as Regulation 904 (Enforcement Action Reporting), the AP must inform DMR as soon as practicable of any formal notice of non-compliance, non-conformance, enforcement action, or formal recommendations issued by another defence or civilian regulator or appropriate authority.",
+      "source_excerpt": "904 Enforcement Action Reporting (Regulation created Jan 2027): The Accountable Person (AP) shall inform the Defence Maritime Regulator, as soon as practicable, if any of the vessels or maritime activities for which they are accountable is the subject of, or is affected by, any formal notice of non-compliance, non-conformance, enforcement action or formal recommendations by another regulator (defence or civilian) or other appropriate authority."
     }
   ]
 }

@@ -423,10 +423,11 @@ def test_smoke():
             assert pg.evaluate("location.hash")=="#tools" and pg.evaluate("__t('TLS.tab')")=="lab"
             print("lab link:",pg.evaluate("location.hash"),pg.evaluate("__t('TLS.tab+\\' \\'+LB.ex')"))
 
-            # Optional Regulatory Reference & Knowledge Check module (#regs): modes, Reference Drawer, Crown Copyright, localStorage persistence & Retry Missed
+            # Optional Regulatory Reference & Knowledge Check module (#regs): 2 GOV.UK packs (DMR 2027: 45 items, DLSR v3.0: 20 items), modes, Reference Drawer, Crown Copyright, localStorage persistence & Retry Missed
             pg.click("#nav a[href='#regs']");pg.wait_for_selector(".reg-qcard",timeout=10000);pg.wait_for_timeout(120)
             assert pg.evaluate("location.hash")=="#regs" and pg.query_selector("#nav a[href='#regs'].on") is not None
-            assert pg.evaluate("__t('REG_PACKS.length')")==1 and pg.evaluate("__t('REG_PACKS[0].items.length')")==15
+            assert pg.evaluate("__t('REG_PACKS.length')")==2
+            assert pg.evaluate("__t('REG_PACKS[0].items.length')")==45 and pg.evaluate("__t('REG_PACKS[1].items.length')")==20
             assert pg.query_selector("#reg-ref-drawer") is None, "Reference drawer should stay hidden before answer submission"
             # Miss one Definitions & Roles item and verify Reference Drawer + localStorage missed tracking
             wrong_reg=pg.evaluate("""()=>{
@@ -447,9 +448,9 @@ def test_smoke():
             assert pg.query_selector("#reg-ref-drawer") is not None
             reg_prog=pg.evaluate("JSON.parse(localStorage.getItem('st_regs_progress_v1')||'{}')")
             assert missed_id in reg_prog["regs_dmr_2027"]["missed"] and reg_prog["regs_dmr_2027"]["attempted"]==1 and reg_prog["regs_dmr_2027"]["correct"]==0
-            # Switch to Scenario-to-Regulation mode and answer correctly
+            # Switch to Scenario-to-Regulation mode (10-item round from 27-item pool) and answer correctly
             pg.click("[data-reg-mode='scen']");pg.wait_for_timeout(120)
-            assert pg.evaluate("__t('REG_STATE.mode')")=="scen" and pg.evaluate("__t('REG_STATE.deck.length')")==8
+            assert pg.evaluate("__t('REG_STATE.mode')")=="scen" and pg.evaluate("__t('REG_STATE.deck.length')")==10
             right_reg=pg.evaluate("__t('REG_STATE.deck[REG_STATE.idx].item.correct_index')")
             pg.click(f"[data-reg-pick='{right_reg}']");pg.wait_for_timeout(120)
             assert "CORRECT" in pg.inner_text(".verdict.ok")
@@ -463,9 +464,20 @@ def test_smoke():
             pg.click(f"[data-reg-pick='{retry_right}']");pg.wait_for_timeout(120)
             reg_prog2=pg.evaluate("JSON.parse(localStorage.getItem('st_regs_progress_v1')||'{}')")
             assert reg_prog2["regs_dmr_2027"]["missed"]==[] and reg_prog2["regs_dmr_2027"]["correct"]==2
-            pg.click("[data-reg-reset]");pg.wait_for_timeout(100)
+            # Switch packs via Pack accordion to Defence Land Safety & Environmental Regulations (v3.0, April 2026)
+            pg.click("details.nav-accordion[data-acc='regs'] summary");pg.wait_for_timeout(80)
+            pg.click("[data-reg-pack='regs_dlsr_2026']");pg.wait_for_timeout(120)
+            assert pg.evaluate("__t('REG_STATE.packId')")=="regs_dlsr_2026" and not pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"regs\"]').open")
+            assert "version 3.0" in pg.inner_text(".reg-head").lower()
+            dlsr_right=pg.evaluate("__t('REG_STATE.deck[REG_STATE.idx].item.correct_index')")
+            pg.click(f"[data-reg-pick='{dlsr_right}']");pg.wait_for_timeout(120)
+            assert "Version 3.0" in pg.inner_text("#reg-ref-drawer")
+            pg.click("[data-reg-reset]");pg.wait_for_timeout(80)
+            pg.click("details.nav-accordion[data-acc='regs'] summary");pg.wait_for_timeout(60)
+            pg.click("[data-reg-pack='regs_dmr_2027']");pg.wait_for_timeout(80)
+            pg.click("[data-reg-reset]");pg.wait_for_timeout(80)
             assert pg.evaluate("JSON.parse(localStorage.getItem('st_regs_progress_v1')||'{}').regs_dmr_2027") is None
-            print("Desktop Regs & Knowledge Check (modes, Reference Drawer, Crown note, localStorage & Retry Missed) ok")
+            print("Desktop Regs & Knowledge Check (DMR 2027: 45 items + DLSR v3.0: 20 items, drawer, Crown note, localStorage & Retry Missed) ok")
 
             # Mobile phone checks: Centered start modal (Clean & Disco), single-row 8 tabs, Risk Matrix headers, Home, Tracks, Compare Cases, Regs, dark/light
             m0=page(390,844);m0.goto(BASE+"#home");m0.wait_for_selector("#start-modal-dlg .smodal-grid",timeout=15000)
