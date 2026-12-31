@@ -1,0 +1,3477 @@
+{
+  "schemaVersion": "2.0",
+  "packId": "incose_asep_v5",
+  "handbookEdition": "INCOSE Systems Engineering Handbook v5 (ISO/IEC/IEEE 15288:2023)",
+  "examBlueprint": {
+    "fullQuestions": 100,
+    "fullMinutes": 100,
+    "passPercent": 75,
+    "categories": [
+      "Technical Processes",
+      "Technical Management",
+      "Agreement Processes",
+      "Organizational Processes",
+      "Life Cycle Stages",
+      "Cross-Cutting"
+    ]
+  },
+  "processes": [
+    {
+      "id": "bma",
+      "name": "Business or Mission Analysis Process",
+      "group": "Technical",
+      "chapter": "4.1",
+      "purpose": "Define the business or mission problem or opportunity, characterize the solution space, and identify candidate solution classes to meet stakeholder enterprise goals.",
+      "inputs": [
+        "Enterprise strategic plans",
+        "Agreements",
+        "Organization policies"
+      ],
+      "activities": [
+        "Identify problem or opportunity",
+        "Characterize solution space",
+        "Evaluate candidate solution classes",
+        "Define business requirements"
+      ],
+      "outputs": [
+        "Business/Mission Analysis Report",
+        "Concept of Operations (ConOps)",
+        "Candidate solution alternatives"
+      ],
+      "examTips": "Differentiate ConOps (user/enterprise perspective, strategic) from OpsCon (detailed operational concept for the specific technical system).",
+      "keyConcepts": [
+        "ConOps vs OpsCon",
+        "Strategic alignment",
+        "Problem domain characterization"
+      ],
+      "upstream": [
+        "portfolio-mgmt",
+        "life-cycle-model"
+      ],
+      "downstream": [
+        "snrd",
+        "acquisition",
+        "project-planning"
+      ]
+    },
+    {
+      "id": "snrd",
+      "name": "Stakeholder Needs and Requirements Definition",
+      "group": "Technical",
+      "chapter": "4.2",
+      "purpose": "Define the stakeholder requirements for a system that can provide the capabilities needed by users and other stakeholders in a defined environment.",
+      "inputs": [
+        "ConOps",
+        "Business requirements",
+        "Stakeholder identification"
+      ],
+      "activities": [
+        "Identify stakeholders",
+        "Elicit stakeholder requirements",
+        "Analyze and resolve requirement conflicts",
+        "Establish traceability"
+      ],
+      "outputs": [
+        "Stakeholder Requirements Document (StkRD)",
+        "Operational Concept (OpsCon)",
+        "Traceability matrix"
+      ],
+      "examTips": "Stakeholder requirements are expressed in terms of the customer/user needs, NOT system technical specifications.",
+      "keyConcepts": [
+        "MOEs (Measures of Effectiveness)",
+        "OpsCon",
+        "Stakeholder identification"
+      ],
+      "upstream": [
+        "bma",
+        "acquisition"
+      ],
+      "downstream": [
+        "srd",
+        "validation",
+        "sys-analysis"
+      ]
+    },
+    {
+      "id": "srd",
+      "name": "System Requirements Definition Process",
+      "group": "Technical",
+      "chapter": "4.3",
+      "purpose": "Transform the stakeholder, user-oriented view of desired capabilities into a technical view of a solution that meets the operational needs of the user.",
+      "inputs": [
+        "Stakeholder Requirements Document",
+        "OpsCon",
+        "Measures of Effectiveness (MOEs)"
+      ],
+      "activities": [
+        "Define system functional boundaries",
+        "Synthesize technical requirements",
+        "Analyze system requirements",
+        "Verify requirements quality (SMART/clarity)"
+      ],
+      "outputs": [
+        "System Requirements Document (SRD/SyRS)",
+        "System technical Measures of Performance (MOPs)",
+        "Verification criteria"
+      ],
+      "examTips": "System requirements specify \"what\" the system must do and how well, without dictating \"how\" (design solution). MOPs live here.",
+      "keyConcepts": [
+        "SyRS",
+        "MOPs",
+        "Technical Performance Measures (TPMs)"
+      ],
+      "upstream": [
+        "snrd",
+        "bma"
+      ],
+      "downstream": [
+        "arch-def",
+        "verification",
+        "configuration-mgmt"
+      ]
+    },
+    {
+      "id": "arch-def",
+      "name": "Architecture Definition Process",
+      "group": "Technical",
+      "chapter": "4.4",
+      "purpose": "Generate candidate architectures, evaluate them against stakeholder needs and system requirements, and elaborate an architecture design baseline.",
+      "inputs": [
+        "System Requirements",
+        "Constraints",
+        "Architecture viewpoints & frameworks"
+      ],
+      "activities": [
+        "Develop architectural views/viewpoints",
+        "Partition into architectural elements",
+        "Assess alternative architectures",
+        "Select preferred architecture"
+      ],
+      "outputs": [
+        "System Architecture Description (SAD)",
+        "Architectural drivers",
+        "Allocation matrices"
+      ],
+      "examTips": "Architecture deals with fundamental structural concepts and interfaces; Design deals with detailed buildable blueprints.",
+      "keyConcepts": [
+        "Views and Viewpoints (ISO 42010)",
+        "Trade studies",
+        "Architectural interfaces"
+      ],
+      "upstream": [
+        "srd",
+        "sys-analysis"
+      ],
+      "downstream": [
+        "design-def",
+        "integration",
+        "decision-mgmt"
+      ]
+    },
+    {
+      "id": "design-def",
+      "name": "Design Definition Process",
+      "group": "Technical",
+      "chapter": "4.5",
+      "purpose": "Provide sufficient detailed data and information about the system and its elements to enable the implementation consistent with architectural entities.",
+      "inputs": [
+        "System Architecture Description",
+        "System Requirements",
+        "Design standards"
+      ],
+      "activities": [
+        "Establish design characteristics",
+        "Define interface control documents (ICDs)",
+        "Assess design alternatives",
+        "Document design baseline"
+      ],
+      "outputs": [
+        "System Design Description",
+        "Interface Control Documents (ICD)",
+        "Build-to / Code-to specifications"
+      ],
+      "examTips": "Design outputs are sufficient for implementation (procurement, manufacturing, software coding) without ambiguity.",
+      "keyConcepts": [
+        "ICD",
+        "Physical allocation",
+        "Design for X (DFX)"
+      ],
+      "upstream": [
+        "arch-def",
+        "srd"
+      ],
+      "downstream": [
+        "implementation",
+        "integration",
+        "configuration-mgmt"
+      ]
+    },
+    {
+      "id": "sys-analysis",
+      "name": "System Analysis Process",
+      "group": "Technical",
+      "chapter": "4.6",
+      "purpose": "Provide a rigorous basis of data and analysis to support technical decisions across the life cycle (trade studies, simulations, mathematical modeling).",
+      "inputs": [
+        "Candidate alternatives",
+        "Decision criteria",
+        "Models and simulations"
+      ],
+      "activities": [
+        "Define analysis scope",
+        "Select analysis methods",
+        "Conduct analysis and trade studies",
+        "Interpret and present outcomes"
+      ],
+      "outputs": [
+        "System Analysis Report",
+        "Trade Study Results",
+        "Sensitivity analysis reports"
+      ],
+      "examTips": "System Analysis is a cross-cutting analytical support engine called by Architecture, Risk, and Decision Management.",
+      "keyConcepts": [
+        "Trade Studies",
+        "Modeling & Simulation",
+        "Sensitivity analysis"
+      ],
+      "upstream": [
+        "srd",
+        "arch-def",
+        "risk-management"
+      ],
+      "downstream": [
+        "decision-mgmt",
+        "arch-def",
+        "design-def"
+      ]
+    },
+    {
+      "id": "implementation",
+      "name": "Implementation Process",
+      "group": "Technical",
+      "chapter": "4.7",
+      "purpose": "Realize a specified system element (fabricate hardware, code software, develop human procedures).",
+      "inputs": [
+        "Design specifications",
+        "Fabrication/coding rules",
+        "Raw materials"
+      ],
+      "activities": [
+        "Manufacture, code, or procure parts",
+        "Perform unit/component verification",
+        "Package element for integration"
+      ],
+      "outputs": [
+        "Implemented system elements",
+        "Fabrication / Unit verification records"
+      ],
+      "examTips": "Implementation occurs at the lowest level of the system hierarchy before integration begins.",
+      "keyConcepts": [
+        "Make-Buy-Reuse",
+        "Unit test",
+        "Fabrication"
+      ],
+      "upstream": [
+        "design-def",
+        "acquisition"
+      ],
+      "downstream": [
+        "integration",
+        "verification"
+      ]
+    },
+    {
+      "id": "integration",
+      "name": "Integration Process",
+      "group": "Technical",
+      "chapter": "4.8",
+      "purpose": "Synthesize a set of system elements into a realized system that satisfies system architecture and design.",
+      "inputs": [
+        "Implemented system elements",
+        "Integration procedure",
+        "ICD"
+      ],
+      "activities": [
+        "Order sequence of integration (bottom-up, top-down, big-bang)",
+        "Interconnect elements",
+        "Verify interface compatibility"
+      ],
+      "outputs": [
+        "Integrated system",
+        "Integration report"
+      ],
+      "examTips": "Integration is about assembling elements and verifying interfaces. Top-down, bottom-up, and continuous integration are key strategies.",
+      "keyConcepts": [
+        "Interface compatibility",
+        "Integration sequence",
+        "Scaffolding/stubs"
+      ],
+      "upstream": [
+        "implementation",
+        "design-def"
+      ],
+      "downstream": [
+        "verification",
+        "transition"
+      ]
+    },
+    {
+      "id": "verification",
+      "name": "Verification Process",
+      "group": "Technical",
+      "chapter": "4.9",
+      "purpose": "Provide objective evidence that a system or its elements fulfill their specified requirements (\"Did we build the system right?\").",
+      "inputs": [
+        "System requirements",
+        "Verification plan",
+        "Realized system/elements"
+      ],
+      "activities": [
+        "Plan verification methods (Inspection, Analysis, Demonstration, Test)",
+        "Execute verification",
+        "Document verification compliance matrix"
+      ],
+      "outputs": [
+        "Verification Report",
+        "Verification Compliance Matrix (VCM)"
+      ],
+      "examTips": "Classic ASEP question: Verification proves adherence to specifications (\"right system\"). Validation proves suitability for intended mission.",
+      "keyConcepts": [
+        "I-A-D-T (Inspection, Analysis, Demo, Test)",
+        "Did we build the system right?"
+      ],
+      "upstream": [
+        "srd",
+        "integration",
+        "implementation"
+      ],
+      "downstream": [
+        "transition",
+        "validation",
+        "quality-assurance"
+      ]
+    },
+    {
+      "id": "transition",
+      "name": "Transition Process",
+      "group": "Technical",
+      "chapter": "4.10",
+      "purpose": "Establish a capability for a system to provide services specified by stakeholder requirements in the operational environment.",
+      "inputs": [
+        "Verified integrated system",
+        "Transition plan",
+        "Site preparation & operator training readiness"
+      ],
+      "activities": [
+        "Prepare operational site and enabling systems",
+        "Install and commission the system",
+        "Train operators and maintainers",
+        "Conduct Operational Readiness Review (ORR) and formal handover"
+      ],
+      "outputs": [
+        "Installed operational system",
+        "Transition report & handover acceptance",
+        "Trained operators and maintainers"
+      ],
+      "examTips": "Transition sits BETWEEN Verification (4.9) and Validation (4.11) in ISO 15288 — it installs the verified system into the operational environment and trains operators.",
+      "keyConcepts": [
+        "Operational Readiness Review (ORR)",
+        "Site commissioning",
+        "Handover & training"
+      ],
+      "upstream": [
+        "verification",
+        "integration"
+      ],
+      "downstream": [
+        "validation",
+        "operation"
+      ]
+    },
+    {
+      "id": "validation",
+      "name": "Validation Process",
+      "group": "Technical",
+      "chapter": "4.11",
+      "purpose": "Provide objective evidence that the system fulfills its intended operational use in its actual or simulated operational environment (\"Did we build the right system?\").",
+      "inputs": [
+        "Stakeholder Requirements",
+        "ConOps/OpsCon",
+        "Operational environment"
+      ],
+      "activities": [
+        "Plan operational evaluation",
+        "Execute tests in operational conditions with real users",
+        "Document operational suitability"
+      ],
+      "outputs": [
+        "Validation Report",
+        "Operational Readiness determination"
+      ],
+      "examTips": "Validation answers: \"Did we build the RIGHT system?\" Involves end users in operational scenarios.",
+      "keyConcepts": [
+        "Did we build the right system?",
+        "Operational tests (OT&E)",
+        "End-user evaluation"
+      ],
+      "upstream": [
+        "snrd",
+        "transition"
+      ],
+      "downstream": [
+        "operation",
+        "acquisition"
+      ]
+    },
+    {
+      "id": "operation",
+      "name": "Operation Process",
+      "group": "Technical",
+      "chapter": "4.12",
+      "purpose": "Use the system to deliver its intended services in the operational environment while monitoring operational performance and safety.",
+      "inputs": [
+        "Validated operational system",
+        "Operating procedures & OpsCon",
+        "Trained personnel"
+      ],
+      "activities": [
+        "Prepare for operation and assign trained operators",
+        "Perform operational missions and deliver services",
+        "Monitor system performance, anomalies, and safety margins",
+        "Report operational incidents and change requests"
+      ],
+      "outputs": [
+        "Operational service delivery",
+        "Operational performance & anomaly logs",
+        "Problem/change reports to Maintenance and CM"
+      ],
+      "examTips": "Operation is where the system generates value and stakeholder return on investment; anomalies discovered here feed Maintenance (4.13) and Configuration Management (5.5).",
+      "keyConcepts": [
+        "Service delivery",
+        "Operational monitoring",
+        "Anomaly reporting"
+      ],
+      "upstream": [
+        "transition",
+        "validation"
+      ],
+      "downstream": [
+        "maintenance",
+        "disposal",
+        "configuration-mgmt"
+      ]
+    },
+    {
+      "id": "maintenance",
+      "name": "Maintenance Process",
+      "group": "Technical",
+      "chapter": "4.13",
+      "purpose": "Sustain the capability of the system to provide a service through preventive, corrective, adaptive, and perfective maintenance.",
+      "inputs": [
+        "Operational anomaly & failure reports",
+        "Maintenance strategy & ILS plan",
+        "Spares and support equipment"
+      ],
+      "activities": [
+        "Define maintenance strategy (preventive, corrective, condition-based)",
+        "Perform repairs, replacements, and upgrades",
+        "Manage spares, obsolescence (DMSMS), and logistics support",
+        "Verify restored capability before return to service"
+      ],
+      "outputs": [
+        "Restored/sustained system",
+        "Maintenance & FRACAS records",
+        "Logistics & obsolescence updates"
+      ],
+      "examTips": "Maintenance often accounts for the largest share of Total Ownership Cost / Life Cycle Cost (LCC). Integrated Logistics Support (ILS) and DMSMS obsolescence management are key ASEP topics.",
+      "keyConcepts": [
+        "Preventive vs Corrective maintenance",
+        "ILS & DMSMS",
+        "Life Cycle Cost (LCC)"
+      ],
+      "upstream": [
+        "operation",
+        "design-def"
+      ],
+      "downstream": [
+        "operation",
+        "disposal",
+        "configuration-mgmt"
+      ]
+    },
+    {
+      "id": "disposal",
+      "name": "Disposal Process",
+      "group": "Technical",
+      "chapter": "4.14",
+      "purpose": "End the existence of a system element or system for a specified intended use, appropriately handle replaced or retired elements, and attend to identified critical disposal needs.",
+      "inputs": [
+        "Retirement decision",
+        "Disposal plan & environmental regulations",
+        "Hazardous material inventory"
+      ],
+      "activities": [
+        "Deactivate, disassemble, and demilitarize system elements",
+        "Recycle, reuse, or safely dispose of hazardous waste",
+        "Sanitize sensitive data and archive life cycle records",
+        "Confirm environmental and regulatory closure"
+      ],
+      "outputs": [
+        "Disposal & demilitarization records",
+        "Environmental compliance closure",
+        "Archived system knowledge"
+      ],
+      "examTips": "Disposal planning begins in the CONCEPT stage — NOT at Retirement — because hazardous materials and decommissioning costs must be designed out early.",
+      "keyConcepts": [
+        "Early disposal planning",
+        "Demilitarization & recycling",
+        "Environmental closure"
+      ],
+      "upstream": [
+        "operation",
+        "maintenance",
+        "bma"
+      ],
+      "downstream": [
+        "knowledge-mgmt",
+        "info-mgmt"
+      ]
+    },
+    {
+      "id": "project-planning",
+      "name": "Project Planning Process",
+      "group": "Technical Management",
+      "chapter": "5.1",
+      "purpose": "Produce and maintain the plans that direct the technical effort of the project (SEMP - Systems Engineering Management Plan).",
+      "inputs": [
+        "Project charter",
+        "Scope baseline",
+        "Resource availability"
+      ],
+      "activities": [
+        "Define technical objectives",
+        "Establish WBS (Work Breakdown Structure)",
+        "Create SEMP",
+        "Estimate schedule and budget"
+      ],
+      "outputs": [
+        "Systems Engineering Management Plan (SEMP)",
+        "Work Breakdown Structure (WBS)",
+        "Technical schedule baseline"
+      ],
+      "examTips": "The SEMP is the primary document governing the technical execution of the project.",
+      "keyConcepts": [
+        "SEMP",
+        "WBS",
+        "Technical baseline"
+      ],
+      "upstream": [
+        "portfolio-mgmt",
+        "life-cycle-model",
+        "acquisition"
+      ],
+      "downstream": [
+        "project-assess-ctrl",
+        "risk-management",
+        "measurement"
+      ]
+    },
+    {
+      "id": "project-assess-ctrl",
+      "name": "Project Assessment and Control Process",
+      "group": "Technical Management",
+      "chapter": "5.2",
+      "purpose": "Assess if project plans are aligned and feasible; determine the status of the project, technical, and process performance; and direct execution to help ensure performance meets plans and schedules.",
+      "inputs": [
+        "SEMP & project baselines",
+        "Measurement & EVM data",
+        "Technical review outputs"
+      ],
+      "activities": [
+        "Monitor technical, cost, and schedule progress (EVM / TPMs)",
+        "Conduct technical reviews (SRR, PDR, CDR, TRR, PRR)",
+        "Identify deviations and root causes",
+        "Authorize corrective actions and re-baselining"
+      ],
+      "outputs": [
+        "Project assessment & status reports",
+        "Technical review minutes & action items",
+        "Corrective action directives"
+      ],
+      "examTips": "Earned Value Management (EVM: CPI = EV/AC, SPI = EV/PV) and formal Technical Reviews / Decision Gates are signature tools of Project Assessment and Control (5.2).",
+      "keyConcepts": [
+        "EVM (CPI / SPI)",
+        "Technical Reviews (SRR/PDR/CDR)",
+        "Corrective action"
+      ],
+      "upstream": [
+        "project-planning",
+        "measurement",
+        "risk-management"
+      ],
+      "downstream": [
+        "decision-mgmt",
+        "portfolio-mgmt",
+        "quality-assurance"
+      ]
+    },
+    {
+      "id": "decision-mgmt",
+      "name": "Decision Management Process",
+      "group": "Technical Management",
+      "chapter": "5.3",
+      "purpose": "Provide a structured, repeatable, analytical framework for evaluating alternative courses of action to make defensible technical decisions.",
+      "inputs": [
+        "Decision problem statement",
+        "Evaluation criteria",
+        "Candidate alternatives"
+      ],
+      "activities": [
+        "Establish decision criteria & weighting",
+        "Identify alternatives",
+        "Evaluate with scoring matrix",
+        "Execute decision and record rationale"
+      ],
+      "outputs": [
+        "Decision Report / Record",
+        "Trade study decision matrix"
+      ],
+      "examTips": "Defensibility and traceability of decisions are paramount. Uses Multi-Attribute Utility Theory (MAUT) or Pugh matrices.",
+      "keyConcepts": [
+        "Pugh Matrix",
+        "Criteria weighting",
+        "Sensitivity analysis"
+      ],
+      "upstream": [
+        "sys-analysis",
+        "project-assess-ctrl"
+      ],
+      "downstream": [
+        "arch-def",
+        "design-def",
+        "risk-management"
+      ]
+    },
+    {
+      "id": "risk-management",
+      "name": "Risk Management Process",
+      "group": "Technical Management",
+      "chapter": "5.4",
+      "purpose": "Identify, analyze, treat, and monitor technical and programmatic uncertainties (threats and opportunities) to keep project goals on track.",
+      "inputs": [
+        "Project plans",
+        "Historical project lessons",
+        "Technical baseline"
+      ],
+      "activities": [
+        "Risk Identification",
+        "Risk Analysis (Likelihood x Impact)",
+        "Risk Treatment (Mitigate, Avoid, Transfer, Accept)",
+        "Risk Monitoring"
+      ],
+      "outputs": [
+        "Risk Management Plan",
+        "Risk Register",
+        "Burn-down charts"
+      ],
+      "examTips": "Remember that Risk Management in ISO 15288/INCOSE includes both threats (negative impact) and opportunities (positive impact).",
+      "keyConcepts": [
+        "Risk Register",
+        "5x5 Matrix",
+        "Treatments: Mitigate, Avoid, Transfer, Accept"
+      ],
+      "upstream": [
+        "project-planning",
+        "sys-analysis"
+      ],
+      "downstream": [
+        "project-assess-ctrl",
+        "decision-mgmt",
+        "tailoring-mbse"
+      ]
+    },
+    {
+      "id": "configuration-mgmt",
+      "name": "Configuration Management Process",
+      "group": "Technical Management",
+      "chapter": "5.5",
+      "purpose": "Manage and maintain the integrity of system artifacts, establish baselines, and control changes throughout the life cycle.",
+      "inputs": [
+        "Configuration items (CIs)",
+        "Change requests",
+        "Baselines"
+      ],
+      "activities": [
+        "Configuration Identification",
+        "Configuration Change Control (CCB)",
+        "Configuration Status Accounting",
+        "Configuration Audits (FCA/PCA)"
+      ],
+      "outputs": [
+        "Configuration baselines (Functional, Allocated, Product)",
+        "Audit reports",
+        "CCB minutes"
+      ],
+      "examTips": "The 3 formal baselines are: Functional Baseline (System Req), Allocated Baseline (Subsystems), Product Baseline (Build-to).",
+      "keyConcepts": [
+        "CCB (Configuration Control Board)",
+        "FCA vs PCA",
+        "3 Baselines (Functional, Allocated, Product)"
+      ],
+      "upstream": [
+        "srd",
+        "design-def",
+        "operation"
+      ],
+      "downstream": [
+        "info-mgmt",
+        "verification",
+        "quality-assurance"
+      ]
+    },
+    {
+      "id": "info-mgmt",
+      "name": "Information Management Process",
+      "group": "Technical Management",
+      "chapter": "5.6",
+      "purpose": "Generate, obtain, confirm, transform, retain, retrieve, disseminate, and dispose of designated technical and management information to stakeholders.",
+      "inputs": [
+        "System artifacts, models, and records",
+        "Information security & retention policies",
+        "Stakeholder information needs"
+      ],
+      "activities": [
+        "Define information items, formats, and authoritative source of truth",
+        "Control access, security, privacy, and versioning",
+        "Maintain, store, and retrieve information across the life cycle",
+        "Archive or dispose of obsolete information"
+      ],
+      "outputs": [
+        "Information Management Plan",
+        "Authoritative data repository / digital thread",
+        "Controlled information products"
+      ],
+      "examTips": "Do not confuse Information Management (5.6: storing, securing, retrieving all project info) with Configuration Management (5.5: controlling formal baselines and change boards) or Knowledge Management (6.6: organizational tacit/explicit learning).",
+      "keyConcepts": [
+        "Authoritative Source of Truth",
+        "Digital thread",
+        "Information lifecycle & security"
+      ],
+      "upstream": [
+        "configuration-mgmt",
+        "measurement"
+      ],
+      "downstream": [
+        "knowledge-mgmt",
+        "project-assess-ctrl"
+      ]
+    },
+    {
+      "id": "measurement",
+      "name": "Measurement Process",
+      "group": "Technical Management",
+      "chapter": "5.7",
+      "purpose": "Collect, analyze, and report objective data and information to support effective management and demonstrate the quality of products, services, and processes.",
+      "inputs": [
+        "Information needs from management & technical teams",
+        "MOEs, MOPs, and TPM definitions",
+        "Raw project and system data"
+      ],
+      "activities": [
+        "Identify information needs and define measures (base, derived, indicators)",
+        "Collect and verify measurement data",
+        "Analyze trends against planned baselines (e.g., TPM profiles)",
+        "Communicate results to decision makers"
+      ],
+      "outputs": [
+        "Measurement Plan",
+        "Measurement repository & dashboards",
+        "TPM trend and variance analyses"
+      ],
+      "examTips": "Know the hierarchy: Base measure (single attribute) -> Derived measure (combines 2+ base measures) -> Indicator (provides an estimate or evaluation for a decision).",
+      "keyConcepts": [
+        "Base / Derived / Indicator",
+        "TPM tracking",
+        "Leading indicators"
+      ],
+      "upstream": [
+        "project-planning",
+        "srd"
+      ],
+      "downstream": [
+        "project-assess-ctrl",
+        "decision-mgmt",
+        "quality-mgmt"
+      ]
+    },
+    {
+      "id": "quality-assurance",
+      "name": "Quality Assurance Process",
+      "group": "Technical Management",
+      "chapter": "5.8",
+      "purpose": "Help ensure the effective application of the organization's Quality Management process to the project, providing objective confidence that project processes and work products comply with plans and standards.",
+      "inputs": [
+        "Organizational Quality Management policies",
+        "SEMP & project procedures",
+        "Project work products and records"
+      ],
+      "activities": [
+        "Plan project QA audits and reviews",
+        "Perform independent process and product evaluations",
+        "Track non-conformances (NCRs) to root-cause closure",
+        "Report objective quality status to management"
+      ],
+      "outputs": [
+        "Quality Assurance Plan",
+        "Audit & evaluation reports",
+        "Non-conformance and corrective action records"
+      ],
+      "examTips": "Quality Assurance (5.8, Technical Management) operates at the PROJECT level to verify adherence to processes; Quality Management (6.5, Organizational) establishes ENTERPRISE quality policies and objectives.",
+      "keyConcepts": [
+        "Project-level QA vs Enterprise QM",
+        "Independent audits",
+        "Non-conformance closure"
+      ],
+      "upstream": [
+        "quality-mgmt",
+        "project-planning"
+      ],
+      "downstream": [
+        "project-assess-ctrl",
+        "verification",
+        "validation"
+      ]
+    },
+    {
+      "id": "life-cycle-model",
+      "name": "Life Cycle Model Management Process",
+      "group": "Organizational",
+      "chapter": "6.1",
+      "purpose": "Establish, maintain, and adapt policies, procedures, and multi-stage life cycle models (Vee, Agile, Waterfall, Spiral) across the enterprise.",
+      "inputs": [
+        "Enterprise strategy",
+        "Industry standards",
+        "Project lessons learned"
+      ],
+      "activities": [
+        "Define life cycle stages",
+        "Tailor processes for domain",
+        "Evaluate model performance"
+      ],
+      "outputs": [
+        "Organizational life cycle model policies",
+        "Process asset library"
+      ],
+      "examTips": "The 6 standard life cycle stages: Concept, Development, Production, Utilization, Support, Retirement.",
+      "keyConcepts": [
+        "6 Stages of Life Cycle",
+        "Process Tailoring",
+        "Standardization"
+      ],
+      "upstream": [
+        "portfolio-mgmt",
+        "knowledge-mgmt"
+      ],
+      "downstream": [
+        "project-planning",
+        "tailoring-mbse"
+      ]
+    },
+    {
+      "id": "infrastructure-mgmt",
+      "name": "Infrastructure Management Process",
+      "group": "Organizational",
+      "chapter": "6.2",
+      "purpose": "Provide the infrastructure and services to projects to support organization and project objectives throughout the life cycle (facilities, IT/MBSE tools, test rigs, networks).",
+      "inputs": [
+        "Organization strategy",
+        "Project infrastructure requests",
+        "Technology & tool roadmaps"
+      ],
+      "activities": [
+        "Define enterprise infrastructure requirements",
+        "Acquire, establish, and configure facilities, labs, and SE tools",
+        "Maintain and upgrade shared infrastructure",
+        "Retire obsolete infrastructure"
+      ],
+      "outputs": [
+        "Enterprise infrastructure & tool environments",
+        "Test facilities & modeling toolchains",
+        "Infrastructure maintenance records"
+      ],
+      "examTips": "Infrastructure Management (6.2) supplies the shared tools, facilities, and computing environments across projects — not just a single project's test bench.",
+      "keyConcepts": [
+        "Shared SE toolchains",
+        "Test facilities",
+        "Enterprise infrastructure"
+      ],
+      "upstream": [
+        "portfolio-mgmt"
+      ],
+      "downstream": [
+        "project-planning",
+        "implementation",
+        "verification"
+      ]
+    },
+    {
+      "id": "portfolio-mgmt",
+      "name": "Portfolio Management Process",
+      "group": "Organizational",
+      "chapter": "6.3",
+      "purpose": "Initiate and sustain necessary, sufficient, and suitable projects in order to meet the strategic objectives of the organization.",
+      "inputs": [
+        "Enterprise strategic plan",
+        "Business cases & investment proposals",
+        "Active project status reports"
+      ],
+      "activities": [
+        "Define and authorize new projects aligned with strategy",
+        "Allocate enterprise budget and resources across projects",
+        "Evaluate ongoing portfolio performance",
+        "Redirect or terminate projects that no longer meet business goals"
+      ],
+      "outputs": [
+        "Authorized project charters",
+        "Portfolio investment & resource allocations",
+        "Project continuation or termination decisions"
+      ],
+      "examTips": "Portfolio Management (6.3) decides WHICH projects to start, fund, sustain, or cancel — it issues the Project Charter that feeds Project Planning (5.1).",
+      "keyConcepts": [
+        "Strategic alignment",
+        "Project authorization",
+        "Kill/continue decisions"
+      ],
+      "upstream": [
+        "knowledge-mgmt",
+        "project-assess-ctrl"
+      ],
+      "downstream": [
+        "bma",
+        "project-planning",
+        "hr-mgmt"
+      ]
+    },
+    {
+      "id": "hr-mgmt",
+      "name": "Human Resource Management Process",
+      "group": "Organizational",
+      "chapter": "6.4",
+      "purpose": "Provide the organization with necessary human resources and maintain their competencies, consistent with business needs.",
+      "inputs": [
+        "Project staffing & skill forecasts",
+        "Competency frameworks (e.g., INCOSE SE Competency Framework)",
+        "Organization workforce plans"
+      ],
+      "activities": [
+        "Identify required SE roles and skill gaps",
+        "Recruit, assign, and retain qualified personnel",
+        "Develop competencies via training, mentoring, and certification (ASEP/CSEP)",
+        "Manage career progression and workforce readiness"
+      ],
+      "outputs": [
+        "Skilled and certified SE personnel",
+        "Training & competency records",
+        "Staffing plans"
+      ],
+      "examTips": "Human Resource Management (6.4) builds enterprise skills and assigns qualified engineers across projects, including SE certification and competency development.",
+      "keyConcepts": [
+        "SE Competency Framework",
+        "Skills development",
+        "Resource allocation"
+      ],
+      "upstream": [
+        "portfolio-mgmt"
+      ],
+      "downstream": [
+        "project-planning",
+        "operation",
+        "knowledge-mgmt"
+      ]
+    },
+    {
+      "id": "quality-mgmt",
+      "name": "Quality Management Process",
+      "group": "Organizational",
+      "chapter": "6.5",
+      "purpose": "Ensure that products, services, and implementations of the quality management process meet organizational and customer quality objectives and achieve customer satisfaction.",
+      "inputs": [
+        "Enterprise vision & customer satisfaction data",
+        "ISO 9001 / AS9100 standards",
+        "Project QA audit trends"
+      ],
+      "activities": [
+        "Establish organizational quality policies, standards, and objectives",
+        "Assess enterprise quality performance and customer feedback",
+        "Drive continual improvement (PDCA / Six Sigma / Lean)",
+        "Direct corrective and preventive actions across the enterprise"
+      ],
+      "outputs": [
+        "Organizational Quality Management System (QMS)",
+        "Enterprise quality policies & objectives",
+        "Continual improvement initiatives"
+      ],
+      "examTips": "Contrast Quality Management (6.5, Organizational: sets enterprise QMS policy) with Quality Assurance (5.8, Technical Management: checks project adherence).",
+      "keyConcepts": [
+        "Enterprise QMS (ISO 9001)",
+        "Continual improvement",
+        "Customer satisfaction"
+      ],
+      "upstream": [
+        "portfolio-mgmt",
+        "measurement"
+      ],
+      "downstream": [
+        "quality-assurance",
+        "life-cycle-model"
+      ]
+    },
+    {
+      "id": "knowledge-mgmt",
+      "name": "Knowledge Management Process",
+      "group": "Organizational",
+      "chapter": "6.6",
+      "purpose": "Create the capability and assets that enable the organization to exploit opportunities to reapply existing knowledge (lessons learned, patterns, domain expertise) across projects.",
+      "inputs": [
+        "Project lessons learned & retrospectives",
+        "Domain reference architectures & patterns",
+        "Subject-matter expert insights"
+      ],
+      "activities": [
+        "Define organizational knowledge taxonomy and sharing strategy",
+        "Capture tacit and explicit SE knowledge and lessons learned",
+        "Curate reusable patterns, reference architectures, and best practices",
+        "Promote knowledge reuse across projects"
+      ],
+      "outputs": [
+        "Organizational Knowledge Management strategy",
+        "Lessons learned & reusable SE asset library",
+        "Communities of practice"
+      ],
+      "examTips": "Knowledge Management (6.6) was promoted to a full Organizational Project-Enabling process in ISO/IEC/IEEE 15288:2015/2023. It manages reusable intellectual capital — distinct from Information Management (5.6).",
+      "keyConcepts": [
+        "Tacit vs Explicit knowledge",
+        "Lessons learned",
+        "Reusable SE assets"
+      ],
+      "upstream": [
+        "info-mgmt",
+        "disposal",
+        "project-assess-ctrl"
+      ],
+      "downstream": [
+        "life-cycle-model",
+        "bma",
+        "hr-mgmt"
+      ]
+    },
+    {
+      "id": "acquisition",
+      "name": "Acquisition Process",
+      "group": "Agreement",
+      "chapter": "7.1",
+      "purpose": "Obtain a product or service in accordance with the acquirer’s requirements from a supplier through formal agreement.",
+      "inputs": [
+        "Acquisition strategy",
+        "Statement of Work (SOW)",
+        "Request for Proposal (RFP)"
+      ],
+      "activities": [
+        "Prepare RFP",
+        "Evaluate supplier proposals",
+        "Negotiate agreement",
+        "Accept delivery"
+      ],
+      "outputs": [
+        "Acquisition agreement / contract",
+        "Supplier evaluation matrix"
+      ],
+      "examTips": "Acquisition is on the customer side; Supply is on the vendor/provider side.",
+      "keyConcepts": [
+        "RFP",
+        "SOW",
+        "Customer-Supplier interface"
+      ],
+      "upstream": [
+        "bma",
+        "snrd"
+      ],
+      "downstream": [
+        "supply",
+        "project-planning",
+        "validation"
+      ]
+    },
+    {
+      "id": "supply",
+      "name": "Supply Process",
+      "group": "Agreement",
+      "chapter": "7.2",
+      "purpose": "Provide an acquirer with a product or service that meets agreed requirements under a formal agreement.",
+      "inputs": [
+        "Request for Proposal (RFP) & SOW",
+        "Supplier capabilities & pricing",
+        "Signed contract/agreement"
+      ],
+      "activities": [
+        "Identify opportunities and respond to RFPs with proposals",
+        "Negotiate and establish formal supply agreement",
+        "Execute development/delivery to satisfy agreement terms",
+        "Deliver product/service and support formal acceptance & closure"
+      ],
+      "outputs": [
+        "Supplier proposal",
+        "Executed supply agreement",
+        "Delivered product/service & acceptance records"
+      ],
+      "examTips": "Supply (7.2) is the mirror image of Acquisition (7.1): Acquisition is executed by the ACQUIRER (customer); Supply is executed by the SUPPLIER (vendor/contractor).",
+      "keyConcepts": [
+        "Proposal response",
+        "Supplier delivery",
+        "Agreement closure"
+      ],
+      "upstream": [
+        "acquisition"
+      ],
+      "downstream": [
+        "implementation",
+        "transition",
+        "verification"
+      ]
+    },
+    {
+      "id": "tailoring-mbse",
+      "name": "Tailoring, MBSE & Specialty Engineering",
+      "group": "Cross-Cutting",
+      "chapter": "2.6 / Pt 4-5",
+      "purpose": "Adapt ISO/IEC/IEEE 15288 processes to specific project risk, complexity, and domain constraints, while integrating Model-Based Systems Engineering (MBSE) and Specialty Engineering (RAMS, System Safety, Security, Human Systems Integration).",
+      "inputs": [
+        "Organizational standard processes",
+        "Project risk profile, domain & contract constraints",
+        "Modeling language/tool/methodology standards"
+      ],
+      "activities": [
+        "Tailor ISO 15288 processes (add, adapt, or justify omissions with rationale)",
+        "Apply MBSE (Language + Tool + Methodology) for single authoritative models",
+        "Integrate Specialty Engineering (Safety, Reliability, Security, HSI, Resilience, EMC) early into architecture",
+        "Perform System of Systems (SoS) and Product Line Engineering (PLE) coordination"
+      ],
+      "outputs": [
+        "Tailored SEMP & tailoring rationale",
+        "Integrated SysML / MBSE system model",
+        "Specialty Engineering analyses (Safety Case, RAMS, Cyber, HSI)"
+      ],
+      "examTips": "Tailoring is NOT skipping rigor arbitrarily — every tailored omission or adaptation must be documented with risk-based rationale. MBSE's 3 pillars are Language (SysML), Tool, and Methodology.",
+      "keyConcepts": [
+        "Process Tailoring (Sec 2.6)",
+        "MBSE 3 Pillars",
+        "Specialty Eng (RAMS, Safety, HSI, Security)"
+      ],
+      "upstream": [
+        "life-cycle-model",
+        "risk-management"
+      ],
+      "downstream": [
+        "project-planning",
+        "arch-def",
+        "verification"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "According to the INCOSE Systems Engineering Handbook, what is the primary fundamental difference between Verification and Validation (V&V)?",
+      "options": [
+        "Verification is performed by the customer, whereas Validation is performed solely by the lead systems engineer.",
+        "Verification proves the system satisfies its specified technical requirements (\"built right\"), while Validation proves the system meets user operational needs in its intended environment (\"built the right thing\").",
+        "Verification occurs only during the Concept stage, whereas Validation occurs only during the Retirement stage.",
+        "Verification focuses exclusively on software code quality, while Validation evaluates hardware physical stress limits."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Handbook Section 4.9 & 4.11: Verification provides objective evidence that a system satisfies specified requirements (\"Did we build the system right?\"). Validation confirms the system fulfills its intended operational purpose when placed in its operational environment (\"Did we build the right system?\").",
+      "handbookRef": "SE Handbook v5, Sec 4.9 & 4.11",
+      "category": "Technical Processes",
+      "difficulty": "Easy",
+      "processId": "verification"
+    },
+    {
+      "id": "q2",
+      "question": "Which of the following documents is created from the user and enterprise perspective to describe strategic intent and general operational scenarios before detailed system requirements are established?",
+      "options": [
+        "System Requirements Specification (SyRS)",
+        "Operational Concept (OpsCon)",
+        "Concept of Operations (ConOps)",
+        "Interface Control Document (ICD)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Handbook Section 4.1: ConOps (Concept of Operations) is developed from the business/enterprise or stakeholder perspective to describe leadership vision and high-level goals. The OpsCon is developed during Stakeholder Needs definition to describe the specific operational concept of the system under development.",
+      "handbookRef": "SE Handbook v5, Sec 4.1 & 4.2",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "bma"
+    },
+    {
+      "id": "q3",
+      "question": "The four classical methods used during the Verification Process to confirm requirements compliance are:",
+      "options": [
+        "Brainstorming, Delphi Technique, Monte Carlo, and Sensitivity Analysis",
+        "Inspection, Analysis, Demonstration, and Test (IADT)",
+        "Acquisition, Supply, Development, and Disposal",
+        "Functional Baseline, Allocated Baseline, Product Baseline, and Operational Baseline"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Handbook Section 4.9: The standard four verification methods defined in ISO/IEC/IEEE 15288 and INCOSE are Inspection (visual/drawing examination), Analysis (calculations/simulations), Demonstration (observable functional behavior without precision metrics), and Test (quantitative measurement with instrumented test equipment).",
+      "handbookRef": "SE Handbook v5, Sec 4.9",
+      "category": "Technical Processes",
+      "difficulty": "Easy",
+      "processId": "verification"
+    },
+    {
+      "id": "q4",
+      "question": "In Configuration Management, which baseline represents the initially approved technical documentation for a configuration item describing functional and interface characteristics, typically approved at the System Requirements Review (SRR)?",
+      "options": [
+        "Product Baseline",
+        "Allocated Baseline",
+        "Functional Baseline",
+        "Developmental Baseline"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Handbook Section 5.5: The Functional Baseline is established following the System Requirements Review (SRR) and describes the functional, performance, and interface requirements of the overall system.",
+      "handbookRef": "SE Handbook v5, Sec 5.5",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "configuration-mgmt"
+    },
+    {
+      "id": "q5",
+      "question": "What metric represents a critical operational outcome that the customer expects, measured from the customer perspective (e.g., probability of mission success, payload delivery rate)?",
+      "options": [
+        "Measure of Effectiveness (MOE)",
+        "Measure of Performance (MOP)",
+        "Technical Performance Measure (TPM)",
+        "Key Performance Indicator (KPI)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Handbook Section 4.2: MOEs are operational measures of success that characterize how well the system satisfies stakeholder missions. MOPs characterize physical or functional attributes of the system design. TPMs track actual versus planned values over time during development.",
+      "handbookRef": "SE Handbook v5, Sec 4.2 & 5.7",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "snrd"
+    },
+    {
+      "id": "q6",
+      "question": "Which of the following is NOT one of the six generic Life Cycle Stages defined by ISO/IEC/IEEE 15288 and the INCOSE SE Handbook?",
+      "options": [
+        "Concept Stage",
+        "Development Stage",
+        "Certification & Licensing Stage",
+        "Retirement Stage"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Handbook Section 3.3: The standard six life cycle stages are: 1) Concept, 2) Development, 3) Production, 4) Utilization, 5) Support, and 6) Retirement. Certification & Licensing is an activity/gate, not a distinct primary life cycle stage in ISO 15288.",
+      "handbookRef": "SE Handbook v5, Sec 3.3",
+      "category": "Life Cycle Stages",
+      "difficulty": "Easy",
+      "processId": "life-cycle-model"
+    },
+    {
+      "id": "q7",
+      "question": "In the Risk Management Process, when a project team decides to redesign a subsystem to utilize a proven off-the-shelf component instead of unproven experimental technology, which risk treatment strategy is being used?",
+      "options": [
+        "Risk Acceptance",
+        "Risk Transfer",
+        "Risk Avoidance",
+        "Risk Assumption"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Handbook Section 5.4: Risk Avoidance eliminates the threat entirely by changing the design, scope, or operational concept so the risk condition cannot materialize.",
+      "handbookRef": "SE Handbook v5, Sec 5.4",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "risk-management"
+    },
+    {
+      "id": "q8",
+      "question": "What is the primary objective of a Physical Configuration Audit (PCA)?",
+      "options": [
+        "To verify that the operational system has completed all functional unit test scripts.",
+        "To verify that the \"as-built\" configuration item matches the technical drawings and specifications in the Product Baseline.",
+        "To verify that the customer has accepted the financial terms of the contract.",
+        "To audit the environmental impact of disposal activities."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Handbook Section 5.5: The PCA (Physical Configuration Audit) verifies that the configuration item as physically constructed corresponds to the approved product documentation and build-to drawings.",
+      "handbookRef": "SE Handbook v5, Sec 5.5",
+      "category": "Technical Management",
+      "difficulty": "Hard",
+      "processId": "configuration-mgmt"
+    },
+    {
+      "id": "q9",
+      "question": "Which Systems Engineering process is responsible for balancing competing interests, evaluating trade-offs, and managing technical trade studies using weighted decision matrices?",
+      "options": [
+        "Quality Assurance Process",
+        "Decision Management Process",
+        "Information Management Process",
+        "Acquisition Process"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Handbook Section 5.3: Decision Management selects the most suitable course of action among alternatives through formal decision analysis, trade studies, and scoring techniques.",
+      "handbookRef": "SE Handbook v5, Sec 5.3",
+      "category": "Technical Management",
+      "difficulty": "Easy",
+      "processId": "decision-mgmt"
+    },
+    {
+      "id": "q10",
+      "question": "In Model-Based Systems Engineering (MBSE), what are the three foundational pillars defined by INCOSE?",
+      "options": [
+        "Hardware, Software, and Firmware",
+        "Modeling Language (e.g. SysML), Modeling Tool, and Methodology/Process",
+        "Verification, Validation, and Certification",
+        "Cost, Schedule, and Technical Performance"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Handbook Chapter on MBSE: The three pillars of MBSE are: 1) Modeling Language (like SysML), 2) Modeling Tool (the software environment), and 3) Modeling Methodology / Process.",
+      "handbookRef": "SE Handbook v5, MBSE Cross-Cutting",
+      "category": "Cross-Cutting",
+      "difficulty": "Medium",
+      "processId": "tailoring-mbse"
+    },
+    {
+      "id": "q11",
+      "question": "What is the primary purpose of the Business or Mission Analysis Process?",
+      "options": [
+        "Define detailed physical drawings for manufacturing",
+        "Define the business or mission problem or opportunity, characterize the solution space, and determine potential solution classes",
+        "Execute unit-level verification tests on fabricated components",
+        "Negotiate supplier contracts and payment milestones"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Business or Mission Analysis (Sec 4.1) frames the problem or opportunity from an enterprise perspective, characterizes the solution space, and identifies candidate solution classes before stakeholder requirements are formalized.",
+      "handbookRef": "SE Handbook v5, Sec 4.1",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "bma"
+    },
+    {
+      "id": "q12",
+      "question": "Which stakeholder category must be considered during Stakeholder Needs and Requirements Definition, even though they do not directly operate the system?",
+      "options": [
+        "Only the primary paying customer",
+        "All relevant stakeholders across the life cycle, including maintainers, regulators, acquirers, and disposal authorities",
+        "Only software developers and hardware integrators",
+        "Only executive sponsors who sign the project charter"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Handbook Sec 4.2 emphasizes identifying ALL stakeholders across every life cycle stage (operators, maintainers, regulators, logisticians, trainers, and disposal stakeholders), not just the end user or buyer.",
+      "handbookRef": "SE Handbook v5, Sec 4.2",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "snrd"
+    },
+    {
+      "id": "q13",
+      "question": "How does the INCOSE SE Handbook distinguish a stakeholder 'need' from a 'requirement'?",
+      "options": [
+        "Needs are legally binding contractual clauses, while requirements are informal wishes",
+        "Needs reflect high-level stakeholder expectations/desires, which are transformed through analysis into formal, verifiable, consistent stakeholder requirements",
+        "Needs apply only to hardware, while requirements apply only to software",
+        "There is no distinction; ISO 15288 treats the terms as identical"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Stakeholder needs are often informal, incomplete, or conflicting; the Stakeholder Needs and Requirements Definition process transforms them into formal, structured, traceable stakeholder requirements.",
+      "handbookRef": "SE Handbook v5, Sec 4.2",
+      "category": "Technical Processes",
+      "difficulty": "Hard",
+      "processId": "snrd"
+    },
+    {
+      "id": "q14",
+      "question": "Which quality characteristic is violated by the system requirement: 'The braking system shall stop the vehicle quickly and safely'?",
+      "options": [
+        "Feasibility",
+        "Verifiability and unambiguity (vague subjective terms)",
+        "Traceability to ConOps",
+        "Design independence"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Words like 'quickly' and 'safely' are subjective and non-verifiable. Well-formed requirements must be unambiguous, singular, feasible, and quantitatively verifiable.",
+      "handbookRef": "SE Handbook v5, Sec 4.3",
+      "category": "Technical Processes",
+      "difficulty": "Easy",
+      "processId": "srd"
+    },
+    {
+      "id": "q15",
+      "question": "During System Requirements Definition, why should a system requirement avoid specifying 'use a 32-bit ARM Cortex-M4 microcontroller' unless it is a genuine constraint?",
+      "options": [
+        "Because microcontrollers are covered under Agreement Processes only",
+        "Because requirements should specify 'what' the system must do and how well, avoiding premature 'how' design bias that restricts trade space",
+        "Because hardware elements cannot have system requirements",
+        "Because ISO 15288 forbids referencing commercial standards"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Premature design implementation in system requirements unnecessarily narrows the architecture trade space. Requirements state WHAT is needed; Architecture and Design determine HOW.",
+      "handbookRef": "SE Handbook v5, Sec 4.3",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "srd"
+    },
+    {
+      "id": "q16",
+      "question": "What is the primary role of bi-directional requirements traceability?",
+      "options": [
+        "To eliminate the need for verification testing",
+        "To ensure every system requirement traces backward to a valid stakeholder need (preventing gold-plating) and forward to architecture, design, and verification evidence (preventing omissions)",
+        "To automatically generate project cost estimates",
+        "To replace the Configuration Control Board"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Backward traceability prevents unrequested 'gold-plating' and orphan requirements; forward traceability ensures every requirement is allocated to design elements and verified.",
+      "handbookRef": "SE Handbook v5, Sec 4.3",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "srd"
+    },
+    {
+      "id": "q17",
+      "question": "In ISO/IEC/IEEE 42010 and INCOSE Architecture Definition (Sec 4.4), what is the relationship between an Architecture View and an Architecture Viewpoint?",
+      "options": [
+        "A Viewpoint is the template/conventions addressing specific stakeholder concerns, while a View is the actual representation of the system constructed using that Viewpoint",
+        "A View is an abstract standard, while a Viewpoint is a physical prototype",
+        "Views apply only to software; Viewpoints apply only to mechanical CAD",
+        "They are interchangeable terms for the System Design Description"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Per ISO 42010 / Sec 4.4, a Viewpoint defines the rules, conventions, and modeling techniques for a stakeholder concern; a View is the resulting model/work product for a specific system.",
+      "handbookRef": "SE Handbook v5, Sec 4.4",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "arch-def"
+    },
+    {
+      "id": "q18",
+      "question": "What is the primary purpose of partitioning a system into logical and physical architectural elements during Architecture Definition?",
+      "options": [
+        "To maximize coupling between subsystems so they share memory",
+        "To allocate system requirements to cohesive elements with well-defined, minimized interfaces that manage complexity and enable parallel development",
+        "To bypass the Design Definition process",
+        "To guarantee zero verification cost"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Good architectural partitioning aims for high cohesion within elements and low coupling across clean, well-defined interfaces, enabling modular development, testing, and evolution.",
+      "handbookRef": "SE Handbook v5, Sec 4.4",
+      "category": "Technical Processes",
+      "difficulty": "Hard",
+      "processId": "arch-def"
+    },
+    {
+      "id": "q19",
+      "question": "Which artifact formally defines the physical, functional, electrical, logical, or data boundaries between two interacting system elements?",
+      "options": [
+        "Work Breakdown Structure (WBS)",
+        "Interface Control Document (ICD)",
+        "Business Mission Analysis Report",
+        "Risk Register"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An Interface Control Document (ICD) formally specifies and controls the boundary characteristics between interacting system elements or external systems.",
+      "handbookRef": "SE Handbook v5, Sec 4.5",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "design-def"
+    },
+    {
+      "id": "q20",
+      "question": "How does Design Definition (Sec 4.5) differ from Architecture Definition (Sec 4.4)?",
+      "options": [
+        "Architecture Definition happens after Integration, while Design Definition happens during Concept",
+        "Architecture establishes fundamental structure, allocation, and key interfaces; Design elaborates detailed, unambiguous 'build-to / code-to' specifications sufficient for implementation",
+        "Design Definition is an Agreement process, whereas Architecture is Organizational",
+        "Architecture only addresses cost, while Design addresses performance"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Handbook Sec 4.4–4.5: Architecture defines high-level structural concepts, partitioning, and interfaces; Design translates architectural entities into detailed buildable/codable characteristics.",
+      "handbookRef": "SE Handbook v5, Sec 4.5",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "design-def"
+    },
+    {
+      "id": "q21",
+      "question": "Which Technical Process provides rigorous mathematical modeling, simulation, and effectiveness/cost/risk analyses to support trade-offs across the life cycle?",
+      "options": [
+        "Transition Process",
+        "System Analysis Process",
+        "Acquisition Process",
+        "Information Management Process"
+      ],
+      "correctAnswer": 1,
+      "explanation": "System Analysis (Sec 4.6) provides quantitative analytical evidence (modeling, simulation, sensitivity analysis, LCC, reliability/safety analysis) to support Decision Management and Architecture/Design.",
+      "handbookRef": "SE Handbook v5, Sec 4.6",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "sys-analysis"
+    },
+    {
+      "id": "q22",
+      "question": "Why is sensitivity analysis performed during a trade study in System Analysis?",
+      "options": [
+        "To test whether small changes in criteria weights or input assumptions alter the top-ranked alternative",
+        "To measure sensor calibration drift during hardware environmental testing",
+        "To verify software memory allocation bounds",
+        "To establish the Product Baseline at PCA"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Sensitivity analysis checks the robustness of a trade study recommendation by varying weights and uncertain assumptions to see whether the preferred alternative remains stable.",
+      "handbookRef": "SE Handbook v5, Sec 4.6",
+      "category": "Technical Processes",
+      "difficulty": "Hard",
+      "processId": "sys-analysis"
+    },
+    {
+      "id": "q23",
+      "question": "In ISO/IEC/IEEE 15288, at which level of the system hierarchy does the Implementation Process primarily act?",
+      "options": [
+        "Only at the enterprise portfolio level",
+        "At the lowest (leaf) system elements — fabricating hardware, coding software, or developing operator procedures",
+        "Only after operational validation is complete",
+        "Only during system disposal"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Implementation (Sec 4.7) realizes individual system elements (make, buy, or reuse) according to Design Definition specifications before they are assembled in Integration.",
+      "handbookRef": "SE Handbook v5, Sec 4.7",
+      "category": "Technical Processes",
+      "difficulty": "Easy",
+      "processId": "implementation"
+    },
+    {
+      "id": "q24",
+      "question": "When using COTS (Commercial Off-The-Shelf) items in Implementation, what key Systems Engineering risk must be carefully managed?",
+      "options": [
+        "COTS items never require verification or interface control",
+        "Limited design visibility, vendor-driven obsolescence (DMSMS), unintended functionality, and interface/licensing constraints",
+        "COTS items automatically eliminate the need for Maintenance",
+        "COTS items cannot be included in the Configuration Baseline"
+      ],
+      "correctAnswer": 1,
+      "explanation": "While COTS reduces development time, SE must manage black-box design opacity, rapid vendor obsolescence, security/safety assurance gaps, and integration constraints.",
+      "handbookRef": "SE Handbook v5, Sec 4.7",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "implementation"
+    },
+    {
+      "id": "q25",
+      "question": "Which integration strategy assembles lower-level elements first, using test drivers to verify interfaces progressively upward toward the complete system?",
+      "options": [
+        "Top-down integration",
+        "Bottom-up integration",
+        "Big-bang integration",
+        "Ad-hoc integration"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Bottom-up integration builds and checks lower-level components first using test drivers, whereas top-down integration starts at the top architectural skeleton using stubs.",
+      "handbookRef": "SE Handbook v5, Sec 4.8",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "integration"
+    },
+    {
+      "id": "q26",
+      "question": "Why is 'Big-Bang' integration generally considered high risk for complex systems?",
+      "options": [
+        "It requires too many stub modules",
+        "Combining all elements simultaneously makes fault isolation extremely difficult and surfaces interface defects too late in the schedule",
+        "It is forbidden by ISO 9001",
+        "It prevents creating a Work Breakdown Structure"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Big-Bang integration postpones interface discovery until all elements are assembled at once, making root-cause isolation slow and costly.",
+      "handbookRef": "SE Handbook v5, Sec 4.8",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "integration"
+    },
+    {
+      "id": "q27",
+      "question": "Which of the four IADT verification methods involves observing qualitative system behavior under representative inputs without requiring precision quantitative instrumentation?",
+      "options": [
+        "Inspection",
+        "Analysis",
+        "Demonstration",
+        "Test"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Demonstration verifies functional behavior by qualitative observation (e.g., observing an alarm trigger or menu workflow), whereas Test requires calibrated quantitative measurements.",
+      "handbookRef": "SE Handbook v5, Sec 4.9",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "verification"
+    },
+    {
+      "id": "q28",
+      "question": "Confirming that a structural bracket meets its minimum wall thickness by checking engineering drawings and measuring with a caliper is primarily an example of which verification method?",
+      "options": [
+        "Inspection",
+        "Demonstration",
+        "Operational Validation",
+        "Simulation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Inspection uses visual examination, drawing/code reviews, or simple physical checks to confirm static characteristics without operating the system.",
+      "handbookRef": "SE Handbook v5, Sec 4.9",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "verification"
+    },
+    {
+      "id": "q29",
+      "question": "When a requirement cannot be tested directly due to extreme cost or hazard (e.g., 100-year earthquake survivability or deep-space radiation over 15 years), which verification method is typically used?",
+      "options": [
+        "Demonstration only",
+        "Analysis (mathematical modeling, FEA, and validated simulation)",
+        "Big-bang integration",
+        "Physical Configuration Audit"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Analysis uses mathematical equations, finite element analysis (FEA), similarity, or validated simulations when physical testing is impractical, destructive, or unsafe.",
+      "handbookRef": "SE Handbook v5, Sec 4.9",
+      "category": "Technical Processes",
+      "difficulty": "Hard",
+      "processId": "verification"
+    },
+    {
+      "id": "q30",
+      "question": "In ISO/IEC/IEEE 15288:2023, which Technical Process bridges the verified system in the development facility to its installed, commissioned state in the operational environment?",
+      "options": [
+        "Implementation Process",
+        "Transition Process",
+        "Maintenance Process",
+        "Portfolio Management Process"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Transition (Sec 4.10) installs the verified system at the operational site, establishes enabling systems, trains operators/maintainers, and conducts handover.",
+      "handbookRef": "SE Handbook v5, Sec 4.10",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "transition"
+    },
+    {
+      "id": "q31",
+      "question": "Which milestone review specifically confirms that the system, site infrastructure, documentation, and trained personnel are ready for deployment into operational use?",
+      "options": [
+        "Preliminary Design Review (PDR)",
+        "System Requirements Review (SRR)",
+        "Operational Readiness Review (ORR)",
+        "Mission Concept Review (MCR)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Operational Readiness Review (ORR) verifies that the system, enabling support systems, procedures, and trained operators are ready to enter the Utilization stage.",
+      "handbookRef": "SE Handbook v5, Sec 4.10",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "transition"
+    },
+    {
+      "id": "q32",
+      "question": "A radar subsystem passes every laboratory bench test against its System Requirements Specification (SyRS), but during field trials operators cannot distinguish targets in coastal clutter. This represents:",
+      "options": [
+        "Failed Verification, Passed Validation",
+        "Passed Verification, Failed Validation",
+        "Failed Integration, Passed Disposal",
+        "Passed PCA, Failed SRR"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Classic ASEP scenario: the system satisfied its written technical specs (Verification passed), yet failed to achieve its intended operational mission with real users in the operational environment (Validation failed).",
+      "handbookRef": "SE Handbook v5, Sec 4.11",
+      "category": "Technical Processes",
+      "difficulty": "Hard",
+      "processId": "validation"
+    },
+    {
+      "id": "q33",
+      "question": "Against which primary reference baseline is the Validation Process conducted?",
+      "options": [
+        "Detailed CAD drawings and source code comments",
+        "Stakeholder Requirements (StkRD), MOEs, and the Operational Concept (OpsCon/ConOps)",
+        "The supplier's internal Work Breakdown Structure",
+        "The Physical Configuration Audit checklist"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Validation checks operational suitability against Stakeholder Requirements, MOEs, and ConOps/OpsCon — whereas Verification checks compliance against System Requirements (SyRS) and design specs.",
+      "handbookRef": "SE Handbook v5, Sec 4.11",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "validation"
+    },
+    {
+      "id": "q34",
+      "question": "During which Technical Process does the system actually deliver value and intended services to end users?",
+      "options": [
+        "Integration Process",
+        "Operation Process",
+        "Transition Process",
+        "Acquisition Process"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Operation (Sec 4.12) executes the system in its operational environment to deliver services and monitor operational performance.",
+      "handbookRef": "SE Handbook v5, Sec 4.12",
+      "category": "Technical Processes",
+      "difficulty": "Easy",
+      "processId": "operation"
+    },
+    {
+      "id": "q35",
+      "question": "What happens to operational anomaly reports generated during the Operation Process?",
+      "options": [
+        "They are discarded once the mission ends",
+        "They feed into Maintenance, Problem Resolution, and Configuration Management to determine whether repair, procedure update, or engineering change is needed",
+        "They automatically rewrite the Functional Baseline without review",
+        "They trigger immediate Disposal"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Operational anomaly logs provide closed-loop feedback to Maintenance (4.13) and Configuration Management (5.5) for root-cause correction or controlled engineering changes.",
+      "handbookRef": "SE Handbook v5, Sec 4.12",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "operation"
+    },
+    {
+      "id": "q36",
+      "question": "Performing scheduled lubrication and filter replacement every 500 operating hours before any failure occurs is an example of:",
+      "options": [
+        "Corrective maintenance",
+        "Preventive maintenance",
+        "Adaptive disposal",
+        "Reactive validation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Preventive maintenance is scheduled proactively to reduce the probability of failure; corrective maintenance restores a system after a failure has occurred.",
+      "handbookRef": "SE Handbook v5, Sec 4.13",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "maintenance"
+    },
+    {
+      "id": "q37",
+      "question": "Why is DMSMS (Diminishing Manufacturing Sources and Material Shortages) a critical concern in the Maintenance Process?",
+      "options": [
+        "It measures software code coverage during unit testing",
+        "It addresses loss of manufacturers or suppliers for critical parts/components over long system service lives, threatening sustainment",
+        "It replaces the need for a Verification Compliance Matrix",
+        "It only applies during the Concept stage"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Long-lived systems (aerospace, defence, rail, energy) frequently outlive their electronic and mechanical component supply chains; proactive DMSMS planning prevents crippling sustainment gaps.",
+      "handbookRef": "SE Handbook v5, Sec 4.13",
+      "category": "Technical Processes",
+      "difficulty": "Hard",
+      "processId": "maintenance"
+    },
+    {
+      "id": "q38",
+      "question": "According to the INCOSE SE Handbook, when should disposal requirements and decommissioning constraints first be considered?",
+      "options": [
+        "Only after the system enters the Retirement stage",
+        "Early in the Concept and Development stages so hazardous materials, recycling, and decommissioning costs are designed into the system",
+        "Only during the Physical Configuration Audit",
+        "Disposal is outside the scope of Systems Engineering"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Disposal decisions (hazardous materials, demilitarization, disassembly, environmental regulations) must be addressed during Concept and Design to prevent huge end-of-life costs and liabilities.",
+      "handbookRef": "SE Handbook v5, Sec 4.14",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "disposal"
+    },
+    {
+      "id": "q39",
+      "question": "Which of the following is an example of a non-functional (quality / specialty) requirement rather than a functional requirement?",
+      "options": [
+        "The system shall calculate range to target",
+        "The system shall achieve an operational availability (Ao) of at least 99.5%",
+        "The system shall display current airspeed on the primary flight display",
+        "The system shall transmit telemetry packets every 100 ms"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Operational availability (Ao >= 99.5%) is a non-functional/quality attribute (RAMS), whereas calculating range, displaying airspeed, and transmitting packets are functional behaviors.",
+      "handbookRef": "SE Handbook v5, Sec 4.3",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "srd"
+    },
+    {
+      "id": "q40",
+      "question": "What is the primary purpose of an N-Squared (N²) chart in Systems Engineering?",
+      "options": [
+        "To calculate Earned Value Cost Performance Index",
+        "To systematically identify, define, and visualize functional or physical interfaces between system elements",
+        "To schedule SM-2 flashcard review intervals",
+        "To estimate software lines of code"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An N² diagram places system functions or components along the diagonal and maps outputs (rows) to inputs (columns) in the off-diagonal cells to expose interface dependencies.",
+      "handbookRef": "SE Handbook v5, Sec 4.4",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "arch-def"
+    },
+    {
+      "id": "q41",
+      "question": "In systems thinking, what is an 'emergent property' of a system?",
+      "options": [
+        "A defect caused solely by poor soldering during Implementation",
+        "A behavior or capability that arises from the interactions of system elements together and cannot be predicted by examining individual elements in isolation",
+        "A budget overrun detected during Project Assessment",
+        "A deprecated requirement removed by the CCB"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Emergence is a foundational Systems Engineering concept (Handbook Sec 2.1): properties like flight, system safety, or network resilience emerge from element interactions — both desired and undesired.",
+      "handbookRef": "SE Handbook v5, Sec 4.4",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "arch-def"
+    },
+    {
+      "id": "q42",
+      "question": "What is the role of an Enabling System in ISO/IEC/IEEE 15288?",
+      "options": [
+        "A sub-component permanently installed inside the System of Interest (SoI)",
+        "A system that complements the System of Interest during its life cycle stages (e.g., test rigs, training simulators, production tooling, maintenance depots) without necessarily contributing directly to its operational function",
+        "The executive sponsor who funds the program",
+        "A synonym for the Operational Concept"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Enabling systems (production facilities, verification test equipment, simulators, maintenance depots, disposal facilities) support the System of Interest across its life cycle and must be engineered in sync with it.",
+      "handbookRef": "SE Handbook v5, Sec 4.9",
+      "category": "Technical Processes",
+      "difficulty": "Hard",
+      "processId": "verification"
+    },
+    {
+      "id": "q43",
+      "question": "What is a Requirements Verification Traceability Matrix (RVTM / VCM)?",
+      "options": [
+        "A financial ledger tracking supplier invoices",
+        "A matrix mapping every requirement to its verification method (IADT), verification level/stage, and objective compliance status",
+        "A schedule network diagram showing critical path slack",
+        "An organizational chart showing reporting lines"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The RVTM / Verification Compliance Matrix links each requirement to its planned verification method (IADT), test procedure, and pass/fail verification evidence.",
+      "handbookRef": "SE Handbook v5, Sec 4.3",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "srd"
+    },
+    {
+      "id": "q44",
+      "question": "Which statement best describes the System Boundary?",
+      "options": [
+        "The physical outer casing of a single PCB only",
+        "The conceptual line separating the System of Interest (under the engineer's control) from its external operating environment and interacting external systems",
+        "The contractual warranty period after handover",
+        "The division between Technical Management and Agreement processes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Defining the system boundary clarifies what lies inside the System of Interest (modifiable by the design team) versus external systems and environment factors that act across external interfaces.",
+      "handbookRef": "SE Handbook v5, Sec 4.1",
+      "category": "Technical Processes",
+      "difficulty": "Medium",
+      "processId": "bma"
+    },
+    {
+      "id": "q45",
+      "question": "Which document serves as the top-level technical planning artifact describing how Systems Engineering activities, technical reviews, baselines, and specialty engineering will be executed on a project?",
+      "options": [
+        "Interface Control Document (ICD)",
+        "Systems Engineering Management Plan (SEMP)",
+        "Physical Configuration Audit Report",
+        "Concept of Operations (ConOps)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The SEMP (Systems Engineering Management Plan) is the primary output of Project Planning (Sec 5.1) governing technical execution, reviews, tailoring, and cross-discipline integration.",
+      "handbookRef": "SE Handbook v5, Sec 5.1",
+      "category": "Technical Management",
+      "difficulty": "Easy",
+      "processId": "project-planning"
+    },
+    {
+      "id": "q46",
+      "question": "What is the '100% Rule' for a Work Breakdown Structure (WBS)?",
+      "options": [
+        "Every task must be 100% completed before the next stage begins",
+        "The WBS must capture 100% of the total project scope — all deliverables, enabling systems, and management effort — with no omissions and no overlapping scope across child elements",
+        "100% of the budget must be spent on Verification",
+        "Every engineer must be allocated 100% to one subsystem"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 100% Rule ensures the sum of child WBS elements equals 100% of the parent scope, preventing missing deliverables or double-counted effort.",
+      "handbookRef": "SE Handbook v5, Sec 5.1",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "project-planning"
+    },
+    {
+      "id": "q47",
+      "question": "In Earned Value Management (EVM), a project has Earned Value (EV) = $400k, Actual Cost (AC) = $500k, and Planned Value (PV) = $450k. What do CPI and SPI indicate?",
+      "options": [
+        "Under budget and ahead of schedule",
+        "Over budget (CPI = 0.80 < 1.0) and behind schedule (SPI = 0.89 < 1.0)",
+        "Under budget (CPI = 1.25) and behind schedule",
+        "On budget and on schedule"
+      ],
+      "correctAnswer": 1,
+      "explanation": "CPI = EV / AC = 400/500 = 0.80 (< 1.0 means over budget); SPI = EV / PV = 400/450 = 0.89 (< 1.0 means behind schedule). Both formulas are classic ASEP exam staples.",
+      "handbookRef": "SE Handbook v5, Sec 5.2",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "project-assess-ctrl"
+    },
+    {
+      "id": "q48",
+      "question": "Which technical review normally establishes the Allocated Baseline before detailed design begins?",
+      "options": [
+        "System Requirements Review (SRR)",
+        "Preliminary Design Review (PDR)",
+        "Critical Design Review (CDR)",
+        "Operational Readiness Review (ORR)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Key review-to-baseline mapping: SRR -> Functional Baseline; PDR -> Allocated Baseline; CDR -> Product Baseline (build-to/code-to, verified at FCA/PCA).",
+      "handbookRef": "SE Handbook v5, Sec 5.2",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "project-assess-ctrl"
+    },
+    {
+      "id": "q49",
+      "question": "What is the primary exit criterion of a Critical Design Review (CDR)?",
+      "options": [
+        "Approval of initial enterprise mission needs",
+        "Confirmation that detailed design is complete, mature, and ready to proceed into Implementation (fabrication/coding) with acceptable risk",
+        "Confirmation that the system is ready for disposal",
+        "Signing of the initial Request for Proposal (RFP)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "CDR evaluates the maturity of the detailed design to authorize release to Implementation/fabrication and establish the initial Product Baseline.",
+      "handbookRef": "SE Handbook v5, Sec 5.2",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "project-assess-ctrl"
+    },
+    {
+      "id": "q50",
+      "question": "What is the purpose of a Test Readiness Review (TRR)?",
+      "options": [
+        "To verify that test procedures, test articles, calibrated instrumentation, facilities, and safety precautions are ready before formal verification testing begins",
+        "To evaluate supplier financial bids during Acquisition",
+        "To retire obsolete organizational policies",
+        "To establish the Functional Baseline at project kickoff"
+      ],
+      "correctAnswer": 0,
+      "explanation": "TRR confirms that formal verification test readiness criteria (procedures, configuration of test unit, instrumentation, safety sign-offs) are satisfied before committing expensive test assets.",
+      "handbookRef": "SE Handbook v5, Sec 5.2",
+      "category": "Technical Management",
+      "difficulty": "Hard",
+      "processId": "project-assess-ctrl"
+    },
+    {
+      "id": "q51",
+      "question": "Why should evaluation criteria and weighting factors be agreed upon BEFORE scoring candidate alternatives in Decision Management?",
+      "options": [
+        "To speed up software compilation",
+        "To reduce confirmation bias and prevent stakeholders from manipulating weights after seeing how favorite options score",
+        "Because ISO 15288 forbids revising designs",
+        "To eliminate the need for sensitivity analysis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Setting objective criteria and weights upfront ensures transparent, defensible, unbiased decision-making and maintains an auditable decision record.",
+      "handbookRef": "SE Handbook v5, Sec 5.3",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "decision-mgmt"
+    },
+    {
+      "id": "q52",
+      "question": "Which technique compares candidate design concepts against a reference baseline concept using simple relative scores (+, 0, -)?",
+      "options": [
+        "Pugh Matrix (Controlled Convergence)",
+        "Physical Configuration Audit",
+        "Fault Tree Analysis",
+        "Earned Value Management"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A Pugh Matrix evaluates candidate alternatives relative to a datum/baseline using +, 0, and - scores to converge on strong concepts and combine best features.",
+      "handbookRef": "SE Handbook v5, Sec 5.3",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "decision-mgmt"
+    },
+    {
+      "id": "q53",
+      "question": "How does the INCOSE SE Handbook distinguish a 'Risk' from an 'Issue'?",
+      "options": [
+        "A Risk is an uncertain future event (probability < 100%) that may affect objectives; an Issue is a problem that has ALREADY occurred (probability = 100%)",
+        "A Risk affects only schedule, while an Issue affects only safety",
+        "Risks are managed by suppliers, while Issues are managed by customers",
+        "There is no difference in ISO 15288"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A risk is an uncertain future condition (characterized by likelihood and consequence). Once a risk materializes, it becomes an active issue requiring immediate corrective action.",
+      "handbookRef": "SE Handbook v5, Sec 5.4",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "risk-management"
+    },
+    {
+      "id": "q54",
+      "question": "In ISO/IEC/IEEE 15288 Risk Management (Sec 5.4), what is the difference between a Threat and an Opportunity?",
+      "options": [
+        "Threats are external; Opportunities are internal",
+        "A Threat is an uncertainty with potential negative impact on objectives; an Opportunity is an uncertainty with potential positive impact",
+        "Opportunities are excluded from ISO 15288 Risk Management",
+        "Threats apply only to cybersecurity"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ISO 15288 and INCOSE SE Handbook v5 explicitly recognize risk as encompassing both threats (negative outcomes to mitigate/avoid/transfer) and opportunities (positive outcomes to exploit/enhance).",
+      "handbookRef": "SE Handbook v5, Sec 5.4",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "risk-management"
+    },
+    {
+      "id": "q55",
+      "question": "Purchasing performance bond insurance or negotiating a fixed-price warranty clause with a subcontractor is an example of which risk treatment strategy?",
+      "options": [
+        "Risk Avoidance",
+        "Risk Transfer",
+        "Risk Exploitation",
+        "Risk Elimination"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Risk Transfer shifts part or all of the financial or contractual consequence of a risk to a third party (insurer or supplier), though technical/reputational accountability may still remain with the acquirer.",
+      "handbookRef": "SE Handbook v5, Sec 5.4",
+      "category": "Technical Management",
+      "difficulty": "Hard",
+      "processId": "risk-management"
+    },
+    {
+      "id": "q56",
+      "question": "What are the four core sub-activities of the Configuration Management Process?",
+      "options": [
+        "Inspection, Analysis, Demonstration, and Test",
+        "Configuration Identification, Change Control, Status Accounting, and Configuration Audits",
+        "Concept, Development, Production, and Support",
+        "Identify, Analyze, Treat, and Monitor"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Classic ASEP memory anchor: the 4 CM pillars are Identification (defining CIs and baselines), Change Control (CCB/ECPs), Status Accounting (recording versions/status), and Audits (FCA/PCA).",
+      "handbookRef": "SE Handbook v5, Sec 5.5",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "configuration-mgmt"
+    },
+    {
+      "id": "q57",
+      "question": "What is the primary distinction between a Functional Configuration Audit (FCA) and a Physical Configuration Audit (PCA)?",
+      "options": [
+        "FCA checks that a CI meets its specified functional/performance requirements via verification evidence; PCA checks that the 'as-built' physical product matches its build-to Product Baseline documentation",
+        "FCA audits financial accounts; PCA audits factory floor safety",
+        "PCA always happens before SRR, whereas FCA happens at Disposal",
+        "FCA applies to hardware only; PCA applies to software only"
+      ],
+      "correctAnswer": 0,
+      "explanation": "FCA verifies functional/performance compliance ('does it work as specified?'); PCA verifies physical correspondence ('does the built unit match the drawings/code baseline?').",
+      "handbookRef": "SE Handbook v5, Sec 5.5",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "configuration-mgmt"
+    },
+    {
+      "id": "q58",
+      "question": "Who has the formal authority to approve or reject an Engineering Change Proposal (ECP) that affects an established Configuration Baseline?",
+      "options": [
+        "Any individual design engineer",
+        "The Configuration Control Board (CCB)",
+        "The Procurement Clerk",
+        "The Test Technician"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Once a baseline is formally established, changes affecting cost, schedule, safety, or interfaces require formal impact analysis and approval by the Configuration Control Board (CCB).",
+      "handbookRef": "SE Handbook v5, Sec 5.5",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "configuration-mgmt"
+    },
+    {
+      "id": "q59",
+      "question": "Which Configuration Management activity maintains accurate historical records of baseline versions, approved changes, and the exact build state of each fielded unit?",
+      "options": [
+        "Configuration Identification",
+        "Configuration Status Accounting (CSA)",
+        "Functional Configuration Audit",
+        "Decision Management"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Configuration Status Accounting (CSA) tracks and reports the exact status of all configuration items, change proposals, and baseline versions throughout the life cycle.",
+      "handbookRef": "SE Handbook v5, Sec 5.5",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "configuration-mgmt"
+    },
+    {
+      "id": "q60",
+      "question": "What is the primary objective of the Information Management Process (Sec 5.6)?",
+      "options": [
+        "To control physical hardware baselines via the CCB",
+        "To generate, obtain, confirm, transform, retain, retrieve, disseminate, and dispose of designated information securely to authorized stakeholders",
+        "To negotiate supplier proposals",
+        "To conduct physical environmental qualification tests"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Information Management governs the full lifecycle of project and technical information — ensuring the right people get accurate, secure, authoritative information when needed.",
+      "handbookRef": "SE Handbook v5, Sec 5.6",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "info-mgmt"
+    },
+    {
+      "id": "q61",
+      "question": "In the Measurement Process (ISO/IEC/IEEE 15939 / Handbook Sec 5.7), 'total requirements verified divided by total requirements' plotted against a planned burn-up curve to forecast readiness is best classified as:",
+      "options": [
+        "A Base Measure",
+        "An Indicator (combining a derived measure with an analysis model/decision criteria)",
+        "A Configuration Baseline",
+        "A Functional Audit"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Base measures are raw counts (e.g., requirements verified); a Derived measure combines base measures (% verified); an Indicator applies a threshold or trend model to inform a management decision.",
+      "handbookRef": "SE Handbook v5, Sec 5.7",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "measurement"
+    },
+    {
+      "id": "q62",
+      "question": "What is a Systems Engineering 'Leading Indicator'?",
+      "options": [
+        "A lagging financial report issued after project closure",
+        "A measure used to evaluate the effectiveness of how a specific activity is applied on a project in a manner that provides predictive insight into future technical performance or risk",
+        "The highest-ranking manager on an Integrated Product Team",
+        "A synonym for a Measure of Effectiveness (MOE)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "SE Leading Indicators (e.g., requirements volatility, interface maturity, review action closure rate, TPM trends) provide early warning before technical or schedule problems become unrecoverable.",
+      "handbookRef": "SE Handbook v5, Sec 5.7",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "measurement"
+    },
+    {
+      "id": "q63",
+      "question": "Why are Technical Performance Measures (TPMs) tracked with planned value profiles and tolerance bands over time?",
+      "options": [
+        "To detect emerging technical shortfalls (e.g., mass growth, power budget margin) early enough to take corrective design action",
+        "To replace Verification and Validation",
+        "To set employee salary bands",
+        "To approve supplier invoices automatically"
+      ],
+      "correctAnswer": 0,
+      "explanation": "TPMs track critical physical/performance attributes (mass, power, throughput, latency) against planned trajectories and margin bands so adverse trends trigger timely engineering intervention.",
+      "handbookRef": "SE Handbook v5, Sec 5.7",
+      "category": "Technical Management",
+      "difficulty": "Hard",
+      "processId": "measurement"
+    },
+    {
+      "id": "q64",
+      "question": "How does Quality Assurance (Sec 5.8) maintain objectivity when auditing a project's compliance with its SEMP and engineering processes?",
+      "options": [
+        "By having designers audit only their own work",
+        "By ensuring QA evaluators have organizational independence from the team producing the work products and direct reporting access to management",
+        "By skipping process audits and relying solely on end-of-line inspection",
+        "By delegating all QA checks to the customer after delivery"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Independence and objective escalation paths are essential to Quality Assurance (Sec 5.8) so process non-conformances are reported without project schedule pressure suppressing them.",
+      "handbookRef": "SE Handbook v5, Sec 5.8",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "quality-assurance"
+    },
+    {
+      "id": "q65",
+      "question": "What is the difference between an Integrated Master Plan (IMP) and an Integrated Master Schedule (IMS)?",
+      "options": [
+        "The IMP is an event-driven hierarchy of program events, accomplishments, and criteria; the IMS is the networked, time-phased schedule of tasks mapped to those IMP events",
+        "The IMP applies only to software; the IMS applies only to hardware",
+        "The IMS is optional, whereas the IMP replaces the SEMP",
+        "They are two names for the Risk Register"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The IMP defines WHAT accomplishments and exit criteria must be achieved at key events (event-driven); the IMS puts calendar dates, durations, and critical-path dependencies on the tasks to get there.",
+      "handbookRef": "SE Handbook v5, Sec 5.1",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "project-planning"
+    },
+    {
+      "id": "q66",
+      "question": "What does a Technology Readiness Level (TRL) scale (1 to 9) measure?",
+      "options": [
+        "The percentage of software requirements verified",
+        "The maturity of a specific technology from basic scientific principles (TRL 1) through operational flight/field proven deployment (TRL 9)",
+        "The severity of a safety hazard on a 5x5 matrix",
+        "The number of subsystems in a System of Systems"
+      ],
+      "correctAnswer": 1,
+      "explanation": "TRLs (1–9) assess technology maturity to manage development risk; entering full-scale development with low-TRL technologies (< TRL 6) is a major driver of cost and schedule overruns.",
+      "handbookRef": "SE Handbook v5, Sec 5.2",
+      "category": "Technical Management",
+      "difficulty": "Medium",
+      "processId": "project-assess-ctrl"
+    },
+    {
+      "id": "q67",
+      "question": "In a formal trade study, what is a 'screening criterion' (go/no-go threshold)?",
+      "options": [
+        "A weighted preference score applied only to the final winner",
+        "A mandatory minimum requirement that an alternative must satisfy simply to remain eligible for further weighted evaluation",
+        "A method for calculating Cost Performance Index",
+        "A random sampling rule for hardware inspection"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Screening criteria filter out infeasible alternatives that violate hard constraints (e.g., safety regulations, maximum mass, or legal limits) before spending effort scoring trade-offs.",
+      "handbookRef": "SE Handbook v5, Sec 5.3",
+      "category": "Technical Management",
+      "difficulty": "Hard",
+      "processId": "decision-mgmt"
+    },
+    {
+      "id": "q68",
+      "question": "In ISO/IEC/IEEE 15288, which two processes comprise the Agreement Process Group?",
+      "options": [
+        "Verification and Validation",
+        "Acquisition and Supply",
+        "Project Planning and Portfolio Management",
+        "Operation and Maintenance"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Agreement Process Group consists of exactly two reciprocal processes: Acquisition (Sec 7.1, acquirer/customer side) and Supply (Sec 7.2, supplier/provider side).",
+      "handbookRef": "SE Handbook v5, Sec 7.1",
+      "category": "Agreement Processes",
+      "difficulty": "Easy",
+      "processId": "acquisition"
+    },
+    {
+      "id": "q69",
+      "question": "During the Acquisition Process, what is the primary purpose of a Statement of Work (SOW)?",
+      "options": [
+        "To describe the detailed internal architecture of the supplier's proprietary components",
+        "To define the specific work activities, deliverables, milestones, and reporting obligations the supplier must perform under the agreement",
+        "To list the acquirer's internal HR training policies",
+        "To replace the System Requirements Document"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A SOW defines the scope of work, tasks, and deliverables to be performed by the supplier, while the technical specification defines the performance requirements of the product itself.",
+      "handbookRef": "SE Handbook v5, Sec 7.1",
+      "category": "Agreement Processes",
+      "difficulty": "Medium",
+      "processId": "acquisition"
+    },
+    {
+      "id": "q70",
+      "question": "What is the key difference between a Request for Information (RFI) and a Request for Proposal (RFP) in Acquisition?",
+      "options": [
+        "An RFI gathers market intelligence and capability maturity without binding commitment; an RFP solicits formal, binding technical and commercial bids against defined requirements",
+        "An RFI is legally binding, whereas an RFP is informal",
+        "An RFP is issued by the supplier to the customer",
+        "RFI and RFP are only used during the Disposal stage"
+      ],
+      "correctAnswer": 0,
+      "explanation": "RFIs support market research and feasibility assessment early on; RFPs solicit formal supplier proposals to evaluate and award a binding acquisition contract.",
+      "handbookRef": "SE Handbook v5, Sec 7.1",
+      "category": "Agreement Processes",
+      "difficulty": "Medium",
+      "processId": "acquisition"
+    },
+    {
+      "id": "q71",
+      "question": "Which activity belongs strictly to the Supply Process (Sec 7.2) rather than the Acquisition Process (Sec 7.1)?",
+      "options": [
+        "Issuing a Request for Proposal (RFP)",
+        "Evaluating bid feasibility, preparing a supplier proposal, and delivering the agreed product or service for customer acceptance",
+        "Defining the enterprise Acquisition Strategy",
+        "Authorizing internal Portfolio budgets for the buyer"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Supply (Sec 7.2) covers the provider's perspective: assessing RFP feasibility, crafting the proposal, negotiating the contract, executing delivery, and closing acceptance.",
+      "handbookRef": "SE Handbook v5, Sec 7.2",
+      "category": "Agreement Processes",
+      "difficulty": "Medium",
+      "processId": "supply"
+    },
+    {
+      "id": "q72",
+      "question": "When procuring a high-risk, novel R&D system where requirements are not yet fully stable, which contract type places more cost risk on the acquirer to avoid excessive supplier risk premiums?",
+      "options": [
+        "Firm Fixed Price (FFP)",
+        "Cost-Reimbursable (e.g., Cost-Plus-Award-Fee / Cost-Plus-Fixed-Fee)",
+        "Zero-cost license agreement",
+        "Time-only warranty"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Firm Fixed Price (FFP) suits mature, well-defined requirements (risk on supplier); Cost-Reimbursable contracts are typically used for uncertain R&D where requirements and technology are still evolving.",
+      "handbookRef": "SE Handbook v5, Sec 7.1",
+      "category": "Agreement Processes",
+      "difficulty": "Hard",
+      "processId": "acquisition"
+    },
+    {
+      "id": "q73",
+      "question": "Why must both the Acquirer and Supplier maintain clear interface and acceptance criteria in the Agreement?",
+      "options": [
+        "To ensure objective, unambiguous verification and validation evidence for formal delivery acceptance and avoid contractual disputes",
+        "To eliminate the need for Configuration Management",
+        "So the supplier can change stakeholder requirements unilaterally",
+        "To avoid holding technical reviews"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Explicit acceptance criteria tied to V&V evidence ensure both parties share an objective definition of 'done' at delivery and handover.",
+      "handbookRef": "SE Handbook v5, Sec 7.2",
+      "category": "Agreement Processes",
+      "difficulty": "Medium",
+      "processId": "supply"
+    },
+    {
+      "id": "q74",
+      "question": "In Acquisition, what is a 'Make-or-Buy' analysis?",
+      "options": [
+        "A test method used during Hardware Integration",
+        "A strategic decision analysis evaluating whether to develop a system element in-house, acquire it from an external supplier, or reuse/adapt an existing solution",
+        "A financial audit conducted during Disposal",
+        "A technique for ranking stakeholder needs"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Make-or-Buy (or Make-Buy-Reuse) evaluates cost, schedule, core competency, IP, supply chain risk, and lifecycle support to decide between internal build and external acquisition.",
+      "handbookRef": "SE Handbook v5, Sec 7.1",
+      "category": "Agreement Processes",
+      "difficulty": "Medium",
+      "processId": "acquisition"
+    },
+    {
+      "id": "q75",
+      "question": "When a supplier subcontracts a critical subsystem to a Tier-2 vendor, which role does the prime contractor now perform relative to that Tier-2 vendor?",
+      "options": [
+        "Both remain solely Suppliers",
+        "The prime contractor acts as an Acquirer (executing Acquisition 7.1) toward the Tier-2 vendor while remaining a Supplier (7.2) to the end customer",
+        "The prime contractor transfers all system validation liability to ISO",
+        "The Tier-2 vendor takes over Portfolio Management"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ISO 15288 is recursive across supply tiers: an organization can simultaneously be a Supplier to its customer and an Acquirer to its subcontractors.",
+      "handbookRef": "SE Handbook v5, Sec 7.2",
+      "category": "Agreement Processes",
+      "difficulty": "Medium",
+      "processId": "supply"
+    },
+    {
+      "id": "q76",
+      "question": "How many Organizational Project-Enabling Processes are defined in ISO/IEC/IEEE 15288:2023?",
+      "options": [
+        "2 processes",
+        "6 processes",
+        "14 processes",
+        "8 processes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ISO/IEC/IEEE 15288:2023 defines 6 Organizational Project-Enabling Processes: Life Cycle Model Management (6.1), Infrastructure Management (6.2), Portfolio Management (6.3), Human Resource Management (6.4), Quality Management (6.5), and Knowledge Management (6.6).",
+      "handbookRef": "SE Handbook v5, Sec 6.1",
+      "category": "Organizational Processes",
+      "difficulty": "Easy",
+      "processId": "life-cycle-model"
+    },
+    {
+      "id": "q77",
+      "question": "Which Organizational Process evaluates whether active projects continue to align with enterprise strategy and holds authority to redirect or cancel underperforming projects?",
+      "options": [
+        "Project Planning Process",
+        "Portfolio Management Process",
+        "Configuration Management Process",
+        "Infrastructure Management Process"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Portfolio Management (Sec 6.3) initiates, sustains, prioritizes, redirects, or terminates projects to align enterprise investments with strategic objectives.",
+      "handbookRef": "SE Handbook v5, Sec 6.3",
+      "category": "Organizational Processes",
+      "difficulty": "Medium",
+      "processId": "portfolio-mgmt"
+    },
+    {
+      "id": "q78",
+      "question": "Provisioning enterprise-wide SysML modeling servers, shared requirements databases, and environmental test chambers for multiple projects falls under which process?",
+      "options": [
+        "Implementation Process",
+        "Infrastructure Management Process",
+        "Information Management Process",
+        "Transition Process"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Infrastructure Management (Sec 6.2) establishes and maintains the shared facilities, hardware, software tools, and IT services required across projects.",
+      "handbookRef": "SE Handbook v5, Sec 6.2",
+      "category": "Organizational Processes",
+      "difficulty": "Medium",
+      "processId": "infrastructure-mgmt"
+    },
+    {
+      "id": "q79",
+      "question": "Developing a corporate Systems Engineering competency framework, training pathways for ASEP/CSEP certification, and staffing multi-disciplinary teams is the purpose of:",
+      "options": [
+        "Human Resource Management Process (Sec 6.4)",
+        "Knowledge Management Process (Sec 6.6)",
+        "Quality Assurance Process (Sec 5.8)",
+        "Acquisition Process (Sec 7.1)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Human Resource Management (Sec 6.4) ensures the organization recruits, develops, certifies, and supplies qualified personnel with the right competencies.",
+      "handbookRef": "SE Handbook v5, Sec 6.4",
+      "category": "Organizational Processes",
+      "difficulty": "Medium",
+      "processId": "hr-mgmt"
+    },
+    {
+      "id": "q80",
+      "question": "What is the key difference between Quality Management (Sec 6.5) and Quality Assurance (Sec 5.8)?",
+      "options": [
+        "Quality Management sets enterprise-level quality policies, QMS, and continual improvement goals; Quality Assurance applies and verifies adherence to those quality standards on an individual project",
+        "Quality Assurance is enterprise-level; Quality Management is project-level",
+        "Quality Management applies only to software code; Quality Assurance applies only to hardware",
+        "They are identical processes in different chapters"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Classic ASEP trap: QM (6.5) is Organizational (enterprise QMS & policy); QA (5.8) is Technical Management (objective project-level audits and process assurance).",
+      "handbookRef": "SE Handbook v5, Sec 6.5",
+      "category": "Organizational Processes",
+      "difficulty": "Medium",
+      "processId": "quality-mgmt"
+    },
+    {
+      "id": "q81",
+      "question": "Capturing lessons learned from a retired system, curating reusable reference architectures, and fostering communities of practice across projects are core activities of:",
+      "options": [
+        "Information Management (Sec 5.6)",
+        "Knowledge Management (Sec 6.6)",
+        "Configuration Management (Sec 5.5)",
+        "Measurement (Sec 5.7)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Knowledge Management (Sec 6.6) focuses on capturing, sharing, and reapplying organizational tacit and explicit knowledge across projects.",
+      "handbookRef": "SE Handbook v5, Sec 6.6",
+      "category": "Organizational Processes",
+      "difficulty": "Medium",
+      "processId": "knowledge-mgmt"
+    },
+    {
+      "id": "q82",
+      "question": "In Knowledge Management, what distinguishes 'tacit knowledge' from 'explicit knowledge'?",
+      "options": [
+        "Explicit knowledge is codified in documents, models, and databases; tacit knowledge resides in personal experience, judgment, and intuition and is shared through mentoring and communities of practice",
+        "Tacit knowledge is public; explicit knowledge is classified",
+        "Tacit knowledge applies only to automated software tools",
+        "Explicit knowledge cannot be stored in an Information Management system"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Explicit knowledge can be written down and stored; tacit knowledge is embedded in experienced engineers and requires mentoring, shadowing, and collaborative practices to transfer.",
+      "handbookRef": "SE Handbook v5, Sec 6.6",
+      "category": "Organizational Processes",
+      "difficulty": "Medium",
+      "processId": "knowledge-mgmt"
+    },
+    {
+      "id": "q83",
+      "question": "Which life cycle development approach is characterized by iterative, risk-driven cycles where each loop assesses objectives, alternatives, risks, prototypes, and plans the next phase?",
+      "options": [
+        "Pure sequential Waterfall",
+        "Spiral model",
+        "Big-Bang integration",
+        "Disposal model"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Boehm's Spiral model combines iterative prototyping with explicit risk analysis in each cycle, making it well suited to high-risk, unprecedented systems.",
+      "handbookRef": "SE Handbook v5, Sec 6.1",
+      "category": "Organizational Processes",
+      "difficulty": "Medium",
+      "processId": "life-cycle-model"
+    },
+    {
+      "id": "q84",
+      "question": "In the classic Systems Engineering 'Vee' (V) model, what do the left side, bottom vertex, and right side represent?",
+      "options": [
+        "Left: Decomposition & Definition; Bottom: Implementation; Right: Integration, Verification & Validation",
+        "Left: Disposal; Bottom: Acquisition; Right: Concept",
+        "Left: Testing; Bottom: Requirements; Right: Maintenance",
+        "Left: Portfolio; Bottom: HR; Right: Knowledge Management"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Vee model visually links top-down decomposition/definition (left leg) with bottom-up integration and V&V (right leg), with horizontal lines showing traceability between requirements and verification/validation.",
+      "handbookRef": "SE Handbook v5, Sec 6.1",
+      "category": "Organizational Processes",
+      "difficulty": "Medium",
+      "processId": "life-cycle-model"
+    },
+    {
+      "id": "q85",
+      "question": "When is an Incremental or Agile/Evolutionary life cycle approach preferred over a strictly Sequential (Waterfall) approach?",
+      "options": [
+        "When requirements are completely frozen, trivial, and never change",
+        "When stakeholder needs are evolving, early operational feedback is valuable, and capability can be delivered in usable increments",
+        "When no verification or configuration control is desired",
+        "Only during hardware physical disposal"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Incremental and evolutionary/agile life cycles manage uncertainty by delivering validated capabilities in iterations and incorporating stakeholder feedback early, while still maintaining SE baselines.",
+      "handbookRef": "SE Handbook v5, Sec 6.1",
+      "category": "Organizational Processes",
+      "difficulty": "Hard",
+      "processId": "life-cycle-model"
+    },
+    {
+      "id": "q86",
+      "question": "In ISO/IEC/IEEE 15288, what is the primary purpose of a Decision Gate between life cycle stages?",
+      "options": [
+        "To punish engineers for missed tasks",
+        "To evaluate whether exit criteria are satisfied and decide whether to proceed to the next stage, repeat activities, put on hold, or terminate the project",
+        "To eliminate the need for Verification",
+        "To replace the Systems Engineering Management Plan"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Decision Gates are governance checkpoints that verify maturity and risk before committing major resources to the next stage (options: Proceed, Proceed with actions, Re-do, Hold, or Terminate).",
+      "handbookRef": "SE Handbook v5, Sec 3.3",
+      "category": "Life Cycle Stages",
+      "difficulty": "Medium",
+      "processId": "life-cycle-model"
+    },
+    {
+      "id": "q87",
+      "question": "According to INCOSE SE Handbook life cycle cost curves, approximately what percentage of a system's Total Life Cycle Cost (LCC) is typically COMMITTED (locked in by architecture and design decisions) by the end of the Concept and Preliminary Design phases?",
+      "options": [
+        "About 5–10%",
+        "About 70–85%",
+        "Exactly 25%",
+        "0% until Production starts"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Classic SE insight: while actual spending during Concept/Preliminary Design is small (~10–15%), the architectural and design choices made there commit ~70–85% of total life cycle cost — and defect fix costs rise exponentially later.",
+      "handbookRef": "SE Handbook v5, Sec 3.3",
+      "category": "Life Cycle Stages",
+      "difficulty": "Medium",
+      "processId": "life-cycle-model"
+    },
+    {
+      "id": "q88",
+      "question": "During which of the six generic ISO 15288 life cycle stages are Utilization and Support typically executed concurrently?",
+      "options": [
+        "Concept and Retirement",
+        "Utilization and Support run in parallel throughout the system's operational service life",
+        "Production only",
+        "They can never overlap"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Utilization (operating the system) and Support (maintaining, supplying spares, sustaining it) normally run concurrently throughout the operational life of the system.",
+      "handbookRef": "SE Handbook v5, Sec 3.3",
+      "category": "Life Cycle Stages",
+      "difficulty": "Easy",
+      "processId": "life-cycle-model"
+    },
+    {
+      "id": "q89",
+      "question": "What is the primary purpose of the Concept Stage in the generic life cycle?",
+      "options": [
+        "Mass-produce and ship units to customers",
+        "Identify stakeholder needs, explore feasible concepts, perform trade studies, and propose viable candidate solutions",
+        "Perform physical demilitarization and recycling",
+        "Conduct Operational Readiness Reviews for full deployment"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Concept Stage explores the problem space, defines initial stakeholder needs, evaluates candidate concepts, and establishes feasibility before committing full Development funding.",
+      "handbookRef": "SE Handbook v5, Sec 3.3",
+      "category": "Life Cycle Stages",
+      "difficulty": "Medium",
+      "processId": "life-cycle-model"
+    },
+    {
+      "id": "q90",
+      "question": "During which life cycle stage is the System of Interest engineered in detail, built as prototypes/first articles, integrated, verified, and validated?",
+      "options": [
+        "Concept Stage",
+        "Development Stage",
+        "Support Stage",
+        "Retirement Stage"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Development Stage refines system requirements, creates architecture and detailed design, builds/integrates prototypes or engineering models, and executes V&V.",
+      "handbookRef": "SE Handbook v5, Sec 3.3",
+      "category": "Life Cycle Stages",
+      "difficulty": "Medium",
+      "processId": "life-cycle-model"
+    },
+    {
+      "id": "q91",
+      "question": "How does the relative cost to fix a requirements defect change if it is discovered during Operations/Maintenance compared to the Concept/Requirements stage?",
+      "options": [
+        "It costs roughly the same at any stage",
+        "It can cost 50x to 100x (or more) as much to fix during Operations as during early Concept/Requirements definition",
+        "It is cheaper to fix in Operations because users can test it directly",
+        "Defects cannot be fixed once the system enters Utilization"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Boehm / INCOSE cost-to-extract-defects curve: defects introduced in early requirements/architecture escalate dramatically in cost (often 50x–100x+) if not caught until integration, test, or operations.",
+      "handbookRef": "SE Handbook v5, Sec 3.3",
+      "category": "Life Cycle Stages",
+      "difficulty": "Medium",
+      "processId": "life-cycle-model"
+    },
+    {
+      "id": "q92",
+      "question": "Under ISO/IEC/IEEE 15288:2023, what is required when a project tailors (adapts or omits) a standard process?",
+      "options": [
+        "Tailoring is prohibited; every project must execute all 30+ processes identically",
+        "The tailoring must be documented with risk-based rationale and approved by relevant stakeholders/governance authorities",
+        "Any engineer may silently skip processes to meet schedule",
+        "Tailoring applies only to Disposal"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Handbook Sec 2.6: ISO 15288 explicitly supports tailoring to fit project size, complexity, and risk, provided adaptations/omissions are justified, documented in the SEMP, and approved.",
+      "handbookRef": "SE Handbook v5, Sec 2.6",
+      "category": "Cross-Cutting",
+      "difficulty": "Medium",
+      "processId": "tailoring-mbse"
+    },
+    {
+      "id": "q93",
+      "question": "What is the primary advantage of Model-Based Systems Engineering (MBSE) over traditional document-centric Systems Engineering?",
+      "options": [
+        "It eliminates the need for systems engineers or stakeholder reviews",
+        "It establishes a single authoritative, interconnected system model where changes propagate consistently across views, improving traceability, consistency, and impact analysis",
+        "It forbids generating human-readable specifications",
+        "It removes the need for Configuration Management"
+      ],
+      "correctAnswer": 1,
+      "explanation": "MBSE shifts the authoritative source of truth from disconnected static documents to an integrated, queryable digital model, reducing contradictions and improving impact analysis.",
+      "handbookRef": "SE Handbook v5, Part 5 (MBSE)",
+      "category": "Cross-Cutting",
+      "difficulty": "Medium",
+      "processId": "tailoring-mbse"
+    },
+    {
+      "id": "q94",
+      "question": "In System Safety Engineering (a Specialty Engineering discipline in the INCOSE SE Handbook), what is the preferred Order of Precedence for hazard mitigation?",
+      "options": [
+        "1) Warning labels, 2) Operator training, 3) Safety devices, 4) Design out hazard",
+        "1) Eliminate hazard through design, 2) Incorporate engineered safety devices, 3) Provide warning devices, 4) Apply procedures and training",
+        "1) Transfer via insurance, 2) Accept risk, 3) Test at disposal",
+        "Procedures and training are always preferred over design changes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The classic System Safety Order of Precedence (MIL-STD-882 / INCOSE Specialty Eng): 1) Design for minimum risk (eliminate), 2) Incorporate safety devices, 3) Provide warning devices, 4) Develop procedures and training.",
+      "handbookRef": "SE Handbook v5, Part 4 (Specialty Eng)",
+      "category": "Cross-Cutting",
+      "difficulty": "Medium",
+      "processId": "tailoring-mbse"
+    },
+    {
+      "id": "q95",
+      "question": "Which formula expresses Inherent Availability (Ai) in Reliability, Availability, Maintainability, and Safety (RAMS) engineering?",
+      "options": [
+        "Ai = MTTR / (MTBF + MTTR)",
+        "Ai = MTBF / (MTBF + MTTR)",
+        "Ai = MTBF × MTTR",
+        "Ai = EV / AC"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Inherent Availability Ai = MTBF / (MTBF + MTTR), reflecting design reliability (Mean Time Between Failures) and active repair time (Mean Time To Repair) excluding logistics delays.",
+      "handbookRef": "SE Handbook v5, Part 4 (RAMS)",
+      "category": "Cross-Cutting",
+      "difficulty": "Medium",
+      "processId": "tailoring-mbse"
+    },
+    {
+      "id": "q96",
+      "question": "In Maier's taxonomy of Systems of Systems (SoS), which SoS type has NO central management authority and NO agreed central purpose, relying instead on voluntary collaboration (e.g., the Internet)?",
+      "options": [
+        "Directed SoS",
+        "Acknowledged SoS",
+        "Collaborative SoS",
+        "Virtual SoS"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Maier's 4 SoS types: Directed (centrally managed for a specific purpose), Acknowledged (recognized objectives & designated manager, independent constituents), Collaborative (voluntary interaction toward shared purpose), Virtual (lacks central authority and centrally agreed purpose).",
+      "handbookRef": "SE Handbook v5, Part 5 (SoS)",
+      "category": "Cross-Cutting",
+      "difficulty": "Hard",
+      "processId": "tailoring-mbse"
+    },
+    {
+      "id": "q97",
+      "question": "What is the primary goal of Human Systems Integration (HSI) as a specialty engineering discipline?",
+      "options": [
+        "To replace all human operators with autonomous AI",
+        "To integrate human capabilities, limitations, ergonomics, training, survivability, and workload considerations early into system architecture and design",
+        "To manage HR payroll and recruitment",
+        "To perform electromagnetic compatibility testing"
+      ],
+      "correctAnswer": 1,
+      "explanation": "HSI treats the human as an integral element of the total system (manpower, personnel, training, human factors engineering, safety, occupational health, habitability, survivability).",
+      "handbookRef": "SE Handbook v5, Part 4 (HSI)",
+      "category": "Cross-Cutting",
+      "difficulty": "Medium",
+      "processId": "tailoring-mbse"
+    },
+    {
+      "id": "q98",
+      "question": "Why must System Security Engineering (Cyber & Physical Security) be integrated from the Concept and Architecture stages rather than bolted on before Transition?",
+      "options": [
+        "Security controls only affect software user interfaces",
+        "Retrofitting security late is prohibitively expensive and leaves foundational architectural vulnerabilities, trust boundaries, and supply-chain risks unmitigated",
+        "Security is handled exclusively by the Acquisition contract",
+        "Security requirements do not require verification"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Security-by-design embeds trust boundaries, least privilege, resilience, and supply-chain assurance directly into the architecture before implementation locks in vulnerabilities.",
+      "handbookRef": "SE Handbook v5, Part 4 (Security)",
+      "category": "Cross-Cutting",
+      "difficulty": "Medium",
+      "processId": "tailoring-mbse"
+    },
+    {
+      "id": "q99",
+      "question": "What is Product Line Engineering (PLE) in Systems Engineering?",
+      "options": [
+        "Assembling a single bespoke prototype with no reuse",
+        "Engineering a family of related systems sharing a managed core of reusable assets and explicit variation points to lower cost, shorten time-to-market, and improve quality",
+        "Sequencing factory conveyor belts during Production only",
+        "Retiring all legacy product versions simultaneously"
+      ],
+      "correctAnswer": 1,
+      "explanation": "PLE manages commonality and variability systematically across a product family using feature models and shared reusable engineering assets (requirements, architectures, tests).",
+      "handbookRef": "SE Handbook v5, Part 5 (PLE)",
+      "category": "Cross-Cutting",
+      "difficulty": "Medium",
+      "processId": "tailoring-mbse"
+    },
+    {
+      "id": "q100",
+      "question": "What is the key eligibility difference between INCOSE ASEP and CSEP certifications?",
+      "options": [
+        "ASEP requires 20 years of leadership; CSEP requires no exam",
+        "Both require passing the same INCOSE SE Handbook knowledge exam, but ASEP requires no prior SE work experience while CSEP requires 5+ years of verified multi-disciplinary SE experience and references",
+        "ASEP covers only software; CSEP covers only hardware",
+        "ASEP is valid for life without renewal, whereas CSEP expires in 6 months"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Both ASEP and CSEP pass the same INCOSE SE Handbook v5 knowledge exam; ASEP is designed for early-career/transitioning engineers (no experience requirement), while CSEP adds 5+ years verified SE experience and references.",
+      "handbookRef": "SE Handbook v5, Sec 1.3 & Certification",
+      "category": "Cross-Cutting",
+      "difficulty": "Easy",
+      "processId": "tailoring-mbse"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "front": "What is the distinction between Verification and Validation?",
+      "back": "Verification: Did we build the system right? (Adherence to design & specifications).\nValidation: Did we build the right system? (Satisfaction of stakeholder mission & operational need).",
+      "category": "Core Concepts"
+    },
+    {
+      "id": "fc2",
+      "front": "What are the 4 standard Verification Methods (IADT)?",
+      "back": "1. Inspection: Visual review of drawings, code, physical items.\n2. Analysis: Mathematical modeling, simulation, calculations.\n3. Demonstration: Qualitative observation of behavior under expected inputs.\n4. Test: Quantitative measurement with calibrated instrumentation.",
+      "category": "Technical"
+    },
+    {
+      "id": "fc3",
+      "front": "Differentiate MOE, MOP, and TPM.",
+      "back": "• MOE (Measure of Effectiveness): Operational outcome from user perspective.\n• MOP (Measure of Performance): Engineering attribute of the design solution.\n• TPM (Technical Performance Measure): Progress metric tracking actual vs planned value over time.",
+      "category": "Metrics"
+    },
+    {
+      "id": "fc4",
+      "front": "What are the 3 primary Configuration Management Baselines?",
+      "back": "1. Functional Baseline (SRR): System level requirements.\n2. Allocated Baseline (PDR): Allocated design to subsystems & interfaces.\n3. Product Baseline (CDR / PRR): Build-to and code-to physical documentation.",
+      "category": "Configuration"
+    },
+    {
+      "id": "fc5",
+      "front": "What are the 6 standard Life Cycle Stages in ISO 15288?",
+      "back": "1. Concept Stage\n2. Development Stage\n3. Production Stage\n4. Utilization Stage\n5. Support Stage\n6. Retirement Stage",
+      "category": "Life Cycle"
+    },
+    {
+      "id": "fc6",
+      "front": "ConOps vs. OpsCon: What is the official difference?",
+      "back": "• ConOps (Concept of Operations): Strategic, enterprise/user-level view of problem, operational goals, and business vision.\n• OpsCon (Operational Concept): Detailed operational description of the specific system under design and how users interact with it.",
+      "category": "Requirements"
+    },
+    {
+      "id": "fc7",
+      "front": "What are the 4 standard Risk Treatment Strategies?",
+      "back": "1. Mitigate / Reduce: Lower probability or severity.\n2. Avoid: Change scope/design to eliminate risk.\n3. Transfer: Shift risk to third party (insurance/contract).\n4. Accept: Acknowledge residual risk with contingency budget.",
+      "category": "Risk Management"
+    },
+    {
+      "id": "fc8",
+      "front": "What is SEMP and what is its role?",
+      "back": "Systems Engineering Management Plan: Primary technical management document outlining how systems engineering processes, milestones, teams, and technical baselines will be executed and controlled.",
+      "category": "Management"
+    },
+    {
+      "id": "fc9",
+      "front": "What is the order of the 14 ISO 15288 Technical Processes?",
+      "back": "1. Business/Mission Analysis (4.1)\n2. Stakeholder Needs & Req (4.2)\n3. System Req Def (4.3)\n4. Architecture Def (4.4)\n5. Design Def (4.5)\n6. System Analysis (4.6)\n7. Implementation (4.7)\n8. Integration (4.8)\n9. Verification (4.9)\n10. Transition (4.10)\n11. Validation (4.11)\n12. Operation (4.12)\n13. Maintenance (4.13)\n14. Disposal (4.14)",
+      "category": "Technical"
+    },
+    {
+      "id": "fc10",
+      "front": "What are the 8 ISO 15288 Technical Management Processes?",
+      "back": "1. Project Planning (5.1)\n2. Project Assessment & Control (5.2)\n3. Decision Management (5.3)\n4. Risk Management (5.4)\n5. Configuration Management (5.5)\n6. Information Management (5.6)\n7. Measurement (5.7)\n8. Quality Assurance (5.8)",
+      "category": "Management"
+    },
+    {
+      "id": "fc11",
+      "front": "What are the 6 Organizational Project-Enabling Processes?",
+      "back": "1. Life Cycle Model Management (6.1)\n2. Infrastructure Management (6.2)\n3. Portfolio Management (6.3)\n4. Human Resource Management (6.4)\n5. Quality Management (6.5)\n6. Knowledge Management (6.6)",
+      "category": "Organizational"
+    },
+    {
+      "id": "fc12",
+      "front": "What are the 2 ISO 15288 Agreement Processes?",
+      "back": "1. Acquisition (7.1) — Customer/Acquirer side (RFP, SOW, supplier selection, acceptance).\n2. Supply (7.2) — Vendor/Supplier side (proposal, contract execution, product delivery).",
+      "category": "Agreement"
+    },
+    {
+      "id": "fc13",
+      "front": "What are the 4 core activities of Configuration Management (5.5)?",
+      "back": "1. Configuration Identification (CIs & baselines)\n2. Configuration Change Control (CCB & ECPs)\n3. Configuration Status Accounting (records & versions)\n4. Configuration Audits (FCA & PCA)",
+      "category": "Configuration"
+    },
+    {
+      "id": "fc14",
+      "front": "Differentiate FCA vs PCA.",
+      "back": "• FCA (Functional Configuration Audit): Verifies via test/analysis evidence that the CI meets all functional & performance specifications.\n• PCA (Physical Configuration Audit): Verifies that the 'as-built' physical CI matches its build-to Product Baseline drawings/code.",
+      "category": "Configuration"
+    },
+    {
+      "id": "fc15",
+      "front": "What are the Earned Value Management (EVM) formulas for CPI and SPI?",
+      "back": "• CPI (Cost Performance Index) = EV / AC (< 1.0 = over budget)\n• SPI (Schedule Performance Index) = EV / PV (< 1.0 = behind schedule)\n• CV = EV - AC | SV = EV - PV",
+      "category": "Metrics"
+    },
+    {
+      "id": "fc16",
+      "front": "Match SRR, PDR, CDR, TRR, and ORR to their purpose.",
+      "back": "• SRR: Approves System Requirements -> Functional Baseline\n• PDR: Approves preliminary architecture -> Allocated Baseline\n• CDR: Approves detailed build-to design -> Product Baseline\n• TRR: Confirms readiness for formal verification testing\n• ORR: Confirms system, site & operators ready for operations",
+      "category": "Reviews"
+    },
+    {
+      "id": "fc17",
+      "front": "What is the difference between a Risk and an Issue?",
+      "back": "• Risk: Uncertain future event (probability < 100%) with potential negative (threat) or positive (opportunity) impact.\n• Issue: A problem that has ALREADY occurred (100% certainty) requiring immediate corrective action.",
+      "category": "Risk Management"
+    },
+    {
+      "id": "fc18",
+      "front": "What is an Enabling System?",
+      "back": "A system that complements the System of Interest (SoI) during its life cycle stages (e.g., production lines, verification test rigs, training simulators, maintenance depots, disposal facilities) without necessarily performing the operational mission directly.",
+      "category": "Core Concepts"
+    },
+    {
+      "id": "fc19",
+      "front": "What is Emergence (Emergent Property)?",
+      "back": "A behavior, capability, or hazard that arises from the interactions among system elements working together and cannot be fully understood by examining elements in isolation (e.g., lift, safety, network congestion).",
+      "category": "Core Concepts"
+    },
+    {
+      "id": "fc20",
+      "front": "What makes a requirement well-formed (INCOSE Guide for Writing Requirements)?",
+      "back": "Necessary, appropriate, unambiguous, complete, singular, feasible, verifiable, correct, and conforming. Avoid vague words like 'fast', 'user-friendly', 'adequate', or 'safely'.",
+      "category": "Requirements"
+    },
+    {
+      "id": "fc21",
+      "front": "Why is Bi-Directional Traceability essential?",
+      "back": "• Backward traceability (to stakeholder needs/ConOps) prevents unrequested gold-plating.\n• Forward traceability (to architecture, design & V&V) prevents missed requirements and supports change impact analysis.",
+      "category": "Requirements"
+    },
+    {
+      "id": "fc22",
+      "front": "Architecture View vs Architecture Viewpoint (ISO 42010)?",
+      "back": "• Viewpoint: The conventions, rules, and modeling template framing a specific stakeholder concern.\n• View: The actual model/representation of a specific system constructed using that viewpoint.",
+      "category": "Technical"
+    },
+    {
+      "id": "fc23",
+      "front": "What is the purpose of an N² (N-Squared) Diagram?",
+      "back": "A structured matrix with system functions/elements along the diagonal and interfaces in off-diagonal cells (row = output, column = input) used to expose, minimize, and control system interfaces.",
+      "category": "Technical"
+    },
+    {
+      "id": "fc24",
+      "front": "Compare Bottom-Up, Top-Down, and Big-Bang Integration.",
+      "back": "• Bottom-Up: Integrates leaf elements first using test drivers.\n• Top-Down: Integrates top architectural skeleton first using stubs.\n• Big-Bang: Combines everything at once (high risk, hard fault isolation).",
+      "category": "Technical"
+    },
+    {
+      "id": "fc25",
+      "front": "Where does the Transition Process (4.10) sit and what does it do?",
+      "back": "Sits between Verification (4.9) and Validation (4.11). Prepares the operational site, installs/commissions the verified system, trains operators/maintainers, and conducts ORR handover.",
+      "category": "Technical"
+    },
+    {
+      "id": "fc26",
+      "front": "When should Disposal (4.14) planning begin?",
+      "back": "Early in the CONCEPT stage — NOT at Retirement — so hazardous materials, demilitarization, recycling, and decommissioning costs are designed out early.",
+      "category": "Technical"
+    },
+    {
+      "id": "fc27",
+      "front": "What is DMSMS in Maintenance (4.13)?",
+      "back": "Diminishing Manufacturing Sources and Material Shortages: the loss or impending loss of manufacturers/suppliers for parts or software needed to sustain long-lived systems.",
+      "category": "Technical"
+    },
+    {
+      "id": "fc28",
+      "front": "In Measurement (5.7), differentiate Base Measure, Derived Measure, and Indicator.",
+      "back": "• Base Measure: Direct measurement of a single attribute (e.g., defects found).\n• Derived Measure: Function of 2+ base measures (e.g., defects per KLOC).\n• Indicator: Combines measures with a model/threshold to inform a decision.",
+      "category": "Metrics"
+    },
+    {
+      "id": "fc29",
+      "front": "What is a Leading Indicator in Systems Engineering?",
+      "back": "A predictive measure evaluating how effectively SE activities are being applied (e.g., requirements volatility, interface maturity, review action closure rate) to warn of future performance/schedule risk.",
+      "category": "Metrics"
+    },
+    {
+      "id": "fc30",
+      "front": "Quality Management (6.5) vs Quality Assurance (5.8)?",
+      "back": "• Quality Management (6.5, Organizational): Sets enterprise QMS policies, objectives, and continual improvement.\n• Quality Assurance (5.8, Technical Management): Independently audits and verifies project adherence to those standards.",
+      "category": "Management"
+    },
+    {
+      "id": "fc31",
+      "front": "Information Management (5.6) vs Knowledge Management (6.6)?",
+      "back": "• Information Management (5.6, Tech Mgmt): Stores, secures, retrieves, and disposes of project information items.\n• Knowledge Management (6.6, Organizational): Captures tacit/explicit lessons learned and reusable assets across projects.",
+      "category": "Management"
+    },
+    {
+      "id": "fc32",
+      "front": "What is the 100% Rule of a Work Breakdown Structure (WBS)?",
+      "back": "The WBS must include 100% of the work defined by the project scope (deliverables, enabling systems, management) — no omissions and no duplicate scope across branches.",
+      "category": "Management"
+    },
+    {
+      "id": "fc33",
+      "front": "IMP vs IMS in Project Planning (5.1)?",
+      "back": "• IMP (Integrated Master Plan): Event-driven hierarchy of program events, accomplishments, and exit criteria.\n• IMS (Integrated Master Schedule): Time-phased, networked task schedule mapped to the IMP.",
+      "category": "Management"
+    },
+    {
+      "id": "fc34",
+      "front": "What is a Pugh Matrix in Decision Management (5.3)?",
+      "back": "A qualitative trade-study matrix comparing candidate alternatives against a reference datum using relative scores (+, 0, -) to converge on superior concepts.",
+      "category": "Management"
+    },
+    {
+      "id": "fc35",
+      "front": "What is Sensitivity Analysis in a trade study?",
+      "back": "Varying criteria weights and uncertain input assumptions to verify whether the winning alternative remains robust or flips under small parameter changes.",
+      "category": "Management"
+    },
+    {
+      "id": "fc36",
+      "front": "What percentage of Total Life Cycle Cost is committed by Preliminary Design?",
+      "back": "Approximately 70–85% of total Life Cycle Cost (LCC) is committed (locked in) by Concept and Preliminary Design decisions, even though only ~10–15% has been spent.",
+      "category": "Life Cycle"
+    },
+    {
+      "id": "fc37",
+      "front": "What are the 5 possible outcomes of a Decision Gate?",
+      "back": "1. Proceed to next stage\n2. Proceed with corrective actions/conditions\n3. Repeat/re-do current stage activities\n4. Place project on hold\n5. Terminate the project",
+      "category": "Life Cycle"
+    },
+    {
+      "id": "fc38",
+      "front": "What do the 3 parts of the Systems Engineering Vee Model represent?",
+      "back": "• Left leg: Decomposition & Definition (ConOps -> Requirements -> Architecture -> Design)\n• Bottom vertex: Implementation\n• Right leg: Integration, Verification & Validation",
+      "category": "Life Cycle"
+    },
+    {
+      "id": "fc39",
+      "front": "What does the TRL (Technology Readiness Level) scale measure?",
+      "back": "Technology maturity from TRL 1 (basic principles observed) through TRL 6 (prototype demonstrated in relevant environment) to TRL 9 (actual system proven in operational missions).",
+      "category": "Life Cycle"
+    },
+    {
+      "id": "fc40",
+      "front": "RFI vs RFP vs SOW in Acquisition (7.1)?",
+      "back": "• RFI (Request for Information): Non-binding market research.\n• RFP (Request for Proposal): Formal solicitation for binding bids.\n• SOW (Statement of Work): Defines the supplier's work scope, tasks, and deliverables.",
+      "category": "Agreement"
+    },
+    {
+      "id": "fc41",
+      "front": "Firm Fixed Price (FFP) vs Cost-Reimbursable contracts?",
+      "back": "• FFP: Best when requirements are stable/mature; cost overrun risk sits mostly on the Supplier.\n• Cost-Reimbursable (CPFF/CPAF): Best for high-uncertainty R&D; cost risk sits mostly on the Acquirer.",
+      "category": "Agreement"
+    },
+    {
+      "id": "fc42",
+      "front": "What are the 3 Pillars of MBSE?",
+      "back": "1. Modeling Language (e.g., SysML)\n2. Modeling Tool (software environment)\n3. Modeling Methodology / Process",
+      "category": "Cross-Cutting"
+    },
+    {
+      "id": "fc43",
+      "front": "What is the rule for Process Tailoring (Sec 2.6)?",
+      "back": "ISO 15288 processes may be adapted or omitted to suit project risk, size, and domain, PROVIDED the tailoring rationale is documented (e.g., in the SEMP) and formally approved.",
+      "category": "Cross-Cutting"
+    },
+    {
+      "id": "fc44",
+      "front": "What is the System Safety Order of Precedence (Hazard Mitigation)?",
+      "back": "1. Eliminate hazard through design\n2. Incorporate engineered safety devices\n3. Provide warning devices\n4. Apply operational procedures and training",
+      "category": "Specialty Eng"
+    },
+    {
+      "id": "fc45",
+      "front": "What is the Inherent Availability (Ai) formula?",
+      "back": "Ai = MTBF / (MTBF + MTTR)\n(Depends only on design reliability and active repair time; excludes logistics/administrative delays.)",
+      "category": "Specialty Eng"
+    },
+    {
+      "id": "fc46",
+      "front": "What are Maier's 4 Systems of Systems (SoS) types?",
+      "back": "1. Directed (central authority & purpose)\n2. Acknowledged (shared goals & manager, independent constituents)\n3. Collaborative (voluntary cooperation)\n4. Virtual (no central authority or agreed purpose)",
+      "category": "Specialty Eng"
+    },
+    {
+      "id": "fc47",
+      "front": "What is Human Systems Integration (HSI)?",
+      "back": "Specialty engineering discipline integrating human capabilities, ergonomics, workload, training, safety, and survivability directly into system design from Concept onward.",
+      "category": "Specialty Eng"
+    },
+    {
+      "id": "fc48",
+      "front": "What is Product Line Engineering (PLE)?",
+      "back": "Engineering a family of related systems from a managed core of reusable assets and explicit feature variation points to reduce cost/schedule and raise quality.",
+      "category": "Specialty Eng"
+    },
+    {
+      "id": "fc49",
+      "front": "What is the role of Portfolio Management (6.3)?",
+      "back": "Selects, authorizes, funds, balances, redirects, or cancels projects so the organization's project portfolio delivers strategic enterprise value.",
+      "category": "Organizational"
+    },
+    {
+      "id": "fc50",
+      "front": "ASEP vs CSEP vs ESEP certification levels?",
+      "back": "• ASEP: Handbook exam, 0 yrs experience required.\n• CSEP: Handbook exam + 5+ yrs verified SE experience.\n• ESEP: 25+ yrs SE experience + recognized leadership & contributions (no exam).",
+      "category": "Core Concepts"
+    }
+  ],
+  "acronyms": [
+    {
+      "abbr": "ASEP",
+      "full": "Associate Systems Engineering Professional",
+      "definition": "INCOSE certification for early-career systems engineers; tests handbook knowledge without requiring 5+ years of verified SE experience.",
+      "handbookRef": "INCOSE Certification"
+    },
+    {
+      "abbr": "CSEP",
+      "full": "Certified Systems Engineering Professional",
+      "definition": "INCOSE certification requiring passing handbook exam plus 5+ years of verified multi-disciplinary SE experience.",
+      "handbookRef": "INCOSE Certification"
+    },
+    {
+      "abbr": "SEMP",
+      "full": "Systems Engineering Management Plan",
+      "definition": "The core technical plan defining how SE is managed, scheduled, structured, and executed throughout project life cycle.",
+      "handbookRef": "Sec 5.1 Project Planning"
+    },
+    {
+      "abbr": "WBS",
+      "full": "Work Breakdown Structure",
+      "definition": "Hierarchical decomposition of the total scope of work to be carried out by project team to produce deliverables.",
+      "handbookRef": "Sec 5.1 Project Planning"
+    },
+    {
+      "abbr": "MOE",
+      "full": "Measure of Effectiveness",
+      "definition": "Operational success metric reflecting customer/mission satisfaction, independent of implementation technology.",
+      "handbookRef": "Sec 4.2 Stakeholder Needs"
+    },
+    {
+      "abbr": "MOP",
+      "full": "Measure of Performance",
+      "definition": "Quantitative design attribute measuring physical or functional performance of system elements.",
+      "handbookRef": "Sec 4.3 System Requirements"
+    },
+    {
+      "abbr": "TPM",
+      "full": "Technical Performance Measure",
+      "definition": "Tracking parameter comparing actual vs planned technical performance across development schedule.",
+      "handbookRef": "Sec 5.7 Measurement"
+    },
+    {
+      "abbr": "ICD",
+      "full": "Interface Control Document",
+      "definition": "Formal agreement specifying mechanical, electrical, logical, or optical interfaces between system elements.",
+      "handbookRef": "Sec 4.5 Design Definition"
+    },
+    {
+      "abbr": "CCB",
+      "full": "Configuration Control Board",
+      "definition": "Official authority responsible for evaluating, approving, or disapproving proposed changes to established baselines.",
+      "handbookRef": "Sec 5.5 Configuration Mgmt"
+    },
+    {
+      "abbr": "FCA",
+      "full": "Functional Configuration Audit",
+      "definition": "Formal audit confirming that the configuration item has satisfied all functional and performance specifications.",
+      "handbookRef": "Sec 5.5 Configuration Mgmt"
+    },
+    {
+      "abbr": "PCA",
+      "full": "Physical Configuration Audit",
+      "definition": "Formal audit verifying the physical \"as-built\" configuration item matches build-to design blueprints.",
+      "handbookRef": "Sec 5.5 Configuration Mgmt"
+    },
+    {
+      "abbr": "ConOps",
+      "full": "Concept of Operations",
+      "definition": "Enterprise/user strategic document explaining why a capability is needed and operational scenarios.",
+      "handbookRef": "Sec 4.1 Business Analysis"
+    },
+    {
+      "abbr": "OpsCon",
+      "full": "Operational Concept",
+      "definition": "System-specific operational document detailing how users interact with the proposed system architecture.",
+      "handbookRef": "Sec 4.2 Stakeholder Needs"
+    },
+    {
+      "abbr": "MBSE",
+      "full": "Model-Based Systems Engineering",
+      "definition": "Formalized application of modeling to support system requirements, design, analysis, verification, and validation activities.",
+      "handbookRef": "Part 5 Cross-Cutting"
+    },
+    {
+      "abbr": "SysML",
+      "full": "Systems Modeling Language",
+      "definition": "General-purpose graphical modeling language for systems engineering applications.",
+      "handbookRef": "Part 5 Cross-Cutting"
+    },
+    {
+      "abbr": "RAMS",
+      "full": "Reliability, Availability, Maintainability, and Safety",
+      "definition": "Key specialty engineering disciplines that must be integrated early into architecture and design.",
+      "handbookRef": "Part 4 Specialty Eng"
+    },
+    {
+      "abbr": "ESEP",
+      "full": "Expert Systems Engineering Professional",
+      "definition": "Highest INCOSE certification recognizing 25+ years of verified SE leadership and significant contributions to the profession.",
+      "handbookRef": "INCOSE Certification"
+    },
+    {
+      "abbr": "ISO 15288",
+      "full": "ISO/IEC/IEEE 15288:2023",
+      "definition": "International standard defining Systems and Software Engineering — System Life Cycle Processes; backbone of INCOSE SE Handbook v5.",
+      "handbookRef": "Sec 1 & 2"
+    },
+    {
+      "abbr": "SoI",
+      "full": "System of Interest",
+      "definition": "The specific system whose life cycle is under consideration and engineering control.",
+      "handbookRef": "Sec 2.1"
+    },
+    {
+      "abbr": "SoS",
+      "full": "System of Systems",
+      "definition": "A set of operationally and managerially independent constituent systems interacting to deliver a unique capability none could achieve alone.",
+      "handbookRef": "Part 5 Cross-Cutting"
+    },
+    {
+      "abbr": "StkRD",
+      "full": "Stakeholder Requirements Document",
+      "definition": "Formal specification capturing stakeholder needs, constraints, and MOEs in user-oriented terms.",
+      "handbookRef": "Sec 4.2 Stakeholder Needs"
+    },
+    {
+      "abbr": "SyRS",
+      "full": "System Requirements Specification",
+      "definition": "Formal technical specification translating stakeholder requirements into verifiable 'what' system requirements and MOPs.",
+      "handbookRef": "Sec 4.3 System Requirements"
+    },
+    {
+      "abbr": "SAD",
+      "full": "System Architecture Description",
+      "definition": "Document or model set capturing architectural views, viewpoints, partitioning, and allocation.",
+      "handbookRef": "Sec 4.4 Architecture Def"
+    },
+    {
+      "abbr": "SDD",
+      "full": "System Design Description",
+      "definition": "Detailed build-to/code-to engineering baseline produced during Design Definition.",
+      "handbookRef": "Sec 4.5 Design Def"
+    },
+    {
+      "abbr": "V&V",
+      "full": "Verification and Validation",
+      "definition": "Verification proves 'built right' against specs; Validation proves 'built the right system' for operational use.",
+      "handbookRef": "Sec 4.9 & 4.11"
+    },
+    {
+      "abbr": "IADT",
+      "full": "Inspection, Analysis, Demonstration, Test",
+      "definition": "The four standard Verification methods used to produce objective compliance evidence.",
+      "handbookRef": "Sec 4.9 Verification"
+    },
+    {
+      "abbr": "VCM",
+      "full": "Verification Compliance Matrix",
+      "definition": "Matrix tracking each requirement against its verification method, procedure, and pass/fail compliance evidence.",
+      "handbookRef": "Sec 4.9 Verification"
+    },
+    {
+      "abbr": "RVTM",
+      "full": "Requirements Verification Traceability Matrix",
+      "definition": "End-to-end matrix linking stakeholder needs, system requirements, design allocation, and verification evidence.",
+      "handbookRef": "Sec 4.3 & 4.9"
+    },
+    {
+      "abbr": "SRR",
+      "full": "System Requirements Review",
+      "definition": "Formal technical review confirming system requirements maturity and establishing the Functional Baseline.",
+      "handbookRef": "Sec 5.2 Assessment & Ctrl"
+    },
+    {
+      "abbr": "PDR",
+      "full": "Preliminary Design Review",
+      "definition": "Formal technical review approving preliminary architecture/design and establishing the Allocated Baseline.",
+      "handbookRef": "Sec 5.2 Assessment & Ctrl"
+    },
+    {
+      "abbr": "CDR",
+      "full": "Critical Design Review",
+      "definition": "Formal technical review approving detailed design maturity for release to Implementation and establishing the initial Product Baseline.",
+      "handbookRef": "Sec 5.2 Assessment & Ctrl"
+    },
+    {
+      "abbr": "TRR",
+      "full": "Test Readiness Review",
+      "definition": "Review confirming test procedures, test articles, calibrated instrumentation, and safety controls before formal testing.",
+      "handbookRef": "Sec 4.9 & 5.2"
+    },
+    {
+      "abbr": "PRR",
+      "full": "Production Readiness Review",
+      "definition": "Review confirming manufacturing processes, tooling, quality controls, and supply chain readiness for production.",
+      "handbookRef": "Sec 5.2 Assessment & Ctrl"
+    },
+    {
+      "abbr": "ORR",
+      "full": "Operational Readiness Review",
+      "definition": "Review confirming the installed system, site, support infrastructure, and trained operators are ready for operational use.",
+      "handbookRef": "Sec 4.10 Transition"
+    },
+    {
+      "abbr": "MCR",
+      "full": "Mission Concept Review",
+      "definition": "Early gate confirming the mission need, ConOps, and feasibility of candidate solution concepts.",
+      "handbookRef": "Sec 3.3 & 4.1"
+    },
+    {
+      "abbr": "SDR",
+      "full": "System Definition Review",
+      "definition": "Review confirming operational architecture, system functional baseline, and readiness to proceed into preliminary design.",
+      "handbookRef": "Sec 5.2 Assessment & Ctrl"
+    },
+    {
+      "abbr": "IMP",
+      "full": "Integrated Master Plan",
+      "definition": "Event-driven plan detailing key program events, significant accomplishments, and measurable accomplishment criteria.",
+      "handbookRef": "Sec 5.1 Project Planning"
+    },
+    {
+      "abbr": "IMS",
+      "full": "Integrated Master Schedule",
+      "definition": "Time-phased, networked task schedule linked to the IMP and WBS.",
+      "handbookRef": "Sec 5.1 Project Planning"
+    },
+    {
+      "abbr": "EVM",
+      "full": "Earned Value Management",
+      "definition": "Project control methodology integrating scope, schedule, and cost via PV, EV, AC, CPI, and SPI.",
+      "handbookRef": "Sec 5.2 Assessment & Ctrl"
+    },
+    {
+      "abbr": "CPI",
+      "full": "Cost Performance Index",
+      "definition": "EVM efficiency ratio EV / AC; values < 1.0 indicate cost overrun.",
+      "handbookRef": "Sec 5.2 Assessment & Ctrl"
+    },
+    {
+      "abbr": "SPI",
+      "full": "Schedule Performance Index",
+      "definition": "EVM progress ratio EV / PV; values < 1.0 indicate schedule slip.",
+      "handbookRef": "Sec 5.2 Assessment & Ctrl"
+    },
+    {
+      "abbr": "CI",
+      "full": "Configuration Item",
+      "definition": "An aggregation of hardware, software, or documentation designated for formal configuration management as a single entity.",
+      "handbookRef": "Sec 5.5 Configuration Mgmt"
+    },
+    {
+      "abbr": "CSA",
+      "full": "Configuration Status Accounting",
+      "definition": "CM activity recording and reporting the status of CIs, baselines, and approved changes throughout the life cycle.",
+      "handbookRef": "Sec 5.5 Configuration Mgmt"
+    },
+    {
+      "abbr": "ECP",
+      "full": "Engineering Change Proposal",
+      "definition": "Formal documented request proposing a modification to an established configuration baseline for CCB evaluation.",
+      "handbookRef": "Sec 5.5 Configuration Mgmt"
+    },
+    {
+      "abbr": "NCR",
+      "full": "Non-Conformance Report",
+      "definition": "Formal record documenting a deviation of a product or process from specified requirements, tracked to corrective closure.",
+      "handbookRef": "Sec 5.8 Quality Assurance"
+    },
+    {
+      "abbr": "QMS",
+      "full": "Quality Management System",
+      "definition": "Enterprise-wide policies, processes, and procedures (e.g., ISO 9001) governing organizational quality objectives.",
+      "handbookRef": "Sec 6.5 Quality Mgmt"
+    },
+    {
+      "abbr": "RFP",
+      "full": "Request for Proposal",
+      "definition": "Formal acquisition solicitation inviting suppliers to submit binding technical and commercial bids.",
+      "handbookRef": "Sec 7.1 Acquisition"
+    },
+    {
+      "abbr": "RFI",
+      "full": "Request for Information",
+      "definition": "Non-binding market research inquiry to assess industry capabilities and maturity before issuing an RFP.",
+      "handbookRef": "Sec 7.1 Acquisition"
+    },
+    {
+      "abbr": "SOW",
+      "full": "Statement of Work",
+      "definition": "Contractual document defining the work scope, tasks, deliverables, and schedule required of a supplier.",
+      "handbookRef": "Sec 7.1 Acquisition"
+    },
+    {
+      "abbr": "FFP",
+      "full": "Firm Fixed Price",
+      "definition": "Contract type setting a fixed price regardless of actual supplier cost; best for mature, stable requirements.",
+      "handbookRef": "Sec 7.1 Acquisition"
+    },
+    {
+      "abbr": "COTS",
+      "full": "Commercial Off-The-Shelf",
+      "definition": "Commercially available hardware or software procured ready-made rather than custom developed.",
+      "handbookRef": "Sec 4.7 Implementation"
+    },
+    {
+      "abbr": "NDI",
+      "full": "Non-Developmental Item",
+      "definition": "Previously developed item available from commercial or government sources needing minimal modification.",
+      "handbookRef": "Sec 4.7 Implementation"
+    },
+    {
+      "abbr": "TRL",
+      "full": "Technology Readiness Level",
+      "definition": "1-to-9 scale assessing the maturity of a technology from basic principles (1) to proven operational deployment (9).",
+      "handbookRef": "Sec 5.2 & 5.4"
+    },
+    {
+      "abbr": "MRL",
+      "full": "Manufacturing Readiness Level",
+      "definition": "1-to-10 scale assessing the maturity of manufacturing processes and supply chain capability.",
+      "handbookRef": "Sec 3.3 & 5.2"
+    },
+    {
+      "abbr": "IRL",
+      "full": "Integration Readiness Level",
+      "definition": "Scale evaluating the maturity of interfaces and interoperability between interacting technologies/elements.",
+      "handbookRef": "Sec 4.8 Integration"
+    },
+    {
+      "abbr": "TEMP",
+      "full": "Test and Evaluation Master Plan",
+      "definition": "Integrated plan defining developmental test (DT&E), operational test (OT&E), and V&V resources across the life cycle.",
+      "handbookRef": "Sec 4.9 & 4.11"
+    },
+    {
+      "abbr": "OT&E",
+      "full": "Operational Test and Evaluation",
+      "definition": "Field evaluation conducted by realistic end users in operational environments to support Validation.",
+      "handbookRef": "Sec 4.11 Validation"
+    },
+    {
+      "abbr": "ILS",
+      "full": "Integrated Logistics Support",
+      "definition": "Unified management of maintenance planning, spares, support equipment, training, and technical publications to sustain a system.",
+      "handbookRef": "Sec 4.13 Maintenance"
+    },
+    {
+      "abbr": "DMSMS",
+      "full": "Diminishing Manufacturing Sources & Material Shortages",
+      "definition": "Loss or impending loss of suppliers/manufacturers for critical components during a system's service life.",
+      "handbookRef": "Sec 4.13 Maintenance"
+    },
+    {
+      "abbr": "LCC",
+      "full": "Life Cycle Cost",
+      "definition": "Total cost of a system from Concept through Development, Production, Utilization, Support, and Disposal.",
+      "handbookRef": "Sec 3.3 & 4.6"
+    },
+    {
+      "abbr": "MTBF",
+      "full": "Mean Time Between Failures",
+      "definition": "Average elapsed operational time between inherent failures of a repairable system.",
+      "handbookRef": "Part 4 Specialty Eng (RAMS)"
+    },
+    {
+      "abbr": "MTTR",
+      "full": "Mean Time To Repair",
+      "definition": "Average active corrective maintenance time required to restore a failed item to operational condition.",
+      "handbookRef": "Part 4 Specialty Eng (RAMS)"
+    },
+    {
+      "abbr": "HSI",
+      "full": "Human Systems Integration",
+      "definition": "Specialty engineering discipline integrating human factors, ergonomics, training, workload, safety, and survivability into system design.",
+      "handbookRef": "Part 4 Specialty Eng"
+    },
+    {
+      "abbr": "PLE",
+      "full": "Product Line Engineering",
+      "definition": "Systematic reuse of shared core engineering assets and feature variation points across a family of related systems.",
+      "handbookRef": "Part 5 Cross-Cutting"
+    },
+    {
+      "abbr": "IPT",
+      "full": "Integrated Product Team",
+      "definition": "Cross-functional team bringing together SE, design, manufacturing, test, safety, and logistics stakeholders to deliver a product concurrently.",
+      "handbookRef": "Sec 5.1 Project Planning"
+    }
+  ]
+}

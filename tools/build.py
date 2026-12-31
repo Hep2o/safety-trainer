@@ -212,6 +212,58 @@ for rf in reg_files:
                 seen_codes.add(ri.get("code"))
             reg_idx_total += len(r_index)
 
+# INCOSE ASEP / CSEP Systems Engineering Handbook v5 pack (data/incose_asep_v5.json)
+inc_q_total = 0
+inc_proc_total = 0
+if not os.path.exists("data/incose_asep_v5.json"):
+    err("data/incose_asep_v5.json", "missing INCOSE ASEP v5 pack")
+else:
+    try:
+        inc = load("data/incose_asep_v5.json")
+        inc_procs = lst(inc, "processes", "data/incose_asep_v5.json")
+        inc_qs = lst(inc, "questions", "data/incose_asep_v5.json")
+        inc_fcs = lst(inc, "flashcards", "data/incose_asep_v5.json")
+        inc_acrs = lst(inc, "acronyms", "data/incose_asep_v5.json")
+        if len(inc_procs) < 31:
+            err("data/incose_asep_v5.json", f"expected at least 31 ISO 15288 processes, found {len(inc_procs)}")
+        if len(inc_qs) < 100:
+            err("data/incose_asep_v5.json", f"expected at least 100 ASEP questions, found {len(inc_qs)}")
+        if len(inc_fcs) < 50:
+            err("data/incose_asep_v5.json", f"expected at least 50 SM-2 flashcards, found {len(inc_fcs)}")
+        if len(inc_acrs) < 60:
+            err("data/incose_asep_v5.json", f"expected at least 60 SE acronyms, found {len(inc_acrs)}")
+        p_ids = {p.get("id") for p in inc_procs}
+        for idx_p, p in enumerate(inc_procs):
+            wp = f"data/incose_asep_v5.json process {idx_p+1}"
+            for k in ("id", "name", "group", "chapter", "purpose", "examTips"):
+                s(p, k, wp)
+            for lk in p.get("upstream", []) + p.get("downstream", []):
+                if lk not in p_ids:
+                    err(wp, f"unknown process link '{lk}'")
+        seen_iq, seen_iqtxt = set(), set()
+        for idx_q, iq in enumerate(inc_qs):
+            wq = f"data/incose_asep_v5.json question {idx_q+1}"
+            if s(iq, "id", wq):
+                if iq["id"] in seen_iq: err(wq, f"duplicate id '{iq['id']}'")
+                seen_iq.add(iq["id"])
+            for k in ("question", "explanation", "handbookRef", "category", "difficulty"):
+                s(iq, k, wq)
+            qnorm = re.sub(r"\W+", " ", str(iq.get("question", "")).lower()).strip()
+            if qnorm in seen_iqtxt: err(wq, "duplicate question prompt")
+            seen_iqtxt.add(qnorm)
+            opts = lst(iq, "options", wq)
+            if len(opts) != 4 or len(set(opts)) != 4 or any(not isinstance(x, str) or not x.strip() for x in opts):
+                err(wq, "options must be 4 distinct non-empty strings")
+            ca = iq.get("correctAnswer")
+            if not isinstance(ca, int) or isinstance(ca, bool) or not (0 <= ca < 4):
+                err(wq, "correctAnswer must be integer 0..3")
+            if iq.get("processId") and iq["processId"] not in p_ids:
+                err(wq, f"unknown processId '{iq['processId']}'")
+        inc_q_total = len(inc_qs)
+        inc_proc_total = len(inc_procs)
+    except Exception as e:
+        err("data/incose_asep_v5.json", f"not valid JSON ({e})")
+
 # Study tracks (data/tracks.json): every case tagged, every tag valid
 TRK = load("data/tracks.json")
 SORD = {"Defence","Space","Aviation","Maritime","Rail","Nuclear","Process and chemical","Offshore","Mining","Manufacturing","Civil engineering","Buildings","Medical"}
@@ -271,4 +323,4 @@ sw = re.sub(r"const SHELL = \[[^\]]*\];", "const SHELL = [\n" + ",\n".join(f'  "
 open("sw.js", "w", encoding="utf-8").write(sw)
 full = sum(1 for _, c in cases if "t2" in c)
 labs = load("data/labs.json")
-print(f"OK. {len(cases)} cases ({full} full case files), {len(allq)} questions, {sum(len(l['items']) for l in labs)} lab exercises in {len(labs)} areas, {len(terms)} terms, {len(theories)} theories, {reg_item_total} reg items / {reg_idx_total} indexed regs in {len(reg_files)} pack(s). Offline cache {ver}, {len(shell)} files.")
+print(f"OK. {len(cases)} cases ({full} full case files), {len(allq)} questions, {sum(len(l['items']) for l in labs)} lab exercises in {len(labs)} areas, {len(terms)} terms, {len(theories)} theories, {reg_item_total} reg items / {reg_idx_total} indexed regs in {len(reg_files)} pack(s), {inc_q_total} INCOSE ASEP Qs / {inc_proc_total} ISO 15288 procs. Offline cache {ver}, {len(shell)} files.")

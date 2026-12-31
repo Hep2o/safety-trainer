@@ -86,9 +86,9 @@ def _check_home_no_overlap(pg, label):
     assert not res["secOv"], (label, "section overlap", res["secOv"])
     assert not res["btnOv"], (label, "launch button overlap", res["btnOv"])
     assert not res["hdrOv"], (label, "header tool overlap", res["hdrOv"])
-    for tok in ("53 CASE STUDIES", "788 EXAM QUESTIONS", "140 PRACTICE LABS", "6 STUDY TRACKS", "105 REG CHECKS (115 DSA REGS)", "ZERO TIER-? CITATIONS"):
+    for tok in ("53 CASE STUDIES", "788 EXAM QUESTIONS", "140 PRACTICE LABS", "100 INCOSE ASEP Qs (31 ISO 15288 PROCS)", "105 REG CHECKS (115 DSA REGS)", "ZERO TIER-? CITATIONS"):
         assert tok in res["ticker"], (label, f"missing '{tok}' in telemetry ticker")
-    assert "v6.4.0 (22 Dec 2026)" in res["mainTxt"], (label, "missing v6.4.0 (22 Dec 2026) on start screen")
+    assert "v6.5.0 (31 Dec 2026)" in res["mainTxt"], (label, "missing v6.5.0 (31 Dec 2026) on start screen")
     print(f"home ok ({label}): scrollWidth {res['sw']}/{res['vw']}, 0 overlaps")
 
 def test_smoke():
@@ -142,15 +142,15 @@ def test_smoke():
                 assert info["left"]>=10 and info["right"]<=info["iw"]-10 and info["width"]<=541, f"{label}: modal clipped or too wide: {info}"
                 assert abs((info["left"]+(info["iw"]-info["right"]))/2 - info["left"])<=3, f"{label}: modal not centered: {info}"
                 assert info["sw"]<=info["iw"]+1, f"{label}: horizontal overflow {info['sw']}/{info['iw']}"
-                assert "SAFETY_TRAINER // v6.4.0 (22 Dec 2026)" in info["title"], f"{label}: bad title {info['title']}"
-                assert "53 CASE STUDIES" in info["ticker"] and "788 EXAM QUESTIONS" in info["ticker"] and "140 PRACTICE LABS" in info["ticker"] and "105 REG CHECKS (115 DSA REGS)" in info["ticker"], f"{label}: bad ticker {info['ticker']}"
-                assert info["note"] and len(info["btns"])==10 and info["cols"]==2 and not info["overlaps"], f"{label}: modal grid/buttons bad: {info}"
+                assert "SAFETY_TRAINER // v6.5.0 (31 Dec 2026)" in info["title"], f"{label}: bad title {info['title']}"
+                assert "53 CASE STUDIES" in info["ticker"] and "100 INCOSE ASEP Qs (31 ISO 15288 PROCS)" in info["ticker"] and "105 REG CHECKS (115 DSA REGS)" in info["ticker"], f"{label}: bad ticker {info['ticker']}"
+                assert info["note"] and len(info["btns"])==12 and info["cols"]==2 and not info["overlaps"], f"{label}: modal grid/buttons bad: {info}"
                 for bt in info["btns"]:
                     assert bt["h"]>=43.5 and bt["l"]>=info["left"]-1 and bt["r"]<=info["right"]+1, f"{label}: modal button clipped or <44px: {bt}"
 
-            # v6.4.0: Auto-open centered start modal, Clean vs Disco Mode toggle (st_ui_mode), telemetry ticker, What's New launchpad
+            # v6.5.0: Auto-open centered start modal, Clean vs Disco Mode toggle (st_ui_mode), telemetry ticker, What's New launchpad
             assert pg.evaluate("document.documentElement.dataset.uiMode")=="clean"
-            assert "v6.4.0" in pg.inner_text(".brand")
+            assert "v6.5.0" in pg.inner_text(".brand")
             _check_modal(pg, "modal-clean-desktop")
             pg.screenshot(path=out+"/modal-clean-desktop.png",full_page=False)
             # Toggle Disco Mode directly inside modal (modal stays open & updates)
@@ -178,7 +178,11 @@ def test_smoke():
             pg.reload();pg.wait_for_selector(".hero",timeout=15000)
             assert pg.evaluate("document.getElementById('start-modal').hidden"), "Modal should stay hidden on startup when st_hide_start_modal=1"
             assert pg.evaluate("document.documentElement.classList.contains('disco-mode')"), "Disco mode did not persist across reload"
-            # Reopen via [ MENU ] and test quick-launch buttons close modal automatically (including DLSR v3.0 shortcut)
+            # Reopen via [ MENU ] and test quick-launch buttons close modal automatically (including INCOSE ASEP & DLSR v3.0 shortcuts)
+            pg.click("#menu-btn");pg.wait_for_timeout(100)
+            pg.click("#start-modal [data-go-incose='home']");pg.wait_for_timeout(150)
+            assert pg.evaluate("document.getElementById('start-modal').hidden")
+            assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('mode')")=="incose" and pg.evaluate("__t('INC_STATE.tab')")=="home"
             pg.click("#menu-btn");pg.wait_for_timeout(100)
             pg.click("#start-modal [data-go-regs='regs_dlsr_2026']");pg.wait_for_timeout(150)
             assert pg.evaluate("document.getElementById('start-modal').hidden")
@@ -200,6 +204,9 @@ def test_smoke():
             assert not pg.evaluate("document.documentElement.classList.contains('disco-mode')")
             _check_home_no_overlap(pg, "home-clean-desktop")
             pg.screenshot(path=out+"/home-clean-desktop.png",full_page=True)
+            pg.click("#whats-new [data-go-incose='home']");pg.wait_for_timeout(120)
+            assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('mode')")=="incose"
+            pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
             pg.click("#whats-new [data-go-regs='regs_dlsr_2026']");pg.wait_for_timeout(120)
             assert pg.evaluate("location.hash")=="#regs" and pg.evaluate("__t('REG_STATE.packId')")=="regs_dlsr_2026"
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
@@ -223,7 +230,7 @@ def test_smoke():
             pg.click("#whats-new [data-weak]");pg.wait_for_timeout(120)
             assert pg.evaluate("location.hash")=="#drill" and pg.evaluate("__t('QZ && QZ.lab')")=="Review Weak Areas"
             pg.evaluate("location.hash='home'");pg.wait_for_timeout(100)
-            print("v6.4.0 Centered Start Modal, Clean/Disco Mode, telemetry ticker & What's New launchpad ok")
+            print("v6.5.0 Centered Start Modal, Clean/Disco Mode, telemetry ticker & What's New launchpad ok")
 
             ids=pg.evaluate("__t('Object.keys(ALL)')")
             views=["home","glossary","cases","theory","timeline","tracks","tools","compare","drill","progress","cpd","saved","confusion"]
@@ -309,15 +316,76 @@ def test_smoke():
             assert pg.evaluate("__t('LB.sel[0]===0 && LB.sel[1]===0')"), "Lab partial answers were lost on return!"
             print("Desktop Lab -> Case/Term -> Return-to-Lab state preservation ok")
 
-            # Verify Quiz tab has 6 drill modes (no duplicate Practice Lab) inside nav-accordion
+            # Verify Quiz tab has 7 drill modes (6 Safety modes + INCOSE ASEP, no duplicate Practice Lab) inside nav-accordion
             pg.click("#nav a[href='#drill']");pg.wait_for_timeout(120)
-            assert pg.evaluate("document.querySelectorAll('details.nav-accordion[data-acc=\"quiz\"] [data-mode]').length")==6
+            assert pg.evaluate("document.querySelectorAll('details.nav-accordion[data-acc=\"quiz\"] [data-mode]').length")==7
             assert pg.query_selector("details.nav-accordion[data-acc='quiz'] [data-mode='lab']") is None, "Duplicate Practice Lab mode still in Quiz tab!"
             pg.click("details.nav-accordion[data-acc='quiz'] summary");pg.wait_for_timeout(80)
             assert pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"quiz\"]').open")
             pg.click("[data-mode='calc']");pg.wait_for_timeout(120)
             assert not pg.evaluate("document.querySelector('details.nav-accordion[data-acc=\"quiz\"]').open"), "Quiz mode accordion did not auto-collapse"
             assert "Mode: Calculations" in pg.inner_text("details.nav-accordion[data-acc='quiz'] summary")
+
+            # INCOSE ASEP / CSEP Master (inside Quiz & Exam #drill, mode='incose')
+            pg.click("details.nav-accordion[data-acc='quiz'] summary");pg.wait_for_timeout(80)
+            pg.click("[data-mode='incose']");pg.wait_for_selector(".inc-dash",timeout=10000);pg.wait_for_timeout(120)
+            assert "Mode: INCOSE ASEP" in pg.inner_text("details.nav-accordion[data-acc='quiz'] summary")
+            assert pg.evaluate("__t('INCOSE_DATA.processes.length')")==31 and pg.evaluate("__t('INCOSE_DATA.questions.length')")==100
+            assert pg.evaluate("__t('INCOSE_DATA.flashcards.length')")==50 and pg.evaluate("__t('INCOSE_DATA.acronyms.length')")>=60
+            assert pg.evaluate("document.documentElement.scrollWidth")<=1281
+            pg.screenshot(path=out+"/incose-dash-desktop.png",full_page=False)
+            # 1) Daily 10 Practice + Handbook citation + localStorage tracking
+            pg.click("[data-inc-start='daily10']");pg.wait_for_selector(".inc-qcard",timeout=5000);pg.wait_for_timeout(100)
+            assert pg.evaluate("__t('INC_STATE.session.items.length')")==10
+            inc_ok=pg.evaluate("__t('INC_STATE.session.items[0].q.correctAnswer')")
+            pg.click(f"[data-inc-pick='{inc_ok}']");pg.wait_for_timeout(100)
+            assert "CORRECT" in pg.inner_text(".verdict.ok")
+            # 2) Full 100-Q / 100-Min Mock Exam + Pause/Resume + Flag + Navigator Palette + Unanswered Warning + Submit Breakdown
+            pg.click("[data-inc-tab='home']");pg.wait_for_timeout(80)
+            pg.click("[data-inc-start='mock']");pg.wait_for_selector(".inc-qcard",timeout=5000);pg.wait_for_timeout(100)
+            assert pg.evaluate("__t('INC_STATE.session.items.length')")==100 and pg.evaluate("__t('INC_STATE.session.limitSec')")==6000
+            pg.click("[data-inc-pick='0']");pg.wait_for_timeout(60)
+            pg.click("[data-inc-flag]");pg.wait_for_timeout(60)
+            assert pg.evaluate("__t('!!INC_STATE.session.flags[0]')")
+            pg.click("[data-inc-pause]");pg.wait_for_timeout(60)
+            assert pg.query_selector(".inc-paused") is not None
+            pg.click("[data-inc-pause]");pg.wait_for_timeout(60)
+            pg.click("[data-inc-palette]");pg.wait_for_timeout(80)
+            assert pg.evaluate("document.querySelectorAll('.inc-pal-btn').length")==100
+            pg.screenshot(path=out+"/incose-exam-desktop.png",full_page=False)
+            pg.click("[data-inc-jump='9']");pg.wait_for_timeout(80)
+            assert pg.evaluate("__t('INC_STATE.session.idx')")==9
+            pg.click("[data-inc-submit='1']");pg.wait_for_timeout(80)
+            assert pg.query_selector(".inc-warn") is not None, "Expected unanswered confirmation warning"
+            pg.click("[data-inc-submit='force']");pg.wait_for_selector(".inc-results",timeout=5000);pg.wait_for_timeout(100)
+            assert "Domain-by-Domain Diagnostic" in pg.inner_text(".inc-results")
+            # 3) 31-Process ISO 15288 IPO Explorer + Search + Upstream/Downstream navigation
+            pg.click("[data-inc-tab='processes']");pg.wait_for_selector(".inc-proc-card",timeout=5000);pg.wait_for_timeout(100)
+            assert pg.evaluate("document.querySelectorAll('.inc-proc-card').length")==31
+            pg.click("[data-inc-proc='verification']");pg.wait_for_selector("#inc-proc-detail",timeout=5000);pg.wait_for_timeout(100)
+            assert "EXAM TRAP ALERT" in pg.inner_text("#inc-proc-detail")
+            pg.screenshot(path=out+"/incose-ipo-desktop.png",full_page=False)
+            pg.click("#inc-proc-detail [data-inc-proc='validation']");pg.wait_for_timeout(100)
+            assert "Validation Process" in pg.inner_text("#inc-proc-detail")
+            pg.fill("#inc-proc-q","SEMP");pg.wait_for_timeout(80)
+            assert pg.evaluate("document.querySelectorAll('.inc-proc-card').length")>=1
+            # 4) SM-2 Spaced Repetition Flashcards
+            pg.click("[data-inc-tab='flashcards']");pg.wait_for_selector(".inc-flash",timeout=5000);pg.wait_for_timeout(100)
+            due_before=pg.evaluate("__t('IncoseAsep.dueFlashcards(\"All\").length')")
+            pg.click("[data-inc-flip]");pg.wait_for_timeout(80)
+            assert pg.evaluate("document.querySelectorAll('[data-inc-sm2]').length")==4
+            pg.click("[data-inc-sm2='good']");pg.wait_for_timeout(80)
+            due_after=pg.evaluate("__t('IncoseAsep.dueFlashcards(\"All\").length')")
+            assert due_after==due_before-1, f"SM-2 Good rating did not reschedule card: {due_before} -> {due_after}"
+            # 5) 65 SE Acronyms live search + bookmark
+            pg.click("[data-inc-tab='acronyms']");pg.wait_for_selector(".inc-acr-card",timeout=5000);pg.wait_for_timeout(100)
+            assert pg.evaluate("document.querySelectorAll('.inc-acr-card').length")>=60
+            pg.fill("#inc-acr-q","MOE");pg.wait_for_timeout(80)
+            assert "Measure of Effectiveness" in pg.inner_text(".inc-acr-grid")
+            pg.click("[data-inc-tab='home']");pg.wait_for_timeout(80)
+            pg.click("[data-inc-reset]");pg.wait_for_timeout(80)
+            assert pg.evaluate("localStorage.getItem('st_incose_v1')") is None
+            print("Desktop INCOSE ASEP (100-Q Mock Exam, 31-Process IPO Explorer, 50 SM-2 Flashcards, 65 SE Acronyms) ok")
 
             # Phase 2: RevisionStore (st_weak_mcqs, st_weak_labs, st_flagged_cases), Review Weak Areas, Flag for Review, Reset Progress
             pg.click("#reset-progress");pg.wait_for_timeout(100)
@@ -539,6 +607,15 @@ def test_smoke():
             assert m0.evaluate("document.documentElement.scrollWidth")<=391, "Mobile Regs caused horizontal overflow"
             m0.screenshot(path=f"{out}/regs-disco-mobile.png",full_page=False)
             print("Mobile Regs & Reference Drawer (Disco Mode, 390px) ok")
+            # Mobile INCOSE ASEP (Disco Mode, 390px) zero overflow
+            m0.click("#menu-btn");m0.wait_for_timeout(100)
+            m0.click("#start-modal [data-go-incose='home']");m0.wait_for_selector(".inc-dash",timeout=10000);m0.wait_for_timeout(120)
+            assert m0.evaluate("document.documentElement.scrollWidth")<=391, "Mobile INCOSE Dashboard caused horizontal overflow"
+            m0.screenshot(path=f"{out}/incose-disco-mobile.png",full_page=False)
+            m0.click("[data-inc-tab='processes']");m0.wait_for_selector(".inc-proc-card",timeout=5000);m0.wait_for_timeout(100)
+            m0.click("[data-inc-proc='bma']");m0.wait_for_selector("#inc-proc-detail",timeout=5000);m0.wait_for_timeout(100)
+            assert m0.evaluate("document.documentElement.scrollWidth")<=391, "Mobile INCOSE IPO detail caused horizontal overflow"
+            print("Mobile INCOSE ASEP Dashboard & IPO Explorer (Disco Mode, 390px) ok")
             # Verify Study accordion auto-collapses & switches cleanly in Disco Mode on 390px mobile
             m0.click("#menu-btn");m0.wait_for_timeout(100)
             m0.click("#start-modal [data-go-track='ram']");m0.wait_for_timeout(150)

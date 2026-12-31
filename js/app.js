@@ -8,11 +8,15 @@ function renderStartModal(){
   const examQ=Q.filter(q=>!q.gen).length,labsN=LABS.reduce((a,l)=>a+l.items.length,0),rc=RevisionStore.counts(),wq=rc.mcqs+rc.cases,isDisco=getUiMode()==="disco";
   const regQ=typeof RegsKnowledgeCheck!=="undefined"?RegsKnowledgeCheck.totalItemsAllPacks():0;
   const regIdx=typeof RegsKnowledgeCheck!=="undefined"?RegsKnowledgeCheck.totalIndexedRegsAllPacks():0;
-  const tickerText=`${D.cases.length} CASE STUDIES • ${examQ} EXAM QUESTIONS • ${labsN} PRACTICE LABS • 6 STUDY TRACKS • ${regQ} REG CHECKS (${regIdx} DSA REGS)`;
+  const incQ=typeof IncoseAsep!=="undefined"?IncoseAsep.totalQuestions():0;
+  const incP=typeof IncoseAsep!=="undefined"?IncoseAsep.totalProcesses():0;
+  const tickerText=`${D.cases.length} CASE STUDIES • ${examQ} EXAM QUESTIONS • ${labsN} PRACTICE LABS • ${incQ} INCOSE ASEP Qs (${incP} ISO 15288 PROCS) • ${regQ} REG CHECKS (${regIdx} DSA REGS)`;
   smodalDlg.innerHTML=`<div class="smodal-head"><span id="smodal-title" class="smodal-title">SAFETY_TRAINER // ${APP_VER} (${APP_DATE})</span><div class="smodal-acts"><button id="smodal-mode-btn" data-ui-mode class="hbtn mode-toggle${isDisco?" on":""}" aria-pressed="${isDisco}" title="Switch between Clean Mode and Disco Neon Mode">${isDisco?"[ DISCO ]":"[ CLEAN ]"}</button><button id="smodal-close" data-menu-close class="hbtn smodal-x" aria-label="Close menu">[ X ]</button></div></div>
   <div class="telemetry-ticker smodal-ticker" role="region" aria-label="Live application telemetry"><div class="ticker-track"><span class="ticker-item">${esc(tickerText)}</span><span class="ticker-item" aria-hidden="true">${esc(tickerText)}</span></div></div>
   <div class="smodal-grid" role="navigation" aria-label="Quick launch navigation">
-    <button class="smodal-btn go" data-go-regs="regs_dlsr_2026">DSA Land / DLSR (v3.0 · 53 Regs)</button>
+    <button class="smodal-btn go" data-go-incose="home">INCOSE ASEP / ISO 15288 (100 Qs)</button>
+    <button class="smodal-btn" data-go-incose="processes">ISO 15288 IPO Explorer (31 Procs)</button>
+    <button class="smodal-btn" data-go-regs="regs_dlsr_2026">DSA Land / DLSR (v3.0 · 53 Regs)</button>
     <button class="smodal-btn" data-go-regs="regs_dmr_2027">DSA Maritime / DMR (2027 · 62 Regs)</button>
     <button class="smodal-btn" data-go-track="ethics" data-go-e="E5">Chartership &amp; Ethics (UK-SPEC E5)</button>
     <button class="smodal-btn" data-go-track="ram">Barriers &amp; RAM (Bow-Tie / RCM)</button>
@@ -23,7 +27,7 @@ function renderStartModal(){
     <button class="smodal-btn" data-go-track="hf">Human Factors (HFI / CRM)</button>
     <button class="smodal-btn" data-go-track="mgmt">Management &amp; Drift Briefs</button>
   </div>
-  <div class="smodal-note"><b>What's New (${APP_VER}):</b> Maximised DLSR v3.0 (60 checks + all 53 Land regs) &amp; DMR 2027 (45 checks + all 62 Maritime regs) with Full Regs Index, Series Filter, Reference Drawer, Area 14 Bow-Tie Sandbox (${labsN} labs) &amp; Clean / Disco Mode.</div>
+  <div class="smodal-note"><b>What's New (${APP_VER}):</b> INCOSE ASEP/CSEP Master inside Quiz &amp; Exam (100-min mock exam, 31 ISO 15288 IPO processes, 50 SM-2 flashcards, 65 SE acronyms), plus DLSR v3.0 &amp; DMR 2027 Regs, Area 14 Bow-Tie Sandbox &amp; Clean / Disco Mode.</div>
   <div class="smodal-foot"><label class="smodal-chk"><input type="checkbox" id="smodal-nostart"${isStartModalHidden()?" checked":""}><span>Don't show on startup</span></label></div>`;
 }
 function openStartModal(){if(!smodal)return;renderStartModal();smodal.hidden=false;syncUiMode()}
@@ -60,8 +64,10 @@ function navigateTo(tab,targetId,opts={}){
   if(h=="drill"){
     if(opts.mode&&opts.mode!="lab"){mode=opts.mode;if(!opts.preserveTest){fc=null;cf=null;CZ=null;CMSG=""}}
     if(opts.calcType){mode="calc";CT=opts.calcType;CZ=null;CMSG=""}
+    if(opts.incTab&&typeof IncoseAsep!=="undefined")IncoseAsep.setTab(opts.incTab);
     if(mode=="quiz"&&QZ)LAST_TEST="quiz";
     else if(mode=="exam"&&EX&&!EX.done)LAST_TEST="exam";
+    else if(mode=="incose"&&typeof INC_STATE!=="undefined"&&INC_STATE.session&&!INC_STATE.session.done)LAST_TEST="incose";
   }else if(h=="tools"){
     if(opts.tlTab&&opts.tlTab!="compare")TLS.tab=opts.tlTab;
     if(opts.labId){TLS.tab="lab";if(!opts.preserveLab)labNew(opts.labId,opts.labIdx||0);else LAST_TEST="lab"}
@@ -105,14 +111,38 @@ if(b.hasAttribute("data-menu-open")){openStartModal();return}
 if(b.hasAttribute("data-menu-close")){closeStartModal();return}
 if(b.hasAttribute("data-ui-mode")){setUiMode(getUiMode()==="disco"?"clean":"disco");draw();if(smodal&&!smodal.hidden)renderStartModal();return}
 if(b.closest("#start-modal"))closeStartModal();
-if(d.returnTest){e.preventDefault();if(d.returnTest=="lab")navigateTo("tools",null,{tlTab:"lab",preserveLab:true});else navigateTo("drill",null,{mode:d.returnTest,preserveTest:true});return}
-if(d.retmode){e.preventDefault();navigateTo("drill",null,{mode:d.retmode,preserveTest:true});return}
+if(d.returnTest){e.preventDefault();if(d.returnTest=="lab")navigateTo("tools",null,{tlTab:"lab",preserveLab:true});else if(d.returnTest=="incose")navigateTo("drill",null,{mode:"incose",incTab:"exam",preserveTest:true});else navigateTo("drill",null,{mode:d.returnTest,preserveTest:true});return}
+if(d.retmode){e.preventDefault();navigateTo("drill",null,{mode:d.retmode,incTab:d.retmode=="incose"?"exam":undefined,preserveTest:true});return}
 if(d.goTrack){navigateTo("tracks",null,{trTab:d.goTrack,trE:d.goE||""});return}
 if(b.hasAttribute("data-go-compare")){if(CMP.length<2)CMP=["case-piper-alpha","case-buncefield"];navigateTo("compare");return}
 if(d.tltab){if(d.tltab=="compare")navigateTo("compare");else navigateTo("tools",null,{tlTab:d.tltab});return}
 if(d.labgo){navigateTo("tools",null,{labId:d.labgo,labIdx:0});return}
 if(d.thGo!=null){navigateTo("theory",d.thGo||null);return}
 if(d.goRegs!=null){navigateTo("regs",null,{regPack:d.goRegs||undefined,regMode:d.goRegsMode||undefined});return}
+if(d.goIncose!=null){navigateTo("drill",null,{mode:"incose",incTab:d.goIncose||"home"});return}
+if(d.incTab){IncoseAsep.setTab(d.incTab);draw();scrollActivePanel(null);return}
+if(d.incStart){if(d.incStart=="mock")IncoseAsep.startSession({kind:"mock"});else if(d.incStart=="sprint25")IncoseAsep.startSession({kind:"practice",count:25,timedSec:25*60});else if(d.incStart=="missed")IncoseAsep.startSession({kind:"practice",missedOnly:true});else IncoseAsep.startSession({kind:"practice",count:10});draw();scrollActivePanel(null);return}
+if(d.incCat){IncoseAsep.startSession({kind:"practice",category:d.incCat,count:10});draw();scrollActivePanel(null);return}
+if(d.incQuizProc){IncoseAsep.startSession({kind:"practice",processId:d.incQuizProc});draw();scrollActivePanel(null);return}
+if(d.incPick!=null){IncoseAsep.pickOption(+d.incPick);draw();return}
+if(b.hasAttribute("data-inc-prev")){IncoseAsep.goQuestion((INC_STATE.session?.idx||0)-1);draw();scrollActivePanel(null);return}
+if(b.hasAttribute("data-inc-next")){IncoseAsep.goQuestion((INC_STATE.session?.idx||0)+1);draw();scrollActivePanel(null);return}
+if(d.incJump!=null){IncoseAsep.goQuestion(+d.incJump);if(INC_STATE.session)INC_STATE.session.paletteOpen=false;draw();scrollActivePanel(null);return}
+if(b.hasAttribute("data-inc-flag")){IncoseAsep.toggleFlag();draw();return}
+if(b.hasAttribute("data-inc-pause")){IncoseAsep.togglePause();draw();return}
+if(b.hasAttribute("data-inc-palette")){if(INC_STATE.session)INC_STATE.session.paletteOpen=!INC_STATE.session.paletteOpen;draw();return}
+if(d.incSubmit){IncoseAsep.requestSubmit(d.incSubmit=="force");draw();scrollActivePanel(null);return}
+if(b.hasAttribute("data-inc-cancel-sub")){if(INC_STATE.session)INC_STATE.session.confirmSubmit=false;draw();return}
+if(d.incRev){if(INC_STATE.session)INC_STATE.session.reviewFilter=d.incRev;draw();return}
+if(d.incProc!=null){IncoseAsep.openProcess(d.incProc);draw();scrollActivePanel(d.incProc?"inc-proc-detail":null);return}
+if(d.incPgroup){INC_STATE.procGroup=d.incPgroup;draw();return}
+if(d.incBmProc){IncoseStore.toggleBm("bmProc",d.incBmProc);draw();return}
+if(d.incFccat){INC_STATE.fcCat=d.incFccat;INC_STATE.fcId="";INC_STATE.fcFlipped=false;draw();return}
+if(b.hasAttribute("data-inc-flip")){INC_STATE.fcFlipped=true;draw();return}
+if(d.incSm2){IncoseAsep.rateFlashcard(d.incSm2);draw();return}
+if(b.hasAttribute("data-inc-acr-bm")){INC_STATE.acrBmOnly=!INC_STATE.acrBmOnly;draw();return}
+if(d.incBmAcr){IncoseStore.toggleBm("bmAcr",d.incBmAcr);draw();return}
+if(b.hasAttribute("data-inc-reset")){IncoseAsep.resetAll();draw();return}
 if(d.regPack){RegsKnowledgeCheck.setPack(d.regPack);draw();return}
 if(d.regMode){RegsKnowledgeCheck.setMode(d.regMode);draw();return}
 if(d.regSeries!=null){RegsKnowledgeCheck.setSeries(d.regSeries);draw();return}
@@ -215,14 +245,16 @@ document.addEventListener("keydown",e=>{const t=e.target,typing=t&&(t.tagName=="
 sheet.addEventListener("click",e=>{if(e.target==sheet)closeSheet()});
 if(smodal){smodal.addEventListener("click",e=>{if(e.target==smodal)closeStartModal()});smodal.addEventListener("change",e=>{if(e.target&&e.target.id=="smodal-nostart")setStartModalHidden(e.target.checked)})}
 document.addEventListener("keydown",e=>{if(e.key=="Escape"){closeSheet();closeStartModal()}});
-main.addEventListener("input",e=>{const t=e.target;if(t.dataset.pnote!=null){const k=t.dataset.pnote,v=t.value;if(v.trim())S.pn[k]=v;else delete S.pn[k];save()}if(t.dataset.refl){cpdDay();(S.cpd[t.dataset.refl]||{}).r=t.value;save()}if(t.id=="gq"){gq=t.value;draw()}if(t.id=="reg-idx-q"&&typeof REG_STATE!=="undefined"){REG_STATE.query=t.value;draw();const ri=document.getElementById("reg-idx-q");if(ri){ri.focus();ri.setSelectionRange(REG_STATE.query.length,REG_STATE.query.length)}}if(t.dataset.note){S.notes[t.dataset.note]=t.value;save()}});
+main.addEventListener("input",e=>{const t=e.target;if(t.dataset.pnote!=null){const k=t.dataset.pnote,v=t.value;if(v.trim())S.pn[k]=v;else delete S.pn[k];save()}if(t.dataset.refl){cpdDay();(S.cpd[t.dataset.refl]||{}).r=t.value;save()}if(t.id=="gq"){gq=t.value;draw()}if(t.id=="reg-idx-q"&&typeof REG_STATE!=="undefined"){REG_STATE.query=t.value;draw();const ri=document.getElementById("reg-idx-q");if(ri){ri.focus();ri.setSelectionRange(REG_STATE.query.length,REG_STATE.query.length)}}if(t.id=="inc-proc-q"&&typeof INC_STATE!=="undefined"){INC_STATE.procQuery=t.value;draw();const pi=document.getElementById("inc-proc-q");if(pi){pi.focus();pi.setSelectionRange(INC_STATE.procQuery.length,INC_STATE.procQuery.length)}}if(t.id=="inc-acr-q"&&typeof INC_STATE!=="undefined"){INC_STATE.acrQuery=t.value;draw();const ai=document.getElementById("inc-acr-q");if(ai){ai.focus();ai.setSelectionRange(INC_STATE.acrQuery.length,INC_STATE.acrQuery.length)}}if(t.dataset.note){S.notes[t.dataset.note]=t.value;save()}});
 
 let dp=null;const ib=document.getElementById("inst");window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;ib.hidden=false});ib.addEventListener("click",async()=>{if(!dp)return;dp.prompt();try{await dp.userChoice}catch(x){}dp=null;ib.hidden=true});window.addEventListener("appinstalled",()=>{ib.hidden=true});
 try{if("serviceWorker" in navigator&&(location.protocol=="https:"||location.hostname=="localhost"))navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}
 /* Content files. cases.json and q-cases.json are built from data/cases/ by tools/build.py. */
 const DATA=["terms","law-terms","terms3","terms4","theories","cases","milestones","acronyms","eras","abbr","refs","q1","q2","q3","q4","q5","q6","q7","q8","q9","q-cases","labs","tracks"];
 const REG_PACK_FILES=["regs_dmr_2027","regs_dlsr_2026"];
-Promise.all([...DATA,...REG_PACK_FILES].map(f=>fetch("data/"+f+".json").then(r=>{if(!r.ok)throw new Error(f);return r.json()}))).then(arr=>{const allFiles=[...DATA,...REG_PACK_FILES],g=Object.fromEntries(allFiles.map((f,i)=>[f,arr[i]]));ACR=g.acronyms;LABS=g.labs;TR=g.tracks;ER=g.eras;AB=g.abbr;RF=g.refs;const terms=g.terms.concat(g["law-terms"],g.terms3,g.terms4),theories=g.theories,ms=g.milestones;
+const EXTRA_PACKS=["incose_asep_v5"];
+Promise.all([...DATA,...REG_PACK_FILES,...EXTRA_PACKS].map(f=>fetch("data/"+f+".json").then(r=>{if(!r.ok)throw new Error(f);return r.json()}))).then(arr=>{const allFiles=[...DATA,...REG_PACK_FILES,...EXTRA_PACKS],g=Object.fromEntries(allFiles.map((f,i)=>[f,arr[i]]));ACR=g.acronyms;LABS=g.labs;TR=g.tracks;ER=g.eras;AB=g.abbr;RF=g.refs;const terms=g.terms.concat(g["law-terms"],g.terms3,g.terms4),theories=g.theories,ms=g.milestones;
 const cases=g.cases.sort((a,b)=>(a.d||"").localeCompare(b.d||""));D={terms,theories,cases,ms};terms.forEach(o=>ALL[o.id]={k:"term",o});theories.forEach(o=>ALL[o.id]={k:"theory",o});cases.forEach(o=>ALL[o.id]={k:"case",o});
 if(typeof RegsKnowledgeCheck!=="undefined")RegsKnowledgeCheck.init(REG_PACK_FILES.map(f=>g[f]));
+if(typeof IncoseAsep!=="undefined")IncoseAsep.init(g.incose_asep_v5);
 buildLinks();buildQ(DATA.filter(f=>/^q/.test(f)).flatMap(f=>g[f]));buildIdx();draw();if(!isStartModalHidden()&&(!location.hash||location.hash=="#home"))openStartModal()}).catch(err=>{main.innerHTML=`<div class="card"><h2>Could not load the content</h2><p class="mut">${esc(err.message)} did not load. Refresh to try again.</p></div>`});
