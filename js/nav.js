@@ -1,6 +1,6 @@
 /* Status bar, sticky Return-to-Test bar, 30 second nudge and keyboard shortcuts. */
 function statusDraw(r,k){const el=document.getElementById("status");if(!el)return;
-const md=r=="regs"?"REGS CHECK":r=="tools"&&typeof TLS!=="undefined"&&TLS.tab=="lab"?"PRACTICE LAB":r=="drill"?({quiz:"QUIZ",flash:"FLASHCARDS",acr:"ACRONYMS",conf:"CONFUSION PAIRS",calc:"CALC DRILL",exam:EX&&!EX.done?"MOCK EXAM, TIMED":"MOCK EXAM"}[mode]||"QUIZ"):k=="case"?"CASE FILE":r=="home"?"HOME":"DESK REF";
+const md=r=="regs"?"REGS CHECK":r=="tools"&&typeof TLS!=="undefined"&&TLS.tab=="lab"?"PRACTICE LAB":r=="drill"?({quiz:"QUIZ",flash:"FLASHCARDS",acr:"ACRONYMS",conf:"CONFUSION PAIRS",calc:"CALC DRILL",exam:EX&&!EX.done?"MOCK EXAM, TIMED":"MOCK EXAM",incose:"INCOSE ASEP"}[mode]||"QUIZ"):k=="case"?"CASE FILE":r=="home"?"HOME":"DESK REF";
 el.innerHTML=`<span>DOMAIN: ${esc((DL[DOM]||DOM).toUpperCase())}</span><span>PROGRESS: ${Q.filter(q=>S.qok[q.id]).length}/${Q.length}</span><span>XP: ${S.xp}</span><span>STREAK: ${streak()}D</span><span>MODE: ${md}</span><button data-pal>[CTRL+K SEARCH]</button>`}
 function retDraw(r){const el=document.getElementById("retbar");if(!el)return;
 const inLab=r=="tools"&&typeof TLS!=="undefined"&&TLS.tab=="lab";
@@ -8,11 +8,15 @@ const labBar=()=>{const L=labOf(LB.ex),u=L.unit[0].toUpperCase()+L.unit.slice(1)
   return`<a href="#tools" data-return-test="lab">← Return to ${esc(L.name)} (${esc(u)} ${LB.i+1}/${L.items.length})</a><span>${LB.done?`${LB.score}/${labCount()} checked`:`${nSel}/${labCount()} answered`}</span>`};
 const quizBar=()=>`<a href="#drill" data-return-test="quiz" data-retmode="quiz">← Return to Quiz (Question ${QZ.k+1}/${QZ.l.length})</a><span>${esc(QZ.lab)}</span>`;
 const examBar=()=>`<a href="#drill" data-return-test="exam" data-retmode="exam">← Return to Mock Exam (Question ${EX.k+1}/${EX.l.length})</a><span>The clock is still running.</span>`;
-const hasExam=EX&&!EX.done&&!(r=="drill"&&mode=="exam"),hasQuiz=QZ&&QZ.k<QZ.l.length&&!(r=="drill"&&mode=="quiz"),hasLab=LB&&!inLab;
+const incS=typeof INC_STATE!=="undefined"?INC_STATE.session:null;
+const incBar=()=>`<a href="#drill" data-return-test="incose" data-retmode="incose">← Return to INCOSE ASEP (Question ${incS.idx+1}/${incS.items.length})</a><span>${esc(incS.title)}</span>`;
+const hasExam=EX&&!EX.done&&!(r=="drill"&&mode=="exam"),hasInc=incS&&!incS.done&&!(r=="drill"&&mode=="incose"&&INC_STATE.tab=="exam"),hasQuiz=QZ&&QZ.k<QZ.l.length&&!(r=="drill"&&mode=="quiz"),hasLab=LB&&!inLab;
 let h="";
 if(hasExam)h=examBar();
+else if(LAST_TEST=="incose"&&hasInc)h=incBar();
 else if(LAST_TEST=="lab"&&hasLab)h=labBar();
 else if(LAST_TEST=="quiz"&&hasQuiz)h=quizBar();
+else if(hasInc)h=incBar();
 else if(hasQuiz)h=quizBar();
 else if(hasLab)h=labBar();
 el.innerHTML=h;el.classList.toggle("on",!!h)}
@@ -34,13 +38,19 @@ if(k=="term"||k=="theory")return startNudgeTimer("#main [data-nudge]:not([disabl
 if(r=="drill"&&mode=="quiz"&&QZ&&QZ.k<QZ.l.length&&QZ.p[QZ.k]==null)return startNudgeTimer("#main .refr .chip",30000,"q:"+QZ.k+":"+QZ.l[QZ.k].q.id,{tag:"[HINT]"});
 NG.key="none";NG.sel=null}
 setInterval(()=>{if(!NG.sel||NG.on||NG.dis||document.visibilityState!="visible"||document.querySelector(".pal.open,.sheet.open"))return;NG.t+=1000;if(NG.t<NG.ms||(NG.cond&&!NG.cond())||!nudgeEl())return;NG.on=true;nudgeApply()},1000);
-/* Keyboard: 1 to 4 pick, Enter next, C opens the linked case, Space flips a flashcard, R toggles Regs Reference Drawer */
+/* Keyboard: 1 to 4 pick, Enter next, C opens the linked case, Space flips a flashcard, R toggles Regs Reference Drawer, F flags INCOSE question */
 const qCtx=q=>{const r=q.r.filter(id=>ALL[id]);return r.find(id=>kind(id)=="case")||r[0]};
 document.addEventListener("keydown",e=>{const t=e.target;if(e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)||t.isContentEditable))return;if(document.querySelector(".pal.open,.sheet.open,#rdp.open"))return;const cur=route(),onB=t&&/^(BUTTON|A)$/.test(t.tagName);
 if(cur=="regs"){if(/^[1-4]$/.test(e.key)){const b=main.querySelectorAll(".opts [data-reg-pick]")[+e.key-1];if(b&&b.getAttribute("aria-disabled")!="true"){e.preventDefault();b.click()}return}
 if(e.key=="Enter"&&!onB){const b=main.querySelector("[data-reg-next]");if(b){e.preventDefault();b.click()}return}
 if((e.key=="r"||e.key=="R")&&!onB){const b=main.querySelector("[data-reg-drawer]");if(b){e.preventDefault();b.click()}}return}
 if(cur!="drill")return;
+if(mode=="incose"&&typeof INC_STATE!=="undefined"){
+if(INC_STATE.tab=="flashcards"&&e.key==" "&&!onB){const b=main.querySelector("[data-inc-flip]");if(b){e.preventDefault();b.click()}return}
+if(INC_STATE.tab=="exam"&&INC_STATE.session&&!INC_STATE.session.done&&!INC_STATE.session.paused){
+if(/^[1-4]$/.test(e.key)){const b=main.querySelectorAll(".opts [data-inc-pick]")[+e.key-1];if(b&&b.getAttribute("aria-disabled")!="true"){e.preventDefault();b.click()}return}
+if(e.key=="Enter"&&!onB){const b=main.querySelector("[data-inc-next]");if(b){e.preventDefault();b.click()}return}
+if((e.key=="f"||e.key=="F")&&!onB){const b=main.querySelector("[data-inc-flag]");if(b){e.preventDefault();b.click()}}}return}
 if(mode=="quiz"&&QZ&&QZ.k<QZ.l.length){const pk=QZ.p[QZ.k];
 if(pk==null&&/^[1-4]$/.test(e.key)){const b=main.querySelectorAll(".opts [data-m]")[+e.key-1];if(b){e.preventDefault();b.click()}return}
 if(pk!=null&&e.key=="Enter"&&!onB){const b=main.querySelector("[data-qnext]");if(b){e.preventDefault();b.click()}return}

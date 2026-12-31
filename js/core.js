@@ -34,6 +34,7 @@ const RevisionStore={
   resetAll(){
     Object.values(this.KEYS).forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
     if(typeof RegsStore!=="undefined")RegsStore.resetAll();
+    if(typeof IncoseAsep!=="undefined")IncoseAsep.resetAll();
     S=Object.assign(S,{qok:{},qbad:{},box:{},days:{},notes:{},xp:0,calc:{n:0,c:0},lab:{n:0,c:0},ex:[]});
     QZ=null;LB=null;EX=null;LAST_TEST="";fc=null;cf=null;save();
     if(typeof RegsKnowledgeCheck!=="undefined")RegsKnowledgeCheck.buildDeck(false);
@@ -87,7 +88,7 @@ const first=s=>(s.match(/^.*?\.(?=\s|$)/)||[s])[0];
 const similar=c=>D.cases.filter(x=>x.id!=c.id).map(x=>({x,s:x.lenses.filter(l=>c.lenses.some(m=>m[0]==l[0])).length*2+x.terms.filter(t=>c.terms.includes(t)).length+(x.sector==c.sector?1:0)})).filter(o=>o.s>1).sort((a,b)=>b.s-a.s).slice(0,4).map(o=>o.x.id);
 const V=[["drill","Quiz<span class=\"nx\">&nbsp;&amp; Exam</span>"],["cases","Cases"],["theory","Theories"],["timeline","Timeline"],["tracks","Study"],["tools","Labs"],["glossary","Glossary"],["regs","Regs<span class=\"nx\">&nbsp;&amp; Check</span>"]];
 const NAVOF={compare:"tools",confusion:"glossary"};
-const APP_VER="v6.4.0",APP_DATE="22 Dec 2026";
+const APP_VER="v6.5.0",APP_DATE="31 Dec 2026";
 function getUiMode(){try{return localStorage.getItem("st_ui_mode")==="disco"?"disco":"clean"}catch(e){return"clean"}}
 function isStartModalHidden(){try{return localStorage.getItem("st_hide_start_modal")==="1"}catch(e){return false}}
 function setStartModalHidden(v){try{if(v)localStorage.setItem("st_hide_start_modal","1");else localStorage.removeItem("st_hide_start_modal")}catch(e){}}

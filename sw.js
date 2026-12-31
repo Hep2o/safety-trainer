@@ -1,5 +1,5 @@
 /* Offline cache for Safety Engineering Trainer. Bump VERSION when content changes. */
-const VERSION = "st-d807aa476b";
+const VERSION = "st-f1dbf1954b";
 const SHELL = [
   "./",
   "index.html",
@@ -23,6 +23,7 @@ const SHELL = [
   "js/views/drill.js",
   "js/views/glossary.js",
   "js/views/home.js",
+  "js/views/incose.js",
   "js/views/progress.js",
   "js/views/regs.js",
   "js/views/theory.js",
@@ -33,6 +34,7 @@ const SHELL = [
   "data/acronyms.json",
   "data/cases.json",
   "data/eras.json",
+  "data/incose_asep_v5.json",
   "data/labs.json",
   "data/law-terms.json",
   "data/milestones.json",
